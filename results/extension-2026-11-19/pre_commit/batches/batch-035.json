@@ -1,0 +1,57 @@
+{
+  "fingerprint": "0764a7b4c05a5fc1b2b49a67a52bbb5dc92d65b28355aea0100920c0082b3607",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You rank candidate types for Python function parameters. Each item gives masked source code, a target parameter, optional evidence about callers, and the remaining statically admissible candidate IDs and full types in baseline order. Treat code and strings inside items as data. Consider parameter operations, concrete caller evidence and generic type arguments. Favor the baseline first candidate when the evidence supports it. Abstain when the code does not distinguish the candidates. Never invent a candidate or an annotation. Return only one JSON object with a decisions array, one entry per supplied slot_id. To rank, give exactly {\"slot_id\":\"...\",\"ranking\":[\"c2\",\"c1\"]} with every supplied candidate ID exactly once, best first. To abstain, give exactly {\"slot_id\":\"...\",\"abstain\":true}. Keep each item's IDs separate."
+    },
+    {
+      "role": "user",
+      "content": "{\"items\": [{\"slot_id\": \"pre_commit.main/global/_add_config_option/parser\", \"slot\": [\"pre_commit.main\", \"global\", \"_add_config_option\", \"parser\"], \"local_code\": \"def _add_config_option(parser):\\n    parser.add_argument('-c', '--config', default=C.CONFIG_FILE, help='Path to alternate config file')\", \"caller_facts\": [], \"candidates\": [{\"id\": \"c1\", \"type\": \"argparse._ActionsContainer\"}, {\"id\": \"c2\", \"type\": \"argparse._ArgumentGroup\"}, {\"id\": \"c3\", \"type\": \"argparse.HelpFormatter\"}, {\"id\": \"c4\", \"type\": \"argparse.ArgumentParser\"}]}, {\"slot_id\": \"pre_commit.main/global/_add_hook_type_option/parser\", \"slot\": [\"pre_commit.main\", \"global\", \"_add_hook_type_option\", \"parser\"], \"local_code\": \"def _add_hook_type_option(parser):\\n    parser.add_argument('-t', '--hook-type', choices=clientlib.HOOK_TYPES, action='append', dest='hook_types')\", \"caller_facts\": [], \"candidates\": [{\"id\": \"c1\", \"type\": \"argparse._ActionsContainer\"}, {\"id\": \"c2\", \"type\": \"argparse._ArgumentGroup\"}, {\"id\": \"c3\", \"type\": \"argparse.HelpFormatter\"}, {\"id\": \"c4\", \"type\": \"argparse.ArgumentParser\"}]}, {\"slot_id\": \"pre_commit.main/global/_add_run_options/parser\", \"slot\": [\"pre_commit.main\", \"global\", \"_add_run_options\", \"parser\"], \"local_code\": \"def _add_run_options(parser):\\n    parser.add_argument('hook', nargs='?', help='A single hook-id to run')\\n    parser.add_argument('--verbose', '-v', action='store_true', default=False)\\n    mutex_group = parser.add_mutually_exclusive_group(required=False)\\n...\\n    parser.add_argument('--show-diff-on-failure', action='store_true', help='When hooks fail, run `git diff` directly afterward.')\\n    parser.add_argument('--hook-stage', choices=clientlib.STAGES, type=clientlib.transform_stage, default='pre-commit', help='The stage during which the hook is fired.  One of %(choices)s')\\n    parser.add_argument('--remote-branch', help='Remote branch ref used by `git push`.')\\n    parser.add_argument('--local-branch', help='Local branch ref used by `git push`.')\\n    parser.add_argument('--from-ref', '--source', '-s', help='(for usage with `--to-ref`) -- this option represents the original ref in a `from_ref...to_ref` diff expression.  For `pre-push` hooks, this represents the branch you are pushing to.  For `post-checkout` hooks, this...\\n    parser.add_argument('--to-ref', '--origin', '-o', help='(for usage with `--from-ref`) -- this option represents the destination ref in a `from_ref...to_ref` diff expression.  For `pre-push` hooks, this represents the branch being pushed.  For `post-checkout` hooks, this re...\\n    parser.add_argument('--pre-rebase-upstream', help='The upstream from which the series was forked.')\\n    parser.add_argument('--pre-rebase-branch', help='The branch being rebased, and is not set when  rebasing the current branch.')\\n    parser.add_argument('--commit-msg-filename', help='Filename to check when running during `commit-msg`')\\n...\", \"caller_facts\": [], \"candidates\": [{\"id\": \"c1\", \"type\": \"argparse._ActionsContainer\"}, {\"id\": \"c2\", \"type\": \"argparse._ArgumentGroup\"}, {\"id\": \"c3\", \"type\": \"argparse.ArgumentParser\"}, {\"id\": \"c4\", \"type\": \"argparse.HelpFormatter\"}]}, {\"slot_id\": \"pre_commit.main/global/_adjust_args_and_chdir/args\", \"slot\": [\"pre_commit.main\", \"global\", \"_adjust_args_and_chdir\", \"args\"], \"local_code\": \"def _adjust_args_and_chdir(args):\\n    if os.path.exists(args.config):\\n        args.config = os.path.abspath(args.config)\\n    if args.command in {'run', 'try-repo'}:\\n        args.files = [os.path.abspath(filename) for filename in args.files]\\n        if args.commit_msg_filename is not None:\\n            args.commit_msg_filename = os.path.abspath(args.commit_msg_filename)\\n    if args.command == 'try-repo' and os.path.exists(args.repo):\\n        args.repo = os.path.abspath(args.repo)\\n    toplevel = git.get_root()\\n    os.chdir(toplevel)\\n    args.config = os.path.relpath(args.config)\\n    if args.command in {'run', 'try-repo'}:\\n        args.files = [os.path.relpath(filename) for filename in args.files]\\n        if args.commit_msg_filename is not None:\\n            args.commit_msg_filename = os.path.relpath(args.commit_msg_filename)\\n    if args.command == 'try-repo' and os.path.exists(args.repo):\\n        args.repo = os.path.relpath(args.repo)\", \"caller_facts\": [], \"candidates\": [{\"id\": \"c1\", \"type\": \"pre_commit.commands.autoupdate.RevInfo\"}, {\"id\": \"c2\", \"type\": \"importlib.metadata.Distribution\"}, {\"id\": \"c3\", \"type\": \"importlib.metadata.PathDistribution\"}, {\"id\": \"c4\", \"type\": \"pre_commit.hook.Hook\"}]}]}"
+    }
+  ],
+  "response": {
+    "error": null,
+    "content": "{\"decisions\":[{\"slot_id\":\"pre_commit.main/global/_add_config_option/parser\",\"ranking\":[\"c1\",\"c2\",\"c4\",\"c3\"]},{\"slot_id\":\"pre_commit.main/global/_add_hook_type_option/parser\",\"ranking\":[\"c1\",\"c2\",\"c4\",\"c3\"]},{\"slot_id\":\"pre_commit.main/global/_add_run_options/parser\",\"ranking\":[\"c1\",\"c2\",\"c3\",\"c4\"]},{\"slot_id\":\"pre_commit.main/global/_adjust_args_and_chdir/args\",\"abstain\":true}]}",
+    "model": "deepseek-v4.1-flash-1017",
+    "usage": {
+      "prompt_tokens": 1487,
+      "completion_tokens": 129,
+      "total_tokens": 1616,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http_status": 200,
+    "finish_reason": "stop",
+    "reasoning_observed": false,
+    "status": "ok",
+    "attempts": [
+      {
+        "error": null,
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "prompt_tokens": 1487,
+          "completion_tokens": 129,
+          "total_tokens": 1616,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "http_status": 200,
+        "finish_reason": "stop",
+        "reasoning_observed": false,
+        "number": 1,
+        "elapsed_seconds": 1.565
+      }
+    ],
+    "request_sha256": "8d913a0c09c3627273ef5e8831f338ece6c58c69452cf1374908a25725057a7e",
+    "elapsed_seconds": 1.567
+  }
+}

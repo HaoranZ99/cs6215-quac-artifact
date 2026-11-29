@@ -1,0 +1,6923 @@
+[
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "NotAllowed",
+      "check",
+      "dct"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Collection": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "OptionalSensibleRegexAtHook",
+      "check",
+      "dct"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "platform._Processor": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 84,
+            "call": "dct.get(self.key, '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 84,
+            "call": "dct.get(self.key, '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "typing.Mapping": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 84,
+            "call": "dct.get(self.key, '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "typing.MutableMapping": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 84,
+            "call": "dct.get(self.key, '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "builtins.dict": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 84,
+            "call": "dct.get(self.key, '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "OptionalSensibleRegexAtTop",
+      "check",
+      "dct"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "platform._Processor": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 94,
+            "call": "dct.get(self.key, '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 94,
+            "call": "dct.get(self.key, '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "typing.Mapping": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 94,
+            "call": "dct.get(self.key, '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "typing.MutableMapping": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 94,
+            "call": "dct.get(self.key, '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "builtins.dict": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 94,
+            "call": "dct.get(self.key, '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "StagesMigration",
+      "apply_default",
+      "dct"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.MutableMapping": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 60,
+            "call": "dct.setdefault(self.key, self.default)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "builtins.dict": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 60,
+            "call": "dct.setdefault(self.key, self.default)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "os._Environ": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 60,
+            "call": "dct.setdefault(self.key, self.default)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "collections.defaultdict": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 60,
+            "call": "dct.setdefault(self.key, self.default)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "importlib.metadata._collections.FreezableDefaultDict": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 60,
+            "call": "dct.setdefault(self.key, self.default)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "StagesMigrationNoDefault",
+      "apply_default",
+      "dct"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableMapping": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.dict": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "StagesMigrationNoDefault",
+      "check",
+      "dct"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.range": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "WarnMutableRev",
+      "check",
+      "dct"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.range": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "global",
+      "check_min_version",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "re.Pattern": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "global",
+      "parse_version",
+      "s"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "re.Pattern": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "global",
+      "warn_unknown_keys_repo",
+      "dct"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.color",
+      "global",
+      "add_color_option",
+      "parser"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "argparse._ActionsContainer": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 70,
+            "call": "parser.add_argument('--color', default=os.environ.get('PRE_COMMIT_COLOR', 'auto'), type=use_color, metavar='{' + ','.join(COLOR_CHOICES) + '}', help='Whether to use color in output.  Defaults to `%(default)s`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse._ArgumentGroup": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 70,
+            "call": "parser.add_argument('--color', default=os.environ.get('PRE_COMMIT_COLOR', 'auto'), type=use_color, metavar='{' + ','.join(COLOR_CHOICES) + '}', help='Whether to use color in output.  Defaults to `%(default)s`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse.HelpFormatter": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 70,
+            "call": "parser.add_argument('--color', default=os.environ.get('PRE_COMMIT_COLOR', 'auto'), type=use_color, metavar='{' + ','.join(COLOR_CHOICES) + '}', help='Whether to use color in output.  Defaults to `%(default)s`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse.ArgumentParser": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 70,
+            "call": "parser.add_argument('--color', default=os.environ.get('PRE_COMMIT_COLOR', 'auto'), type=use_color, metavar='{' + ','.join(COLOR_CHOICES) + '}', help='Whether to use color in output.  Defaults to `%(default)s`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.color",
+      "global",
+      "use_color",
+      "setting"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "RevInfo",
+      "from_config",
+      "config"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "_check_hooks_still_exist_at_rev",
+      "repo_config"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "_update_one",
+      "repo"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "_write_new_config",
+      "rev_infos"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Collection": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Mapping": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "autoupdate",
+      "jobs"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.int": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "re._ZeroSentinel": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "numbers.Integral": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.IntEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.IntFlag": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "autoupdate",
+      "repos"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.EntryPoints": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "os.terminal_size": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "cfgv.NotIn": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.envcontext.Var": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.gc",
+      "global",
+      "_mark_used_repos",
+      "all_repos"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "platform._Processor": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 23,
+            "call": "all_repos.get(key)",
+            "guards": [
+              "not (repo['repo'] == META)",
+              "not (repo['repo'] == LOCAL)"
+            ],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 23,
+            "call": "all_repos.get(key)",
+            "guards": [
+              "not (repo['repo'] == META)",
+              "not (repo['repo'] == LOCAL)"
+            ],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "typing.Mapping": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 23,
+            "call": "all_repos.get(key)",
+            "guards": [
+              "not (repo['repo'] == META)",
+              "not (repo['repo'] == LOCAL)"
+            ],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "typing.MutableMapping": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 23,
+            "call": "all_repos.get(key)",
+            "guards": [
+              "not (repo['repo'] == META)",
+              "not (repo['repo'] == LOCAL)"
+            ],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "builtins.dict": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 23,
+            "call": "all_repos.get(key)",
+            "guards": [
+              "not (repo['repo'] == META)",
+              "not (repo['repo'] == LOCAL)"
+            ],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.gc",
+      "global",
+      "_mark_used_repos",
+      "repo"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.gc",
+      "global",
+      "_mark_used_repos",
+      "unused_repos"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.MutableSet": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.set": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_check_args_length",
+      "hook_type"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_pre_push_ns",
+      "args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_pre_push_ns",
+      "stdin"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "json.decoder.JSONDecoder": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.ByteString": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_run_legacy",
+      "hook_type"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_run_ns",
+      "args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Mapping": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_run_ns",
+      "hook_type"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_run_ns",
+      "stdin"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "json.decoder.JSONDecoder": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.ByteString": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "hook_impl",
+      "args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Mapping": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "hook_impl",
+      "hook_type"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.migrate_config",
+      "global",
+      "_is_header_line",
+      "line"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.ByteString": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "Classifier",
+      "__init__",
+      "filenames"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "Classifier",
+      "by_types",
+      "exclude_types"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.frozenset": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.set": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.AbstractSet": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSet": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "numbers.Integral": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "Classifier",
+      "by_types",
+      "names"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "Classifier",
+      "by_types",
+      "types"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.frozenset": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.set": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.AbstractSet": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSet": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "numbers.Integral": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "Classifier",
+      "by_types",
+      "types_or"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.frozenset": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.set": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.AbstractSet": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSet": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "numbers.Integral": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "Classifier",
+      "filenames_for_hook",
+      "hook"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.hook.Hook": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.Distribution": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PathDistribution": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_all_filenames",
+      "args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "importlib.metadata.Distribution": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PathDistribution": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.hook.Hook": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_compute_cols",
+      "hooks"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_full_msg",
+      "postfix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_full_msg",
+      "start"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_get_skips",
+      "environ"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "platform._Processor": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 80,
+            "call": "environ.get('SKIP', '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 80,
+            "call": "environ.get('SKIP', '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "typing.Mapping": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 80,
+            "call": "environ.get('SKIP', '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "typing.MutableMapping": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 80,
+            "call": "environ.get('SKIP', '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "builtins.dict": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 80,
+            "call": "environ.get('SKIP', '')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_len_cjk",
+      "msg"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_run_hooks",
+      "args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.hook.Hook": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.Distribution": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PathDistribution": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_run_hooks",
+      "config"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_run_hooks",
+      "hooks"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_run_hooks",
+      "skips"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Collection": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_run_single_hook",
+      "hook"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.hook.Hook": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "yaml.reader.Reader": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "yaml.tokens.BlockEndToken": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "yaml.tokens.StreamStartToken": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_run_single_hook",
+      "skips"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Collection": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_start_msg",
+      "start"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "filter_by_include_exclude",
+      "names"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "run",
+      "args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.hook.Hook": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.Distribution": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PathDistribution": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.try_repo",
+      "global",
+      "try_repo",
+      "args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.hook.Hook": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.commands.autoupdate.RevInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.Distribution": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PathDistribution": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.validate_config",
+      "global",
+      "validate_config",
+      "filenames"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.commands.validate_manifest",
+      "global",
+      "validate_manifest",
+      "filenames"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.envcontext",
+      "global",
+      "envcontext",
+      "patch"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.envcontext",
+      "global",
+      "format_env",
+      "env"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "platform._Processor": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Mapping": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableMapping": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.dict": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.envcontext",
+      "global",
+      "format_env",
+      "parts"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.error_handler",
+      "global",
+      "_log_and_exit",
+      "formatted"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.ByteString": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.file_lock",
+      "global",
+      "lock",
+      "blocked_cb"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Callable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools.partial": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "argparse.Action": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._lru_cache_wrapper": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "argparse._SubParsersAction": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "parse_merge_msg_for_conflicts",
+      "merge_msg"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.ByteString": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "zsplit",
+      "s"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 14,
+            "call": "s.strip('\\x00')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "re.Pattern": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 14,
+            "call": "s.strip('\\x00')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 14,
+            "call": "s.strip('\\x00')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 14,
+            "call": "s.strip('\\x00')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 14,
+            "call": "s.strip('\\x00')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.hook",
+      "Hook",
+      "create",
+      "dct"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Mapping": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "_shuffled",
+      "seq"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._HashedSeq": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "traceback.StackSummary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.deque": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "basic_run_hook",
+      "file_args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._HashedSeq": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "traceback.StackSummary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.deque": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "environment_dir",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 57,
+            "call": "prefix.path(f'{d}-{language_version}')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 57,
+            "call": "prefix.path(f'{d}-{language_version}')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 57,
+            "call": "prefix.path(f'{d}-{language_version}')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 57,
+            "call": "prefix.path(f'{d}-{language_version}')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "exe_exists",
+      "exe"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Collection": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "run_xargs",
+      "cmd"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.EntryPoints": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "os.terminal_size": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.envcontext.Var": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "run_xargs",
+      "file_args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._HashedSeq": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "traceback.StackSummary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.deque": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.conda",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.conda",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.coursier",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.coursier",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dart",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dart",
+      "global",
+      "install_environment",
+      "additional_dependencies"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dart",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker",
+      "global",
+      "_get_docker_path",
+      "path"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "datetime.time": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "datetime.date": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "types.CodeType": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "datetime.datetime": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker",
+      "global",
+      "md5",
+      "s"
+    ],
+    "rank": 2,
+    "rule": "local_usage",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "json.encoder.JSONEncoder": {
+        "verdict": "reject",
+        "evidence": [
+          {
+            "line": 47,
+            "call": "s.encode()",
+            "guards": [],
+            "stub_path": "quac/typeshed_client_ex/stdlib/json/encoder.pyi",
+            "verdict": "reject",
+            "signatures": [
+              {
+                "stub_line": 37,
+                "verdict": "reject",
+                "reason": "The call failed stub signature binding with missing a required argument: 'o'."
+              }
+            ]
+          }
+        ]
+      },
+      "builtins.str": {
+        "verdict": "pass",
+        "evidence": [
+          {
+            "line": 47,
+            "call": "s.encode()",
+            "guards": [],
+            "stub_path": "quac/typeshed_client_ex/stdlib/builtins.pyi",
+            "verdict": "pass",
+            "signatures": [
+              {
+                "stub_line": 429,
+                "verdict": "pass",
+                "reason": "The call binds and the supplied literal arguments fit the stub."
+              }
+            ]
+          }
+        ]
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 47,
+            "call": "s.encode()",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 47,
+            "call": "s.encode()",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 47,
+            "call": "s.encode()",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker",
+      "global",
+      "run_hook",
+      "file_args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._HashedSeq": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "traceback.StackSummary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.deque": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker_image",
+      "global",
+      "run_hook",
+      "file_args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._HashedSeq": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "traceback.StackSummary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.deque": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dotnet",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dotnet",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 42,
+            "call": "prefix.path('pre-commit-build')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 44,
+            "call": "prefix.path(build_dir)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 42,
+            "call": "prefix.path('pre-commit-build')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 44,
+            "call": "prefix.path(build_dir)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 42,
+            "call": "prefix.path('pre-commit-build')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 44,
+            "call": "prefix.path(build_dir)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 42,
+            "call": "prefix.path('pre-commit-build')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 44,
+            "call": "prefix.path(build_dir)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.fail",
+      "global",
+      "run_hook",
+      "file_args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "global",
+      "_get_url",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.range": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "global",
+      "_install_go",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.range": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "global",
+      "get_env_patch",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "global",
+      "install_environment",
+      "additional_dependencies"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.lua",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.lua",
+      "global",
+      "install_environment",
+      "additional_dependencies"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.lua",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.node",
+      "global",
+      "health_check",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.node",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.node",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.SimplePath": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._path.Path": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.perl",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.perl",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "_process_filename_at_once",
+      "pattern"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "importlib.metadata.Lookup": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.FastPath": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "re.Pattern": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "_process_filename_at_once_negated",
+      "filename"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "json.encoder.JSONEncoder": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "_process_filename_at_once_negated",
+      "pattern"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "importlib.metadata.Lookup": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.FastPath": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "re.Pattern": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "_process_filename_by_line",
+      "pattern"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "importlib.metadata.Lookup": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.FastPath": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "re.Pattern": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "_process_filename_by_line_negated",
+      "filename"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "json.encoder.JSONEncoder": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "_process_filename_by_line_negated",
+      "pattern"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "importlib.metadata.Lookup": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.FastPath": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "re.Pattern": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "run_hook",
+      "file_args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._HashedSeq": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "traceback.StackSummary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.deque": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "_find_by_py_launcher",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 52,
+            "call": "version.startswith('python')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "builtins.range": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 52,
+            "call": "version.startswith('python')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 52,
+            "call": "version.startswith('python')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 52,
+            "call": "version.startswith('python')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 52,
+            "call": "version.startswith('python')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "_sys_executable_matches",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "health_check",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "norm_version",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "_cmd_from_hook",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "_entry_validate",
+      "entry"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Mapping": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "_prefix_if_file_entry",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 47,
+            "call": "prefix.path(entry[1])",
+            "guards": [
+              "not (entry[1] == '-e' or is_local)"
+            ],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 47,
+            "call": "prefix.path(entry[1])",
+            "guards": [
+              "not (entry[1] == '-e' or is_local)"
+            ],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 47,
+            "call": "prefix.path(entry[1])",
+            "guards": [
+              "not (entry[1] == '-e' or is_local)"
+            ],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 47,
+            "call": "prefix.path(entry[1])",
+            "guards": [
+              "not (entry[1] == '-e' or is_local)"
+            ],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 80,
+            "call": "prefix.path('renv.lock')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 81,
+            "call": "prefix.path('renv')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 80,
+            "call": "prefix.path('renv.lock')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 81,
+            "call": "prefix.path('renv')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 80,
+            "call": "prefix.path('renv.lock')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 81,
+            "call": "prefix.path('renv')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 80,
+            "call": "prefix.path('renv.lock')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 81,
+            "call": "prefix.path('renv')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "run_hook",
+      "file_args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._HashedSeq": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "traceback.StackSummary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.deque": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "run_hook",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "_install_rbenv",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 56,
+            "call": "prefix.path('.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 57,
+            "call": "prefix.path('rbenv')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 56,
+            "call": "prefix.path('.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 57,
+            "call": "prefix.path('rbenv')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 56,
+            "call": "prefix.path('.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 57,
+            "call": "prefix.path('rbenv')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 56,
+            "call": "prefix.path('.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 57,
+            "call": "prefix.path('rbenv')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "get_env_patch",
+      "language_version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.rust",
+      "global",
+      "_add_dependencies",
+      "additional_dependencies"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.rust",
+      "global",
+      "get_env_patch",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.rust",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.rust",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.rust",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.rust",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.script",
+      "global",
+      "run_hook",
+      "file_args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._HashedSeq": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "traceback.StackSummary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.deque": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.script",
+      "global",
+      "run_hook",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 13,
+            "call": "prefix.path(cmd[0])",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 13,
+            "call": "prefix.path(cmd[0])",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 13,
+            "call": "prefix.path(cmd[0])",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 13,
+            "call": "prefix.path(cmd[0])",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.swift",
+      "global",
+      "in_env",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.languages.swift",
+      "global",
+      "install_environment",
+      "prefix"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.prefix.Prefix": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "posix.DirEntry": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PackageNotFoundError": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "tarfile.TarInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.main",
+      "global",
+      "_add_config_option",
+      "parser"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "argparse._ActionsContainer": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 33,
+            "call": "parser.add_argument('-c', '--config', default=C.CONFIG_FILE, help='Path to alternate config file')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse._ArgumentGroup": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 33,
+            "call": "parser.add_argument('-c', '--config', default=C.CONFIG_FILE, help='Path to alternate config file')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse.HelpFormatter": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 33,
+            "call": "parser.add_argument('-c', '--config', default=C.CONFIG_FILE, help='Path to alternate config file')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse.ArgumentParser": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 33,
+            "call": "parser.add_argument('-c', '--config', default=C.CONFIG_FILE, help='Path to alternate config file')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.main",
+      "global",
+      "_add_hook_type_option",
+      "parser"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "argparse._ActionsContainer": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 36,
+            "call": "parser.add_argument('-t', '--hook-type', choices=clientlib.HOOK_TYPES, action='append', dest='hook_types')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse._ArgumentGroup": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 36,
+            "call": "parser.add_argument('-t', '--hook-type', choices=clientlib.HOOK_TYPES, action='append', dest='hook_types')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse.HelpFormatter": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 36,
+            "call": "parser.add_argument('-t', '--hook-type', choices=clientlib.HOOK_TYPES, action='append', dest='hook_types')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse.ArgumentParser": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 36,
+            "call": "parser.add_argument('-t', '--hook-type', choices=clientlib.HOOK_TYPES, action='append', dest='hook_types')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.main",
+      "global",
+      "_add_run_options",
+      "parser"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "argparse._ActionsContainer": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 39,
+            "call": "parser.add_argument('hook', nargs='?', help='A single hook-id to run')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 40,
+            "call": "parser.add_argument('--verbose', '-v', action='store_true', default=False)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 41,
+            "call": "parser.add_mutually_exclusive_group(required=False)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 44,
+            "call": "parser.add_argument('--show-diff-on-failure', action='store_true', help='When hooks fail, run `git diff` directly afterward.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 45,
+            "call": "parser.add_argument('--hook-stage', choices=clientlib.STAGES, type=clientlib.transform_stage, default='pre-commit', help='The stage during which the hook is fired.  One of %(choices)s')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 46,
+            "call": "parser.add_argument('--remote-branch', help='Remote branch ref used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 47,
+            "call": "parser.add_argument('--local-branch', help='Local branch ref used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 48,
+            "call": "parser.add_argument('--from-ref', '--source', '-s', help='(for usage with `--to-ref`) -- this option represents the original ref in a `from_ref...to_ref` diff expression.  For `pre-push` hooks, this represents the branch you are pushing to.  For `post-checkout` hooks, this represents the branch that was previously checked out.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 49,
+            "call": "parser.add_argument('--to-ref', '--origin', '-o', help='(for usage with `--from-ref`) -- this option represents the destination ref in a `from_ref...to_ref` diff expression.  For `pre-push` hooks, this represents the branch being pushed.  For `post-checkout` hooks, this represents the branch that is now checked out.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 50,
+            "call": "parser.add_argument('--pre-rebase-upstream', help='The upstream from which the series was forked.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 51,
+            "call": "parser.add_argument('--pre-rebase-branch', help='The branch being rebased, and is not set when  rebasing the current branch.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 52,
+            "call": "parser.add_argument('--commit-msg-filename', help='Filename to check when running during `commit-msg`')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 53,
+            "call": "parser.add_argument('--prepare-commit-message-source', help='Source of the commit message (typically the second argument to .git/hooks/prepare-commit-msg)')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 54,
+            "call": "parser.add_argument('--commit-object-name', help='Commit object name (typically the third argument to .git/hooks/prepare-commit-msg)')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 55,
+            "call": "parser.add_argument('--remote-name', help='Remote name used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 56,
+            "call": "parser.add_argument('--remote-url', help='Remote url used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 57,
+            "call": "parser.add_argument('--checkout-type', help='Indicates whether the checkout was a branch checkout (changing branches, flag=1) or a file checkout (retrieving a file from the index, flag=0).')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 58,
+            "call": "parser.add_argument('--is-squash-merge', help='During a post-merge hook, indicates whether the merge was a squash merge')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 59,
+            "call": "parser.add_argument('--rewrite-command', help='During a post-rewrite hook, specifies the command that invoked the rewrite')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse._ArgumentGroup": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 39,
+            "call": "parser.add_argument('hook', nargs='?', help='A single hook-id to run')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 40,
+            "call": "parser.add_argument('--verbose', '-v', action='store_true', default=False)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 41,
+            "call": "parser.add_mutually_exclusive_group(required=False)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 44,
+            "call": "parser.add_argument('--show-diff-on-failure', action='store_true', help='When hooks fail, run `git diff` directly afterward.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 45,
+            "call": "parser.add_argument('--hook-stage', choices=clientlib.STAGES, type=clientlib.transform_stage, default='pre-commit', help='The stage during which the hook is fired.  One of %(choices)s')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 46,
+            "call": "parser.add_argument('--remote-branch', help='Remote branch ref used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 47,
+            "call": "parser.add_argument('--local-branch', help='Local branch ref used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 48,
+            "call": "parser.add_argument('--from-ref', '--source', '-s', help='(for usage with `--to-ref`) -- this option represents the original ref in a `from_ref...to_ref` diff expression.  For `pre-push` hooks, this represents the branch you are pushing to.  For `post-checkout` hooks, this represents the branch that was previously checked out.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 49,
+            "call": "parser.add_argument('--to-ref', '--origin', '-o', help='(for usage with `--from-ref`) -- this option represents the destination ref in a `from_ref...to_ref` diff expression.  For `pre-push` hooks, this represents the branch being pushed.  For `post-checkout` hooks, this represents the branch that is now checked out.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 50,
+            "call": "parser.add_argument('--pre-rebase-upstream', help='The upstream from which the series was forked.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 51,
+            "call": "parser.add_argument('--pre-rebase-branch', help='The branch being rebased, and is not set when  rebasing the current branch.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 52,
+            "call": "parser.add_argument('--commit-msg-filename', help='Filename to check when running during `commit-msg`')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 53,
+            "call": "parser.add_argument('--prepare-commit-message-source', help='Source of the commit message (typically the second argument to .git/hooks/prepare-commit-msg)')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 54,
+            "call": "parser.add_argument('--commit-object-name', help='Commit object name (typically the third argument to .git/hooks/prepare-commit-msg)')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 55,
+            "call": "parser.add_argument('--remote-name', help='Remote name used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 56,
+            "call": "parser.add_argument('--remote-url', help='Remote url used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 57,
+            "call": "parser.add_argument('--checkout-type', help='Indicates whether the checkout was a branch checkout (changing branches, flag=1) or a file checkout (retrieving a file from the index, flag=0).')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 58,
+            "call": "parser.add_argument('--is-squash-merge', help='During a post-merge hook, indicates whether the merge was a squash merge')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 59,
+            "call": "parser.add_argument('--rewrite-command', help='During a post-rewrite hook, specifies the command that invoked the rewrite')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse.ArgumentParser": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 39,
+            "call": "parser.add_argument('hook', nargs='?', help='A single hook-id to run')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 40,
+            "call": "parser.add_argument('--verbose', '-v', action='store_true', default=False)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 41,
+            "call": "parser.add_mutually_exclusive_group(required=False)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 44,
+            "call": "parser.add_argument('--show-diff-on-failure', action='store_true', help='When hooks fail, run `git diff` directly afterward.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 45,
+            "call": "parser.add_argument('--hook-stage', choices=clientlib.STAGES, type=clientlib.transform_stage, default='pre-commit', help='The stage during which the hook is fired.  One of %(choices)s')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 46,
+            "call": "parser.add_argument('--remote-branch', help='Remote branch ref used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 47,
+            "call": "parser.add_argument('--local-branch', help='Local branch ref used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 48,
+            "call": "parser.add_argument('--from-ref', '--source', '-s', help='(for usage with `--to-ref`) -- this option represents the original ref in a `from_ref...to_ref` diff expression.  For `pre-push` hooks, this represents the branch you are pushing to.  For `post-checkout` hooks, this represents the branch that was previously checked out.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 49,
+            "call": "parser.add_argument('--to-ref', '--origin', '-o', help='(for usage with `--from-ref`) -- this option represents the destination ref in a `from_ref...to_ref` diff expression.  For `pre-push` hooks, this represents the branch being pushed.  For `post-checkout` hooks, this represents the branch that is now checked out.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 50,
+            "call": "parser.add_argument('--pre-rebase-upstream', help='The upstream from which the series was forked.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 51,
+            "call": "parser.add_argument('--pre-rebase-branch', help='The branch being rebased, and is not set when  rebasing the current branch.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 52,
+            "call": "parser.add_argument('--commit-msg-filename', help='Filename to check when running during `commit-msg`')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 53,
+            "call": "parser.add_argument('--prepare-commit-message-source', help='Source of the commit message (typically the second argument to .git/hooks/prepare-commit-msg)')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 54,
+            "call": "parser.add_argument('--commit-object-name', help='Commit object name (typically the third argument to .git/hooks/prepare-commit-msg)')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 55,
+            "call": "parser.add_argument('--remote-name', help='Remote name used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 56,
+            "call": "parser.add_argument('--remote-url', help='Remote url used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 57,
+            "call": "parser.add_argument('--checkout-type', help='Indicates whether the checkout was a branch checkout (changing branches, flag=1) or a file checkout (retrieving a file from the index, flag=0).')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 58,
+            "call": "parser.add_argument('--is-squash-merge', help='During a post-merge hook, indicates whether the merge was a squash merge')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 59,
+            "call": "parser.add_argument('--rewrite-command', help='During a post-rewrite hook, specifies the command that invoked the rewrite')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "argparse.HelpFormatter": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 39,
+            "call": "parser.add_argument('hook', nargs='?', help='A single hook-id to run')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 40,
+            "call": "parser.add_argument('--verbose', '-v', action='store_true', default=False)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 41,
+            "call": "parser.add_mutually_exclusive_group(required=False)",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 44,
+            "call": "parser.add_argument('--show-diff-on-failure', action='store_true', help='When hooks fail, run `git diff` directly afterward.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 45,
+            "call": "parser.add_argument('--hook-stage', choices=clientlib.STAGES, type=clientlib.transform_stage, default='pre-commit', help='The stage during which the hook is fired.  One of %(choices)s')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 46,
+            "call": "parser.add_argument('--remote-branch', help='Remote branch ref used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 47,
+            "call": "parser.add_argument('--local-branch', help='Local branch ref used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 48,
+            "call": "parser.add_argument('--from-ref', '--source', '-s', help='(for usage with `--to-ref`) -- this option represents the original ref in a `from_ref...to_ref` diff expression.  For `pre-push` hooks, this represents the branch you are pushing to.  For `post-checkout` hooks, this represents the branch that was previously checked out.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 49,
+            "call": "parser.add_argument('--to-ref', '--origin', '-o', help='(for usage with `--from-ref`) -- this option represents the destination ref in a `from_ref...to_ref` diff expression.  For `pre-push` hooks, this represents the branch being pushed.  For `post-checkout` hooks, this represents the branch that is now checked out.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 50,
+            "call": "parser.add_argument('--pre-rebase-upstream', help='The upstream from which the series was forked.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 51,
+            "call": "parser.add_argument('--pre-rebase-branch', help='The branch being rebased, and is not set when  rebasing the current branch.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 52,
+            "call": "parser.add_argument('--commit-msg-filename', help='Filename to check when running during `commit-msg`')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 53,
+            "call": "parser.add_argument('--prepare-commit-message-source', help='Source of the commit message (typically the second argument to .git/hooks/prepare-commit-msg)')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 54,
+            "call": "parser.add_argument('--commit-object-name', help='Commit object name (typically the third argument to .git/hooks/prepare-commit-msg)')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 55,
+            "call": "parser.add_argument('--remote-name', help='Remote name used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 56,
+            "call": "parser.add_argument('--remote-url', help='Remote url used by `git push`.')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 57,
+            "call": "parser.add_argument('--checkout-type', help='Indicates whether the checkout was a branch checkout (changing branches, flag=1) or a file checkout (retrieving a file from the index, flag=0).')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 58,
+            "call": "parser.add_argument('--is-squash-merge', help='During a post-merge hook, indicates whether the merge was a squash merge')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 59,
+            "call": "parser.add_argument('--rewrite-command', help='During a post-rewrite hook, specifies the command that invoked the rewrite')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.main",
+      "global",
+      "_adjust_args_and_chdir",
+      "args"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.commands.autoupdate.RevInfo": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.Distribution": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.PathDistribution": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.hook.Hook": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.main",
+      "global",
+      "main",
+      "argv"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._HashedSeq": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "traceback.StackSummary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.deque": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.meta_hooks.check_useless_excludes",
+      "global",
+      "exclude_matches_any",
+      "exclude"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "zipfile._Extra": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.meta_hooks.check_useless_excludes",
+      "global",
+      "exclude_matches_any",
+      "filenames"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.meta_hooks.identity",
+      "global",
+      "main",
+      "argv"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.range": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.output",
+      "global",
+      "write",
+      "s"
+    ],
+    "rank": 2,
+    "rule": "local_usage",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "json.encoder.JSONEncoder": {
+        "verdict": "reject",
+        "evidence": [
+          {
+            "line": 8,
+            "call": "s.encode()",
+            "guards": [],
+            "stub_path": "quac/typeshed_client_ex/stdlib/json/encoder.pyi",
+            "verdict": "reject",
+            "signatures": [
+              {
+                "stub_line": 37,
+                "verdict": "reject",
+                "reason": "The call failed stub signature binding with missing a required argument: 'o'."
+              }
+            ]
+          }
+        ]
+      },
+      "builtins.str": {
+        "verdict": "pass",
+        "evidence": [
+          {
+            "line": 8,
+            "call": "s.encode()",
+            "guards": [],
+            "stub_path": "quac/typeshed_client_ex/stdlib/builtins.pyi",
+            "verdict": "pass",
+            "signatures": [
+              {
+                "stub_line": 429,
+                "verdict": "pass",
+                "reason": "The call binds and the supplied literal arguments fit the stub."
+              }
+            ]
+          }
+        ]
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 8,
+            "call": "s.encode()",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 8,
+            "call": "s.encode()",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 8,
+            "call": "s.encode()",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.output",
+      "global",
+      "write",
+      "stream"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "zipfile._Tellable": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 8,
+            "call": "stream.write(s.encode())",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 9,
+            "call": "stream.flush()",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "typing.IO": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 8,
+            "call": "stream.write(s.encode())",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 9,
+            "call": "stream.flush()",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "typing.TextIO": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 8,
+            "call": "stream.write(s.encode())",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 9,
+            "call": "stream.flush()",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "_typeshed.SupportsWrite": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 8,
+            "call": "stream.write(s.encode())",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 9,
+            "call": "stream.flush()",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "xml.etree.ElementTree._ListDataStream": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 8,
+            "call": "stream.write(s.encode())",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          },
+          {
+            "line": 9,
+            "call": "stream.flush()",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.output",
+      "global",
+      "write_line",
+      "s"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "json.encoder.JSONEncoder": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.str": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.StrEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.EnumCheck": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.FlagBoundary": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.parse_shebang",
+      "global",
+      "find_executable",
+      "exe"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Collection": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.parse_shebang",
+      "global",
+      "normalize_cmd",
+      "cmd"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.EntryPoints": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "os.terminal_size": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.envcontext.Var": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.parse_shebang",
+      "global",
+      "normexe",
+      "orig"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Collection": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._meta.PackageMetadata": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_cloned_repository_hooks",
+      "repo_config"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_cloned_repository_hooks",
+      "root_config"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_hook",
+      "root_config"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_hook_install",
+      "hook"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.hook.Hook": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "yaml.reader.Reader": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "yaml.loader.BaseLoader": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "yaml.loader.SafeLoader": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "yaml.loader.UnsafeLoader": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_hook_installed",
+      "hook"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "pre_commit.hook.Hook": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "yaml.reader.Reader": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "yaml.loader.BaseLoader": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "yaml.loader.SafeLoader": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "yaml.loader.UnsafeLoader": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_non_cloned_repository_hooks",
+      "repo_config"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_non_cloned_repository_hooks",
+      "root_config"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_repository_hooks",
+      "repo_config"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_repository_hooks",
+      "root_config"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "all_hooks",
+      "root_config"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "_typeshed.SupportsGetItem": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "_typeshed.SupportsItemAccess": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "sqlite3.Row": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.Enum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "install_hook_envs",
+      "hooks"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "_complete_clone",
+      "git_cmd"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Callable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools.partial": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "argparse.Action": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._lru_cache_wrapper": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "argparse._SubParsersAction": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "_create_config_table",
+      "db"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "sqlite3.Cursor": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 140,
+            "call": "db.executescript('CREATE TABLE IF NOT EXISTS configs (   path TEXT NOT NULL,   PRIMARY KEY (path));')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      },
+      "sqlite3.Connection": {
+        "verdict": "unknown",
+        "evidence": [
+          {
+            "line": 140,
+            "call": "db.executescript('CREATE TABLE IF NOT EXISTS configs (   path TEXT NOT NULL,   PRIMARY KEY (path));')",
+            "guards": [],
+            "verdict": "unknown",
+            "reason": "This candidate and method are outside the pinned signature subset."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "_new_repo",
+      "make_strategy"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Callable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools.partial": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "argparse.Action": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._lru_cache_wrapper": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "argparse._SubParsersAction": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "_shallow_clone",
+      "git_cmd"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.Callable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools.partial": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "argparse.Action": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._lru_cache_wrapper": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "argparse._SubParsersAction": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "delete_configs",
+      "configs"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "itertools.starmap": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.repeat": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "itertools.accumulate": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Iterable": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Reversible": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "global",
+      "_setdefault_kwargs",
+      "kwargs"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "typing.MutableMapping": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "builtins.dict": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "os._Environ": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.defaultdict": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata._collections.FreezableDefaultDict": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.xargs",
+      "global",
+      "_thread_mapper",
+      "maxsize"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.int": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "re._ZeroSentinel": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "numbers.Integral": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.IntFlag": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.IntEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.xargs",
+      "global",
+      "partition",
+      "_max_length"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.int": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "re._ZeroSentinel": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "numbers.Integral": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.IntFlag": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.IntEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.xargs",
+      "global",
+      "partition",
+      "cmd"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.EntryPoints": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "os.terminal_size": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "cfgv.NotIn": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.envcontext.Var": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.xargs",
+      "global",
+      "partition",
+      "varargs"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._HashedSeq": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "traceback.StackSummary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.deque": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.xargs",
+      "global",
+      "xargs",
+      "_max_length"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.int": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "re._ZeroSentinel": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "numbers.Integral": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.IntEnum": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "enum.IntFlag": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.xargs",
+      "global",
+      "xargs",
+      "cmd"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.tuple": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "importlib.metadata.EntryPoints": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "os.terminal_size": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.Sequence": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "pre_commit.envcontext.Var": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  },
+  {
+    "slot": [
+      "pre_commit.xargs",
+      "global",
+      "xargs",
+      "varargs"
+    ],
+    "rank": 1,
+    "rule": "unresolved",
+    "constructor_evidence": null,
+    "usage_checks": {
+      "builtins.list": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "functools._HashedSeq": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "traceback.StackSummary": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "collections.deque": {
+        "verdict": "unknown",
+        "evidence": []
+      },
+      "typing.MutableSequence": {
+        "verdict": "unknown",
+        "evidence": []
+      }
+    }
+  }
+]

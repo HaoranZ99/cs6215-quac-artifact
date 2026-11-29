@@ -1,0 +1,489 @@
+{
+    "pluggy._tracing": {
+        "TagTracer": {
+            "__init__": {
+                "return": []
+            },
+            "get": {
+                "name": [],
+                "return": []
+            },
+            "_format_message": {
+                "tags": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "args": [
+                    "typing.Sequence[builtins.dict[typing.Any, typing.Any]]"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_processmessage": {
+                "tags": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "args": [
+                    "typing.Sequence[builtins.dict[typing.Any, typing.Any]]"
+                ],
+                "return": []
+            },
+            "setwriter": {
+                "writer": [],
+                "return": []
+            },
+            "setprocessor": {
+                "tags": [
+                    "builtins.str"
+                ],
+                "processor": [],
+                "return": []
+            }
+        },
+        "TagTracerSub": {
+            "__init__": {
+                "root": [],
+                "tags": [],
+                "return": []
+            },
+            "__call__": {
+                "args": [],
+                "return": []
+            },
+            "get": {
+                "name": [],
+                "return": []
+            }
+        }
+    },
+    "pluggy._callers": {
+        "global": {
+            "_multicall": {
+                "hook_name": [],
+                "hook_impls": [],
+                "caller_kwargs": [
+                    "enum.Enum"
+                ],
+                "firstresult": [],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            }
+        }
+    },
+    "pluggy._hooks": {
+        "global": {
+            "normalize_hookimpl_opts": {
+                "opts": [
+                    "typing.MutableMapping[typing.Any, typing.Any]"
+                ],
+                "return": []
+            },
+            "varnames": {
+                "func": [
+                    "weakref.ReferenceType"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.tuple, builtins.tuple]"
+                ]
+            }
+        },
+        "HookspecMarker": {
+            "__init__": {
+                "project_name": [],
+                "return": []
+            },
+            "__call__": {
+                "function": [],
+                "firstresult": [
+                    "builtins.bool"
+                ],
+                "historic": [
+                    "builtins.bool"
+                ],
+                "warn_on_impl": [],
+                "return": [
+                    "weakref.ReferenceType"
+                ]
+            }
+        },
+        "HookimplMarker": {
+            "__init__": {
+                "project_name": [],
+                "return": []
+            },
+            "__call__": {
+                "function": [],
+                "hookwrapper": [
+                    "builtins.bool"
+                ],
+                "optionalhook": [
+                    "builtins.bool"
+                ],
+                "tryfirst": [
+                    "builtins.bool"
+                ],
+                "trylast": [
+                    "builtins.bool"
+                ],
+                "specname": [],
+                "wrapper": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "weakref.ReferenceType"
+                ]
+            }
+        },
+        "HookRelay": {
+            "__init__": {
+                "return": []
+            }
+        },
+        "HookCaller": {
+            "__init__": {
+                "name": [],
+                "hook_execute": [],
+                "specmodule_or_class": [],
+                "spec_opts": [
+                    "pluggy._tracing.TagTracerSub"
+                ],
+                "return": []
+            },
+            "has_spec": {
+                "return": []
+            },
+            "set_specification": {
+                "specmodule_or_class": [],
+                "spec_opts": [
+                    "pluggy._tracing.TagTracerSub"
+                ],
+                "return": []
+            },
+            "is_historic": {
+                "return": []
+            },
+            "_remove_plugin": {
+                "plugin": [],
+                "return": []
+            },
+            "get_hookimpls": {
+                "return": []
+            },
+            "_add_hookimpl": {
+                "hookimpl": [
+                    "pluggy._hooks.HookImpl"
+                ],
+                "return": []
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_verify_all_args_are_provided": {
+                "kwargs": [
+                    "typing.Mapping[typing.Any, typing.Any]"
+                ],
+                "return": []
+            },
+            "__call__": {
+                "kwargs": [],
+                "return": []
+            },
+            "call_historic": {
+                "result_callback": [
+                    "weakref.ReferenceType"
+                ],
+                "kwargs": [
+                    "typing.Mapping[typing.Any, typing.Any]"
+                ],
+                "return": []
+            },
+            "call_extra": {
+                "methods": [
+                    "itertools.starmap[typing.Any]"
+                ],
+                "kwargs": [
+                    "typing.Mapping[typing.Any, typing.Any]"
+                ],
+                "return": []
+            },
+            "_maybe_apply_history": {
+                "method": [],
+                "return": []
+            }
+        },
+        "_SubsetHookCaller": {
+            "__init__": {
+                "orig": [
+                    "pluggy._hooks.HookCaller"
+                ],
+                "remove_plugins": [],
+                "return": []
+            },
+            "_hookimpls": {
+                "return": [
+                    "builtins.list[pluggy._hooks.HookImpl]"
+                ]
+            },
+            "spec": {
+                "return": []
+            },
+            "_call_history": {
+                "return": []
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        },
+        "HookImpl": {
+            "__init__": {
+                "plugin": [],
+                "plugin_name": [],
+                "function": [],
+                "hook_impl_opts": [
+                    "_typeshed.SupportsGetItem[builtins.str, typing.Any]"
+                ],
+                "return": []
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        },
+        "HookSpec": {
+            "__init__": {
+                "namespace": [],
+                "name": [],
+                "opts": [
+                    "pluggy._tracing.TagTracerSub"
+                ],
+                "return": []
+            }
+        }
+    },
+    "pluggy._result": {
+        "global": {
+            "_raise_wrapfail": {
+                "wrap_controller": [],
+                "msg": [],
+                "return": []
+            }
+        },
+        "Result": {
+            "__init__": {
+                "result": [],
+                "exception": [],
+                "return": []
+            },
+            "excinfo": {
+                "return": [
+                    "builtins.tuple[builtins.type, warnings._OptionError, typing.Any]"
+                ]
+            },
+            "exception": {
+                "return": []
+            },
+            "from_call": {
+                "func": [
+                    "weakref.ReferenceType"
+                ],
+                "return": []
+            },
+            "force_result": {
+                "result": [],
+                "return": []
+            },
+            "force_exception": {
+                "exception": [],
+                "return": []
+            },
+            "get_result": {
+                "return": []
+            }
+        }
+    },
+    "pluggy._manager": {
+        "global": {
+            "_warn_for_function": {
+                "warning": [],
+                "function": [],
+                "return": []
+            },
+            "_formatdef": {
+                "func": [
+                    "typing.Callable"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        },
+        "PluginValidationError": {
+            "__init__": {
+                "plugin": [],
+                "message": [],
+                "return": []
+            }
+        },
+        "DistFacade": {
+            "__init__": {
+                "dist": [],
+                "return": []
+            },
+            "project_name": {
+                "return": []
+            },
+            "__getattr__": {
+                "attr": [],
+                "default": [],
+                "return": []
+            },
+            "__dir__": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            }
+        },
+        "PluginManager": {
+            "__init__": {
+                "project_name": [],
+                "return": []
+            },
+            "_hookexec": {
+                "hook_name": [],
+                "methods": [],
+                "kwargs": [],
+                "firstresult": [],
+                "return": []
+            },
+            "register": {
+                "plugin": [],
+                "name": [],
+                "return": []
+            },
+            "parse_hookimpl_opts": {
+                "plugin": [],
+                "name": [],
+                "return": [
+                    "builtins.dict[typing.Any, typing.Any]"
+                ]
+            },
+            "unregister": {
+                "plugin": [],
+                "name": [],
+                "return": []
+            },
+            "set_blocked": {
+                "name": [],
+                "return": []
+            },
+            "is_blocked": {
+                "name": [],
+                "return": []
+            },
+            "add_hookspecs": {
+                "module_or_class": [
+                    "builtins.object"
+                ],
+                "return": []
+            },
+            "parse_hookspec_opts": {
+                "module_or_class": [],
+                "name": [],
+                "return": []
+            },
+            "get_plugins": {
+                "return": [
+                    "builtins.set[typing.Any]"
+                ]
+            },
+            "is_registered": {
+                "plugin": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "get_canonical_name": {
+                "plugin": [],
+                "return": []
+            },
+            "get_plugin": {
+                "name": [],
+                "return": []
+            },
+            "has_plugin": {
+                "name": [],
+                "return": []
+            },
+            "get_name": {
+                "plugin": [],
+                "return": []
+            },
+            "_verify_hook": {
+                "hook": [
+                    "pluggy._hooks.HookCaller"
+                ],
+                "hookimpl": [
+                    "pluggy._hooks.HookImpl"
+                ],
+                "return": []
+            },
+            "check_pending": {
+                "return": []
+            },
+            "load_setuptools_entrypoints": {
+                "group": [],
+                "name": [],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "list_plugin_distinfo": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "list_name_plugin": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "get_hookcallers": {
+                "plugin": [],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "add_hookcall_monitoring": {
+                "before": [
+                    "weakref.ReferenceType"
+                ],
+                "after": [
+                    "weakref.ReferenceType"
+                ],
+                "return": [
+                    "weakref.ReferenceType"
+                ]
+            },
+            "enable_tracing": {
+                "return": [
+                    "weakref.ReferenceType"
+                ]
+            },
+            "subset_hook_caller": {
+                "name": [],
+                "remove_plugins": [
+                    "itertools.starmap[typing.Any]"
+                ],
+                "return": [
+                    "pluggy._hooks._SubsetHookCaller"
+                ]
+            }
+        }
+    }
+}

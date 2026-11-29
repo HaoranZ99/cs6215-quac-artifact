@@ -1,0 +1,3723 @@
+[
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/_arrange_and_extract/results",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "_arrange_and_extract",
+      "results"
+    ],
+    "local_code": "def _arrange_and_extract(self, results, skip_matchers, abort_if_offset_changes):\n    sortable = []\n    ordered = []\n    most_recent_fragment = None\n    for identifier, result in results.items():\n        if identifier in skip_matchers:\n            continue\n        if not result['completions']:\n            continue\n        if not most_recent_fragment:\n            most_recent_fragment = result['matched_fragment']\n        if abort_if_offset_changes and result['matched_fragment'] != most_recent_fragment:\n            break\n        if result.get('ordered', False):\n            ordered.extend(result['completions'])\n        else:\n            sortable.extend(result['completions'])\n    if not most_recent_fragment:\n        most_recent_fragment = ''\n    return (most_recent_fragment, [m.text for m in self._deduplicate(ordered + self._sort(sortable))])",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Mapping[typing.Any, typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "typing.MutableMapping[typing.Any, typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "builtins.dict[typing.Any, typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "collections.OrderedDict[typing.Any, typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "IPython.core.completer.SimpleMatcherResult"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/_arrange_and_extract/skip_matchers",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "_arrange_and_extract",
+      "skip_matchers"
+    ],
+    "local_code": "def _arrange_and_extract(self, results, skip_matchers, abort_if_offset_changes):\n    sortable = []\n    ordered = []\n    most_recent_fragment = None\n    for identifier, result in results.items():\n        if identifier in skip_matchers:\n            continue\n        if not result['completions']:\n            continue\n        if not most_recent_fragment:\n            most_recent_fragment = result['matched_fragment']\n        if abort_if_offset_changes and result['matched_fragment'] != most_recent_fragment:\n            break\n        if result.get('ordered', False):\n            ordered.extend(result['completions'])\n        else:\n            sortable.extend(result['completions'])\n    if not most_recent_fragment:\n        most_recent_fragment = ''\n    return (most_recent_fragment, [m.text for m in self._deduplicate(ordered + self._sort(sortable))])",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c2",
+        "type": "typing.Collection[typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "collections._OrderedDictValuesView"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.tuple"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/_completions/full_text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "_completions",
+      "full_text"
+    ],
+    "local_code": "def _completions(self, full_text, offset, *, _timeout):\n    pass\n    deadline = time.monotonic() + _timeout\n    before = full_text[:offset]\n    cursor_line, cursor_column = position_to_cursor(full_text, offset)\n    jedi_matcher_id = _get_matcher_id(self._jedi_matcher)\n\n    def is_non_jedi_result(result, identifier):\n        return identifier != jedi_matcher_id\n    results = self._complete(full_text=full_text, cursor_line=cursor_line, cursor_pos=cursor_column)\n    non_jedi_results = {identifier: result for identifier, result in results.items() if is_non_jedi_result(result, identifier)}\n    jedi_matches = cast(_JediMatcherResult, results[jedi_matcher_id])['completions'] if jedi_matcher_id in results else ()\n    iter_jm = iter(jedi_matches)\n    if _timeout:\n        for jm in iter_jm:\n            try:\n                type_ = jm.type\n            except Exception:\n                if self.debug:\n                    print('Error in Jedi getting type of ', jm)\n                type_ = None\n            delta = len(jm.name_with_symbols) - len(jm.complete)\n            if type_ == 'function':\n                signature = _make_signature(jm)\n            else:\n                signature = ''\n            yield Completion(start=offset - delta, end=offset, text=jm.name_with_symbols, type=type_, signature=signature, _origin='jedi')\n            if time.monotonic() > deadline:\n                break\n    for jm in iter_jm:\n        delta = len(jm.name_with_symbols) - len(jm.complete)\n        yield Completion(start=offset - delta, end=offset, text=jm.name_with_symbols, type=_UNKNOWN_TYPE, _origin='jedi', signature='')\n...\n    ordered = []\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/_completions/offset",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "_completions",
+      "offset"
+    ],
+    "local_code": "def _completions(self, full_text, offset, *, _timeout):\n    pass\n    deadline = time.monotonic() + _timeout\n    before = full_text[:offset]\n    cursor_line, cursor_column = position_to_cursor(full_text, offset)\n    jedi_matcher_id = _get_matcher_id(self._jedi_matcher)\n\n    def is_non_jedi_result(result, identifier):\n        return identifier != jedi_matcher_id\n    results = self._complete(full_text=full_text, cursor_line=cursor_line, cursor_pos=cursor_column)\n    non_jedi_results = {identifier: result for identifier, result in results.items() if is_non_jedi_result(result, identifier)}\n...\n    iter_jm = iter(jedi_matches)\n    if _timeout:\n        for jm in iter_jm:\n...\n                signature = ''\n            yield Completion(start=offset - delta, end=offset, text=jm.name_with_symbols, type=type_, signature=signature, _origin='jedi')\n            if time.monotonic() > deadline:\n...\n        delta = len(jm.name_with_symbols) - len(jm.complete)\n        yield Completion(start=offset - delta, end=offset, text=jm.name_with_symbols, type=_UNKNOWN_TYPE, _origin='jedi', signature='')\n    if jedi_matches and non_jedi_results and self.debug:\n        some_start_offset = before.rfind(next(iter(non_jedi_results.values()))['matched_fragment'])\n        yield Completion(start=some_start_offset, end=offset, text='--jedi/ipython--', _origin='debug', type='none', signature='')\n    ordered = []\n...\n        for simple_completion in result['completions']:\n            completion = Completion(start=start_offset, end=offset, text=simple_completion.text, _origin=origin, signature='', type=simple_completion.type or _UNKNOWN_TYPE)\n            container.append(completion)\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/_deduplicate/matches",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "_deduplicate",
+      "matches"
+    ],
+    "local_code": "def _deduplicate(matches):\n    filtered_matches = {}\n    for match in matches:\n        text = match.text\n        if text not in filtered_matches or filtered_matches[text].type == _UNKNOWN_TYPE:\n            filtered_matches[text] = match\n    return filtered_matches.values()",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.dropwhile[IPython.core.completer.SimpleCompletion]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.zip_longest[IPython.core.completer.SimpleCompletion]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.product[IPython.core.completer.SimpleCompletion]"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.starmap[IPython.core.completer.SimpleCompletion]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.repeat[IPython.core.completer.SimpleCompletion]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/_jedi_matcher/context",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "_jedi_matcher",
+      "context"
+    ],
+    "local_code": "def _jedi_matcher(self, context):\n    matches = self._jedi_matches(cursor_column=context.cursor_position, cursor_line=context.cursor_line, text=context.full_text)\n    return {'completions': matches, 'suppress': False}",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.document.Document"
+      },
+      {
+        "id": "c2",
+        "type": "prompt_toolkit.buffer.Buffer"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/_jedi_matches/cursor_line",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "_jedi_matches",
+      "cursor_line"
+    ],
+    "local_code": "def _jedi_matches(self, cursor_column, cursor_line, text):\n    pass\n    namespaces = [self.namespace]\n    if self.global_namespace is not None:\n        namespaces.append(self.global_namespace)\n    completion_filter = lambda x: x\n    offset = cursor_to_position(text, cursor_line, cursor_column)\n    if offset:\n        pre = text[offset - 1]\n        if pre == '.':\n            if self.omit__names == 2:\n                completion_filter = lambda c: not c.name.startswith('_')\n            elif self.omit__names == 1:\n                completion_filter = lambda c: not (c.name.startswith('__') and c.name.endswith('__'))\n            elif self.omit__names == 0:\n                completion_filter = lambda x: x\n            else:\n                raise ValueError(\"Don't understand self.omit__names == {}\".format(self.omit__names))\n    interpreter = jedi.Interpreter(text[:offset], namespaces)\n    try_jedi = True\n    try:\n        completing_string = False\n        try:\n            first_child = next((c for c in interpreter._get_module().tree_node.children if hasattr(c, 'value')))\n        except StopIteration:\n            pass\n        else:\n            completing_string = len(first_child.value) > 0 and first_child.value[0] in {\"'\", '\"'}\n        try_jedi = not completing_string\n    except Exception as e:\n        if self.debug:\n            print('Error detecting if completing a non-finished string :', e, '|')\n    if not try_jedi:\n        return iter([])\n    try:\n        return filter(completion_filter, interpreter.complete(column=cursor_column, line=cursor_line + 1))\n    except Exception as e:\n        if self.debug:\n            return iter([_FakeJediCompletion('Oops Jedi has crashed, please report a bug with the following:\\n\"\"\"\\n%s\\ns\"\"\"' % e)])\n        else:\n            return iter([])",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/_jedi_matches/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "_jedi_matches",
+      "text"
+    ],
+    "local_code": "def _jedi_matches(self, cursor_column, cursor_line, text):\n    pass\n    namespaces = [self.namespace]\n    if self.global_namespace is not None:\n        namespaces.append(self.global_namespace)\n    completion_filter = lambda x: x\n    offset = cursor_to_position(text, cursor_line, cursor_column)\n    if offset:\n        pre = text[offset - 1]\n        if pre == '.':\n            if self.omit__names == 2:\n                completion_filter = lambda c: not c.name.startswith('_')\n            elif self.omit__names == 1:\n                completion_filter = lambda c: not (c.name.startswith('__') and c.name.endswith('__'))\n            elif self.omit__names == 0:\n                completion_filter = lambda x: x\n            else:\n                raise ValueError(\"Don't understand self.omit__names == {}\".format(self.omit__names))\n    interpreter = jedi.Interpreter(text[:offset], namespaces)\n    try_jedi = True\n    try:\n        completing_string = False\n        try:\n            first_child = next((c for c in interpreter._get_module().tree_node.children if hasattr(c, 'value')))\n        except StopIteration:\n            pass\n        else:\n            completing_string = len(first_child.value) > 0 and first_child.value[0] in {\"'\", '\"'}\n        try_jedi = not completing_string\n    except Exception as e:\n        if self.debug:\n            print('Error detecting if completing a non-finished string :', e, '|')\n    if not try_jedi:\n        return iter([])\n    try:\n        return filter(completion_filter, interpreter.complete(column=cursor_column, line=cursor_line + 1))\n    except Exception as e:\n        if self.debug:\n            return iter([_FakeJediCompletion('Oops Jedi has crashed, please report a bug with the following:\\n\"\"\"\\n%s\\ns\"\"\"' % e)])\n        else:\n            return iter([])",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[builtins.str]"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.range"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c4",
+        "type": "typing.MutableSequence[builtins.str]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.list[builtins.str]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/all_completions/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "all_completions",
+      "text"
+    ],
+    "local_code": "def all_completions(self, text):\n    pass\n    prefix = text.rpartition('.')[0]\n    with provisionalcompleter():\n        return ['.'.join([prefix, c.text]) if prefix and self.use_jedi else c.text for c in self.completions(text, len(text))]\n    return self.complete(text)[1]",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/completions/offset",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "completions",
+      "offset"
+    ],
+    "local_code": "def completions(self, text, offset):\n    pass\n    warnings.warn('_complete is a provisional API (as of IPython 6.0). It may change without warnings. Use in corresponding context manager.', category=ProvisionalCompleterWarning, stacklevel=2)\n    seen = set()\n    pass\n    try:\n        if self.profile_completions:\n            import cProfile\n            profiler = cProfile.Profile()\n            profiler.enable()\n        else:\n            profiler = None\n        for c in self._completions(text, offset, _timeout=self.jedi_compute_type_timeout / 1000):\n            if c and c in seen:\n                continue\n            yield c\n            seen.add(c)\n    except KeyboardInterrupt:\n        pass\n        pass\n    finally:\n        if profiler is not None:\n            profiler.disable()\n            ensure_dir_exists(self.profiler_output_dir)\n            output_path = os.path.join(self.profiler_output_dir, str(uuid.uuid4()))\n            print('Writing profiler output to', output_path)\n            profiler.dump_stats(output_path)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/completions/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "completions",
+      "text"
+    ],
+    "local_code": "def completions(self, text, offset):\n    pass\n    warnings.warn('_complete is a provisional API (as of IPython 6.0). It may change without warnings. Use in corresponding context manager.', category=ProvisionalCompleterWarning, stacklevel=2)\n    seen = set()\n    pass\n    try:\n        if self.profile_completions:\n            import cProfile\n            profiler = cProfile.Profile()\n            profiler.enable()\n        else:\n            profiler = None\n        for c in self._completions(text, offset, _timeout=self.jedi_compute_type_timeout / 1000):\n            if c and c in seen:\n                continue\n            yield c\n            seen.add(c)\n    except KeyboardInterrupt:\n        pass\n        pass\n    finally:\n        if profiler is not None:\n            profiler.disable()\n            ensure_dir_exists(self.profiler_output_dir)\n            output_path = os.path.join(self.profiler_output_dir, str(uuid.uuid4()))\n            print('Writing profiler output to', output_path)\n            profiler.dump_stats(output_path)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/dict_key_matcher/context",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "dict_key_matcher",
+      "context"
+    ],
+    "local_code": "def dict_key_matcher(self, context):\n    pass\n    matches = self.dict_key_matches(context.token)\n    return _convert_matcher_v1_result_to_v2(matches, type='dict key', suppress_if_matches=True)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "IPython.utils.tokenutil.Token"
+      },
+      {
+        "id": "c2",
+        "type": "shlex.shlex"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/dict_key_matches/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "dict_key_matches",
+      "text"
+    ],
+    "local_code": "def dict_key_matches(self, text):\n    pass\n    if self.text_until_cursor.strip().endswith(']'):\n        return []\n    match = DICT_MATCHER_REGEX.search(self.text_until_cursor)\n    if match is None:\n        return []\n    expr, prior_tuple_keys, key_prefix = match.groups()\n    obj = self._evaluate_expr(expr)\n    if obj is not_found:\n        return []\n    keys = self._get_keys(obj)\n    if not keys:\n        return keys\n    tuple_prefix = guarded_eval(prior_tuple_keys, EvaluationContext(globals=self.global_namespace, locals=self.namespace, evaluation=self.evaluation, in_subscript=True))\n    closing_quote, token_offset, matches = match_dict_keys(keys, key_prefix, self.splitter.delims, extra_prefix=tuple_prefix)\n    if not matches:\n        return []\n    text_start = len(self.text_until_cursor) - len(text)\n    if key_prefix:\n        key_start = match.start(3)\n        completion_start = key_start + token_offset\n    else:\n        key_start = completion_start = match.end()\n    if text_start > key_start:\n        leading = ''\n    else:\n        leading = text[text_start:completion_start]\n    can_close_quote = False\n    can_close_bracket = False\n    continuation = self.line_buffer[len(self.text_until_cursor):].strip()\n    if continuation.startswith(closing_quote):\n        continuation = continuation[len(closing_quote):]\n    else:\n        can_close_quote = True\n    continuation = continuation.strip()\n    has_known_tuple_handling = isinstance(obj, dict)\n    can_close_bracket = not continuation.startswith(']') and self.auto_close_dict_keys\n...\n        return [leading + k for k in matches]\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/file_matcher/context",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "file_matcher",
+      "context"
+    ],
+    "local_code": "def file_matcher(self, context):\n    pass\n    matches = self.file_matches(context.token)\n    return _convert_matcher_v1_result_to_v2(matches, type='path')",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "IPython.utils.tokenutil.Token"
+      },
+      {
+        "id": "c2",
+        "type": "shlex.shlex"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/file_matches/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "file_matches",
+      "text"
+    ],
+    "local_code": "def file_matches(self, text):\n    pass\n    if text.startswith('!'):\n        text = text[1:]\n        text_prefix = u'!'\n    else:\n        text_prefix = u''\n    text_until_cursor = self.text_until_cursor\n    open_quotes = has_open_quotes(text_until_cursor)\n    if '(' in text_until_cursor or '[' in text_until_cursor:\n        lsplit = text\n    else:\n        try:\n            lsplit = arg_split(text_until_cursor)[-1]\n        except ValueError:\n            if open_quotes:\n                lsplit = text_until_cursor.split(open_quotes)[-1]\n            else:\n                return []\n        except IndexError:\n            lsplit = ''\n    if not open_quotes and lsplit != protect_filename(lsplit):\n        has_protectables = True\n        text0, text = (text, lsplit)\n    else:\n        has_protectables = False\n        text = os.path.expanduser(text)\n    if text == '':\n        return [text_prefix + protect_filename(f) for f in self.glob('*')]\n    if sys.platform == 'win32':\n        m0 = self.clean_glob(text)\n    else:\n        m0 = self.clean_glob(text.replace('\\\\', ''))\n    if has_protectables:\n        len_lsplit = len(lsplit)\n        matches = [text_prefix + text0 + protect_filename(f[len_lsplit:]) for f in m0]\n    elif open_quotes:\n        matches = m0 if sys.platform == 'win32' else [protect_filename(f, open_quotes) for f in m0]\n    else:\n        matches = [text_prefix + protect_filename(f) for f in m0]\n    return [x + '/' if os.path.isdir(x) else x for x in matches]",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/fwd_unicode_match/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "fwd_unicode_match",
+      "text"
+    ],
+    "local_code": "def fwd_unicode_match(self, text):\n    pass\n    slashpos = text.rfind('\\\\')\n    if slashpos > -1:\n        s = text[slashpos + 1:]\n        sup = s.upper()\n        candidates = [x for x in self.unicode_names if x.startswith(sup)]\n        if candidates:\n            return (s, candidates)\n        candidates = [x for x in self.unicode_names if sup in x]\n        if candidates:\n            return (s, candidates)\n        splitsup = sup.split(' ')\n        candidates = [x for x in self.unicode_names if all((u in x for u in splitsup))]\n        if candidates:\n            return (s, candidates)\n        return ('', ())\n    else:\n        return ('', ())",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.range"
+      },
+      {
+        "id": "c3",
+        "type": "typing.MutableSequence[typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "builtins.list[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "functools._HashedSeq"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/latex_matches/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "latex_matches",
+      "text"
+    ],
+    "local_code": "def latex_matches(self, text):\n    pass\n    slashpos = text.rfind('\\\\')\n    if slashpos > -1:\n        s = text[slashpos:]\n        if s in latex_symbols:\n            return (s, [latex_symbols[s]])\n        else:\n            matches = [k for k in latex_symbols if k.startswith(s)]\n            if matches:\n                return (s, matches)\n    return ('', ())",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.range"
+      },
+      {
+        "id": "c3",
+        "type": "typing.MutableSequence[typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "builtins.list[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "functools._HashedSeq"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/magic_color_matches/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "magic_color_matches",
+      "text"
+    ],
+    "local_code": "def magic_color_matches(self, text):\n    pass\n    texts = text.split()\n    if text.endswith(' '):\n        texts.append('')\n    if len(texts) == 2 and (texts[0] == 'colors' or texts[0] == '%colors'):\n        prefix = texts[1]\n        return [color for color in InspectColors.keys() if color.startswith(prefix)]\n    return []",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/magic_config_matches/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "magic_config_matches",
+      "text"
+    ],
+    "local_code": "def magic_config_matches(self, text):\n    pass\n    texts = text.strip().split()\n    if len(texts) > 0 and (texts[0] == 'config' or texts[0] == '%config'):\n        classes = sorted(set([c for c in self.shell.configurables if c.__class__.class_traits(config=True)]), key=lambda x: x.__class__.__name__)\n        classnames = [c.__class__.__name__ for c in classes]\n        if len(texts) == 1:\n            return classnames\n        classname_texts = texts[1].split('.')\n        classname = classname_texts[0]\n        classname_matches = [c for c in classnames if c.startswith(classname)]\n        if texts[1].find('.') < 0:\n            return classname_matches\n        elif len(classname_matches) == 1 and classname_matches[0] == classname:\n            cls = classes[classnames.index(classname)].__class__\n            help = cls.class_get_help()\n            help = re.sub(re.compile('^--', re.MULTILINE), '', help)\n            return [attr.split('=')[0] for attr in help.strip().splitlines() if attr.startswith(texts[1])]\n    return []",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c3",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c4",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/magic_matcher/context",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "magic_matcher",
+      "context"
+    ],
+    "local_code": "def magic_matcher(self, context):\n    pass\n    text = context.token\n    matches = self.magic_matches(text)\n    result = _convert_matcher_v1_result_to_v2(matches, type='magic')\n    is_magic_prefix = len(text) > 0 and text[0] == '%'\n    result['suppress'] = is_magic_prefix and bool(result['completions'])\n    return result",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "IPython.utils.tokenutil.Token"
+      },
+      {
+        "id": "c2",
+        "type": "shlex.shlex"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/magic_matches/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "magic_matches",
+      "text"
+    ],
+    "local_code": "def magic_matches(self, text):\n    pass\n    lsm = self.shell.magics_manager.lsmagic()\n    line_magics = lsm['line']\n    cell_magics = lsm['cell']\n    pre = self.magic_escape\n    pre2 = pre + pre\n    explicit_magic = text.startswith(pre)\n    bare_text = text.lstrip(pre)\n    global_matches = self.global_matches(bare_text)\n    if not explicit_magic:\n\n        def matches(magic):\n            pass\n            return magic.startswith(bare_text) and magic not in global_matches\n    else:\n\n        def matches(magic):\n            return magic.startswith(bare_text)\n    comp = [pre2 + m for m in cell_magics if matches(m)]\n    if not text.startswith(pre2):\n        comp += [pre + m for m in line_magics if matches(m)]\n    return comp",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c3",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c4",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/python_func_kw_matcher/context",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "python_func_kw_matcher",
+      "context"
+    ],
+    "local_code": "def python_func_kw_matcher(self, context):\n    pass\n    matches = self.python_func_kw_matches(context.token)\n    return _convert_matcher_v1_result_to_v2(matches, type='param')",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "IPython.utils.tokenutil.Token"
+      },
+      {
+        "id": "c2",
+        "type": "shlex.shlex"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/python_matches/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "python_matches",
+      "text"
+    ],
+    "local_code": "def python_matches(self, text):\n    pass\n    if '.' in text:\n        try:\n            matches = self.attr_matches(text)\n            if text.endswith('.') and self.omit__names:\n                if self.omit__names == 1:\n                    no__name = lambda txt: re.match('.*\\\\.__.*?__', txt) is None\n                else:\n                    no__name = lambda txt: re.match('\\\\._.*?', txt[txt.rindex('.'):]) is None\n                matches = filter(no__name, matches)\n        except NameError:\n            matches = []\n    else:\n        matches = self.global_matches(text)\n    return matches",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/IPCompleter/unicode_name_matches/text",
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "unicode_name_matches",
+      "text"
+    ],
+    "local_code": "def unicode_name_matches(text):\n    pass\n    slashpos = text.rfind('\\\\')\n    if slashpos > -1:\n        s = text[slashpos + 1:]\n        try:\n            unic = unicodedata.lookup(s)\n            if ('a' + unic).isidentifier():\n                return ('\\\\' + s, [unic])\n        except KeyError:\n            pass\n    return ('', [])",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/_convert_matcher_v1_result_to_v2/matches",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "_convert_matcher_v1_result_to_v2",
+      "matches"
+    ],
+    "local_code": "def _convert_matcher_v1_result_to_v2(matches, type, fragment=None, suppress_if_matches=False):\n    pass\n    result = {'completions': [SimpleCompletion(text=match, type=type) for match in matches], 'suppress': (True if matches else False) if suppress_if_matches else False}\n    if fragment is not None:\n        result['matched_fragment'] = fragment\n    return cast(SimpleMatcherResult, result)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.dropwhile[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.zip_longest[typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.product[typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.starmap[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.repeat[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/_deduplicate_completions/completions",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "_deduplicate_completions",
+      "completions"
+    ],
+    "local_code": "def _deduplicate_completions(text, completions):\n    pass\n    completions = list(completions)\n    if not completions:\n        return\n    new_start = min((c.start for c in completions))\n    new_end = max((c.end for c in completions))\n    seen = set()\n    for c in completions:\n        new_text = text[new_start:c.start] + c.text + text[c.end:new_end]\n        if new_text not in seen:\n            yield c\n            seen.add(new_text)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.list[IPython.core.completer.Completion]"
+      },
+      {
+        "id": "c2",
+        "type": "functools._HashedSeq"
+      },
+      {
+        "id": "c3",
+        "type": "collections.UserList[IPython.core.completer.Completion]"
+      },
+      {
+        "id": "c4",
+        "type": "traceback.StackSummary"
+      },
+      {
+        "id": "c5",
+        "type": "collections.deque[IPython.core.completer.Completion]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/_deduplicate_completions/text",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "_deduplicate_completions",
+      "text"
+    ],
+    "local_code": "def _deduplicate_completions(text, completions):\n    pass\n    completions = list(completions)\n    if not completions:\n        return\n    new_start = min((c.start for c in completions))\n    new_end = max((c.end for c in completions))\n    seen = set()\n    for c in completions:\n        new_text = text[new_start:c.start] + c.text + text[c.end:new_end]\n        if new_text not in seen:\n            yield c\n            seen.add(new_text)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.range"
+      },
+      {
+        "id": "c3",
+        "type": "builtins.tuple"
+      },
+      {
+        "id": "c4",
+        "type": "pygments.lexer.combined"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.list[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/_match_number_in_dict_key_prefix/prefix",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "_match_number_in_dict_key_prefix",
+      "prefix"
+    ],
+    "local_code": "def _match_number_in_dict_key_prefix(prefix):\n    pass\n    if prefix[-1].isspace():\n        return None\n    tokens = _parse_tokens(prefix)\n    rev_tokens = reversed(tokens)\n    skip_over = {tokenize.ENDMARKER, tokenize.NEWLINE}\n    number = None\n    for token in rev_tokens:\n        if token.type in skip_over:\n            continue\n        if number is None:\n            if token.type == tokenize.NUMBER:\n                number = token.string\n                continue\n            else:\n                return None\n        if token.type == tokenize.OP:\n            if token.string == ',':\n                break\n            if token.string in {'+', '-'}:\n                number = token.string + number\n        else:\n            return None\n    return number",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/_unicode_name_compute/ranges",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "_unicode_name_compute",
+      "ranges"
+    ],
+    "local_code": "def _unicode_name_compute(ranges):\n    names = []\n    for start, stop in ranges:\n        for c in range(start, stop):\n            try:\n                names.append(unicodedata.name(chr(c)))\n            except ValueError:\n                pass\n    return names",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.dropwhile[builtins.tuple[typing.Any, typing.Any]]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.zip_longest[builtins.tuple[typing.Any, typing.Any]]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.product[builtins.tuple[typing.Any, typing.Any]]"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.starmap[builtins.tuple[typing.Any, typing.Any]]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.repeat[builtins.tuple[typing.Any, typing.Any]]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/back_latex_name_matches/text",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "back_latex_name_matches",
+      "text"
+    ],
+    "local_code": "def back_latex_name_matches(text):\n    pass\n    if len(text) < 2:\n        return ('', ())\n    maybe_slash = text[-2]\n    if maybe_slash != '\\\\':\n        return ('', ())\n    char = text[-1]\n    if char in string.ascii_letters or char in ('\"', \"'\"):\n        return ('', ())\n    try:\n        latex = reverse_latex_symbol[char]\n        return ('\\\\' + char, [latex])\n    except KeyError:\n        pass\n    return ('', ())",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[builtins.str]"
+      },
+      {
+        "id": "c2",
+        "type": "typing.Mapping[builtins.int, builtins.str]"
+      },
+      {
+        "id": "c3",
+        "type": "sqlite3.Row"
+      },
+      {
+        "id": "c4",
+        "type": "pygments.lexer.combined"
+      },
+      {
+        "id": "c5",
+        "type": "enum.Enum"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/back_unicode_name_matches/text",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "back_unicode_name_matches",
+      "text"
+    ],
+    "local_code": "def back_unicode_name_matches(text):\n    pass\n    if len(text) < 2:\n        return ('', ())\n    maybe_slash = text[-2]\n    if maybe_slash != '\\\\':\n        return ('', ())\n    char = text[-1]\n    if char in string.ascii_letters or char in ('\"', \"'\"):\n        return ('', ())\n    try:\n        unic = unicodedata.name(char)\n        return ('\\\\' + char, ('\\\\' + unic,))\n    except KeyError:\n        pass\n    return ('', ())",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[builtins.str]"
+      },
+      {
+        "id": "c2",
+        "type": "typing.Mapping[builtins.int, builtins.str]"
+      },
+      {
+        "id": "c3",
+        "type": "sqlite3.Row"
+      },
+      {
+        "id": "c4",
+        "type": "pygments.lexer.combined"
+      },
+      {
+        "id": "c5",
+        "type": "enum.Enum"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/completion_matcher/api_version",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "completion_matcher",
+      "api_version"
+    ],
+    "local_code": "def completion_matcher(*, priority=None, identifier=None, api_version=1):\n    pass\n\n    def wrapper(func):\n        func.matcher_priority = priority or 0\n        func.matcher_identifier = identifier or func.__qualname__\n        func.matcher_api_version = api_version\n        if TYPE_CHECKING:\n            if api_version == 1:\n                func = cast(MatcherAPIv1, func)\n            elif api_version == 2:\n                func = cast(MatcherAPIv2, func)\n        return func\n    return wrapper",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/compress_user/path",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "compress_user",
+      "path"
+    ],
+    "local_code": "def compress_user(path, tilde_expand, tilde_val):\n    pass\n    if tilde_expand:\n        return path.replace(tilde_val, '~')\n    else:\n        return path",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "inspect.Signature"
+      },
+      {
+        "id": "c2",
+        "type": "datetime.time"
+      },
+      {
+        "id": "c3",
+        "type": "inspect.Parameter"
+      },
+      {
+        "id": "c4",
+        "type": "datetime.date"
+      },
+      {
+        "id": "c5",
+        "type": "types.CodeType"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/cursor_to_position/line",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "cursor_to_position",
+      "line"
+    ],
+    "local_code": "def cursor_to_position(text, line, column):\n    pass\n    lines = text.split('\\n')\n    assert line <= len(lines), '{} <= {}'.format(str(line), str(len(lines)))\n    return sum((len(l) + 1 for l in lines[:line])) + column",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/cursor_to_position/text",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "cursor_to_position",
+      "text"
+    ],
+    "local_code": "def cursor_to_position(text, line, column):\n    pass\n    lines = text.split('\\n')\n    assert line <= len(lines), '{} <= {}'.format(str(line), str(len(lines)))\n    return sum((len(l) + 1 for l in lines[:line])) + column",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "re.Pattern"
+      },
+      {
+        "id": "c2",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c3",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c4",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c5",
+        "type": "pygments.lexer.include"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/expand_user/path",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "expand_user",
+      "path"
+    ],
+    "local_code": "def expand_user(path):\n    pass\n    tilde_expand = False\n    tilde_val = ''\n    newpath = path\n    if path.startswith('~'):\n        tilde_expand = True\n        rest = len(path) - 1\n        newpath = os.path.expanduser(path)\n        if rest:\n            tilde_val = newpath[:-rest]\n        else:\n            tilde_val = newpath\n    return (newpath, tilde_expand, tilde_val)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/has_any_completions/result",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "has_any_completions",
+      "result"
+    ],
+    "local_code": "def has_any_completions(result):\n    pass\n    completions = result['completions']\n    if _is_sizable(completions):\n        return len(completions) != 0\n    if _is_iterator(completions):\n        try:\n            old_iterator = completions\n            first = next(old_iterator)\n            result['completions'] = cast(Iterator[SimpleCompletion], itertools.chain([first], old_iterator))\n            return True\n        except StopIteration:\n            return False\n    raise ValueError('Completions returned by matcher need to be an Iterator or a Sizable')",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "_typeshed.SupportsItemAccess[builtins.str, numpy.flatiter]"
+      },
+      {
+        "id": "c2",
+        "type": "pandas.Flags"
+      },
+      {
+        "id": "c3",
+        "type": "sqlite3.Blob"
+      },
+      {
+        "id": "c4",
+        "type": "numpy.flatiter"
+      },
+      {
+        "id": "c5",
+        "type": "tkinter.Image"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/match_dict_keys/delims",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "match_dict_keys",
+      "delims"
+    ],
+    "local_code": "def match_dict_keys(keys, prefix, delims, extra_prefix=None):\n    pass\n    prefix_tuple = extra_prefix if extra_prefix else ()\n    prefix_tuple_size = sum([not isinstance(k, slice) for k in prefix_tuple])\n    text_serializable_types = (str, bytes, int, float, slice)\n\n    def filter_prefix_tuple(key):\n        if len(key) <= prefix_tuple_size:\n            return False\n        for k in key:\n            if not isinstance(k, text_serializable_types):\n                return False\n        for k, pt in zip(key, prefix_tuple):\n            if k != pt and (not isinstance(pt, slice)):\n                return False\n        return True\n    filtered_key_is_final = defaultdict(lambda: _DictKeyState.BASELINE)\n    for k in keys:\n        if isinstance(k, tuple):\n            if filter_prefix_tuple(k):\n                key_fragment = k[prefix_tuple_size]\n                filtered_key_is_final[key_fragment] |= _DictKeyState.END_OF_TUPLE if len(k) == prefix_tuple_size + 1 else _DictKeyState.IN_TUPLE\n        elif prefix_tuple_size > 0:\n            pass\n        elif isinstance(k, text_serializable_types):\n            filtered_key_is_final[k] |= _DictKeyState.END_OF_ITEM\n    filtered_keys = filtered_key_is_final.keys()\n    if not prefix:\n        return ('', 0, {repr(k): v for k, v in filtered_key_is_final.items()})\n    quote_match = re.search('(?:\"|\\')', prefix)\n    is_user_prefix_numeric = False\n    if quote_match:\n        quote = quote_match.group()\n...\n        try:\n...\n        quote = ''\n    pattern = '[^' + ''.join(('\\\\' + c for c in delims)) + ']*$'\n    token_match = re.search(pattern, prefix, re.UNICODE)\n...\n    pass\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.dropwhile[builtins.str]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.zip_longest[builtins.str]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.product[builtins.str]"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.starmap[builtins.str]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.repeat[builtins.str]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/match_dict_keys/keys",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "match_dict_keys",
+      "keys"
+    ],
+    "local_code": "def match_dict_keys(keys, prefix, delims, extra_prefix=None):\n    pass\n    prefix_tuple = extra_prefix if extra_prefix else ()\n    prefix_tuple_size = sum([not isinstance(k, slice) for k in prefix_tuple])\n    text_serializable_types = (str, bytes, int, float, slice)\n\n    def filter_prefix_tuple(key):\n        if len(key) <= prefix_tuple_size:\n            return False\n        for k in key:\n            if not isinstance(k, text_serializable_types):\n                return False\n        for k, pt in zip(key, prefix_tuple):\n            if k != pt and (not isinstance(pt, slice)):\n                return False\n        return True\n    filtered_key_is_final = defaultdict(lambda: _DictKeyState.BASELINE)\n    for k in keys:\n        if isinstance(k, tuple):\n            if filter_prefix_tuple(k):\n                key_fragment = k[prefix_tuple_size]\n                filtered_key_is_final[key_fragment] |= _DictKeyState.END_OF_TUPLE if len(k) == prefix_tuple_size + 1 else _DictKeyState.IN_TUPLE\n        elif prefix_tuple_size > 0:\n            pass\n        elif isinstance(k, text_serializable_types):\n            filtered_key_is_final[k] |= _DictKeyState.END_OF_ITEM\n    filtered_keys = filtered_key_is_final.keys()\n    if not prefix:\n        return ('', 0, {repr(k): v for k, v in filtered_key_is_final.items()})\n    quote_match = re.search('(?:\"|\\')', prefix)\n    is_user_prefix_numeric = False\n    if quote_match:\n        quote = quote_match.group()\n        valid_prefix = prefix + quote\n        try:\n            prefix_str = literal_eval(valid_prefix)\n        except Exception:\n            return ('', 0, {})\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.dropwhile[builtins.tuple]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.zip_longest[builtins.tuple]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.product[builtins.tuple]"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.starmap[builtins.tuple]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.repeat[builtins.tuple]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/match_dict_keys/prefix",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "match_dict_keys",
+      "prefix"
+    ],
+    "local_code": "def match_dict_keys(keys, prefix, delims, extra_prefix=None):\n    pass\n    prefix_tuple = extra_prefix if extra_prefix else ()\n    prefix_tuple_size = sum([not isinstance(k, slice) for k in prefix_tuple])\n    text_serializable_types = (str, bytes, int, float, slice)\n\n    def filter_prefix_tuple(key):\n        if len(key) <= prefix_tuple_size:\n            return False\n        for k in key:\n            if not isinstance(k, text_serializable_types):\n                return False\n        for k, pt in zip(key, prefix_tuple):\n            if k != pt and (not isinstance(pt, slice)):\n                return False\n        return True\n    filtered_key_is_final = defaultdict(lambda: _DictKeyState.BASELINE)\n    for k in keys:\n        if isinstance(k, tuple):\n            if filter_prefix_tuple(k):\n                key_fragment = k[prefix_tuple_size]\n                filtered_key_is_final[key_fragment] |= _DictKeyState.END_OF_TUPLE if len(k) == prefix_tuple_size + 1 else _DictKeyState.IN_TUPLE\n        elif prefix_tuple_size > 0:\n...\n    filtered_keys = filtered_key_is_final.keys()\n    if not prefix:\n        return ('', 0, {repr(k): v for k, v in filtered_key_is_final.items()})\n    quote_match = re.search('(?:\"|\\')', prefix)\n    is_user_prefix_numeric = False\n...\n        quote = quote_match.group()\n        valid_prefix = prefix + quote\n        try:\n...\n    else:\n        number_match = _match_number_in_dict_key_prefix(prefix)\n        if number_match is None:\n...\n    pattern = '[^' + ''.join(('\\\\' + c for c in delims)) + ']*$'\n    token_match = re.search(pattern, prefix, re.UNICODE)\n    assert token_match is not None\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/position_to_cursor/offset",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "position_to_cursor",
+      "offset"
+    ],
+    "local_code": "def position_to_cursor(text, offset):\n    pass\n    assert 0 <= offset <= len(text), '0 <= %s <= %s' % (offset, len(text))\n    before = text[:offset]\n    blines = before.split('\\n')\n    line = before.count('\\n')\n    col = len(blines[-1])\n    return (line, col)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/position_to_cursor/text",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "position_to_cursor",
+      "text"
+    ],
+    "local_code": "def position_to_cursor(text, offset):\n    pass\n    assert 0 <= offset <= len(text), '0 <= %s <= %s' % (offset, len(text))\n    before = text[:offset]\n    blines = before.split('\\n')\n    line = before.count('\\n')\n    col = len(blines[-1])\n    return (line, col)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.range"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c4",
+        "type": "typing.MutableSequence[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.list[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/rectify_completions/completions",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "rectify_completions",
+      "completions"
+    ],
+    "local_code": "def rectify_completions(text, completions, *, _debug=False):\n    pass\n    warnings.warn('`rectify_completions` is a provisional API (as of IPython 6.0). It may change without warnings. Use in corresponding context manager.', category=ProvisionalCompleterWarning, stacklevel=2)\n    completions = list(completions)\n    if not completions:\n        return\n    starts = (c.start for c in completions)\n    ends = (c.end for c in completions)\n    new_start = min(starts)\n    new_end = max(ends)\n    seen_jedi = set()\n    seen_python_matches = set()\n    for c in completions:\n        new_text = text[new_start:c.start] + c.text + text[c.end:new_end]\n        if c._origin == 'jedi':\n            seen_jedi.add(new_text)\n        elif c._origin == 'IPCompleter.python_matches':\n            seen_python_matches.add(new_text)\n        yield Completion(new_start, new_end, new_text, type=c.type, _origin=c._origin, signature=c.signature)\n    diff = seen_python_matches.difference(seen_jedi)\n    if diff and _debug:\n        print('IPython.python matches have extras:', diff)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.list[IPython.core.completer.Completion]"
+      },
+      {
+        "id": "c2",
+        "type": "functools._HashedSeq"
+      },
+      {
+        "id": "c3",
+        "type": "collections.UserList[IPython.core.completer.Completion]"
+      },
+      {
+        "id": "c4",
+        "type": "traceback.StackSummary"
+      },
+      {
+        "id": "c5",
+        "type": "collections.deque[IPython.core.completer.Completion]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.completer/global/rectify_completions/text",
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "rectify_completions",
+      "text"
+    ],
+    "local_code": "def rectify_completions(text, completions, *, _debug=False):\n    pass\n    warnings.warn('`rectify_completions` is a provisional API (as of IPython 6.0). It may change without warnings. Use in corresponding context manager.', category=ProvisionalCompleterWarning, stacklevel=2)\n    completions = list(completions)\n    if not completions:\n        return\n    starts = (c.start for c in completions)\n    ends = (c.end for c in completions)\n    new_start = min(starts)\n    new_end = max(ends)\n    seen_jedi = set()\n    seen_python_matches = set()\n    for c in completions:\n        new_text = text[new_start:c.start] + c.text + text[c.end:new_end]\n        if c._origin == 'jedi':\n            seen_jedi.add(new_text)\n        elif c._origin == 'IPCompleter.python_matches':\n            seen_python_matches.add(new_text)\n        yield Completion(new_start, new_end, new_text, type=c.type, _origin=c._origin, signature=c.signature)\n    diff = seen_python_matches.difference(seen_jedi)\n    if diff and _debug:\n        print('IPython.python matches have extras:', diff)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.range"
+      },
+      {
+        "id": "c3",
+        "type": "builtins.tuple"
+      },
+      {
+        "id": "c4",
+        "type": "pygments.lexer.combined"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.list[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.guarded_eval/SelectivePolicy/can_operate/dunders",
+    "slot": [
+      "IPython.core.guarded_eval",
+      "SelectivePolicy",
+      "can_operate",
+      "dunders"
+    ],
+    "local_code": "def can_operate(self, dunders, a, b=None):\n    objects = [a]\n    if b is not None:\n        objects.append(b)\n    return all([_has_original_dunder(obj, allowed_types=self.allowed_operations, allowed_methods=self._operator_dunder_methods(dunder), allowed_external=self.allowed_operations_external, method_name=dunder) for dunder in dunders for obj in objects])",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.dropwhile[builtins.str]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.zip_longest[builtins.str]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.product[builtins.str]"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.starmap[builtins.str]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.repeat[builtins.str]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.guarded_eval/global/_get_external/access_path",
+    "slot": [
+      "IPython.core.guarded_eval",
+      "global",
+      "_get_external",
+      "access_path"
+    ],
+    "local_code": "def _get_external(module_name, access_path):\n    pass\n    member_type = sys.modules[module_name]\n    for attr in access_path:\n        member_type = getattr(member_type, attr)\n    return member_type",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.dropwhile[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.zip_longest[typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.product[typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.starmap[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.repeat[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.guarded_eval/global/_has_original_dunder_external/access_path",
+    "slot": [
+      "IPython.core.guarded_eval",
+      "global",
+      "_has_original_dunder_external",
+      "access_path"
+    ],
+    "local_code": "def _has_original_dunder_external(value, module_name, access_path, method_name):\n    if module_name not in sys.modules:\n        return False\n    try:\n        member_type = _get_external(module_name, access_path)\n        value_type = type(value)\n        if type(value) == member_type:\n            return True\n        if method_name == '__getattribute__':\n            return False\n        if isinstance(value, member_type):\n            method = getattr(value_type, method_name, None)\n            member_method = getattr(member_type, method_name, None)\n            if member_method == method:\n                return True\n    except (AttributeError, KeyError):\n        return False",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.dropwhile[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.zip_longest[typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.product[typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.starmap[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.repeat[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.guarded_eval/global/_has_original_dunder_external/method_name",
+    "slot": [
+      "IPython.core.guarded_eval",
+      "global",
+      "_has_original_dunder_external",
+      "method_name"
+    ],
+    "local_code": "def _has_original_dunder_external(value, module_name, access_path, method_name):\n    if module_name not in sys.modules:\n        return False\n    try:\n        member_type = _get_external(module_name, access_path)\n        value_type = type(value)\n        if type(value) == member_type:\n            return True\n        if method_name == '__getattribute__':\n            return False\n        if isinstance(value, member_type):\n            method = getattr(value_type, method_name, None)\n            member_method = getattr(member_type, method_name, None)\n            if member_method == method:\n                return True\n    except (AttributeError, KeyError):\n        return False",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.guarded_eval/global/eval_node/context",
+    "slot": [
+      "IPython.core.guarded_eval",
+      "global",
+      "eval_node",
+      "context"
+    ],
+    "local_code": "def eval_node(node, context):\n    pass\n    policy = EVALUATION_POLICIES[context.evaluation]\n...\n        return eval_node(node.body, context)\n...\n        left = eval_node(node.left, context)\n        right = eval_node(node.right, context)\n...\n                raise GuardRejection(f'Operation (`{dunders}`) for', type(left), f'not allowed in {context.evaluation} mode')\n...\n        left = eval_node(node.left, context)\n...\n            right = eval_node(right, context)\n...\n                    raise GuardRejection(f'Comparison (`{dunder}`) for', type(left), f'not allowed in {context.evaluation} mode')\n...\n        return tuple((eval_node(e, context) for e in node.elts))\n...\n        return [eval_node(e, context) for e in node.elts]\n...\n        return {eval_node(e, context) for e in node.elts}\n...\n        return dict(zip([eval_node(k, context) for k in node.keys], [eval_node(v, context) for v in node.values]))\n...\n        return slice(eval_node(node.lower, context), eval_node(node.upper, context), eval_node(node.step, context))\n...\n        value = eval_node(node.operand, context)\n...\n                raise GuardRejection(f'Operation (`{dunders}`) for', type(value), f'not allowed in {context.evaluation} mode')\n...\n        value = eval_node(node.value, context)\n        slice_ = eval_node(node.slice, context)\n...\n        raise GuardRejection('Subscript access (`__getitem__`) for', type(value), f' not allowed in {context.evaluation} mode')\n...\n        if policy.allow_locals_access and node.id in context.locals:\n            return context.locals[node.id]\n        if policy.allow_globals_access and node.id in context.globals:\n            return context.globals[node.id]\n...\n        value = eval_node(node.value, context)\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "IPython.core.guarded_eval.EvaluationContext"
+      },
+      {
+        "id": "c2",
+        "type": "inspect.ClosureVars"
+      },
+      {
+        "id": "c3",
+        "type": "traceback.FrameSummary"
+      },
+      {
+        "id": "c4",
+        "type": "inspect.ArgInfo"
+      },
+      {
+        "id": "c5",
+        "type": "IPython.core.completer.Completer"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.guarded_eval/global/eval_node/node",
+    "slot": [
+      "IPython.core.guarded_eval",
+      "global",
+      "eval_node",
+      "node"
+    ],
+    "local_code": "def eval_node(node, context):\n    pass\n...\n    if node is None:\n...\n    if isinstance(node, ast.Expression):\n        return eval_node(node.body, context)\n    if isinstance(node, ast.BinOp):\n        left = eval_node(node.left, context)\n        right = eval_node(node.right, context)\n        dunders = _find_dunder(node.op, BINARY_OP_DUNDERS)\n...\n    if isinstance(node, ast.Compare):\n        left = eval_node(node.left, context)\n...\n        for op, right in zip(node.ops, node.comparators):\n...\n    if isinstance(node, ast.Constant):\n        return node.value\n    if isinstance(node, ast.Tuple):\n        return tuple((eval_node(e, context) for e in node.elts))\n    if isinstance(node, ast.List):\n        return [eval_node(e, context) for e in node.elts]\n    if isinstance(node, ast.Set):\n        return {eval_node(e, context) for e in node.elts}\n    if isinstance(node, ast.Dict):\n        return dict(zip([eval_node(k, context) for k in node.keys], [eval_node(v, context) for v in node.values]))\n    if isinstance(node, ast.Slice):\n        return slice(eval_node(node.lower, context), eval_node(node.upper, context), eval_node(node.step, context))\n    if isinstance(node, ast.UnaryOp):\n        value = eval_node(node.operand, context)\n        dunders = _find_dunder(node.op, UNARY_OP_DUNDERS)\n...\n    if isinstance(node, ast.Subscript):\n        value = eval_node(node.value, context)\n        slice_ = eval_node(node.slice, context)\n...\n    if isinstance(node, ast.Name):\n        if policy.allow_locals_access and node.id in context.locals:\n            return context.locals[node.id]\n        if policy.allow_globals_access and node.id in context.globals:\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "ast.Constant"
+      },
+      {
+        "id": "c2",
+        "type": "ast.Ellipsis"
+      },
+      {
+        "id": "c3",
+        "type": "ast.Slice"
+      },
+      {
+        "id": "c4",
+        "type": "ast.Tuple"
+      },
+      {
+        "id": "c5",
+        "type": "ast.AnnAssign"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.inputtransformer2/MagicAssign/transform/lines",
+    "slot": [
+      "IPython.core.inputtransformer2",
+      "MagicAssign",
+      "transform",
+      "lines"
+    ],
+    "local_code": "def transform(self, lines):\n    pass\n    start_line, start_col = (self.start_line, self.start_col)\n    lhs = lines[start_line][:start_col]\n    end_line = find_end_of_continued_line(lines, start_line)\n    rhs = assemble_continued_line(lines, (start_line, start_col), end_line)\n    assert rhs.startswith('%'), rhs\n    magic_name, _, args = rhs[1:].partition(' ')\n    lines_before = lines[:start_line]\n    call = 'get_ipython().run_line_magic({!r}, {!r})'.format(magic_name, args)\n    new_line = lhs + call + '\\n'\n    lines_after = lines[end_line + 1:]\n    return lines_before + [new_line] + lines_after",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.list[builtins.str]"
+      },
+      {
+        "id": "c2",
+        "type": "functools._HashedSeq"
+      },
+      {
+        "id": "c3",
+        "type": "collections.UserList[builtins.str]"
+      },
+      {
+        "id": "c4",
+        "type": "traceback.StackSummary"
+      },
+      {
+        "id": "c5",
+        "type": "collections.deque[builtins.str]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.inputtransformer2/SystemAssign/transform/lines",
+    "slot": [
+      "IPython.core.inputtransformer2",
+      "SystemAssign",
+      "transform",
+      "lines"
+    ],
+    "local_code": "def transform(self, lines):\n    pass\n    start_line, start_col = (self.start_line, self.start_col)\n    lhs = lines[start_line][:start_col]\n    end_line = find_end_of_continued_line(lines, start_line)\n    rhs = assemble_continued_line(lines, (start_line, start_col), end_line)\n    assert rhs.startswith('!'), rhs\n    cmd = rhs[1:]\n    lines_before = lines[:start_line]\n    call = 'get_ipython().getoutput({!r})'.format(cmd)\n    new_line = lhs + call + '\\n'\n    lines_after = lines[end_line + 1:]\n    return lines_before + [new_line] + lines_after",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.list[builtins.str]"
+      },
+      {
+        "id": "c2",
+        "type": "functools._HashedSeq"
+      },
+      {
+        "id": "c3",
+        "type": "collections.UserList[builtins.str]"
+      },
+      {
+        "id": "c4",
+        "type": "traceback.StackSummary"
+      },
+      {
+        "id": "c5",
+        "type": "collections.deque[builtins.str]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.inputtransformer2/global/assemble_continued_line/start",
+    "slot": [
+      "IPython.core.inputtransformer2",
+      "global",
+      "assemble_continued_line",
+      "start"
+    ],
+    "local_code": "def assemble_continued_line(lines, start, end_line):\n    pass\n    parts = [lines[start[0]][start[1]:]] + lines[start[0] + 1:end_line + 1]\n    return ' '.join([p.rstrip()[:-1] for p in parts[:-1]] + [parts[-1].rstrip()])",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "_typeshed.SupportsGetItem[builtins.int, builtins.int]"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.core.guarded_eval.HasGetItem"
+      },
+      {
+        "id": "c3",
+        "type": "IPython.core.guarded_eval._IdentitySubscript"
+      },
+      {
+        "id": "c4",
+        "type": "_typeshed.SupportsItemAccess[builtins.int, builtins.int]"
+      },
+      {
+        "id": "c5",
+        "type": "sqlite3.Row"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.inputtransformer2/global/find_end_of_continued_line/start_line",
+    "slot": [
+      "IPython.core.inputtransformer2",
+      "global",
+      "find_end_of_continued_line",
+      "start_line"
+    ],
+    "local_code": "def find_end_of_continued_line(lines, start_line):\n    pass\n    end_line = start_line\n    while lines[end_line].endswith('\\\\\\n'):\n        end_line += 1\n        if end_line >= len(lines):\n            break\n    return end_line",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.inputtransformer2/global/has_sunken_brackets/tokens",
+    "slot": [
+      "IPython.core.inputtransformer2",
+      "global",
+      "has_sunken_brackets",
+      "tokens"
+    ],
+    "local_code": "def has_sunken_brackets(tokens):\n    pass\n    parenlev = 0\n    for token in tokens:\n        if token.string in {'(', '[', '{'}:\n            parenlev += 1\n        elif token.string in {')', ']', '}'}:\n            parenlev -= 1\n            if parenlev < 0:\n                return True\n    return False",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.dropwhile[re.Match]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.zip_longest[re.Match]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.product[re.Match]"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.starmap[re.Match]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.repeat[re.Match]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.inputtransformer2/global/make_tokens_by_line/lines",
+    "slot": [
+      "IPython.core.inputtransformer2",
+      "global",
+      "make_tokens_by_line",
+      "lines"
+    ],
+    "local_code": "def make_tokens_by_line(lines):\n    pass\n    NEWLINE, NL = (tokenize.NEWLINE, tokenize.NL)\n    tokens_by_line = [[]]\n    if len(lines) > 1 and (not lines[0].endswith(('\\n', '\\r', '\\r\\n', '\\x0b', '\\x0c'))):\n        warnings.warn(\"`make_tokens_by_line` received a list of lines which do not have lineending markers ('\\\\n', '\\\\r', '\\\\r\\\\n', '\\\\x0b', '\\\\x0c'), behavior will be unspecified\", stacklevel=2)\n    parenlev = 0\n    try:\n        for token in tokenize.generate_tokens(iter(lines).__next__):\n            tokens_by_line[-1].append(token)\n            if token.type == NEWLINE or (token.type == NL and parenlev <= 0):\n                tokens_by_line.append([])\n            elif token.string in {'(', '[', '{'}:\n                parenlev += 1\n            elif token.string in {')', ']', '}'}:\n                if parenlev > 0:\n                    parenlev -= 1\n    except tokenize.TokenError:\n        pass\n    if not tokens_by_line[-1]:\n        tokens_by_line.pop()\n    return tokens_by_line",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[builtins.str]"
+      },
+      {
+        "id": "c2",
+        "type": "typing.Mapping[builtins.int, builtins.str]"
+      },
+      {
+        "id": "c3",
+        "type": "sqlite3.Row"
+      },
+      {
+        "id": "c4",
+        "type": "pygments.lexer.combined"
+      },
+      {
+        "id": "c5",
+        "type": "enum.Enum"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.interactiveshell/InteractiveShell/_find_parts/oname",
+    "slot": [
+      "IPython.core.interactiveshell",
+      "InteractiveShell",
+      "_find_parts",
+      "oname"
+    ],
+    "local_code": "def _find_parts(oname):\n    pass\n    raw_parts = oname.split('.')\n    parts = []\n    parts_ok = True\n    for p in raw_parts:\n        if p.endswith(']'):\n            var, *indices = p.split('[')\n            if not var.isidentifier():\n                parts_ok = False\n                break\n            parts.append(var)\n            for ind in indices:\n                if ind[-1] != ']' and (not is_integer_string(ind[:-1])):\n                    parts_ok = False\n                    break\n                parts.append(ind[:-1])\n            continue\n        if not p.isidentifier():\n            parts_ok = False\n        parts.append(p)\n    return (parts_ok, parts)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "re.Pattern"
+      },
+      {
+        "id": "c2",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c3",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c4",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c5",
+        "type": "pygments.lexer.include"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.interactiveshell/InteractiveShell/_ofind/oname",
+    "slot": [
+      "IPython.core.interactiveshell",
+      "InteractiveShell",
+      "_ofind",
+      "oname"
+    ],
+    "local_code": "def _ofind(self, oname, namespaces=None):\n    pass\n    oname = oname.strip()\n    parts_ok, parts = self._find_parts(oname)\n    if not oname.startswith(ESC_MAGIC) and (not oname.startswith(ESC_MAGIC2)) and (not parts_ok):\n        return OInfo(ismagic=False, isalias=False, found=False, obj=None, namespace=None, parent=None)\n    if namespaces is None:\n        namespaces = [('Interactive', self.user_ns), ('Interactive (global)', self.user_global_ns), ('Python builtin', builtin_mod.__dict__)]\n    ismagic = False\n    isalias = False\n    found = False\n    ospace = None\n    parent = None\n    obj = None\n    oname_parts = parts\n    oname_head, oname_rest = (oname_parts[0], oname_parts[1:])\n    for nsname, ns in namespaces:\n        try:\n            obj = ns[oname_head]\n        except KeyError:\n            continue\n        else:\n            for idx, part in enumerate(oname_rest):\n                try:\n                    parent = obj\n                    if idx == len(oname_rest) - 1:\n                        obj = self._getattr_property(obj, part)\n                    elif is_integer_string(part):\n                        obj = obj[int(part)]\n...\n        obj = None\n        if oname.startswith(ESC_MAGIC2):\n            oname = oname.lstrip(ESC_MAGIC2)\n            obj = self.find_cell_magic(oname)\n        elif oname.startswith(ESC_MAGIC):\n            oname = oname.lstrip(ESC_MAGIC)\n            obj = self.find_line_magic(oname)\n        else:\n            obj = self.find_line_magic(oname)\n            if obj is None:\n                obj = self.find_cell_magic(oname)\n        if obj is not None:\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.interactiveshell/InteractiveShell/run_ast_nodes/nodelist",
+    "slot": [
+      "IPython.core.interactiveshell",
+      "InteractiveShell",
+      "run_ast_nodes",
+      "nodelist"
+    ],
+    "local_code": "async def run_ast_nodes(self, nodelist, cell_name, interactivity='last_expr', compiler=compile, result=None):\n    pass\n    if not nodelist:\n        return\n    if interactivity == 'last_expr_or_assign':\n        if isinstance(nodelist[-1], _assign_nodes):\n            asg = nodelist[-1]\n            if isinstance(asg, ast.Assign) and len(asg.targets) == 1:\n                target = asg.targets[0]\n            elif isinstance(asg, _single_targets_nodes):\n                target = asg.target\n            else:\n                target = None\n            if isinstance(target, ast.Name):\n                nnode = ast.Expr(ast.Name(target.id, ast.Load()))\n                ast.fix_missing_locations(nnode)\n                nodelist.append(nnode)\n        interactivity = 'last_expr'\n    _async = False\n    if interactivity == 'last_expr':\n        if isinstance(nodelist[-1], ast.Expr):\n            interactivity = 'last'\n        else:\n            interactivity = 'none'\n    if interactivity == 'none':\n        to_run_exec, to_run_interactive = (nodelist, [])\n    elif interactivity == 'last':\n        to_run_exec, to_run_interactive = (nodelist[:-1], nodelist[-1:])\n    elif interactivity == 'all':\n        to_run_exec, to_run_interactive = ([], nodelist)\n    else:\n        raise ValueError('Interactivity was %r' % interactivity)\n    try:\n\n        def compare(code):\n            is_async = inspect.CO_COROUTINE & code.co_flags == inspect.CO_COROUTINE\n            return is_async\n        to_run = []\n        for node in to_run_exec:\n            to_run.append((node, 'exec'))\n...\n            if mode == 'exec':\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.MutableSequence[ast.AsyncWith]"
+      },
+      {
+        "id": "c2",
+        "type": "typing.Sequence[ast.AsyncWith]"
+      },
+      {
+        "id": "c3",
+        "type": "builtins.list[ast.AsyncWith]"
+      },
+      {
+        "id": "c4",
+        "type": "builtins.range"
+      },
+      {
+        "id": "c5",
+        "type": "functools._HashedSeq"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.oinspect/Inspector/_append_info_field/bundle",
+    "slot": [
+      "IPython.core.oinspect",
+      "Inspector",
+      "_append_info_field",
+      "bundle"
+    ],
+    "local_code": "def _append_info_field(self, bundle, title, key, info, omit_sections, formatter):\n    pass\n    if title in omit_sections or key in omit_sections:\n        return\n    field = info[key]\n    if field is not None:\n        formatted_field = self._mime_format(field, formatter)\n        bundle['text/plain'].append((title, formatted_field['text/plain']))\n        bundle['text/html'].append((title, formatted_field['text/html']))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "_typeshed.SupportsGetItem[builtins.str, logging.PlaceHolder]"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.core.guarded_eval.HasGetItem"
+      },
+      {
+        "id": "c3",
+        "type": "IPython.core.guarded_eval._IdentitySubscript"
+      },
+      {
+        "id": "c4",
+        "type": "_typeshed.SupportsItemAccess[builtins.str, logging.PlaceHolder]"
+      },
+      {
+        "id": "c5",
+        "type": "sqlite3.Row"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.oinspect/Inspector/_get_info/info",
+    "slot": [
+      "IPython.core.oinspect",
+      "Inspector",
+      "_get_info",
+      "info"
+    ],
+    "local_code": "def _get_info(self, obj, oname='', formatter=None, info=None, detail_level=0, omit_sections=()):\n    pass\n    info_dict = self.info(obj, oname=oname, info=info, detail_level=detail_level)\n    bundle = self._make_info_unformatted(obj, info_dict, formatter, detail_level=detail_level, omit_sections=omit_sections)\n    return self.format_mime(bundle)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pdb._ScriptTarget"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._ModuleTarget"
+      },
+      {
+        "id": "c3",
+        "type": "pdb._ZipTarget"
+      },
+      {
+        "id": "c4",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c5",
+        "type": "jedi.api.classes.BaseName"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.oinspect/Inspector/format_mime/bundle",
+    "slot": [
+      "IPython.core.oinspect",
+      "Inspector",
+      "format_mime",
+      "bundle"
+    ],
+    "local_code": "def format_mime(self, bundle):\n    pass\n    assert isinstance(bundle['text/plain'], list)\n    for item in bundle['text/plain']:\n        assert isinstance(item, tuple)\n    new_b = {}\n    lines = []\n    _len = max((len(h) for h, _ in bundle['text/plain']))\n    for head, body in bundle['text/plain']:\n        body = body.strip('\\n')\n        delim = '\\n' if '\\n' in body else ' '\n        lines.append(f\"{self.__head(head + ':')}{(_len - len(head)) * ' '}{delim}{body}\")\n    new_b['text/plain'] = '\\n'.join(lines)\n    if 'text/html' in bundle:\n        assert isinstance(bundle['text/html'], list)\n        for item in bundle['text/html']:\n            assert isinstance(item, tuple)\n        if isinstance(bundle['text/html'], (list, tuple)):\n            new_b['text/html'] = '\\n'.join((f'<h1>{head}</h1>\\n{body}' for head, body in bundle['text/html']))\n    for k in bundle.keys():\n        if k in ('text/html', 'text/plain'):\n            continue\n        else:\n            new_b = bundle[k]\n    return new_b",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Mapping[builtins.str, builtins.list[builtins.str]]"
+      },
+      {
+        "id": "c2",
+        "type": "typing.MutableMapping[builtins.str, builtins.list[builtins.str]]"
+      },
+      {
+        "id": "c3",
+        "type": "sqlite3.Row"
+      },
+      {
+        "id": "c4",
+        "type": "builtins.dict[builtins.str, builtins.list[builtins.str]]"
+      },
+      {
+        "id": "c5",
+        "type": "collections.OrderedDict[builtins.str, builtins.list[builtins.str]]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.oinspect/Inspector/pinfo/info",
+    "slot": [
+      "IPython.core.oinspect",
+      "Inspector",
+      "pinfo",
+      "info"
+    ],
+    "local_code": "def pinfo(self, obj, oname='', formatter=None, info=None, detail_level=0, enable_html_pager=True, omit_sections=()):\n    pass\n    assert info is not None\n    info_b = self._get_info(obj, oname, formatter, info, detail_level, omit_sections=omit_sections)\n    if not enable_html_pager:\n        del info_b['text/html']\n    page.page(info_b)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pdb._ScriptTarget"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._ModuleTarget"
+      },
+      {
+        "id": "c3",
+        "type": "pdb._ZipTarget"
+      },
+      {
+        "id": "c4",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c5",
+        "type": "jedi.api.classes.BaseName"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.profiledir/ProfileDir/copy_config_file/config_file",
+    "slot": [
+      "IPython.core.profiledir",
+      "ProfileDir",
+      "copy_config_file",
+      "config_file"
+    ],
+    "local_code": "def copy_config_file(self, config_file, path, overwrite=False):\n    pass\n    dst = Path(os.path.join(self.location, config_file))\n    if dst.exists() and (not overwrite):\n        return False\n    if path is None:\n        path = os.path.join(get_ipython_package_dir(), u'core', u'profile', u'default')\n    assert isinstance(path, Path)\n    src = path / config_file\n    shutil.copy(src, dst)\n    return True",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pathlib._local.Path"
+      },
+      {
+        "id": "c2",
+        "type": "pathlib._abc.PathBase"
+      },
+      {
+        "id": "c3",
+        "type": "pathlib._local.PurePath"
+      },
+      {
+        "id": "c4",
+        "type": "pathlib._abc.PurePathBase"
+      },
+      {
+        "id": "c5",
+        "type": "posix.DirEntry"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.profiledir/ProfileDir/copy_config_file/path",
+    "slot": [
+      "IPython.core.profiledir",
+      "ProfileDir",
+      "copy_config_file",
+      "path"
+    ],
+    "local_code": "def copy_config_file(self, config_file, path, overwrite=False):\n    pass\n    dst = Path(os.path.join(self.location, config_file))\n    if dst.exists() and (not overwrite):\n        return False\n    if path is None:\n        path = os.path.join(get_ipython_package_dir(), u'core', u'profile', u'default')\n    assert isinstance(path, Path)\n    src = path / config_file\n    shutil.copy(src, dst)\n    return True",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pathlib._local.Path"
+      },
+      {
+        "id": "c2",
+        "type": "pathlib._abc.PathBase"
+      },
+      {
+        "id": "c3",
+        "type": "pathlib._local.PurePath"
+      },
+      {
+        "id": "c4",
+        "type": "pathlib._abc.PurePathBase"
+      },
+      {
+        "id": "c5",
+        "type": "posix.DirEntry"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.ultratb/AutoFormattedTB/structured_traceback/etb",
+    "slot": [
+      "IPython.core.ultratb",
+      "AutoFormattedTB",
+      "structured_traceback",
+      "etb"
+    ],
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, number_of_lines_of_context=5):\n    if etype is None:\n        etype, evalue, etb = sys.exc_info()\n    if isinstance(etb, tuple):\n        self.tb = etb[0]\n    else:\n        self.tb = etb\n    return FormattedTB.structured_traceback(self, etype, evalue, etb, tb_offset, number_of_lines_of_context)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "traceback.StackSummary"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.list[typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "functools._HashedSeq"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserList[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "collections.deque[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.ultratb/AutoFormattedTB/structured_traceback/etype",
+    "slot": [
+      "IPython.core.ultratb",
+      "AutoFormattedTB",
+      "structured_traceback",
+      "etype"
+    ],
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, number_of_lines_of_context=5):\n    if etype is None:\n        etype, evalue, etb = sys.exc_info()\n    if isinstance(etb, tuple):\n        self.tb = etb[0]\n    else:\n        self.tb = etb\n    return FormattedTB.structured_traceback(self, etype, evalue, etb, tb_offset, number_of_lines_of_context)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.type"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.lib.tests.test_pretty.MetaClass"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.LexerMeta"
+      },
+      {
+        "id": "c4",
+        "type": "ast._ABC"
+      },
+      {
+        "id": "c5",
+        "type": "traitlets.traitlets.MetaHasDescriptors"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.ultratb/AutoFormattedTB/structured_traceback/evalue",
+    "slot": [
+      "IPython.core.ultratb",
+      "AutoFormattedTB",
+      "structured_traceback",
+      "evalue"
+    ],
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, number_of_lines_of_context=5):\n    if etype is None:\n        etype, evalue, etb = sys.exc_info()\n    if isinstance(etb, tuple):\n        self.tb = etb[0]\n    else:\n        self.tb = etb\n    return FormattedTB.structured_traceback(self, etype, evalue, etb, tb_offset, number_of_lines_of_context)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "traceback.TracebackException"
+      },
+      {
+        "id": "c2",
+        "type": "pyparsing.exceptions.ParseBaseException"
+      },
+      {
+        "id": "c3",
+        "type": "getopt.GetoptError"
+      },
+      {
+        "id": "c4",
+        "type": "re.PatternError"
+      },
+      {
+        "id": "c5",
+        "type": "signal.itimer_error"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.ultratb/AutoFormattedTB/structured_traceback/tb_offset",
+    "slot": [
+      "IPython.core.ultratb",
+      "AutoFormattedTB",
+      "structured_traceback",
+      "tb_offset"
+    ],
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, number_of_lines_of_context=5):\n    if etype is None:\n        etype, evalue, etb = sys.exc_info()\n    if isinstance(etb, tuple):\n        self.tb = etb[0]\n    else:\n        self.tb = etb\n    return FormattedTB.structured_traceback(self, etype, evalue, etb, tb_offset, number_of_lines_of_context)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.ultratb/ListTB/structured_traceback/etb",
+    "slot": [
+      "IPython.core.ultratb",
+      "ListTB",
+      "structured_traceback",
+      "etb"
+    ],
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, context=5):\n    pass\n    if isinstance(etb, tuple):\n        etb, chained_exc_ids = etb\n    else:\n        chained_exc_ids = set()\n    if isinstance(etb, list):\n        elist = etb\n    elif etb is not None:\n        elist = self._extract_tb(etb)\n    else:\n        elist = []\n    tb_offset = self.tb_offset if tb_offset is None else tb_offset\n    assert isinstance(tb_offset, int)\n    Colors = self.Colors\n    out_list = []\n    if elist:\n        if tb_offset and len(elist) > tb_offset:\n            elist = elist[tb_offset:]\n        out_list.append('Traceback %s(most recent call last)%s:' % (Colors.normalEm, Colors.Normal) + '\\n')\n        out_list.extend(self._format_list(elist))\n    lines = ''.join(self._format_exception_only(etype, evalue))\n    out_list.append(lines)\n    exception = self.get_parts_of_chained_exception(evalue)\n    if exception and id(exception[1]) not in chained_exc_ids:\n        chained_exception_message = self.prepare_chained_exception_message(evalue.__cause__)[0] if evalue is not None else ''\n        etype, evalue, etb = exception\n        chained_exc_ids.add(id(exception[1]))\n        chained_exceptions_tb_offset = 0\n        out_list = self.structured_traceback(etype, evalue, (etb, chained_exc_ids), chained_exceptions_tb_offset, context) + chained_exception_message + out_list\n    return out_list",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "traceback.StackSummary"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.list[typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "functools._HashedSeq"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserList[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "collections.deque[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.ultratb/ListTB/structured_traceback/etype",
+    "slot": [
+      "IPython.core.ultratb",
+      "ListTB",
+      "structured_traceback",
+      "etype"
+    ],
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, context=5):\n    pass\n    if isinstance(etb, tuple):\n        etb, chained_exc_ids = etb\n    else:\n        chained_exc_ids = set()\n    if isinstance(etb, list):\n        elist = etb\n    elif etb is not None:\n        elist = self._extract_tb(etb)\n    else:\n        elist = []\n    tb_offset = self.tb_offset if tb_offset is None else tb_offset\n    assert isinstance(tb_offset, int)\n    Colors = self.Colors\n    out_list = []\n    if elist:\n        if tb_offset and len(elist) > tb_offset:\n            elist = elist[tb_offset:]\n        out_list.append('Traceback %s(most recent call last)%s:' % (Colors.normalEm, Colors.Normal) + '\\n')\n        out_list.extend(self._format_list(elist))\n    lines = ''.join(self._format_exception_only(etype, evalue))\n    out_list.append(lines)\n    exception = self.get_parts_of_chained_exception(evalue)\n    if exception and id(exception[1]) not in chained_exc_ids:\n        chained_exception_message = self.prepare_chained_exception_message(evalue.__cause__)[0] if evalue is not None else ''\n        etype, evalue, etb = exception\n        chained_exc_ids.add(id(exception[1]))\n        chained_exceptions_tb_offset = 0\n        out_list = self.structured_traceback(etype, evalue, (etb, chained_exc_ids), chained_exceptions_tb_offset, context) + chained_exception_message + out_list\n    return out_list",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.type"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.lib.tests.test_pretty.MetaClass"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.LexerMeta"
+      },
+      {
+        "id": "c4",
+        "type": "ast._ABC"
+      },
+      {
+        "id": "c5",
+        "type": "traitlets.traitlets.MetaHasDescriptors"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.ultratb/ListTB/structured_traceback/evalue",
+    "slot": [
+      "IPython.core.ultratb",
+      "ListTB",
+      "structured_traceback",
+      "evalue"
+    ],
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, context=5):\n    pass\n    if isinstance(etb, tuple):\n        etb, chained_exc_ids = etb\n    else:\n        chained_exc_ids = set()\n    if isinstance(etb, list):\n        elist = etb\n    elif etb is not None:\n        elist = self._extract_tb(etb)\n    else:\n        elist = []\n    tb_offset = self.tb_offset if tb_offset is None else tb_offset\n    assert isinstance(tb_offset, int)\n    Colors = self.Colors\n    out_list = []\n    if elist:\n        if tb_offset and len(elist) > tb_offset:\n            elist = elist[tb_offset:]\n        out_list.append('Traceback %s(most recent call last)%s:' % (Colors.normalEm, Colors.Normal) + '\\n')\n        out_list.extend(self._format_list(elist))\n    lines = ''.join(self._format_exception_only(etype, evalue))\n    out_list.append(lines)\n    exception = self.get_parts_of_chained_exception(evalue)\n    if exception and id(exception[1]) not in chained_exc_ids:\n        chained_exception_message = self.prepare_chained_exception_message(evalue.__cause__)[0] if evalue is not None else ''\n        etype, evalue, etb = exception\n        chained_exc_ids.add(id(exception[1]))\n        chained_exceptions_tb_offset = 0\n        out_list = self.structured_traceback(etype, evalue, (etb, chained_exc_ids), chained_exceptions_tb_offset, context) + chained_exception_message + out_list\n    return out_list",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "traceback.TracebackException"
+      },
+      {
+        "id": "c2",
+        "type": "pyparsing.exceptions.ParseBaseException"
+      },
+      {
+        "id": "c3",
+        "type": "getopt.GetoptError"
+      },
+      {
+        "id": "c4",
+        "type": "re.PatternError"
+      },
+      {
+        "id": "c5",
+        "type": "signal.itimer_error"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.ultratb/ListTB/structured_traceback/tb_offset",
+    "slot": [
+      "IPython.core.ultratb",
+      "ListTB",
+      "structured_traceback",
+      "tb_offset"
+    ],
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, context=5):\n    pass\n    if isinstance(etb, tuple):\n        etb, chained_exc_ids = etb\n    else:\n        chained_exc_ids = set()\n    if isinstance(etb, list):\n        elist = etb\n    elif etb is not None:\n        elist = self._extract_tb(etb)\n    else:\n        elist = []\n    tb_offset = self.tb_offset if tb_offset is None else tb_offset\n    assert isinstance(tb_offset, int)\n    Colors = self.Colors\n    out_list = []\n    if elist:\n        if tb_offset and len(elist) > tb_offset:\n            elist = elist[tb_offset:]\n        out_list.append('Traceback %s(most recent call last)%s:' % (Colors.normalEm, Colors.Normal) + '\\n')\n        out_list.extend(self._format_list(elist))\n    lines = ''.join(self._format_exception_only(etype, evalue))\n    out_list.append(lines)\n    exception = self.get_parts_of_chained_exception(evalue)\n    if exception and id(exception[1]) not in chained_exc_ids:\n        chained_exception_message = self.prepare_chained_exception_message(evalue.__cause__)[0] if evalue is not None else ''\n        etype, evalue, etb = exception\n        chained_exc_ids.add(id(exception[1]))\n        chained_exceptions_tb_offset = 0\n        out_list = self.structured_traceback(etype, evalue, (etb, chained_exc_ids), chained_exceptions_tb_offset, context) + chained_exception_message + out_list\n    return out_list",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.ultratb/VerboseTB/format_record/frame_info",
+    "slot": [
+      "IPython.core.ultratb",
+      "VerboseTB",
+      "format_record",
+      "frame_info"
+    ],
+    "local_code": "def format_record(self, frame_info):\n    pass\n    assert isinstance(frame_info, FrameInfo)\n    Colors = self.Colors\n    ColorsNormal = Colors.Normal\n    if isinstance(frame_info._sd, stack_data.RepeatedFrames):\n        return '    %s[... skipping similar frames: %s]%s\\n' % (Colors.excName, frame_info.description, ColorsNormal)\n    indent = ' ' * INDENT_SIZE\n...\n    tpl_name_val = '%%s %s= %%s%s' % (Colors.valEm, ColorsNormal)\n    link = _format_filename(frame_info.filename, Colors.filenameEm, ColorsNormal, lineno=frame_info.lineno)\n    args, varargs, varkw, locals_ = inspect.getargvalues(frame_info.frame)\n    if frame_info.executing is not None:\n        func = frame_info.executing.code_qualname()\n    else:\n...\n        try:\n            fibp = frame_info.variables_in_executing_piece\n            for var in fibp:\n...\n    result = f\"{link}{(', ' if call else '')}{call}\\n\"\n    if frame_info._sd is None:\n        tpl_link = '%s%%s%s' % (Colors.filenameEm, ColorsNormal)\n        link = tpl_link % util_path.compress_user(frame_info.filename)\n        level = '%s %s\\n' % (link, call)\n...\n        first_line = frame_info.code.co_firstlineno\n        current_line = frame_info.lineno[0]\n        raw_lines = frame_info.raw_lines\n        index = current_line - first_line\n        if index >= frame_info.context:\n            start = max(index - frame_info.context, 0)\n            stop = index + frame_info.context\n            index = frame_info.context\n        else:\n            start = 0\n            stop = index + frame_info.context\n...\n        result += ''.join(_format_traceback_lines(frame_info.lines, Colors, self.has_colors, lvals))\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "IPython.core.ultratb.FrameInfo"
+      },
+      {
+        "id": "c2",
+        "type": "stack_data.core.FrameInfo"
+      },
+      {
+        "id": "c3",
+        "type": "inspect.FrameInfo"
+      },
+      {
+        "id": "c4",
+        "type": "inspect._FrameInfo"
+      },
+      {
+        "id": "c5",
+        "type": "pdb._ScriptTarget"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.ultratb/VerboseTB/structured_traceback/evalue",
+    "slot": [
+      "IPython.core.ultratb",
+      "VerboseTB",
+      "structured_traceback",
+      "evalue"
+    ],
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, number_of_lines_of_context=5):\n    pass\n    formatted_exception = self.format_exception_as_a_whole(etype, evalue, etb, number_of_lines_of_context, tb_offset)\n    colors = self.Colors\n    colorsnormal = colors.Normal\n    head = '%s%s%s' % (colors.topline, '-' * min(75, get_terminal_size()[0]), colorsnormal)\n    structured_traceback_parts = [head]\n    chained_exceptions_tb_offset = 0\n    lines_of_context = 3\n    formatted_exceptions = formatted_exception\n    exception = self.get_parts_of_chained_exception(evalue)\n    if exception:\n        assert evalue is not None\n        formatted_exceptions += self.prepare_chained_exception_message(evalue.__cause__)\n        etype, evalue, etb = exception\n    else:\n        evalue = None\n    chained_exc_ids = set()\n    while evalue:\n        formatted_exceptions += self.format_exception_as_a_whole(etype, evalue, etb, lines_of_context, chained_exceptions_tb_offset)\n        exception = self.get_parts_of_chained_exception(evalue)\n        if exception and (not id(exception[1]) in chained_exc_ids):\n            chained_exc_ids.add(id(exception[1]))\n            formatted_exceptions += self.prepare_chained_exception_message(evalue.__cause__)\n            etype, evalue, etb = exception\n        else:\n            evalue = None\n    for formatted_exception in reversed(formatted_exceptions):\n        structured_traceback_parts += formatted_exception\n    return structured_traceback_parts",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "termios.error"
+      },
+      {
+        "id": "c2",
+        "type": "struct.error"
+      },
+      {
+        "id": "c3",
+        "type": "ctypes.ArgumentError"
+      },
+      {
+        "id": "c4",
+        "type": "sqlite3.Error"
+      },
+      {
+        "id": "c5",
+        "type": "locale.Error"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.core.ultratb/global/count_lines_in_py_file/filename",
+    "slot": [
+      "IPython.core.ultratb",
+      "global",
+      "count_lines_in_py_file",
+      "filename"
+    ],
+    "local_code": "def count_lines_in_py_file(filename):\n    pass\n    if not filename.endswith('.py'):\n        return 0\n    else:\n        try:\n            with open(filename, 'r') as file:\n                s = sum((1 for line in file))\n        except UnicodeError:\n            return 0\n    return s\n    pass",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c3",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c4",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.lib.tests.test_pygments/global/test_pygments_entry_points/all_pygments_lexer_names",
+    "slot": [
+      "IPython.lib.tests.test_pygments",
+      "global",
+      "test_pygments_entry_points",
+      "all_pygments_lexer_names"
+    ],
+    "local_code": "def test_pygments_entry_points(expected_lexer, all_pygments_lexer_names):\n    pass\n    assert expected_lexer in all_pygments_lexer_names",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c2",
+        "type": "typing.Collection[typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "collections._OrderedDictValuesView"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.tuple"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.ptutils/global/_elide/string",
+    "slot": [
+      "IPython.terminal.ptutils",
+      "global",
+      "_elide",
+      "string"
+    ],
+    "local_code": "def _elide(string, typed, min_elide=30):\n    return _elide_typed(_elide_point(string, min_elide=min_elide), typed, min_elide=min_elide)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.ptutils/global/_elide_point/string",
+    "slot": [
+      "IPython.terminal.ptutils",
+      "global",
+      "_elide_point",
+      "string"
+    ],
+    "local_code": "def _elide_point(string, *, min_elide=30):\n    pass\n    string = string.replace('...', '…')\n    string = string.replace('..', '‥')\n    if len(string) < min_elide:\n        return string\n    object_parts = string.split('.')\n    file_parts = string.split(os.sep)\n    if file_parts[-1] == '':\n        file_parts.pop()\n    if len(object_parts) > 3:\n        return '{}.{}…{}.{}'.format(object_parts[0], object_parts[1][:1], object_parts[-2][-1:], object_parts[-1])\n    elif len(file_parts) > 3:\n        return ('{}' + os.sep + '{}…{}' + os.sep + '{}').format(file_parts[0], file_parts[1][:1], file_parts[-2][-1:], file_parts[-1])\n    return string",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c2",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c4",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.ptutils/global/_elide_typed/min_elide",
+    "slot": [
+      "IPython.terminal.ptutils",
+      "global",
+      "_elide_typed",
+      "min_elide"
+    ],
+    "local_code": "def _elide_typed(string, typed, *, min_elide=30):\n    pass\n    if len(string) < min_elide:\n        return string\n    cut_how_much = len(typed) - 3\n    if cut_how_much < 7:\n        return string\n    if string.startswith(typed) and len(string) > len(typed):\n        return f'{string[:3]}…{string[cut_how_much:]}'\n    return string",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.ptutils/global/_elide_typed/string",
+    "slot": [
+      "IPython.terminal.ptutils",
+      "global",
+      "_elide_typed",
+      "string"
+    ],
+    "local_code": "def _elide_typed(string, typed, *, min_elide=30):\n    pass\n    if len(string) < min_elide:\n        return string\n    cut_how_much = len(typed) - 3\n    if cut_how_much < 7:\n        return string\n    if string.startswith(typed) and len(string) > len(typed):\n        return f'{string[:3]}…{string[cut_how_much:]}'\n    return string",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.range"
+      },
+      {
+        "id": "c3",
+        "type": "typing.MutableSequence[typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "builtins.list[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "functools._HashedSeq"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts/global/add_binding/binding",
+    "slot": [
+      "IPython.terminal.shortcuts",
+      "global",
+      "add_binding",
+      "binding"
+    ],
+    "local_code": "def add_binding(bindings, binding):\n    bindings.add(*binding.keys, **{'filter': binding.filter} if binding.filter is not None else {})(binding.command)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pygments.filter.Filter"
+      },
+      {
+        "id": "c2",
+        "type": "logging.Filter"
+      },
+      {
+        "id": "c3",
+        "type": "prompt_toolkit.layout.processors.ConditionalProcessor"
+      },
+      {
+        "id": "c4",
+        "type": "logging.Filterer"
+      },
+      {
+        "id": "c5",
+        "type": "jedi.inference.base_value.ValueSet"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts/global/add_binding/bindings",
+    "slot": [
+      "IPython.terminal.shortcuts",
+      "global",
+      "add_binding",
+      "bindings"
+    ],
+    "local_code": "def add_binding(bindings, binding):\n    bindings.add(*binding.keys, **{'filter': binding.filter} if binding.filter is not None else {})(binding.command)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "IPython.lib.pretty.Text"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.core.hooks.CommandChainDispatcher"
+      },
+      {
+        "id": "c3",
+        "type": "prompt_toolkit.key_binding.key_bindings.KeyBindings"
+      },
+      {
+        "id": "c4",
+        "type": "pstats.Stats"
+      },
+      {
+        "id": "c5",
+        "type": "typing.MutableSet[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/AppendAutoSuggestionInAnyLine/apply_transformation/ti",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "AppendAutoSuggestionInAnyLine",
+      "apply_transformation",
+      "ti"
+    ],
+    "local_code": "def apply_transformation(self, ti):\n    is_last_line = ti.lineno == ti.document.line_count - 1\n    is_active_line = ti.lineno == ti.document.cursor_position_row\n    if not is_last_line and is_active_line:\n        buffer = ti.buffer_control.buffer\n        if buffer.suggestion and ti.document.is_cursor_at_the_end_of_line:\n            suggestion = buffer.suggestion.text\n        else:\n            suggestion = ''\n        return Transformation(fragments=ti.fragments + [(self.style, suggestion)])\n    else:\n        return Transformation(fragments=ti.fragments)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pydoc.Doc"
+      },
+      {
+        "id": "c2",
+        "type": "pydoc.TextDoc"
+      },
+      {
+        "id": "c3",
+        "type": "re.PatternError"
+      },
+      {
+        "id": "c4",
+        "type": "traceback.FrameSummary"
+      },
+      {
+        "id": "c5",
+        "type": "inspect._Traceback"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/_find_match/history",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "_find_match",
+      "history"
+    ],
+    "local_code": "def _find_match(self, text, skip_lines, history, previous):\n    pass\n    line_number = -1\n    for string in reversed(list(history.get_strings())):\n        for line in reversed(string.splitlines()):\n            line_number += 1\n            if not previous and line_number < skip_lines:\n                continue\n            if line.startswith(text) and len(line) > len(text):\n                yield (line[len(text):], line_number)\n            if previous and line_number >= skip_lines:\n                return",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.history.History"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.terminal.interactiveshell.PtkHistoryAdapter"
+      },
+      {
+        "id": "c3",
+        "type": "prompt_toolkit.history.InMemoryHistory"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/_find_match/skip_lines",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "_find_match",
+      "skip_lines"
+    ],
+    "local_code": "def _find_match(self, text, skip_lines, history, previous):\n    pass\n    line_number = -1\n    for string in reversed(list(history.get_strings())):\n        for line in reversed(string.splitlines()):\n            line_number += 1\n            if not previous and line_number < skip_lines:\n                continue\n            if line.startswith(text) and len(line) > len(text):\n                yield (line[len(text):], line_number)\n            if previous and line_number >= skip_lines:\n                return",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/_find_next_match/history",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "_find_next_match",
+      "history"
+    ],
+    "local_code": "def _find_next_match(self, text, skip_lines, history):\n    return self._find_match(text, skip_lines, history, previous=False)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.history.History"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.terminal.interactiveshell.PtkHistoryAdapter"
+      },
+      {
+        "id": "c3",
+        "type": "prompt_toolkit.history.InMemoryHistory"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/_find_next_match/skip_lines",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "_find_next_match",
+      "skip_lines"
+    ],
+    "local_code": "def _find_next_match(self, text, skip_lines, history):\n    return self._find_match(text, skip_lines, history, previous=False)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/_find_previous_match/history",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "_find_previous_match",
+      "history"
+    ],
+    "local_code": "def _find_previous_match(self, text, skip_lines, history):\n    return reversed(list(self._find_match(text, skip_lines, history, previous=True)))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.history.History"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.terminal.interactiveshell.PtkHistoryAdapter"
+      },
+      {
+        "id": "c3",
+        "type": "prompt_toolkit.history.InMemoryHistory"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/_find_previous_match/skip_lines",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "_find_previous_match",
+      "skip_lines"
+    ],
+    "local_code": "def _find_previous_match(self, text, skip_lines, history):\n    return reversed(list(self._find_match(text, skip_lines, history, previous=True)))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "enum.IntFlag"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "signal.Handlers"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/down/history",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "down",
+      "history"
+    ],
+    "local_code": "def down(self, query, other_than, history):\n    for suggestion, line_number in self._find_previous_match(query, self.skip_lines, history):\n        if query + suggestion != other_than:\n            self.skip_lines = line_number\n            break\n    else:\n        for suggestion, line_number in self._find_previous_match(query, float('Inf'), history):\n            if query + suggestion != other_than:\n                self.skip_lines = line_number\n                break",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.history.History"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.terminal.interactiveshell.PtkHistoryAdapter"
+      },
+      {
+        "id": "c3",
+        "type": "prompt_toolkit.history.InMemoryHistory"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/down/other_than",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "down",
+      "other_than"
+    ],
+    "local_code": "def down(self, query, other_than, history):\n    for suggestion, line_number in self._find_previous_match(query, self.skip_lines, history):\n        if query + suggestion != other_than:\n            self.skip_lines = line_number\n            break\n    else:\n        for suggestion, line_number in self._find_previous_match(query, float('Inf'), history):\n            if query + suggestion != other_than:\n                self.skip_lines = line_number\n                break",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pygments.lexer.combined"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.tuple"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c4",
+        "type": "IPython.core.guarded_eval._DummyNamedTuple"
+      },
+      {
+        "id": "c5",
+        "type": "doctest.TestResults"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/down/query",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "down",
+      "query"
+    ],
+    "local_code": "def down(self, query, other_than, history):\n    for suggestion, line_number in self._find_previous_match(query, self.skip_lines, history):\n        if query + suggestion != other_than:\n            self.skip_lines = line_number\n            break\n    else:\n        for suggestion, line_number in self._find_previous_match(query, float('Inf'), history):\n            if query + suggestion != other_than:\n                self.skip_lines = line_number\n                break",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pygments.lexer.combined"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.tuple"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c4",
+        "type": "IPython.core.guarded_eval._DummyNamedTuple"
+      },
+      {
+        "id": "c5",
+        "type": "doctest.TestResults"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/get_suggestion/buffer",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "get_suggestion",
+      "buffer"
+    ],
+    "local_code": "def get_suggestion(self, buffer, document):\n    text = _get_query(document)\n    if text.strip():\n        for suggestion, _ in self._find_next_match(text, self.skip_lines, buffer.history):\n            return Suggestion(suggestion)\n    return None",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.shortcuts.prompt.PromptSession"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.core.magics.history.HistoryMagics"
+      },
+      {
+        "id": "c3",
+        "type": "prompt_toolkit.buffer.Buffer"
+      },
+      {
+        "id": "c4",
+        "type": "jupyter_client.client.KernelClient"
+      },
+      {
+        "id": "c5",
+        "type": "jupyter_client.blocking.client.BlockingKernelClient"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/get_suggestion/document",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "get_suggestion",
+      "document"
+    ],
+    "local_code": "def get_suggestion(self, buffer, document):\n    text = _get_query(document)\n    if text.strip():\n        for suggestion, _ in self._find_next_match(text, self.skip_lines, buffer.history):\n            return Suggestion(suggestion)\n    return None",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.document.Document"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.core.tests.test_debugger._FakeInput"
+      },
+      {
+        "id": "c3",
+        "type": "IPython.core.ultratb.FrameInfo"
+      },
+      {
+        "id": "c4",
+        "type": "os.terminal_size"
+      },
+      {
+        "id": "c5",
+        "type": "stack_data.core.FrameInfo"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/up/history",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "up",
+      "history"
+    ],
+    "local_code": "def up(self, query, other_than, history):\n    for suggestion, line_number in self._find_next_match(query, self.skip_lines, history):\n        if query + suggestion != other_than:\n            self.skip_lines = line_number\n            break\n    else:\n        self.skip_lines = 0",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.history.History"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.terminal.interactiveshell.PtkHistoryAdapter"
+      },
+      {
+        "id": "c3",
+        "type": "prompt_toolkit.history.InMemoryHistory"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/up/other_than",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "up",
+      "other_than"
+    ],
+    "local_code": "def up(self, query, other_than, history):\n    for suggestion, line_number in self._find_next_match(query, self.skip_lines, history):\n        if query + suggestion != other_than:\n            self.skip_lines = line_number\n            break\n    else:\n        self.skip_lines = 0",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pygments.lexer.combined"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.tuple"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c4",
+        "type": "IPython.core.guarded_eval._DummyNamedTuple"
+      },
+      {
+        "id": "c5",
+        "type": "doctest.TestResults"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/up/query",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "up",
+      "query"
+    ],
+    "local_code": "def up(self, query, other_than, history):\n    for suggestion, line_number in self._find_next_match(query, self.skip_lines, history):\n        if query + suggestion != other_than:\n            self.skip_lines = line_number\n            break\n    else:\n        self.skip_lines = 0",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pygments.lexer.combined"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.tuple"
+      },
+      {
+        "id": "c3",
+        "type": "pygments.token._TokenType"
+      },
+      {
+        "id": "c4",
+        "type": "IPython.core.guarded_eval._DummyNamedTuple"
+      },
+      {
+        "id": "c5",
+        "type": "doctest.TestResults"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/global/_get_query/document",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "global",
+      "_get_query",
+      "document"
+    ],
+    "local_code": "def _get_query(document):\n    return document.lines[document.cursor_position_row]",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.document.Document"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.core.tests.test_debugger._FakeInput"
+      },
+      {
+        "id": "c3",
+        "type": "IPython.core.ultratb.FrameInfo"
+      },
+      {
+        "id": "c4",
+        "type": "os.terminal_size"
+      },
+      {
+        "id": "c5",
+        "type": "stack_data.core.FrameInfo"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/global/_swap_autosuggestion/buffer",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "global",
+      "_swap_autosuggestion",
+      "buffer"
+    ],
+    "local_code": "def _swap_autosuggestion(buffer, provider, direction_method):\n    pass\n    suggestion = buffer.suggestion\n    if not suggestion:\n        return\n    query = _get_query(buffer.document)\n    current = query + suggestion.text\n    direction_method(query=query, other_than=current, history=buffer.history)\n    new_suggestion = provider.get_suggestion(buffer, buffer.document)\n    buffer.suggestion = new_suggestion",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pydoc.Doc"
+      },
+      {
+        "id": "c2",
+        "type": "pydoc.TextDoc"
+      },
+      {
+        "id": "c3",
+        "type": "prompt_toolkit.buffer.Buffer"
+      },
+      {
+        "id": "c4",
+        "type": "pydoc.HTMLDoc"
+      },
+      {
+        "id": "c5",
+        "type": "prompt_toolkit.shortcuts.prompt.PromptSession"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/global/_swap_autosuggestion/direction_method",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "global",
+      "_swap_autosuggestion",
+      "direction_method"
+    ],
+    "local_code": "def _swap_autosuggestion(buffer, provider, direction_method):\n    pass\n    suggestion = buffer.suggestion\n    if not suggestion:\n        return\n    query = _get_query(buffer.document)\n    current = query + suggestion.text\n    direction_method(query=query, other_than=current, history=buffer.history)\n    new_suggestion = provider.get_suggestion(buffer, buffer.document)\n    buffer.suggestion = new_suggestion",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "weakref.ReferenceType"
+      },
+      {
+        "id": "c2",
+        "type": "operator.itemgetter"
+      },
+      {
+        "id": "c3",
+        "type": "typing.Callable[..., typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "operator.attrgetter"
+      },
+      {
+        "id": "c5",
+        "type": "operator.methodcaller"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/global/_swap_autosuggestion/provider",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "global",
+      "_swap_autosuggestion",
+      "provider"
+    ],
+    "local_code": "def _swap_autosuggestion(buffer, provider, direction_method):\n    pass\n    suggestion = buffer.suggestion\n    if not suggestion:\n        return\n    query = _get_query(buffer.document)\n    current = query + suggestion.text\n    direction_method(query=query, other_than=current, history=buffer.history)\n    new_suggestion = provider.get_suggestion(buffer, buffer.document)\n    buffer.suggestion = new_suggestion",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.auto_suggest.AutoSuggest"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.terminal.shortcuts.auto_suggest.NavigableAutoSuggestFromHistory"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/global/_update_hint/buffer",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "global",
+      "_update_hint",
+      "buffer"
+    ],
+    "local_code": "def _update_hint(buffer):\n    if buffer.auto_suggest:\n        suggestion = buffer.auto_suggest.get_suggestion(buffer, buffer.document)\n        buffer.suggestion = suggestion",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pydoc.Doc"
+      },
+      {
+        "id": "c2",
+        "type": "pydoc.TextDoc"
+      },
+      {
+        "id": "c3",
+        "type": "pydoc.HTMLDoc"
+      },
+      {
+        "id": "c4",
+        "type": "prompt_toolkit.shortcuts.prompt.PromptSession"
+      },
+      {
+        "id": "c5",
+        "type": "prompt_toolkit.buffer.Buffer"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/global/down_and_update_hint/event",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "global",
+      "down_and_update_hint",
+      "event"
+    ],
+    "local_code": "def down_and_update_hint(event):\n    pass\n    current_buffer = event.current_buffer\n    current_buffer.auto_down(count=event.arg)\n    _update_hint(current_buffer)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.key_binding.key_processor.KeyPressEvent"
+      },
+      {
+        "id": "c2",
+        "type": "ast.keyword"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/global/up_and_update_hint/event",
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "global",
+      "up_and_update_hint",
+      "event"
+    ],
+    "local_code": "def up_and_update_hint(event):\n    pass\n    current_buffer = event.current_buffer\n    current_buffer.auto_up(count=event.arg)\n    _update_hint(current_buffer)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "prompt_toolkit.key_binding.key_processor.KeyPressEvent"
+      },
+      {
+        "id": "c2",
+        "type": "ast.keyword"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.filters/global/eval_node/node",
+    "slot": [
+      "IPython.terminal.shortcuts.filters",
+      "global",
+      "eval_node",
+      "node"
+    ],
+    "local_code": "def eval_node(node):\n    if node is None:\n        return None\n    if isinstance(node, ast.Expression):\n        return eval_node(node.body)\n    if isinstance(node, ast.BinOp):\n        left = eval_node(node.left)\n        right = eval_node(node.right)\n        dunders = _find_dunder(node.op, BINARY_OP_DUNDERS)\n        if dunders:\n            return getattr(left, dunders[0])(right)\n        raise ValueError(f'Unknown binary operation: {node.op}')\n    if isinstance(node, ast.UnaryOp):\n        value = eval_node(node.operand)\n        dunders = _find_dunder(node.op, UNARY_OP_DUNDERS)\n        if dunders:\n            return getattr(value, dunders[0])()\n        raise ValueError(f'Unknown unary operation: {node.op}')\n    if isinstance(node, ast.Name):\n        if node.id in KEYBINDING_FILTERS:\n            return KEYBINDING_FILTERS[node.id]\n        else:\n            sep = '\\n  - '\n            known_filters = sep.join(sorted(KEYBINDING_FILTERS))\n            raise NameError(f'{node.id} is not a known shortcut filter. Known filters are: {sep}{known_filters}.')\n    raise ValueError('Unhandled node', ast.dump(node))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "ast.Dict"
+      },
+      {
+        "id": "c2",
+        "type": "ast.UnaryOp"
+      },
+      {
+        "id": "c3",
+        "type": "ast.Call"
+      },
+      {
+        "id": "c4",
+        "type": "ast.SetComp"
+      },
+      {
+        "id": "c5",
+        "type": "ast.If"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.terminal.shortcuts.filters/global/preceding_text/pattern",
+    "slot": [
+      "IPython.terminal.shortcuts.filters",
+      "global",
+      "preceding_text",
+      "pattern"
+    ],
+    "local_code": "def preceding_text(pattern):\n    if pattern in _preceding_text_cache:\n        return _preceding_text_cache[pattern]\n    if callable(pattern):\n\n        def _preceding_text():\n            app = get_app()\n            before_cursor = app.current_buffer.document.current_line_before_cursor\n            return bool(pattern(before_cursor))\n    else:\n        m = re.compile(pattern)\n\n        def _preceding_text():\n            app = get_app()\n            before_cursor = app.current_buffer.document.current_line_before_cursor\n            return bool(m.match(before_cursor))\n        _preceding_text.__name__ = f'preceding_text({pattern!r})'\n    condition = Condition(_preceding_text)\n    _preceding_text_cache[pattern] = condition\n    return condition",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "weakref.ReferenceType"
+      },
+      {
+        "id": "c2",
+        "type": "operator.itemgetter"
+      },
+      {
+        "id": "c3",
+        "type": "typing.Callable[[typing.Any], builtins.object]"
+      },
+      {
+        "id": "c4",
+        "type": "operator.attrgetter"
+      },
+      {
+        "id": "c5",
+        "type": "operator.methodcaller"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/IPDoctestItem/repr_failure/excinfo",
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "IPDoctestItem",
+      "repr_failure",
+      "excinfo"
+    ],
+    "local_code": "def repr_failure(self, excinfo):\n    import doctest\n    failures = None\n    if isinstance(excinfo.value, (doctest.DocTestFailure, doctest.UnexpectedException)):\n        failures = [excinfo.value]\n    elif isinstance(excinfo.value, MultipleDoctestFailures):\n        failures = excinfo.value.failures\n    if failures is None:\n        return super().repr_failure(excinfo)\n    reprlocation_lines = []\n    for failure in failures:\n        example = failure.example\n        test = failure.test\n        filename = test.filename\n        if test.lineno is None:\n            lineno = None\n        else:\n            lineno = test.lineno + example.lineno + 1\n        message = type(failure).__name__\n        reprlocation = ReprFileLocation(filename, lineno, message)\n        checker = _get_checker()\n        report_choice = _get_report_choice(self.config.getoption('ipdoctestreport'))\n        if lineno is not None:\n            assert failure.test.docstring is not None\n            lines = failure.test.docstring.splitlines(False)\n            assert test.lineno is not None\n            lines = ['%03d %s' % (i + test.lineno + 1, x) for i, x in enumerate(lines)]\n            lines = lines[max(example.lineno - 9, 0):example.lineno + 1]\n        else:\n            lines = ['EXAMPLE LOCATION UNKNOWN, not showing all tests of that example']\n            indent = '>>>'\n            for line in example.source.splitlines():\n                lines.append(f'??? {indent} {line}')\n                indent = '...'\n        if isinstance(failure, doctest.DocTestFailure):\n...\n        else:\n...\n    return ReprFailDoctest(reprlocation_lines)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "IPython.core.macro.Macro"
+      },
+      {
+        "id": "c2",
+        "type": "ast.Return"
+      },
+      {
+        "id": "c3",
+        "type": "ast.Yield"
+      },
+      {
+        "id": "c4",
+        "type": "ast.AnnAssign"
+      },
+      {
+        "id": "c5",
+        "type": "ctypes.c_longdouble"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/ReprFailDoctest/toterminal/tw",
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "ReprFailDoctest",
+      "toterminal",
+      "tw"
+    ],
+    "local_code": "def toterminal(self, tw):\n    for reprlocation, lines in self.reprlocation_lines:\n        for line in lines:\n            tw.line(line)\n        reprlocation.toterminal(tw)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "traceback.FrameSummary"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.utils.tokenutil.Token"
+      },
+      {
+        "id": "c3",
+        "type": "tokenize.TokenInfo"
+      },
+      {
+        "id": "c4",
+        "type": "pyparsing.exceptions.ParseBaseException"
+      },
+      {
+        "id": "c5",
+        "type": "jedi.api.classes.BaseName"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/_check_all_skipped/test",
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "_check_all_skipped",
+      "test"
+    ],
+    "local_code": "def _check_all_skipped(test):\n    pass\n    import doctest\n    all_skipped = all((x.options.get(doctest.SKIP, False) for x in test.examples))\n    if all_skipped:\n        pytest.skip('all docstests skipped by +SKIP option')",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "traitlets.config.application.Application"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.core.profileapp.ProfileList"
+      },
+      {
+        "id": "c3",
+        "type": "IPython.core.application.BaseIPythonApplication"
+      },
+      {
+        "id": "c4",
+        "type": "IPython.core.historyapp.HistoryTrim"
+      },
+      {
+        "id": "c5",
+        "type": "IPython.core.historyapp.HistoryClear"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/_is_ipdoctest/parent",
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "_is_ipdoctest",
+      "parent"
+    ],
+    "local_code": "def _is_ipdoctest(config, path, parent):\n    if path.suffix in ('.txt', '.rst') and parent.session.isinitpath(path):\n        return True\n    globs = config.getoption('ipdoctestglob') or ['test*.txt']\n    return any((fnmatch_ex(glob, path) for glob in globs))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "IPython.testing.plugin.pytest_ipdoctest.IPDoctestItem"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.testing.plugin.pytest_ipdoctest.IPDoctestModule"
+      },
+      {
+        "id": "c3",
+        "type": "IPython.testing.plugin.pytest_ipdoctest.IPDoctestTextfile"
+      },
+      {
+        "id": "c4",
+        "type": "jupyter_client.connect.ConnectionFileMixin"
+      },
+      {
+        "id": "c5",
+        "type": "jupyter_client.session.Session"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/_is_ipdoctest/path",
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "_is_ipdoctest",
+      "path"
+    ],
+    "local_code": "def _is_ipdoctest(config, path, parent):\n    if path.suffix in ('.txt', '.rst') and parent.session.isinitpath(path):\n        return True\n    globs = config.getoption('ipdoctestglob') or ['test*.txt']\n    return any((fnmatch_ex(glob, path) for glob in globs))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pathlib._abc.PurePathBase"
+      },
+      {
+        "id": "c2",
+        "type": "pathlib._local.PurePath"
+      },
+      {
+        "id": "c3",
+        "type": "pathlib._abc.PathBase"
+      },
+      {
+        "id": "c4",
+        "type": "pathlib._local.Path"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/_is_main_py/path",
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "_is_main_py",
+      "path"
+    ],
+    "local_code": "def _is_main_py(path):\n    return path.name == '__main__.py'",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "IPython.lib.tests.test_pretty.ClassWithMeta"
+      },
+      {
+        "id": "c2",
+        "type": "ast.MatchStar"
+      },
+      {
+        "id": "c3",
+        "type": "ast.MatchAs"
+      },
+      {
+        "id": "c4",
+        "type": "traitlets.traitlets.BaseDescriptor"
+      },
+      {
+        "id": "c5",
+        "type": "ast.ExceptHandler"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/_is_setup_py/path",
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "_is_setup_py",
+      "path"
+    ],
+    "local_code": "def _is_setup_py(path):\n    if path.name != 'setup.py':\n        return False\n    contents = path.read_bytes()\n    return b'setuptools' in contents or b'distutils' in contents",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "pathlib._abc.PathBase"
+      },
+      {
+        "id": "c2",
+        "type": "pathlib._local.Path"
+      },
+      {
+        "id": "c3",
+        "type": "IPython.lib.tests.test_pretty.ClassWithMeta"
+      },
+      {
+        "id": "c4",
+        "type": "ast.MatchStar"
+      },
+      {
+        "id": "c5",
+        "type": "ast.MatchAs"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/_setup_fixtures/doctest_item",
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "_setup_fixtures",
+      "doctest_item"
+    ],
+    "local_code": "def _setup_fixtures(doctest_item):\n    pass\n\n    def func():\n        pass\n    doctest_item.funcargs = {}\n    fm = doctest_item.session._fixturemanager\n    doctest_item._fixtureinfo = fm.getfixtureinfo(node=doctest_item, func=func, cls=None, funcargs=False)\n    fixture_request = FixtureRequest(doctest_item, _ispytest=True)\n    fixture_request._fillfixtures()\n    return fixture_request",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "IPython.testing.plugin.pytest_ipdoctest.IPDoctestItem"
+      },
+      {
+        "id": "c2",
+        "type": "IPython.testing.plugin.pytest_ipdoctest.IPDoctestModule"
+      },
+      {
+        "id": "c3",
+        "type": "IPython.testing.plugin.pytest_ipdoctest.IPDoctestTextfile"
+      },
+      {
+        "id": "c4",
+        "type": "jupyter_client.connect.ConnectionFileMixin"
+      },
+      {
+        "id": "c5",
+        "type": "jupyter_client.session.Session"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/pytest_collect_file/parent",
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "pytest_collect_file",
+      "parent"
+    ],
+    "local_code": "def pytest_collect_file(file_path, parent):\n    config = parent.config\n    if file_path.suffix == '.py':\n        if config.option.ipdoctestmodules and (not any((_is_setup_py(file_path), _is_main_py(file_path)))):\n            mod = IPDoctestModule.from_parent(parent, path=file_path)\n            return mod\n    elif _is_ipdoctest(config, file_path, parent):\n        txt = IPDoctestTextfile.from_parent(parent, path=file_path)\n        return txt\n    return None",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "tkinter.Place"
+      },
+      {
+        "id": "c2",
+        "type": "tkinter.Image"
+      },
+      {
+        "id": "c3",
+        "type": "tkinter.Pack"
+      },
+      {
+        "id": "c4",
+        "type": "tkinter.Grid"
+      },
+      {
+        "id": "c5",
+        "type": "tkinter.PhotoImage"
+      }
+    ]
+  },
+  {
+    "slot_id": "IPython.utils.path/global/filefind/filename",
+    "slot": [
+      "IPython.utils.path",
+      "global",
+      "filefind",
+      "filename"
+    ],
+    "local_code": "def filefind(filename, path_dirs=None):\n    pass\n    filename = filename.strip('\"').strip(\"'\")\n    if os.path.isabs(filename) and os.path.isfile(filename):\n        return filename\n    if path_dirs is None:\n        path_dirs = ('',)\n    elif isinstance(path_dirs, str):\n        path_dirs = (path_dirs,)\n    for path in path_dirs:\n        if path == '.':\n            path = os.getcwd()\n        testname = expand_path(os.path.join(path, filename))\n        if os.path.isfile(testname):\n            return os.path.abspath(testname)\n    raise IOError('File %r does not exist in any of the search paths: %r' % (filename, path_dirs))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "pygments.lexer.include"
+      },
+      {
+        "id": "c3",
+        "type": "pdb._rstr"
+      },
+      {
+        "id": "c4",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  }
+]

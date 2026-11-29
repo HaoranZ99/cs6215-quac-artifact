@@ -1,0 +1,2578 @@
+{
+  "schema": 1,
+  "predictions_sha256": "785dddaa4b6b25ea206b6b49c44c35fb577e3703e50cd4757482fb40d209c8eb",
+  "scoring": "Full developer annotations and original per-module normalizer, including pinned Flask exports. Untouched slots retain the archived hybrid. A repair or regression is a paired exact-match flip.",
+  "interpretation": "Exploratory within-project comparisons on public code. Control reruns can differ from archived answers. Repeated parameters and projects are not independent replications.",
+  "total": {
+    "n": 12379,
+    "touched": 278,
+    "controls_refreshed": 274,
+    "touched_with_added_options": 94,
+    "arms": {
+      "quac": {
+        "exact": 2112,
+        "predicted": 6342,
+        "predicted_at_native_no_prediction": 0,
+        "exact_at_native_no_prediction": 0,
+        "accuracy": 0.17061151950884562,
+        "coverage": 0.5123192503433234
+      },
+      "static": {
+        "exact": 2117,
+        "predicted": 6342,
+        "predicted_at_native_no_prediction": 0,
+        "exact_at_native_no_prediction": 0,
+        "accuracy": 0.1710154293561677,
+        "coverage": 0.5123192503433234
+      },
+      "archive": {
+        "exact": 2455,
+        "predicted": 6342,
+        "predicted_at_native_no_prediction": 0,
+        "exact_at_native_no_prediction": 0,
+        "accuracy": 0.19831973503514017,
+        "coverage": 0.5123192503433234
+      },
+      "r": {
+        "exact": 2457,
+        "predicted": 6342,
+        "predicted_at_native_no_prediction": 0,
+        "exact_at_native_no_prediction": 0,
+        "accuracy": 0.198481298974069,
+        "coverage": 0.5123192503433234
+      },
+      "c": {
+        "exact": 2457,
+        "predicted": 6342,
+        "predicted_at_native_no_prediction": 0,
+        "exact_at_native_no_prediction": 0,
+        "accuracy": 0.198481298974069,
+        "coverage": 0.5123192503433234
+      },
+      "g": {
+        "exact": 2464,
+        "predicted": 6342,
+        "predicted_at_native_no_prediction": 0,
+        "exact_at_native_no_prediction": 0,
+        "accuracy": 0.1990467727603199,
+        "coverage": 0.5123192503433234
+      },
+      "cg": {
+        "exact": 2464,
+        "predicted": 6342,
+        "predicted_at_native_no_prediction": 0,
+        "exact_at_native_no_prediction": 0,
+        "accuracy": 0.1990467727603199,
+        "coverage": 0.5123192503433234
+      }
+    },
+    "pairs": {
+      "archive_to_r": {
+        "repairs": 2,
+        "regressions": 0,
+        "canonical_choice_changed": 32,
+        "wrong_to_different_wrong": 30,
+        "added_prediction": 0,
+        "removed_prediction": 0,
+        "net": 2,
+        "net_percentage_points": 0.01615639389288311
+      },
+      "r_to_c": {
+        "repairs": 1,
+        "regressions": 1,
+        "canonical_choice_changed": 16,
+        "wrong_to_different_wrong": 14,
+        "added_prediction": 0,
+        "removed_prediction": 0,
+        "net": 0,
+        "net_percentage_points": 0.0
+      },
+      "r_to_g": {
+        "repairs": 8,
+        "regressions": 1,
+        "canonical_choice_changed": 93,
+        "wrong_to_different_wrong": 84,
+        "added_prediction": 0,
+        "removed_prediction": 0,
+        "net": 7,
+        "net_percentage_points": 0.05654737862509088
+      },
+      "r_to_cg": {
+        "repairs": 9,
+        "regressions": 2,
+        "canonical_choice_changed": 107,
+        "wrong_to_different_wrong": 96,
+        "added_prediction": 0,
+        "removed_prediction": 0,
+        "net": 7,
+        "net_percentage_points": 0.05654737862509088
+      },
+      "c_to_cg": {
+        "repairs": 8,
+        "regressions": 1,
+        "canonical_choice_changed": 92,
+        "wrong_to_different_wrong": 83,
+        "added_prediction": 0,
+        "removed_prediction": 0,
+        "net": 7,
+        "net_percentage_points": 0.05654737862509088
+      },
+      "g_to_cg": {
+        "repairs": 1,
+        "regressions": 1,
+        "canonical_choice_changed": 16,
+        "wrong_to_different_wrong": 14,
+        "added_prediction": 0,
+        "removed_prediction": 0,
+        "net": 0,
+        "net_percentage_points": 0.0
+      },
+      "quac_to_cg": {
+        "repairs": 355,
+        "regressions": 3,
+        "canonical_choice_changed": 1552,
+        "wrong_to_different_wrong": 1194,
+        "added_prediction": 0,
+        "removed_prediction": 0,
+        "net": 352,
+        "net_percentage_points": 2.8435253251474273
+      },
+      "static_to_cg": {
+        "repairs": 350,
+        "regressions": 3,
+        "canonical_choice_changed": 1546,
+        "wrong_to_different_wrong": 1193,
+        "added_prediction": 0,
+        "removed_prediction": 0,
+        "net": 347,
+        "net_percentage_points": 2.803134340415219
+      },
+      "archive_to_cg": {
+        "repairs": 11,
+        "regressions": 2,
+        "canonical_choice_changed": 115,
+        "wrong_to_different_wrong": 102,
+        "added_prediction": 0,
+        "removed_prediction": 0,
+        "net": 9,
+        "net_percentage_points": 0.07270377251797398
+      }
+    },
+    "ceilings": {
+      "old_all": 2482,
+      "old_admitted": 2482,
+      "old_admitted_or_static_fallback": 2482,
+      "old_dispatch_policy": 2482,
+      "old_all_plus_rule": 2483,
+      "old_all_plus_neural": 2490,
+      "old_all_plus_combined": 2490,
+      "old_admitted_or_fallback_plus_combined": 2490,
+      "touched_joint_options_else_archive": 2466,
+      "new_correct_rule_only": 0,
+      "new_correct_neural_only": 7,
+      "new_correct_both_sources": 1,
+      "new_correct_without_old_prediction": 0
+    },
+    "added_candidates": {
+      "rule": {
+        "sites": 41,
+        "canonical_options": 41,
+        "exact_options": 1,
+        "sites_with_new_exact": 1
+      },
+      "neural": {
+        "sites": 91,
+        "canonical_options": 91,
+        "exact_options": 8,
+        "sites_with_new_exact": 8
+      },
+      "combined": {
+        "sites": 94,
+        "canonical_options": 102,
+        "exact_options": 8,
+        "sites_with_new_exact": 8
+      }
+    }
+  },
+  "projects": {
+    "click": {
+      "n": 709,
+      "touched": 13,
+      "controls_refreshed": 13,
+      "touched_with_added_options": 8,
+      "arms": {
+        "quac": {
+          "exact": 184,
+          "predicted": 351,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.25952045133991536,
+          "coverage": 0.49506346967559944
+        },
+        "static": {
+          "exact": 185,
+          "predicted": 351,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2609308885754584,
+          "coverage": 0.49506346967559944
+        },
+        "archive": {
+          "exact": 194,
+          "predicted": 351,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2736248236953456,
+          "coverage": 0.49506346967559944
+        },
+        "r": {
+          "exact": 194,
+          "predicted": 351,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2736248236953456,
+          "coverage": 0.49506346967559944
+        },
+        "c": {
+          "exact": 194,
+          "predicted": 351,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2736248236953456,
+          "coverage": 0.49506346967559944
+        },
+        "g": {
+          "exact": 194,
+          "predicted": 351,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2736248236953456,
+          "coverage": 0.49506346967559944
+        },
+        "cg": {
+          "exact": 194,
+          "predicted": 351,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2736248236953456,
+          "coverage": 0.49506346967559944
+        }
+      },
+      "pairs": {
+        "archive_to_r": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 3,
+          "wrong_to_different_wrong": 3,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_c": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_g": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 8,
+          "wrong_to_different_wrong": 8,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 7,
+          "wrong_to_different_wrong": 7,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "c_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 7,
+          "wrong_to_different_wrong": 7,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "g_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "quac_to_cg": {
+          "repairs": 10,
+          "regressions": 0,
+          "canonical_choice_changed": 50,
+          "wrong_to_different_wrong": 40,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 10,
+          "net_percentage_points": 1.4104372355430184
+        },
+        "static_to_cg": {
+          "repairs": 9,
+          "regressions": 0,
+          "canonical_choice_changed": 49,
+          "wrong_to_different_wrong": 40,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 9,
+          "net_percentage_points": 1.2693935119887165
+        },
+        "archive_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 6,
+          "wrong_to_different_wrong": 6,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        }
+      },
+      "ceilings": {
+        "old_all": 197,
+        "old_admitted": 197,
+        "old_admitted_or_static_fallback": 197,
+        "old_dispatch_policy": 197,
+        "old_all_plus_rule": 197,
+        "old_all_plus_neural": 197,
+        "old_all_plus_combined": 197,
+        "old_admitted_or_fallback_plus_combined": 197,
+        "touched_joint_options_else_archive": 194,
+        "new_correct_rule_only": 0,
+        "new_correct_neural_only": 0,
+        "new_correct_both_sources": 0,
+        "new_correct_without_old_prediction": 0
+      },
+      "added_candidates": {
+        "rule": {
+          "sites": 3,
+          "canonical_options": 3,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "neural": {
+          "sites": 8,
+          "canonical_options": 8,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "combined": {
+          "sites": 8,
+          "canonical_options": 8,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        }
+      }
+    },
+    "flake8": {
+      "n": 197,
+      "touched": 5,
+      "controls_refreshed": 5,
+      "touched_with_added_options": 1,
+      "arms": {
+        "quac": {
+          "exact": 37,
+          "predicted": 91,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.18781725888324874,
+          "coverage": 0.4619289340101523
+        },
+        "static": {
+          "exact": 39,
+          "predicted": 91,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.19796954314720813,
+          "coverage": 0.4619289340101523
+        },
+        "archive": {
+          "exact": 42,
+          "predicted": 91,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2131979695431472,
+          "coverage": 0.4619289340101523
+        },
+        "r": {
+          "exact": 42,
+          "predicted": 91,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2131979695431472,
+          "coverage": 0.4619289340101523
+        },
+        "c": {
+          "exact": 42,
+          "predicted": 91,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2131979695431472,
+          "coverage": 0.4619289340101523
+        },
+        "g": {
+          "exact": 42,
+          "predicted": 91,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2131979695431472,
+          "coverage": 0.4619289340101523
+        },
+        "cg": {
+          "exact": 42,
+          "predicted": 91,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2131979695431472,
+          "coverage": 0.4619289340101523
+        }
+      },
+      "pairs": {
+        "archive_to_r": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_c": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_g": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "c_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "g_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "quac_to_cg": {
+          "repairs": 5,
+          "regressions": 0,
+          "canonical_choice_changed": 16,
+          "wrong_to_different_wrong": 11,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 5,
+          "net_percentage_points": 2.5380710659898478
+        },
+        "static_to_cg": {
+          "repairs": 3,
+          "regressions": 0,
+          "canonical_choice_changed": 14,
+          "wrong_to_different_wrong": 11,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 3,
+          "net_percentage_points": 1.5228426395939085
+        },
+        "archive_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        }
+      },
+      "ceilings": {
+        "old_all": 43,
+        "old_admitted": 43,
+        "old_admitted_or_static_fallback": 43,
+        "old_dispatch_policy": 43,
+        "old_all_plus_rule": 43,
+        "old_all_plus_neural": 43,
+        "old_all_plus_combined": 43,
+        "old_admitted_or_fallback_plus_combined": 43,
+        "touched_joint_options_else_archive": 42,
+        "new_correct_rule_only": 0,
+        "new_correct_neural_only": 0,
+        "new_correct_both_sources": 0,
+        "new_correct_without_old_prediction": 0
+      },
+      "added_candidates": {
+        "rule": {
+          "sites": 0,
+          "canonical_options": 0,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "neural": {
+          "sites": 1,
+          "canonical_options": 1,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "combined": {
+          "sites": 1,
+          "canonical_options": 1,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        }
+      }
+    },
+    "flask": {
+      "n": 337,
+      "touched": 1,
+      "controls_refreshed": 1,
+      "touched_with_added_options": 1,
+      "arms": {
+        "quac": {
+          "exact": 64,
+          "predicted": 131,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.18991097922848665,
+          "coverage": 0.3887240356083086
+        },
+        "static": {
+          "exact": 64,
+          "predicted": 131,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.18991097922848665,
+          "coverage": 0.3887240356083086
+        },
+        "archive": {
+          "exact": 71,
+          "predicted": 131,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.21068249258160238,
+          "coverage": 0.3887240356083086
+        },
+        "r": {
+          "exact": 71,
+          "predicted": 131,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.21068249258160238,
+          "coverage": 0.3887240356083086
+        },
+        "c": {
+          "exact": 71,
+          "predicted": 131,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.21068249258160238,
+          "coverage": 0.3887240356083086
+        },
+        "g": {
+          "exact": 71,
+          "predicted": 131,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.21068249258160238,
+          "coverage": 0.3887240356083086
+        },
+        "cg": {
+          "exact": 71,
+          "predicted": 131,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.21068249258160238,
+          "coverage": 0.3887240356083086
+        }
+      },
+      "pairs": {
+        "archive_to_r": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_c": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_g": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "c_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "g_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "quac_to_cg": {
+          "repairs": 8,
+          "regressions": 1,
+          "canonical_choice_changed": 25,
+          "wrong_to_different_wrong": 16,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 7,
+          "net_percentage_points": 2.077151335311573
+        },
+        "static_to_cg": {
+          "repairs": 8,
+          "regressions": 1,
+          "canonical_choice_changed": 25,
+          "wrong_to_different_wrong": 16,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 7,
+          "net_percentage_points": 2.077151335311573
+        },
+        "archive_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        }
+      },
+      "ceilings": {
+        "old_all": 72,
+        "old_admitted": 72,
+        "old_admitted_or_static_fallback": 72,
+        "old_dispatch_policy": 72,
+        "old_all_plus_rule": 72,
+        "old_all_plus_neural": 72,
+        "old_all_plus_combined": 72,
+        "old_admitted_or_fallback_plus_combined": 72,
+        "touched_joint_options_else_archive": 71,
+        "new_correct_rule_only": 0,
+        "new_correct_neural_only": 0,
+        "new_correct_both_sources": 0,
+        "new_correct_without_old_prediction": 0
+      },
+      "added_candidates": {
+        "rule": {
+          "sites": 0,
+          "canonical_options": 0,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "neural": {
+          "sites": 1,
+          "canonical_options": 1,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "combined": {
+          "sites": 1,
+          "canonical_options": 1,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        }
+      }
+    },
+    "ipython": {
+      "n": 298,
+      "touched": 13,
+      "controls_refreshed": 12,
+      "touched_with_added_options": 5,
+      "arms": {
+        "quac": {
+          "exact": 90,
+          "predicted": 214,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.30201342281879195,
+          "coverage": 0.7181208053691275
+        },
+        "static": {
+          "exact": 90,
+          "predicted": 214,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.30201342281879195,
+          "coverage": 0.7181208053691275
+        },
+        "archive": {
+          "exact": 97,
+          "predicted": 214,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.32550335570469796,
+          "coverage": 0.7181208053691275
+        },
+        "r": {
+          "exact": 97,
+          "predicted": 214,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.32550335570469796,
+          "coverage": 0.7181208053691275
+        },
+        "c": {
+          "exact": 97,
+          "predicted": 214,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.32550335570469796,
+          "coverage": 0.7181208053691275
+        },
+        "g": {
+          "exact": 99,
+          "predicted": 214,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.33221476510067116,
+          "coverage": 0.7181208053691275
+        },
+        "cg": {
+          "exact": 99,
+          "predicted": 214,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.33221476510067116,
+          "coverage": 0.7181208053691275
+        }
+      },
+      "pairs": {
+        "archive_to_r": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_c": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_g": {
+          "repairs": 2,
+          "regressions": 0,
+          "canonical_choice_changed": 5,
+          "wrong_to_different_wrong": 3,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 2,
+          "net_percentage_points": 0.6711409395973155
+        },
+        "r_to_cg": {
+          "repairs": 2,
+          "regressions": 0,
+          "canonical_choice_changed": 5,
+          "wrong_to_different_wrong": 3,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 2,
+          "net_percentage_points": 0.6711409395973155
+        },
+        "c_to_cg": {
+          "repairs": 2,
+          "regressions": 0,
+          "canonical_choice_changed": 5,
+          "wrong_to_different_wrong": 3,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 2,
+          "net_percentage_points": 0.6711409395973155
+        },
+        "g_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "quac_to_cg": {
+          "repairs": 10,
+          "regressions": 1,
+          "canonical_choice_changed": 23,
+          "wrong_to_different_wrong": 12,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 9,
+          "net_percentage_points": 3.0201342281879193
+        },
+        "static_to_cg": {
+          "repairs": 10,
+          "regressions": 1,
+          "canonical_choice_changed": 23,
+          "wrong_to_different_wrong": 12,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 9,
+          "net_percentage_points": 3.0201342281879193
+        },
+        "archive_to_cg": {
+          "repairs": 2,
+          "regressions": 0,
+          "canonical_choice_changed": 5,
+          "wrong_to_different_wrong": 3,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 2,
+          "net_percentage_points": 0.6711409395973155
+        }
+      },
+      "ceilings": {
+        "old_all": 98,
+        "old_admitted": 98,
+        "old_admitted_or_static_fallback": 98,
+        "old_dispatch_policy": 98,
+        "old_all_plus_rule": 98,
+        "old_all_plus_neural": 100,
+        "old_all_plus_combined": 100,
+        "old_admitted_or_fallback_plus_combined": 100,
+        "touched_joint_options_else_archive": 99,
+        "new_correct_rule_only": 0,
+        "new_correct_neural_only": 2,
+        "new_correct_both_sources": 0,
+        "new_correct_without_old_prediction": 0
+      },
+      "added_candidates": {
+        "rule": {
+          "sites": 1,
+          "canonical_options": 1,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "neural": {
+          "sites": 5,
+          "canonical_options": 5,
+          "exact_options": 2,
+          "sites_with_new_exact": 2
+        },
+        "combined": {
+          "sites": 5,
+          "canonical_options": 6,
+          "exact_options": 2,
+          "sites_with_new_exact": 2
+        }
+      }
+    },
+    "jinja2": {
+      "n": 978,
+      "touched": 14,
+      "controls_refreshed": 14,
+      "touched_with_added_options": 7,
+      "arms": {
+        "quac": {
+          "exact": 194,
+          "predicted": 522,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.1983640081799591,
+          "coverage": 0.5337423312883436
+        },
+        "static": {
+          "exact": 194,
+          "predicted": 522,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.1983640081799591,
+          "coverage": 0.5337423312883436
+        },
+        "archive": {
+          "exact": 226,
+          "predicted": 522,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2310838445807771,
+          "coverage": 0.5337423312883436
+        },
+        "r": {
+          "exact": 226,
+          "predicted": 522,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2310838445807771,
+          "coverage": 0.5337423312883436
+        },
+        "c": {
+          "exact": 226,
+          "predicted": 522,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2310838445807771,
+          "coverage": 0.5337423312883436
+        },
+        "g": {
+          "exact": 226,
+          "predicted": 522,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2310838445807771,
+          "coverage": 0.5337423312883436
+        },
+        "cg": {
+          "exact": 226,
+          "predicted": 522,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2310838445807771,
+          "coverage": 0.5337423312883436
+        }
+      },
+      "pairs": {
+        "archive_to_r": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_c": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_g": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 7,
+          "wrong_to_different_wrong": 7,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 8,
+          "wrong_to_different_wrong": 8,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "c_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 7,
+          "wrong_to_different_wrong": 7,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "g_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "quac_to_cg": {
+          "repairs": 32,
+          "regressions": 0,
+          "canonical_choice_changed": 93,
+          "wrong_to_different_wrong": 61,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 32,
+          "net_percentage_points": 3.2719836400817996
+        },
+        "static_to_cg": {
+          "repairs": 32,
+          "regressions": 0,
+          "canonical_choice_changed": 93,
+          "wrong_to_different_wrong": 61,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 32,
+          "net_percentage_points": 3.2719836400817996
+        },
+        "archive_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 8,
+          "wrong_to_different_wrong": 8,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        }
+      },
+      "ceilings": {
+        "old_all": 229,
+        "old_admitted": 229,
+        "old_admitted_or_static_fallback": 229,
+        "old_dispatch_policy": 229,
+        "old_all_plus_rule": 229,
+        "old_all_plus_neural": 229,
+        "old_all_plus_combined": 229,
+        "old_admitted_or_fallback_plus_combined": 229,
+        "touched_joint_options_else_archive": 226,
+        "new_correct_rule_only": 0,
+        "new_correct_neural_only": 0,
+        "new_correct_both_sources": 0,
+        "new_correct_without_old_prediction": 0
+      },
+      "added_candidates": {
+        "rule": {
+          "sites": 2,
+          "canonical_options": 2,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "neural": {
+          "sites": 7,
+          "canonical_options": 7,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "combined": {
+          "sites": 7,
+          "canonical_options": 7,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        }
+      }
+    },
+    "pre_commit": {
+      "n": 531,
+      "touched": 8,
+      "controls_refreshed": 8,
+      "touched_with_added_options": 0,
+      "arms": {
+        "quac": {
+          "exact": 105,
+          "predicted": 269,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.1977401129943503,
+          "coverage": 0.5065913370998116
+        },
+        "static": {
+          "exact": 107,
+          "predicted": 269,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2015065913370998,
+          "coverage": 0.5065913370998116
+        },
+        "archive": {
+          "exact": 134,
+          "predicted": 269,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2523540489642185,
+          "coverage": 0.5065913370998116
+        },
+        "r": {
+          "exact": 134,
+          "predicted": 269,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2523540489642185,
+          "coverage": 0.5065913370998116
+        },
+        "c": {
+          "exact": 134,
+          "predicted": 269,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2523540489642185,
+          "coverage": 0.5065913370998116
+        },
+        "g": {
+          "exact": 134,
+          "predicted": 269,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2523540489642185,
+          "coverage": 0.5065913370998116
+        },
+        "cg": {
+          "exact": 134,
+          "predicted": 269,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2523540489642185,
+          "coverage": 0.5065913370998116
+        }
+      },
+      "pairs": {
+        "archive_to_r": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 3,
+          "wrong_to_different_wrong": 3,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_c": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 3,
+          "wrong_to_different_wrong": 3,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_g": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 3,
+          "wrong_to_different_wrong": 3,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "c_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "g_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 3,
+          "wrong_to_different_wrong": 3,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "quac_to_cg": {
+          "repairs": 29,
+          "regressions": 0,
+          "canonical_choice_changed": 79,
+          "wrong_to_different_wrong": 50,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 29,
+          "net_percentage_points": 5.4613935969868175
+        },
+        "static_to_cg": {
+          "repairs": 27,
+          "regressions": 0,
+          "canonical_choice_changed": 77,
+          "wrong_to_different_wrong": 50,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 27,
+          "net_percentage_points": 5.084745762711864
+        },
+        "archive_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 2,
+          "wrong_to_different_wrong": 2,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        }
+      },
+      "ceilings": {
+        "old_all": 138,
+        "old_admitted": 138,
+        "old_admitted_or_static_fallback": 138,
+        "old_dispatch_policy": 138,
+        "old_all_plus_rule": 138,
+        "old_all_plus_neural": 138,
+        "old_all_plus_combined": 138,
+        "old_admitted_or_fallback_plus_combined": 138,
+        "touched_joint_options_else_archive": 134,
+        "new_correct_rule_only": 0,
+        "new_correct_neural_only": 0,
+        "new_correct_both_sources": 0,
+        "new_correct_without_old_prediction": 0
+      },
+      "added_candidates": {
+        "rule": {
+          "sites": 0,
+          "canonical_options": 0,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "neural": {
+          "sites": 0,
+          "canonical_options": 0,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "combined": {
+          "sites": 0,
+          "canonical_options": 0,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        }
+      }
+    },
+    "pylint": {
+      "n": 2546,
+      "touched": 74,
+      "controls_refreshed": 74,
+      "touched_with_added_options": 41,
+      "arms": {
+        "quac": {
+          "exact": 312,
+          "predicted": 1633,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.12254516889238021,
+          "coverage": 0.6413982717989002
+        },
+        "static": {
+          "exact": 312,
+          "predicted": 1633,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.12254516889238021,
+          "coverage": 0.6413982717989002
+        },
+        "archive": {
+          "exact": 361,
+          "predicted": 1633,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.1417910447761194,
+          "coverage": 0.6413982717989002
+        },
+        "r": {
+          "exact": 363,
+          "predicted": 1633,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.14257659073055773,
+          "coverage": 0.6413982717989002
+        },
+        "c": {
+          "exact": 363,
+          "predicted": 1633,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.14257659073055773,
+          "coverage": 0.6413982717989002
+        },
+        "g": {
+          "exact": 367,
+          "predicted": 1633,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.1441476826394344,
+          "coverage": 0.6413982717989002
+        },
+        "cg": {
+          "exact": 367,
+          "predicted": 1633,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.1441476826394344,
+          "coverage": 0.6413982717989002
+        }
+      },
+      "pairs": {
+        "archive_to_r": {
+          "repairs": 2,
+          "regressions": 0,
+          "canonical_choice_changed": 14,
+          "wrong_to_different_wrong": 12,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 2,
+          "net_percentage_points": 0.07855459544383346
+        },
+        "r_to_c": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 3,
+          "wrong_to_different_wrong": 3,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_g": {
+          "repairs": 4,
+          "regressions": 0,
+          "canonical_choice_changed": 41,
+          "wrong_to_different_wrong": 37,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 4,
+          "net_percentage_points": 0.15710919088766692
+        },
+        "r_to_cg": {
+          "repairs": 4,
+          "regressions": 0,
+          "canonical_choice_changed": 44,
+          "wrong_to_different_wrong": 40,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 4,
+          "net_percentage_points": 0.15710919088766692
+        },
+        "c_to_cg": {
+          "repairs": 4,
+          "regressions": 0,
+          "canonical_choice_changed": 41,
+          "wrong_to_different_wrong": 37,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 4,
+          "net_percentage_points": 0.15710919088766692
+        },
+        "g_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 3,
+          "wrong_to_different_wrong": 3,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "quac_to_cg": {
+          "repairs": 55,
+          "regressions": 0,
+          "canonical_choice_changed": 518,
+          "wrong_to_different_wrong": 463,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 55,
+          "net_percentage_points": 2.16025137470542
+        },
+        "static_to_cg": {
+          "repairs": 55,
+          "regressions": 0,
+          "canonical_choice_changed": 517,
+          "wrong_to_different_wrong": 462,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 55,
+          "net_percentage_points": 2.16025137470542
+        },
+        "archive_to_cg": {
+          "repairs": 6,
+          "regressions": 0,
+          "canonical_choice_changed": 50,
+          "wrong_to_different_wrong": 44,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 6,
+          "net_percentage_points": 0.2356637863315004
+        }
+      },
+      "ceilings": {
+        "old_all": 366,
+        "old_admitted": 366,
+        "old_admitted_or_static_fallback": 366,
+        "old_dispatch_policy": 366,
+        "old_all_plus_rule": 367,
+        "old_all_plus_neural": 370,
+        "old_all_plus_combined": 370,
+        "old_admitted_or_fallback_plus_combined": 370,
+        "touched_joint_options_else_archive": 367,
+        "new_correct_rule_only": 0,
+        "new_correct_neural_only": 3,
+        "new_correct_both_sources": 1,
+        "new_correct_without_old_prediction": 0
+      },
+      "added_candidates": {
+        "rule": {
+          "sites": 25,
+          "canonical_options": 25,
+          "exact_options": 1,
+          "sites_with_new_exact": 1
+        },
+        "neural": {
+          "sites": 38,
+          "canonical_options": 38,
+          "exact_options": 4,
+          "sites_with_new_exact": 4
+        },
+        "combined": {
+          "sites": 41,
+          "canonical_options": 47,
+          "exact_options": 4,
+          "sites_with_new_exact": 4
+        }
+      }
+    },
+    "sphinx": {
+      "n": 5256,
+      "touched": 103,
+      "controls_refreshed": 103,
+      "touched_with_added_options": 6,
+      "arms": {
+        "quac": {
+          "exact": 773,
+          "predicted": 2296,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.14707001522070015,
+          "coverage": 0.4368340943683409
+        },
+        "static": {
+          "exact": 773,
+          "predicted": 2296,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.14707001522070015,
+          "coverage": 0.4368340943683409
+        },
+        "archive": {
+          "exact": 960,
+          "predicted": 2296,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.182648401826484,
+          "coverage": 0.4368340943683409
+        },
+        "r": {
+          "exact": 960,
+          "predicted": 2296,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.182648401826484,
+          "coverage": 0.4368340943683409
+        },
+        "c": {
+          "exact": 960,
+          "predicted": 2296,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.182648401826484,
+          "coverage": 0.4368340943683409
+        },
+        "g": {
+          "exact": 960,
+          "predicted": 2296,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.182648401826484,
+          "coverage": 0.4368340943683409
+        },
+        "cg": {
+          "exact": 960,
+          "predicted": 2296,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.182648401826484,
+          "coverage": 0.4368340943683409
+        }
+      },
+      "pairs": {
+        "archive_to_r": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 9,
+          "wrong_to_different_wrong": 9,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_c": {
+          "repairs": 1,
+          "regressions": 1,
+          "canonical_choice_changed": 8,
+          "wrong_to_different_wrong": 6,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_g": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 6,
+          "wrong_to_different_wrong": 6,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_cg": {
+          "repairs": 1,
+          "regressions": 1,
+          "canonical_choice_changed": 14,
+          "wrong_to_different_wrong": 12,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "c_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 6,
+          "wrong_to_different_wrong": 6,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "g_to_cg": {
+          "repairs": 1,
+          "regressions": 1,
+          "canonical_choice_changed": 8,
+          "wrong_to_different_wrong": 6,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "quac_to_cg": {
+          "repairs": 187,
+          "regressions": 0,
+          "canonical_choice_changed": 634,
+          "wrong_to_different_wrong": 447,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 187,
+          "net_percentage_points": 3.5578386605783865
+        },
+        "static_to_cg": {
+          "repairs": 187,
+          "regressions": 0,
+          "canonical_choice_changed": 634,
+          "wrong_to_different_wrong": 447,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 187,
+          "net_percentage_points": 3.5578386605783865
+        },
+        "archive_to_cg": {
+          "repairs": 1,
+          "regressions": 1,
+          "canonical_choice_changed": 17,
+          "wrong_to_different_wrong": 15,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        }
+      },
+      "ceilings": {
+        "old_all": 968,
+        "old_admitted": 968,
+        "old_admitted_or_static_fallback": 968,
+        "old_dispatch_policy": 968,
+        "old_all_plus_rule": 968,
+        "old_all_plus_neural": 968,
+        "old_all_plus_combined": 968,
+        "old_admitted_or_fallback_plus_combined": 968,
+        "touched_joint_options_else_archive": 961,
+        "new_correct_rule_only": 0,
+        "new_correct_neural_only": 0,
+        "new_correct_both_sources": 0,
+        "new_correct_without_old_prediction": 0
+      },
+      "added_candidates": {
+        "rule": {
+          "sites": 1,
+          "canonical_options": 1,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "neural": {
+          "sites": 6,
+          "canonical_options": 6,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "combined": {
+          "sites": 6,
+          "canonical_options": 6,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        }
+      }
+    },
+    "urllib3": {
+      "n": 534,
+      "touched": 10,
+      "controls_refreshed": 8,
+      "touched_with_added_options": 8,
+      "arms": {
+        "quac": {
+          "exact": 115,
+          "predicted": 268,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2153558052434457,
+          "coverage": 0.50187265917603
+        },
+        "static": {
+          "exact": 115,
+          "predicted": 268,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2153558052434457,
+          "coverage": 0.50187265917603
+        },
+        "archive": {
+          "exact": 119,
+          "predicted": 268,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.22284644194756553,
+          "coverage": 0.50187265917603
+        },
+        "r": {
+          "exact": 119,
+          "predicted": 268,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.22284644194756553,
+          "coverage": 0.50187265917603
+        },
+        "c": {
+          "exact": 119,
+          "predicted": 268,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.22284644194756553,
+          "coverage": 0.50187265917603
+        },
+        "g": {
+          "exact": 121,
+          "predicted": 268,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.22659176029962547,
+          "coverage": 0.50187265917603
+        },
+        "cg": {
+          "exact": 121,
+          "predicted": 268,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.22659176029962547,
+          "coverage": 0.50187265917603
+        }
+      },
+      "pairs": {
+        "archive_to_r": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_c": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_g": {
+          "repairs": 2,
+          "regressions": 0,
+          "canonical_choice_changed": 8,
+          "wrong_to_different_wrong": 6,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 2,
+          "net_percentage_points": 0.37453183520599254
+        },
+        "r_to_cg": {
+          "repairs": 2,
+          "regressions": 0,
+          "canonical_choice_changed": 8,
+          "wrong_to_different_wrong": 6,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 2,
+          "net_percentage_points": 0.37453183520599254
+        },
+        "c_to_cg": {
+          "repairs": 2,
+          "regressions": 0,
+          "canonical_choice_changed": 8,
+          "wrong_to_different_wrong": 6,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 2,
+          "net_percentage_points": 0.37453183520599254
+        },
+        "g_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "quac_to_cg": {
+          "repairs": 6,
+          "regressions": 0,
+          "canonical_choice_changed": 30,
+          "wrong_to_different_wrong": 24,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 6,
+          "net_percentage_points": 1.1235955056179776
+        },
+        "static_to_cg": {
+          "repairs": 6,
+          "regressions": 0,
+          "canonical_choice_changed": 30,
+          "wrong_to_different_wrong": 24,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 6,
+          "net_percentage_points": 1.1235955056179776
+        },
+        "archive_to_cg": {
+          "repairs": 2,
+          "regressions": 0,
+          "canonical_choice_changed": 8,
+          "wrong_to_different_wrong": 6,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 2,
+          "net_percentage_points": 0.37453183520599254
+        }
+      },
+      "ceilings": {
+        "old_all": 119,
+        "old_admitted": 119,
+        "old_admitted_or_static_fallback": 119,
+        "old_dispatch_policy": 119,
+        "old_all_plus_rule": 119,
+        "old_all_plus_neural": 121,
+        "old_all_plus_combined": 121,
+        "old_admitted_or_fallback_plus_combined": 121,
+        "touched_joint_options_else_archive": 121,
+        "new_correct_rule_only": 0,
+        "new_correct_neural_only": 2,
+        "new_correct_both_sources": 0,
+        "new_correct_without_old_prediction": 0
+      },
+      "added_candidates": {
+        "rule": {
+          "sites": 3,
+          "canonical_options": 3,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "neural": {
+          "sites": 8,
+          "canonical_options": 8,
+          "exact_options": 2,
+          "sites_with_new_exact": 2
+        },
+        "combined": {
+          "sites": 8,
+          "canonical_options": 8,
+          "exact_options": 2,
+          "sites_with_new_exact": 2
+        }
+      }
+    },
+    "werkzeug": {
+      "n": 993,
+      "touched": 37,
+      "controls_refreshed": 36,
+      "touched_with_added_options": 17,
+      "arms": {
+        "quac": {
+          "exact": 238,
+          "predicted": 567,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.23967774420946628,
+          "coverage": 0.5709969788519638
+        },
+        "static": {
+          "exact": 238,
+          "predicted": 567,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.23967774420946628,
+          "coverage": 0.5709969788519638
+        },
+        "archive": {
+          "exact": 251,
+          "predicted": 567,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2527693856998993,
+          "coverage": 0.5709969788519638
+        },
+        "r": {
+          "exact": 251,
+          "predicted": 567,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2527693856998993,
+          "coverage": 0.5709969788519638
+        },
+        "c": {
+          "exact": 251,
+          "predicted": 567,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.2527693856998993,
+          "coverage": 0.5709969788519638
+        },
+        "g": {
+          "exact": 250,
+          "predicted": 567,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.25176233635448136,
+          "coverage": 0.5709969788519638
+        },
+        "cg": {
+          "exact": 250,
+          "predicted": 567,
+          "predicted_at_native_no_prediction": 0,
+          "exact_at_native_no_prediction": 0,
+          "accuracy": 0.25176233635448136,
+          "coverage": 0.5709969788519638
+        }
+      },
+      "pairs": {
+        "archive_to_r": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_c": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 1,
+          "wrong_to_different_wrong": 1,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "r_to_g": {
+          "repairs": 0,
+          "regressions": 1,
+          "canonical_choice_changed": 16,
+          "wrong_to_different_wrong": 15,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": -1,
+          "net_percentage_points": -0.10070493454179255
+        },
+        "r_to_cg": {
+          "repairs": 0,
+          "regressions": 1,
+          "canonical_choice_changed": 16,
+          "wrong_to_different_wrong": 15,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": -1,
+          "net_percentage_points": -0.10070493454179255
+        },
+        "c_to_cg": {
+          "repairs": 0,
+          "regressions": 1,
+          "canonical_choice_changed": 16,
+          "wrong_to_different_wrong": 15,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": -1,
+          "net_percentage_points": -0.10070493454179255
+        },
+        "g_to_cg": {
+          "repairs": 0,
+          "regressions": 0,
+          "canonical_choice_changed": 0,
+          "wrong_to_different_wrong": 0,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 0,
+          "net_percentage_points": 0.0
+        },
+        "quac_to_cg": {
+          "repairs": 13,
+          "regressions": 1,
+          "canonical_choice_changed": 84,
+          "wrong_to_different_wrong": 70,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 12,
+          "net_percentage_points": 1.2084592145015105
+        },
+        "static_to_cg": {
+          "repairs": 13,
+          "regressions": 1,
+          "canonical_choice_changed": 84,
+          "wrong_to_different_wrong": 70,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": 12,
+          "net_percentage_points": 1.2084592145015105
+        },
+        "archive_to_cg": {
+          "repairs": 0,
+          "regressions": 1,
+          "canonical_choice_changed": 17,
+          "wrong_to_different_wrong": 16,
+          "added_prediction": 0,
+          "removed_prediction": 0,
+          "net": -1,
+          "net_percentage_points": -0.10070493454179255
+        }
+      },
+      "ceilings": {
+        "old_all": 252,
+        "old_admitted": 252,
+        "old_admitted_or_static_fallback": 252,
+        "old_dispatch_policy": 252,
+        "old_all_plus_rule": 252,
+        "old_all_plus_neural": 252,
+        "old_all_plus_combined": 252,
+        "old_admitted_or_fallback_plus_combined": 252,
+        "touched_joint_options_else_archive": 251,
+        "new_correct_rule_only": 0,
+        "new_correct_neural_only": 0,
+        "new_correct_both_sources": 0,
+        "new_correct_without_old_prediction": 0
+      },
+      "added_candidates": {
+        "rule": {
+          "sites": 6,
+          "canonical_options": 6,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "neural": {
+          "sites": 17,
+          "canonical_options": 17,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        },
+        "combined": {
+          "sites": 17,
+          "canonical_options": 18,
+          "exact_options": 0,
+          "sites_with_new_exact": 0
+        }
+      }
+    }
+  },
+  "cases_with_paired_correctness_change": [
+    {
+      "project": "ipython",
+      "slot": [
+        "IPython.core.ultratb",
+        "ListTB",
+        "structured_traceback",
+        "tb_offset"
+      ],
+      "source": {
+        "file": "IPython/core/ultratb.py",
+        "line": 502
+      },
+      "gold": "Optional[int]",
+      "choices": {
+        "quac": "builtins.int",
+        "static": "builtins.int",
+        "archive": "builtins.int",
+        "r": "builtins.int",
+        "c": "builtins.int",
+        "g": "None | int",
+        "cg": "None | int"
+      },
+      "changes": {
+        "r_to_g": "repair",
+        "r_to_cg": "repair",
+        "c_to_cg": "repair"
+      },
+      "added_options": [
+        {
+          "type": "None | int",
+          "sources": [
+            "neural"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "ipython",
+      "slot": [
+        "IPython.core.ultratb",
+        "VerboseTB",
+        "format_exception_as_a_whole",
+        "tb_offset"
+      ],
+      "source": {
+        "file": "IPython/core/ultratb.py",
+        "line": 1044
+      },
+      "gold": "Optional[int]",
+      "choices": {
+        "quac": "builtins.int",
+        "static": "builtins.int",
+        "archive": "builtins.int",
+        "r": "builtins.int",
+        "c": "builtins.int",
+        "g": "None | int",
+        "cg": "None | int"
+      },
+      "changes": {
+        "r_to_g": "repair",
+        "r_to_cg": "repair",
+        "c_to_cg": "repair"
+      },
+      "added_options": [
+        {
+          "type": "None | int",
+          "sources": [
+            "neural"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "pylint",
+      "slot": [
+        "pylint.checkers.refactoring.refactoring_checker",
+        "RefactoringChecker",
+        "_check_superfluous_else",
+        "node"
+      ],
+      "source": {
+        "file": "pylint/checkers/refactoring/refactoring_checker.py",
+        "line": 730
+      },
+      "gold": "nodes.If | nodes.TryExcept",
+      "choices": {
+        "quac": "astroid.nodes.node_classes.If",
+        "static": "astroid.nodes.node_classes.If",
+        "archive": "astroid.nodes.node_classes.If",
+        "r": "astroid.nodes.node_classes.If",
+        "c": "astroid.nodes.node_classes.If",
+        "g": "nodes.If | nodes.TryExcept",
+        "cg": "nodes.If | nodes.TryExcept"
+      },
+      "changes": {
+        "r_to_g": "repair",
+        "r_to_cg": "repair",
+        "c_to_cg": "repair"
+      },
+      "added_options": [
+        {
+          "type": "nodes.If | nodes.TryExcept",
+          "sources": [
+            "neural"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "pylint",
+      "slot": [
+        "pylint.checkers.similar",
+        "global",
+        "remove_successive",
+        "all_couples"
+      ],
+      "source": {
+        "file": "pylint/checkers/similar.py",
+        "line": 260
+      },
+      "gold": "CplIndexToCplLines_T",
+      "choices": {
+        "quac": "typing.MutableMapping[pylint.checkers.similar.LineSetStartCouple, pylint.checkers.similar.CplSuccessiveLinesLimits]",
+        "static": "typing.MutableMapping[pylint.checkers.similar.LineSetStartCouple, pylint.checkers.similar.CplSuccessiveLinesLimits]",
+        "archive": "typing.MutableMapping[pylint.checkers.similar.LineSetStartCouple, pylint.checkers.similar.CplSuccessiveLinesLimits]",
+        "r": "builtins.dict[pylint.checkers.similar.LineSetStartCouple, pylint.checkers.similar.CplSuccessiveLinesLimits]",
+        "c": "builtins.dict[pylint.checkers.similar.LineSetStartCouple, pylint.checkers.similar.CplSuccessiveLinesLimits]",
+        "g": "builtins.dict[pylint.checkers.similar.LineSetStartCouple, pylint.checkers.similar.CplSuccessiveLinesLimits]",
+        "cg": "builtins.dict[pylint.checkers.similar.LineSetStartCouple, pylint.checkers.similar.CplSuccessiveLinesLimits]"
+      },
+      "changes": {
+        "archive_to_r": "repair"
+      },
+      "added_options": []
+    },
+    {
+      "project": "pylint",
+      "slot": [
+        "pylint.checkers.utils",
+        "global",
+        "_is_target_name_in_binop_side",
+        "target"
+      ],
+      "source": {
+        "file": "pylint/checkers/utils.py",
+        "line": 2095
+      },
+      "gold": "nodes.AssignName | nodes.AssignAttr",
+      "choices": {
+        "quac": "astroid.nodes.node_classes.AssignName",
+        "static": "astroid.nodes.node_classes.AssignName",
+        "archive": "astroid.nodes.node_classes.AssignName",
+        "r": "astroid.nodes.node_classes.AssignName",
+        "c": "astroid.nodes.node_classes.AssignName",
+        "g": "nodes.AssignAttr | nodes.AssignName",
+        "cg": "nodes.AssignAttr | nodes.AssignName"
+      },
+      "changes": {
+        "r_to_g": "repair",
+        "r_to_cg": "repair",
+        "c_to_cg": "repair"
+      },
+      "added_options": [
+        {
+          "type": "nodes.AssignAttr | nodes.AssignName",
+          "sources": [
+            "neural"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "pylint",
+      "slot": [
+        "pylint.checkers.utils",
+        "global",
+        "find_assigned_names_recursive",
+        "target"
+      ],
+      "source": {
+        "file": "pylint/checkers/utils.py",
+        "line": 2047
+      },
+      "gold": "nodes.AssignName | nodes.BaseContainer",
+      "choices": {
+        "quac": "astroid.nodes.node_classes.Tuple",
+        "static": "astroid.nodes.node_classes.Tuple",
+        "archive": "astroid.nodes.node_classes.BaseContainer",
+        "r": "astroid.nodes.node_classes.BaseContainer",
+        "c": "astroid.nodes.node_classes.BaseContainer",
+        "g": "nodes.AssignName | nodes.BaseContainer",
+        "cg": "nodes.AssignName | nodes.BaseContainer"
+      },
+      "changes": {
+        "r_to_g": "repair",
+        "r_to_cg": "repair",
+        "c_to_cg": "repair"
+      },
+      "added_options": [
+        {
+          "type": "nodes.AssignName | nodes.BaseContainer",
+          "sources": [
+            "rule",
+            "neural"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "pylint",
+      "slot": [
+        "pylint.pyreverse.utils",
+        "global",
+        "get_annotation_label",
+        "ann"
+      ],
+      "source": {
+        "file": "pylint/pyreverse/utils.py",
+        "line": 171
+      },
+      "gold": "nodes.Name | nodes.NodeNG",
+      "choices": {
+        "quac": "astroid.nodes.node_classes.LookupMixIn",
+        "static": "astroid.nodes.node_classes.LookupMixIn",
+        "archive": "astroid.nodes.node_ng.NodeNG",
+        "r": "astroid.nodes.node_ng.NodeNG",
+        "c": "astroid.nodes.node_ng.NodeNG",
+        "g": "nodes.Name | nodes.NodeNG",
+        "cg": "nodes.Name | nodes.NodeNG"
+      },
+      "changes": {
+        "r_to_g": "repair",
+        "r_to_cg": "repair",
+        "c_to_cg": "repair"
+      },
+      "added_options": [
+        {
+          "type": "nodes.Name | nodes.NodeNG",
+          "sources": [
+            "neural"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "pylint",
+      "slot": [
+        "pylint.utils.file_state",
+        "FileState",
+        "_set_state_on_block_lines",
+        "msg_state"
+      ],
+      "source": {
+        "file": "pylint/utils/file_state.py",
+        "line": 101
+      },
+      "gold": "dict[int, bool]",
+      "choices": {
+        "quac": "typing.Mapping[builtins.int, builtins.bool]",
+        "static": "typing.Mapping[builtins.int, builtins.bool]",
+        "archive": "typing.Mapping[builtins.int, builtins.bool]",
+        "r": "builtins.dict[builtins.int, builtins.bool]",
+        "c": "builtins.dict[builtins.int, builtins.bool]",
+        "g": "builtins.dict[builtins.int, builtins.bool]",
+        "cg": "builtins.dict[builtins.int, builtins.bool]"
+      },
+      "changes": {
+        "archive_to_r": "repair"
+      },
+      "added_options": []
+    },
+    {
+      "project": "sphinx",
+      "slot": [
+        "sphinx.environment",
+        "BuildEnvironment",
+        "__init__",
+        "app"
+      ],
+      "source": {
+        "file": "sphinx/environment/__init__.py",
+        "line": 144
+      },
+      "gold": "Sphinx",
+      "choices": {
+        "quac": "sphinx.ext.autosummary.FakeApplication",
+        "static": "sphinx.ext.autosummary.FakeApplication",
+        "archive": "sphinx.application.Sphinx",
+        "r": "sphinx.application.Sphinx",
+        "c": "sphinx.ext.autosummary.FakeApplication",
+        "g": "sphinx.application.Sphinx",
+        "cg": "sphinx.ext.autosummary.FakeApplication"
+      },
+      "changes": {
+        "r_to_c": "regression",
+        "r_to_cg": "regression",
+        "g_to_cg": "regression"
+      },
+      "added_options": []
+    },
+    {
+      "project": "sphinx",
+      "slot": [
+        "sphinx.util.inventory",
+        "InventoryFile",
+        "load_v1",
+        "stream"
+      ],
+      "source": {
+        "file": "sphinx/util/inventory.py",
+        "line": 89
+      },
+      "gold": "InventoryFileReader",
+      "choices": {
+        "quac": "sphinx.util.inventory.InventoryFileReader",
+        "static": "sphinx.util.inventory.InventoryFileReader",
+        "archive": "typing.IO",
+        "r": "typing.IO",
+        "c": "sphinx.util.inventory.InventoryFileReader",
+        "g": "typing.IO",
+        "cg": "sphinx.util.inventory.InventoryFileReader"
+      },
+      "changes": {
+        "r_to_c": "repair",
+        "r_to_cg": "repair",
+        "g_to_cg": "repair"
+      },
+      "added_options": []
+    },
+    {
+      "project": "urllib3",
+      "slot": [
+        "urllib3.util.util",
+        "global",
+        "to_bytes",
+        "x"
+      ],
+      "source": {
+        "file": "urllib3/util/util.py",
+        "line": 8
+      },
+      "gold": "str | bytes",
+      "choices": {
+        "quac": "builtins.str",
+        "static": "builtins.str",
+        "archive": "builtins.str",
+        "r": "builtins.str",
+        "c": "builtins.str",
+        "g": "bytes | str",
+        "cg": "bytes | str"
+      },
+      "changes": {
+        "r_to_g": "repair",
+        "r_to_cg": "repair",
+        "c_to_cg": "repair"
+      },
+      "added_options": [
+        {
+          "type": "bytes | str",
+          "sources": [
+            "neural"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "urllib3",
+      "slot": [
+        "urllib3.util.util",
+        "global",
+        "to_str",
+        "x"
+      ],
+      "source": {
+        "file": "urllib3/util/util.py",
+        "line": 20
+      },
+      "gold": "str | bytes",
+      "choices": {
+        "quac": "builtins.str",
+        "static": "builtins.str",
+        "archive": "typing.ByteString",
+        "r": "typing.ByteString",
+        "c": "typing.ByteString",
+        "g": "bytes | str",
+        "cg": "bytes | str"
+      },
+      "changes": {
+        "r_to_g": "repair",
+        "r_to_cg": "repair",
+        "c_to_cg": "repair"
+      },
+      "added_options": [
+        {
+          "type": "bytes | str",
+          "sources": [
+            "neural"
+          ]
+        }
+      ]
+    },
+    {
+      "project": "werkzeug",
+      "slot": [
+        "werkzeug.urls",
+        "global",
+        "url_decode",
+        "separator"
+      ],
+      "source": {
+        "file": "werkzeug/urls.py",
+        "line": 1082
+      },
+      "gold": "str",
+      "choices": {
+        "quac": "builtins.str",
+        "static": "builtins.str",
+        "archive": "builtins.str",
+        "r": "builtins.str",
+        "c": "builtins.str",
+        "g": "bytes | str",
+        "cg": "bytes | str"
+      },
+      "changes": {
+        "r_to_g": "regression",
+        "r_to_cg": "regression",
+        "c_to_cg": "regression"
+      },
+      "added_options": [
+        {
+          "type": "bytes | str",
+          "sources": [
+            "neural"
+          ]
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "branch_facts": {
+      "batches": 33,
+      "tokens": 60293,
+      "wall_time_summed_seconds": 125.48
+    },
+    "rerank": {
+      "batches": 164,
+      "tokens": 265250,
+      "wall_time_summed_seconds": 663.54
+    }
+  },
+  "decision_statuses": {
+    "r": {
+      "ranked": 263,
+      "abstained": 11
+    },
+    "c": {
+      "ranked": 265,
+      "abstained": 9
+    },
+    "g": {
+      "ranked": 270,
+      "abstained": 8
+    },
+    "cg": {
+      "ranked": 272,
+      "abstained": 6
+    }
+  }
+}

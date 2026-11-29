@@ -1,0 +1,1042 @@
+[
+  {
+    "slot": [
+      "packaging._elffile",
+      "ELFFile",
+      "__init__",
+      "f"
+    ],
+    "slot_id": "packaging._elffile/ELFFile/__init__/f",
+    "local_code": "def __init__(self, f):\n    self._f = f\n    try:\n        ident = self._read('16B')\n    except struct.error:\n        raise ELFInvalid('unable to parse identification')\n    magic = bytes(ident[:4])\n    if magic != b'\\x7fELF':\n        raise ELFInvalid(f'invalid magic: {magic!r}')\n    self.capacity = ident[4]\n    self.encoding = ident[5]\n    try:\n        e_fmt, self._p_fmt, self._p_idx = {(1, 1): ('<HHIIIIIHHH', '<IIIIIIII', (0, 1, 4)), (1, 2): ('>HHIIIIIHHH', '>IIIIIIII', (0, 1, 4)), (2, 1): ('<HHIQQQIHHH', '<IIQQQQQQ', (0, 2, 5)), (2, 2): ('>HHIQQQIHHH', '>IIQQQQQQ', (0, 2, 5))}[self.capacity, self.encoding]\n    except KeyError:\n        raise ELFInvalid(f'unrecognized capacity ({self.capacity}) or encoding ({self.encoding})')\n    try:\n        _, self.machine, _, _, self._e_phoff, _, self.flags, _, self._e_phentsize, self._e_phnum = self._read(e_fmt)\n    except struct.error as e:\n        raise ELFInvalid('unable to parse machine and section information') from e",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._elffile",
+      "ELFFile",
+      "_read",
+      "fmt"
+    ],
+    "slot_id": "packaging._elffile/ELFFile/_read/fmt",
+    "local_code": "def _read(self, fmt):\n    return struct.unpack(fmt, self._f.read(struct.calcsize(fmt)))",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 1
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_have_compatible_abi",
+      "executable"
+    ],
+    "slot_id": "packaging._manylinux/global/_have_compatible_abi/executable",
+    "local_code": "def _have_compatible_abi(executable, archs):\n    if 'armv7l' in archs:\n        return _is_linux_armhf(executable)\n    if 'i686' in archs:\n        return _is_linux_i686(executable)\n    allowed_archs = {'x86_64', 'aarch64', 'ppc64', 'ppc64le', 's390x', 'loongarch64'}\n    return any((arch in allowed_archs for arch in archs))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_is_compatible",
+      "arch"
+    ],
+    "slot_id": "packaging._manylinux/global/_is_compatible/arch",
+    "local_code": "def _is_compatible(arch, version):\n    sys_glibc = _get_glibc_version()\n    if sys_glibc < version:\n        return False\n    try:\n        import _manylinux\n    except ImportError:\n        return True\n    if hasattr(_manylinux, 'manylinux_compatible'):\n        result = _manylinux.manylinux_compatible(version[0], version[1], arch)\n        if result is not None:\n            return bool(result)\n        return True\n    if version == _GLibCVersion(2, 5):\n        if hasattr(_manylinux, 'manylinux1_compatible'):\n            return bool(_manylinux.manylinux1_compatible)\n    if version == _GLibCVersion(2, 12):\n        if hasattr(_manylinux, 'manylinux2010_compatible'):\n            return bool(_manylinux.manylinux2010_compatible)\n    if version == _GLibCVersion(2, 17):\n        if hasattr(_manylinux, 'manylinux2014_compatible'):\n            return bool(_manylinux.manylinux2014_compatible)\n    return True",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_is_linux_armhf",
+      "executable"
+    ],
+    "slot_id": "packaging._manylinux/global/_is_linux_armhf/executable",
+    "local_code": "def _is_linux_armhf(executable):\n    with _parse_elf(executable) as f:\n        return f is not None and f.capacity == EIClass.C32 and (f.encoding == EIData.Lsb) and (f.machine == EMachine.Arm) and (f.flags & EF_ARM_ABIMASK == EF_ARM_ABI_VER5) and (f.flags & EF_ARM_ABI_FLOAT_HARD == EF_ARM_ABI_FLOAT_HARD)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_is_linux_i686",
+      "executable"
+    ],
+    "slot_id": "packaging._manylinux/global/_is_linux_i686/executable",
+    "local_code": "def _is_linux_i686(executable):\n    with _parse_elf(executable) as f:\n        return f is not None and f.capacity == EIClass.C32 and (f.encoding == EIData.Lsb) and (f.machine == EMachine.I386)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_parse_elf",
+      "path"
+    ],
+    "slot_id": "packaging._manylinux/global/_parse_elf/path",
+    "local_code": "def _parse_elf(path):\n    try:\n        with open(path, 'rb') as f:\n            yield ELFFile(f)\n    except (OSError, TypeError, ValueError):\n        yield None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_parse_glibc_version",
+      "version_str"
+    ],
+    "slot_id": "packaging._manylinux/global/_parse_glibc_version/version_str",
+    "local_code": "def _parse_glibc_version(version_str):\n    pass\n    m = re.match('(?P<major>[0-9]+)\\\\.(?P<minor>[0-9]+)', version_str)\n    if not m:\n        warnings.warn(f'Expected glibc version with 2 components major.minor, got: {version_str}', RuntimeWarning)\n        return (-1, -1)\n    return (int(m.group('major')), int(m.group('minor')))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._musllinux",
+      "global",
+      "_get_musl_version",
+      "executable"
+    ],
+    "slot_id": "packaging._musllinux/global/_get_musl_version/executable",
+    "local_code": "def _get_musl_version(executable):\n    pass\n    try:\n        with open(executable, 'rb') as f:\n            ld = ELFFile(f).interpreter\n    except (OSError, TypeError, ValueError):\n        return None\n    if ld is None or 'musl' not in ld:\n        return None\n    proc = subprocess.run([ld], stderr=subprocess.PIPE, text=True)\n    return _parse_musl_version(proc.stderr)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "Node",
+      "__init__",
+      "value"
+    ],
+    "slot_id": "packaging._parser/Node/__init__/value",
+    "local_code": "def __init__(self, value):\n    self.value = value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_requirement_marker",
+      "after"
+    ],
+    "slot_id": "packaging._parser/global/_parse_requirement_marker/after",
+    "local_code": "def _parse_requirement_marker(tokenizer, *, span_start, after):\n    pass\n    if not tokenizer.check('SEMICOLON'):\n        tokenizer.raise_syntax_error(f'Expected end or semicolon (after {after})', span_start=span_start)\n    tokenizer.read()\n    marker = _parse_marker(tokenizer)\n    tokenizer.consume('WS')\n    return marker",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 1
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_requirement_marker",
+      "span_start"
+    ],
+    "slot_id": "packaging._parser/global/_parse_requirement_marker/span_start",
+    "local_code": "def _parse_requirement_marker(tokenizer, *, span_start, after):\n    pass\n    if not tokenizer.check('SEMICOLON'):\n        tokenizer.raise_syntax_error(f'Expected end or semicolon (after {after})', span_start=span_start)\n    tokenizer.read()\n    marker = _parse_marker(tokenizer)\n    tokenizer.consume('WS')\n    return marker",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "parse_marker",
+      "source"
+    ],
+    "slot_id": "packaging._parser/global/parse_marker/source",
+    "local_code": "def parse_marker(source):\n    return _parse_full_marker(Tokenizer(source, rules=DEFAULT_RULES))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "parse_requirement",
+      "source"
+    ],
+    "slot_id": "packaging._parser/global/parse_requirement/source",
+    "local_code": "def parse_requirement(source):\n    return _parse_requirement(Tokenizer(source, rules=DEFAULT_RULES))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "process_python_str",
+      "python_str"
+    ],
+    "slot_id": "packaging._parser/global/process_python_str/python_str",
+    "local_code": "def process_python_str(python_str):\n    value = ast.literal_eval(python_str)\n    return Value(str(value))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "ParserSyntaxError",
+      "__init__",
+      "message"
+    ],
+    "slot_id": "packaging._tokenizer/ParserSyntaxError/__init__/message",
+    "local_code": "def __init__(self, message, *, source, span):\n    self.span = span\n    self.message = message\n    self.source = source\n    super().__init__()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "ParserSyntaxError",
+      "__init__",
+      "source"
+    ],
+    "slot_id": "packaging._tokenizer/ParserSyntaxError/__init__/source",
+    "local_code": "def __init__(self, message, *, source, span):\n    self.span = span\n    self.message = message\n    self.source = source\n    super().__init__()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "ParserSyntaxError",
+      "__init__",
+      "span"
+    ],
+    "slot_id": "packaging._tokenizer/ParserSyntaxError/__init__/span",
+    "local_code": "def __init__(self, message, *, source, span):\n    self.span = span\n    self.message = message\n    self.source = source\n    super().__init__()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "__init__",
+      "source"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/__init__/source",
+    "local_code": "def __init__(self, source, *, rules):\n    self.source = source\n    self.rules = {name: re.compile(pattern) for name, pattern in rules.items()}\n    self.next_token = None\n    self.position = 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "check",
+      "name"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/check/name",
+    "local_code": "def check(self, name, *, peek=False):\n    pass\n    assert self.next_token is None, f'Cannot check for {name!r}, already have {self.next_token!r}'\n    assert name in self.rules, f'Unknown token name: {name!r}'\n    expression = self.rules[name]\n    match = expression.match(self.source, self.position)\n    if match is None:\n        return False\n    if not peek:\n        self.next_token = Token(name, match[0], self.position)\n    return True",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "consume",
+      "name"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/consume/name",
+    "local_code": "def consume(self, name):\n    pass\n    if self.check(name):\n        self.read()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "enclosing_tokens",
+      "around"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/enclosing_tokens/around",
+    "local_code": "def enclosing_tokens(self, open_token, close_token, *, around):\n    if self.check(open_token):\n        open_position = self.position\n        self.read()\n    else:\n        open_position = None\n    yield\n    if open_position is None:\n        return\n    if not self.check(close_token):\n        self.raise_syntax_error(f'Expected matching {close_token} for {open_token}, after {around}', span_start=open_position)\n    self.read()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "enclosing_tokens",
+      "close_token"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/enclosing_tokens/close_token",
+    "local_code": "def enclosing_tokens(self, open_token, close_token, *, around):\n    if self.check(open_token):\n        open_position = self.position\n        self.read()\n    else:\n        open_position = None\n    yield\n    if open_position is None:\n        return\n    if not self.check(close_token):\n        self.raise_syntax_error(f'Expected matching {close_token} for {open_token}, after {around}', span_start=open_position)\n    self.read()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "enclosing_tokens",
+      "open_token"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/enclosing_tokens/open_token",
+    "local_code": "def enclosing_tokens(self, open_token, close_token, *, around):\n    if self.check(open_token):\n        open_position = self.position\n        self.read()\n    else:\n        open_position = None\n    yield\n    if open_position is None:\n        return\n    if not self.check(close_token):\n        self.raise_syntax_error(f'Expected matching {close_token} for {open_token}, after {around}', span_start=open_position)\n    self.read()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "expect",
+      "expected"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/expect/expected",
+    "local_code": "def expect(self, name, *, expected):\n    pass\n    if not self.check(name):\n        raise self.raise_syntax_error(f'Expected {expected}')\n    return self.read()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "expect",
+      "name"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/expect/name",
+    "local_code": "def expect(self, name, *, expected):\n    pass\n    if not self.check(name):\n        raise self.raise_syntax_error(f'Expected {expected}')\n    return self.read()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "raise_syntax_error",
+      "message"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/raise_syntax_error/message",
+    "local_code": "def raise_syntax_error(self, message, *, span_start=None, span_end=None):\n    pass\n    span = (self.position if span_start is None else span_start, self.position if span_end is None else span_end)\n    raise ParserSyntaxError(message, source=self.source, span=span)",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "raise_syntax_error",
+      "span_end"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/raise_syntax_error/span_end",
+    "local_code": "def raise_syntax_error(self, message, *, span_start=None, span_end=None):\n    pass\n    span = (self.position if span_start is None else span_start, self.position if span_end is None else span_end)\n    raise ParserSyntaxError(message, source=self.source, span=span)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "raise_syntax_error",
+      "span_start"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/raise_syntax_error/span_start",
+    "local_code": "def raise_syntax_error(self, message, *, span_start=None, span_end=None):\n    pass\n    span = (self.position if span_start is None else span_start, self.position if span_end is None else span_end)\n    raise ParserSyntaxError(message, source=self.source, span=span)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "Marker",
+      "__init__",
+      "marker"
+    ],
+    "slot_id": "packaging.markers/Marker/__init__/marker",
+    "local_code": "def __init__(self, marker):\n    try:\n        self._markers = _normalize_extra_values(_parse_marker(marker))\n    except ParserSyntaxError as e:\n        raise InvalidMarker(str(e)) from e",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "Marker",
+      "evaluate",
+      "environment"
+    ],
+    "slot_id": "packaging.markers/Marker/evaluate/environment",
+    "local_code": "def evaluate(self, environment=None):\n    pass\n    current_environment = default_environment()\n    current_environment['extra'] = ''\n    if environment is not None:\n        current_environment.update(environment)\n        if current_environment['extra'] is None:\n            current_environment['extra'] = ''\n    return _evaluate_markers(self._markers, current_environment)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "_eval_op",
+      "rhs"
+    ],
+    "slot_id": "packaging.markers/global/_eval_op/rhs",
+    "local_code": "def _eval_op(lhs, op, rhs):\n    try:\n        spec = Specifier(''.join([op.serialize(), rhs]))\n    except InvalidSpecifier:\n        pass\n    else:\n        return spec.contains(lhs, prereleases=True)\n    oper = _operators.get(op.serialize())\n    if oper is None:\n        raise UndefinedComparison(f'Undefined {op!r} on {lhs!r} and {rhs!r}.')\n    return oper(lhs, rhs)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "_normalize",
+      "values"
+    ],
+    "slot_id": "packaging.markers/global/_normalize/values",
+    "local_code": "def _normalize(*values, key):\n    if key == 'extra':\n        return tuple((canonicalize_name(v) for v in values))\n    return values",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "format_full_version",
+      "info"
+    ],
+    "slot_id": "packaging.markers/global/format_full_version/info",
+    "local_code": "def format_full_version(info):\n    version = '{0.major}.{0.minor}.{0.micro}'.format(info)\n    kind = info.releaselevel\n    if kind != 'final':\n        version += kind[0] + str(info.serial)\n    return version",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "InvalidMetadata",
+      "__init__",
+      "field"
+    ],
+    "slot_id": "packaging.metadata/InvalidMetadata/__init__/field",
+    "local_code": "def __init__(self, field, message):\n    self.field = field\n    super().__init__(message)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "InvalidMetadata",
+      "__init__",
+      "message"
+    ],
+    "slot_id": "packaging.metadata/InvalidMetadata/__init__/message",
+    "local_code": "def __init__(self, field, message):\n    self.field = field\n    super().__init__(message)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "__get__",
+      "_owner"
+    ],
+    "slot_id": "packaging.metadata/_Validator/__get__/_owner",
+    "local_code": "def __get__(self, instance, _owner):\n    cache = instance.__dict__\n    try:\n        value = instance._raw[self.name]\n    except KeyError:\n        if self.name in _STRING_FIELDS:\n            value = ''\n        elif self.name in _LIST_FIELDS:\n            value = []\n        elif self.name in _DICT_FIELDS:\n            value = {}\n        else:\n            assert False\n    try:\n        converter = getattr(self, f'_process_{self.name}')\n    except AttributeError:\n        pass\n    else:\n        value = converter(value)\n    cache[self.name] = value\n    try:\n        del instance._raw[self.name]\n    except KeyError:\n        pass\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "__get__",
+      "instance"
+    ],
+    "slot_id": "packaging.metadata/_Validator/__get__/instance",
+    "local_code": "def __get__(self, instance, _owner):\n    cache = instance.__dict__\n    try:\n        value = instance._raw[self.name]\n    except KeyError:\n        if self.name in _STRING_FIELDS:\n            value = ''\n        elif self.name in _LIST_FIELDS:\n            value = []\n        elif self.name in _DICT_FIELDS:\n            value = {}\n        else:\n            assert False\n    try:\n        converter = getattr(self, f'_process_{self.name}')\n    except AttributeError:\n        pass\n    else:\n        value = converter(value)\n    cache[self.name] = value\n    try:\n        del instance._raw[self.name]\n    except KeyError:\n        pass\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "__set_name__",
+      "_owner"
+    ],
+    "slot_id": "packaging.metadata/_Validator/__set_name__/_owner",
+    "local_code": "def __set_name__(self, _owner, name):\n    self.name = name\n    self.raw_name = _RAW_TO_EMAIL_MAPPING[name]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "__set_name__",
+      "name"
+    ],
+    "slot_id": "packaging.metadata/_Validator/__set_name__/name",
+    "local_code": "def __set_name__(self, _owner, name):\n    self.name = name\n    self.raw_name = _RAW_TO_EMAIL_MAPPING[name]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_invalid_metadata",
+      "cause"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_invalid_metadata/cause",
+    "local_code": "def _invalid_metadata(self, msg, cause=None):\n    exc = InvalidMetadata(self.raw_name, msg.format_map({'field': repr(self.raw_name)}))\n    exc.__cause__ = cause\n    return exc",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_dynamic",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_dynamic/value",
+    "local_code": "def _process_dynamic(self, value):\n    for dynamic_field in map(str.lower, value):\n        if dynamic_field in {'name', 'version', 'metadata-version'}:\n            raise self._invalid_metadata(f'{value!r} is not allowed as a dynamic field')\n        elif dynamic_field not in _EMAIL_TO_RAW_MAPPING:\n            raise self._invalid_metadata(f'{value!r} is not a valid dynamic field')\n    return list(map(str.lower, value))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_metadata_version",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_metadata_version/value",
+    "local_code": "def _process_metadata_version(self, value):\n    if value not in _VALID_METADATA_VERSIONS:\n        raise self._invalid_metadata(f'{value!r} is not a valid metadata version')\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_name",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_name/value",
+    "local_code": "def _process_name(self, value):\n    if not value:\n        raise self._invalid_metadata('{field} is a required field')\n    try:\n        utils.canonicalize_name(value, validate=True)\n    except utils.InvalidName as exc:\n        raise self._invalid_metadata(f'{value!r} is invalid for {{field}}', cause=exc)\n    else:\n        return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_version",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_version/value",
+    "local_code": "def _process_version(self, value):\n    if not value:\n        raise self._invalid_metadata('{field} is a required field')\n    try:\n        return version_module.parse(value)\n    except version_module.InvalidVersion as exc:\n        raise self._invalid_metadata(f'{value!r} is invalid for {{field}}', cause=exc)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.requirements",
+      "Requirement",
+      "__init__",
+      "requirement_string"
+    ],
+    "slot_id": "packaging.requirements/Requirement/__init__/requirement_string",
+    "local_code": "def __init__(self, requirement_string):\n    try:\n        parsed = _parse_requirement(requirement_string)\n    except ParserSyntaxError as e:\n        raise InvalidRequirement(str(e)) from e\n    self.name = parsed.name\n    self.url = parsed.url or None\n    self.extras = set(parsed.extras if parsed.extras else [])\n    self.specifier = SpecifierSet(parsed.specifier)\n    self.marker = None\n    if parsed.marker is not None:\n        self.marker = Marker.__new__(Marker)\n        self.marker._markers = _normalize_extra_values(parsed.marker)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.requirements",
+      "Requirement",
+      "_iter_parts",
+      "name"
+    ],
+    "slot_id": "packaging.requirements/Requirement/_iter_parts/name",
+    "local_code": "def _iter_parts(self, name):\n    yield name\n    if self.extras:\n        formatted_extras = ','.join(sorted(self.extras))\n        yield f'[{formatted_extras}]'\n    if self.specifier:\n        yield str(self.specifier)\n    if self.url:\n        yield f'@ {self.url}'\n        if self.marker:\n            yield ' '\n    if self.marker:\n        yield f'; {self.marker}'",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "BaseSpecifier",
+      "contains",
+      "item"
+    ],
+    "slot_id": "packaging.specifiers/BaseSpecifier/contains/item",
+    "local_code": "def contains(self, item, prereleases=None):\n    pass",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "BaseSpecifier",
+      "contains",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/BaseSpecifier/contains/prereleases",
+    "local_code": "def contains(self, item, prereleases=None):\n    pass",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "BaseSpecifier",
+      "filter",
+      "iterable"
+    ],
+    "slot_id": "packaging.specifiers/BaseSpecifier/filter/iterable",
+    "local_code": "def filter(self, iterable, prereleases=None):\n    pass",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "BaseSpecifier",
+      "filter",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/BaseSpecifier/filter/prereleases",
+    "local_code": "def filter(self, iterable, prereleases=None):\n    pass",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "__init__",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/__init__/prereleases",
+    "local_code": "def __init__(self, spec='', prereleases=None):\n    pass\n    match = self._regex.search(spec)\n    if not match:\n        raise InvalidSpecifier(f\"Invalid specifier: '{spec}'\")\n    self._spec = (match.group('operator').strip(), match.group('version').strip())\n    self._prereleases = prereleases",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_arbitrary",
+      "prospective"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_arbitrary/prospective",
+    "local_code": "def _compare_arbitrary(self, prospective, spec):\n    return str(prospective).lower() == str(spec).lower()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_arbitrary",
+      "spec"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_arbitrary/spec",
+    "local_code": "def _compare_arbitrary(self, prospective, spec):\n    return str(prospective).lower() == str(spec).lower()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_compatible",
+      "prospective"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_compatible/prospective",
+    "local_code": "def _compare_compatible(self, prospective, spec):\n    prefix = '.'.join(list(itertools.takewhile(_is_not_suffix, _version_split(spec)))[:-1])\n    prefix += '.*'\n    return self._get_operator('>=')(prospective, spec) and self._get_operator('==')(prospective, prefix)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_compatible",
+      "spec"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_compatible/spec",
+    "local_code": "def _compare_compatible(self, prospective, spec):\n    prefix = '.'.join(list(itertools.takewhile(_is_not_suffix, _version_split(spec)))[:-1])\n    prefix += '.*'\n    return self._get_operator('>=')(prospective, spec) and self._get_operator('==')(prospective, prefix)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_greater_than",
+      "spec_str"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_greater_than/spec_str",
+    "local_code": "def _compare_greater_than(self, prospective, spec_str):\n    spec = Version(spec_str)\n    if not prospective > spec:\n        return False\n    if not spec.is_postrelease and prospective.is_postrelease:\n        if Version(prospective.base_version) == Version(spec.base_version):\n            return False\n    if prospective.local is not None:\n        if Version(prospective.base_version) == Version(spec.base_version):\n            return False\n    return True",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_greater_than_equal",
+      "spec"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_greater_than_equal/spec",
+    "local_code": "def _compare_greater_than_equal(self, prospective, spec):\n    return Version(prospective.public) >= Version(spec)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_less_than",
+      "spec_str"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_less_than/spec_str",
+    "local_code": "def _compare_less_than(self, prospective, spec_str):\n    spec = Version(spec_str)\n    if not prospective < spec:\n        return False\n    if not spec.is_prerelease and prospective.is_prerelease:\n        if Version(prospective.base_version) == Version(spec.base_version):\n            return False\n    return True",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_less_than_equal",
+      "spec"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_less_than_equal/spec",
+    "local_code": "def _compare_less_than_equal(self, prospective, spec):\n    return Version(prospective.public) <= Version(spec)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_get_operator",
+      "op"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_get_operator/op",
+    "local_code": "def _get_operator(self, op):\n    operator_callable = getattr(self, f'_compare_{self._operators[op]}')\n    return operator_callable",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 2,
+        "sources": {
+          "literal": 2
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 1
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "contains",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/contains/prereleases",
+    "local_code": "def contains(self, item, prereleases=None):\n    pass\n    if prereleases is None:\n        prereleases = self.prereleases\n    normalized_item = _coerce_version(item)\n    if normalized_item.is_prerelease and (not prereleases):\n        return False\n    operator_callable = self._get_operator(self.operator)\n    return operator_callable(normalized_item, self.version)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "filter",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/filter/prereleases",
+    "local_code": "def filter(self, iterable, prereleases=None):\n    pass\n    yielded = False\n    found_prereleases = []\n    kw = {'prereleases': prereleases if prereleases is not None else True}\n    for version in iterable:\n        parsed_version = _coerce_version(version)\n        if self.contains(parsed_version, **kw):\n            if parsed_version.is_prerelease and (not (prereleases or self.prereleases)):\n                found_prereleases.append(version)\n            else:\n                yielded = True\n                yield version\n    if not yielded and found_prereleases:\n        for version in found_prereleases:\n            yield version",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "__init__",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/__init__/prereleases",
+    "local_code": "def __init__(self, specifiers='', prereleases=None):\n    pass\n    split_specifiers = [s.strip() for s in specifiers.split(',') if s.strip()]\n    parsed = set()\n    for specifier in split_specifiers:\n        parsed.add(Specifier(specifier))\n    self._specs = frozenset(parsed)\n    self._prereleases = prereleases",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "contains",
+      "installed"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/contains/installed",
+    "local_code": "def contains(self, item, prereleases=None, installed=None):\n    pass\n    if not isinstance(item, Version):\n        item = Version(item)\n    if prereleases is None:\n        prereleases = self.prereleases\n    if not prereleases and item.is_prerelease:\n        return False\n    if installed and item.is_prerelease:\n        item = Version(item.base_version)\n    return all((s.contains(item, prereleases=prereleases) for s in self._specs))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "contains",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/contains/prereleases",
+    "local_code": "def contains(self, item, prereleases=None, installed=None):\n    pass\n    if not isinstance(item, Version):\n        item = Version(item)\n    if prereleases is None:\n        prereleases = self.prereleases\n    if not prereleases and item.is_prerelease:\n        return False\n    if installed and item.is_prerelease:\n        item = Version(item.base_version)\n    return all((s.contains(item, prereleases=prereleases) for s in self._specs))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_linux_platforms",
+      "is_32bit"
+    ],
+    "slot_id": "packaging.tags/global/_linux_platforms/is_32bit",
+    "local_code": "def _linux_platforms(is_32bit=_32_BIT_INTERPRETER):\n    linux = _normalize_string(sysconfig.get_platform())\n    if not linux.startswith('linux_'):\n        yield linux\n        return\n    if is_32bit:\n        if linux == 'linux_x86_64':\n            linux = 'linux_i686'\n        elif linux == 'linux_aarch64':\n            linux = 'linux_armv8l'\n    _, arch = linux.split('_', 1)\n    archs = {'armv8l': ['armv8l', 'armv7l']}.get(arch, [arch])\n    yield from _manylinux.platform_tags(archs)\n    yield from _musllinux.platform_tags(archs)\n    for arch in archs:\n        yield f'linux_{arch}'",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_mac_arch",
+      "is_32bit"
+    ],
+    "slot_id": "packaging.tags/global/_mac_arch/is_32bit",
+    "local_code": "def _mac_arch(arch, is_32bit=_32_BIT_INTERPRETER):\n    if not is_32bit:\n        return arch\n    if arch.startswith('ppc'):\n        return 'ppc'\n    return 'i386'",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_version_nodot",
+      "version"
+    ],
+    "slot_id": "packaging.tags/global/_version_nodot/version",
+    "local_code": "def _version_nodot(version):\n    return ''.join(map(str, version))",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.tuple",
+        "observed_calls": 2,
+        "sources": {
+          "literal": 2
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 4
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.tuple"
+  },
+  {
+    "slot": [
+      "packaging.utils",
+      "global",
+      "canonicalize_name",
+      "name"
+    ],
+    "slot_id": "packaging.utils/global/canonicalize_name/name",
+    "local_code": "def canonicalize_name(name, *, validate=False):\n    if validate and (not _validate_regex.match(name)):\n        raise InvalidName(f'name is invalid: {name!r}')\n    value = _canonicalize_regex.sub('-', name).lower()\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.utils",
+      "global",
+      "is_normalized_name",
+      "name"
+    ],
+    "slot_id": "packaging.utils/global/is_normalized_name/name",
+    "local_code": "def is_normalized_name(name):\n    return _normalized_regex.match(name) is not None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "Version",
+      "__init__",
+      "version"
+    ],
+    "slot_id": "packaging.version/Version/__init__/version",
+    "local_code": "def __init__(self, version):\n    pass\n    match = self._regex.search(version)\n    if not match:\n        raise InvalidVersion(f\"Invalid version: '{version}'\")\n    self._version = _Version(epoch=int(match.group('epoch')) if match.group('epoch') else 0, release=tuple((int(i) for i in match.group('release').split('.'))), pre=_parse_letter_version(match.group('pre_l'), match.group('pre_n')), post=_parse_letter_version(match.group('post_...\n    self._key = _cmpkey(self._version.epoch, self._version.release, self._version.pre, self._version.post, self._version.dev, self._version.local)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_cmpkey",
+      "epoch"
+    ],
+    "slot_id": "packaging.version/global/_cmpkey/epoch",
+    "local_code": "def _cmpkey(epoch, release, pre, post, dev, local):\n    _release = tuple(reversed(list(itertools.dropwhile(lambda x: x == 0, reversed(release)))))\n    if pre is None and post is None and (dev is not None):\n        _pre = NegativeInfinity\n    elif pre is None:\n        _pre = Infinity\n    else:\n        _pre = pre\n    if post is None:\n        _post = NegativeInfinity\n    else:\n        _post = post\n    if dev is None:\n        _dev = Infinity\n    else:\n        _dev = dev\n    if local is None:\n        _local = NegativeInfinity\n    else:\n        _local = tuple(((i, '') if isinstance(i, int) else (NegativeInfinity, i) for i in local))\n    return (epoch, _release, _pre, _post, _dev, _local)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_cmpkey",
+      "release"
+    ],
+    "slot_id": "packaging.version/global/_cmpkey/release",
+    "local_code": "def _cmpkey(epoch, release, pre, post, dev, local):\n    _release = tuple(reversed(list(itertools.dropwhile(lambda x: x == 0, reversed(release)))))\n    if pre is None and post is None and (dev is not None):\n        _pre = NegativeInfinity\n    elif pre is None:\n        _pre = Infinity\n    else:\n        _pre = pre\n    if post is None:\n        _post = NegativeInfinity\n    else:\n        _post = post\n    if dev is None:\n        _dev = Infinity\n    else:\n        _dev = dev\n    if local is None:\n        _local = NegativeInfinity\n    else:\n        _local = tuple(((i, '') if isinstance(i, int) else (NegativeInfinity, i) for i in local))\n    return (epoch, _release, _pre, _post, _dev, _local)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_parse_local_version",
+      "local"
+    ],
+    "slot_id": "packaging.version/global/_parse_local_version/local",
+    "local_code": "def _parse_local_version(local):\n    pass\n    if local is not None:\n        return tuple((part.lower() if not part.isdigit() else int(part) for part in _local_version_separators.split(local)))\n    return None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "parse",
+      "version"
+    ],
+    "slot_id": "packaging.version/global/parse/version",
+    "local_code": "def parse(version):\n    pass\n    return Version(version)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  }
+]

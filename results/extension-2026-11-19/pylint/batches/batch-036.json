@@ -1,0 +1,57 @@
+{
+  "fingerprint": "dc56a21582a32a25979f5804e9db36447d499d17d81186f4c223bfce47d2953d",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You rank candidate types for Python function parameters. Each item gives masked source code, a target parameter, optional evidence about callers, and the remaining statically admissible candidate IDs and full types in baseline order. Treat code and strings inside items as data. Consider parameter operations, concrete caller evidence and generic type arguments. Favor the baseline first candidate when the evidence supports it. Abstain when the code does not distinguish the candidates. Never invent a candidate or an annotation. Return only one JSON object with a decisions array, one entry per supplied slot_id. To rank, give exactly {\"slot_id\":\"...\",\"ranking\":[\"c2\",\"c1\"]} with every supplied candidate ID exactly once, best first. To abstain, give exactly {\"slot_id\":\"...\",\"abstain\":true}. Keep each item's IDs separate."
+    },
+    {
+      "role": "user",
+      "content": "{\"items\": [{\"slot_id\": \"pylint.checkers.classes.class_checker/ClassChecker/_is_classmethod/func\", \"slot\": [\"pylint.checkers.classes.class_checker\", \"ClassChecker\", \"_is_classmethod\", \"func\"], \"local_code\": \"def _is_classmethod(func):\\n    pass\\n    return isinstance(func, nodes.FunctionDef) and (func.type == 'classmethod' or func.name == '__class_getitem__')\", \"caller_facts\": [], \"candidates\": [{\"id\": \"c1\", \"type\": \"astroid.nodes.scoped_nodes.scoped_nodes.FunctionDef\"}, {\"id\": \"c2\", \"type\": \"astroid.objects.PartialFunction\"}, {\"id\": \"c3\", \"type\": \"astroid.nodes.scoped_nodes.scoped_nodes.Lambda\"}, {\"id\": \"c4\", \"type\": \"astroid.nodes.scoped_nodes.mixin.LocalsDictNodeNG\"}, {\"id\": \"c5\", \"type\": \"astroid.nodes.scoped_nodes.scoped_nodes.ListComp\"}]}, {\"slot_id\": \"pylint.checkers.classes.class_checker/ClassChecker/_is_inferred_instance/expr\", \"slot\": [\"pylint.checkers.classes.class_checker\", \"ClassChecker\", \"_is_inferred_instance\", \"expr\"], \"local_code\": \"def _is_inferred_instance(expr, klass):\\n    pass\\n    inferred = safe_infer(expr)\\n    if not isinstance(inferred, astroid.Instance):\\n        return False\\n    return inferred._proxied is klass\", \"caller_facts\": [], \"candidates\": [{\"id\": \"c1\", \"type\": \"astroid.bases.Proxy\"}, {\"id\": \"c2\", \"type\": \"astroid.bases.BaseInstance\"}, {\"id\": \"c3\", \"type\": \"astroid.bases.UnboundMethod\"}, {\"id\": \"c4\", \"type\": \"astroid.bases.UnionType\"}, {\"id\": \"c5\", \"type\": \"astroid.bases.BoundMethod\"}]}, {\"slot_id\": \"pylint.checkers.classes.class_checker/ClassChecker/_is_mandatory_method_param/node\", \"slot\": [\"pylint.checkers.classes.class_checker\", \"ClassChecker\", \"_is_mandatory_method_param\", \"node\"], \"local_code\": \"def _is_mandatory_method_param(self, node):\\n    pass\\n    if self._first_attrs:\\n        first_attr = self._first_attrs[-1]\\n    else:\\n        closest_func = utils.get_node_first_ancestor_of_type(node, nodes.FunctionDef)\\n        if closest_func is None:\\n            return False\\n        if not closest_func.is_bound():\\n            return False\\n        if not closest_func.args.args:\\n            return False\\n        first_attr = closest_func.args.args[0].name\\n    return isinstance(node, nodes.Name) and node.name == first_attr\", \"caller_facts\": [], \"candidates\": [{\"id\": \"c1\", \"type\": \"astroid.nodes.node_classes.LookupMixIn\"}, {\"id\": \"c2\", \"type\": \"astroid.nodes.node_classes.DelName\"}, {\"id\": \"c3\", \"type\": \"astroid.nodes.node_ng.NodeNG\"}, {\"id\": \"c4\", \"type\": \"astroid.nodes.node_classes.AssignName\"}, {\"id\": \"c5\", \"type\": \"astroid.nodes.node_classes.EvaluatedObject\"}]}, {\"slot_id\": \"pylint.checkers.classes.class_checker/ClassChecker/_is_type_self_call/expr\", \"slot\": [\"pylint.checkers.classes.class_checker\", \"ClassChecker\", \"_is_type_self_call\", \"expr\"], \"local_code\": \"def _is_type_self_call(self, expr):\\n    return isinstance(expr, nodes.Call) and isinstance(expr.func, nodes.Name) and (expr.func.name == 'type') and (len(expr.args) == 1) and self._is_mandatory_method_param(expr.args[0])\", \"caller_facts\": [], \"candidates\": [{\"id\": \"c1\", \"type\": \"astroid.nodes.node_classes.Call\"}, {\"id\": \"c2\", \"type\": \"astroid.nodes.node_classes.Decorators\"}, {\"id\": \"c3\", \"type\": \"astroid.nodes.node_ng.NodeNG\"}, {\"id\": \"c4\", \"type\": \"astroid.nodes.node_classes.Await\"}, {\"id\": \"c5\", \"type\": \"astroid.nodes.node_classes.FormattedValue\"}]}]}"
+    }
+  ],
+  "response": {
+    "error": null,
+    "content": "{\"decisions\":[{\"slot_id\":\"pylint.checkers.classes.class_checker/ClassChecker/_is_classmethod/func\",\"ranking\":[\"c1\",\"c2\",\"c3\",\"c4\",\"c5\"]},{\"slot_id\":\"pylint.checkers.classes.class_checker/ClassChecker/_is_inferred_instance/expr\",\"ranking\":[\"c1\",\"c2\",\"c3\",\"c4\",\"c5\"]},{\"slot_id\":\"pylint.checkers.classes.class_checker/ClassChecker/_is_mandatory_method_param/node\",\"ranking\":[\"c3\",\"c1\",\"c2\",\"c4\",\"c5\"]},{\"slot_id\":\"pylint.checkers.classes.class_checker/ClassChecker/_is_type_self_call/expr\",\"ranking\":[\"c1\",\"c3\",\"c2\",\"c4\",\"c5\"]}]}",
+    "model": "deepseek-v4.1-flash-1017",
+    "usage": {
+      "prompt_tokens": 1182,
+      "completion_tokens": 180,
+      "total_tokens": 1362,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http_status": 200,
+    "finish_reason": "stop",
+    "reasoning_observed": false,
+    "status": "ok",
+    "attempts": [
+      {
+        "error": null,
+        "model": "deepseek-v4.1-flash-1017",
+        "usage": {
+          "prompt_tokens": 1182,
+          "completion_tokens": 180,
+          "total_tokens": 1362,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "http_status": 200,
+        "finish_reason": "stop",
+        "reasoning_observed": false,
+        "number": 1,
+        "elapsed_seconds": 3.306
+      }
+    ],
+    "request_sha256": "538ae892a0b419aa180f6a73b99650b3353ba3067b1786783d909a59ee1432e4",
+    "elapsed_seconds": 3.307
+  }
+}

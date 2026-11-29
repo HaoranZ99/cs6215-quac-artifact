@@ -1,0 +1,371 @@
+{
+  "project": "jinja2",
+  "version": "3.1.2",
+  "python": "3.13.5",
+  "source_checksums": {
+    "jinja2/__init__.py": "f2f19db83f32b70803e860d2aa961cda6dda53e4fb3ca38075dbd55e01abfc5b",
+    "jinja2/_identifier.py": "ff361cb4d2b346a964fe6bab4cd973ae3bb514524bed56bf223aaa77b8a2da55",
+    "jinja2/async_utils.py": "74795b4de6b114fb40390118386621fcf1dc0d3d2bb0369424014397fd17b538",
+    "jinja2/bccache.py": "9a1cf9c6d2f109c1d101ae7a6b33a1a612007b5f6ed707b4a2389f34c0a50e2a",
+    "jinja2/compiler.py": "1acf8df13849ece58ae3eade2a83bc5a1d595f3f79315a6104a3557fbe6a06bf",
+    "jinja2/constants.py": "18ca05c9d045fe476969128fa0ce5c97932f8aab9544b57266d7e9e7ed7a8e0d",
+    "jinja2/debug.py": "896278df645a77124d9da30e3eb8c80c89f3e745048278b7fc72ae1578b6bee4",
+    "jinja2/defaults.py": "6e805c4b0efc87e969db461b697489b2a900236b8dfe60ff4ed0b27697aae705",
+    "jinja2/environment.py": "eae1c871ced96e5a8e31dc7fb9834aa919e7c00174fe7cdbc9e30ff4516dba1e",
+    "jinja2/exceptions.py": "8a81de1eb5b009635a5d7d629c798755b96f73885a3bb017b230a9dc67d6bf1d",
+    "jinja2/ext.py": "8afaf73fb2ca6dd7625c355ecf6d047e570edead9a1d0c33f4ffcf81618756a1",
+    "jinja2/filters.py": "f63b3557e876465c96f742212e20462ccd94fa4e920b2d85e015143200772bd4",
+    "jinja2/idtracking.py": "19f36669d8abe280c02d5c739f70cbf582278490ebebd79b5de036ca07ee0860",
+    "jinja2/lexer.py": "0d6da75fdce4fba316a7ae584766eaaa3d31a82bcbb43faef4d593f009c54714",
+    "jinja2/loaders.py": "05fa6d7ef4d5a4295477e95e3241dccddc8f358173a7f9fb3ca389f7c8b21ce8",
+    "jinja2/meta.py": "18d3c4be27e649a53708cc656e17813998de676efb1d384e3d44dfd51929a4a4",
+    "jinja2/nativetypes.py": "0d780e4433d19955a0cb4df81f4c4bf1e17ba98a0adc3accc6cfbddf97741739",
+    "jinja2/nodes.py": "8b7e063d10197b15cc4fa6f0b9fe52132bdd992f9b442cbd28c8f03793baa639",
+    "jinja2/optimizer.py": "b4790cc17c5f6646df0352a62dcaa604c49acfb44b22fbc8b6b25c3e85d3c83f",
+    "jinja2/parser.py": "9c777e0c51db8b282f7da3ed9bdadc4172428591bb0cfb167e212ca9fc0a7ab6",
+    "jinja2/runtime.py": "e42983e418db109c5288335314178a09aabca94e1a603dafeaad8496ec84c66b",
+    "jinja2/sandbox.py": "634c597974271fa117e558da576622c444b1a1ea6745b5bfdd4790a2c6815373",
+    "jinja2/tests.py": "026e59e8b99faf65da1ff9e921f249f0c757b56b1b2e33142d926e953023df41",
+    "jinja2/utils.py": "bbd8d7112c469fc01364d5689709a48d456ee1203eb4b815d16ecf7127cf7dd4",
+    "jinja2/visitor.py": "307d780bacaadb81bf295b56ce3c1a23b5a0d783c2248625596d64a64c586a4d"
+  },
+  "masked_checksums": {
+    "jinja2/__init__.py": "a2c8ac0fac0a92ddd0c48a77cf08d61222568d23d5eb2be425813e2f29a3d6f1",
+    "jinja2/_identifier.py": "9acff595c1cdda987cc73a2053360eeaece2dae5a952126a3bd0cba1ca3d0bd9",
+    "jinja2/async_utils.py": "4d8236a4cd53b6596cf4cbdae4bb44c40b0c8d7153c8ea9d6460af9db0cc3634",
+    "jinja2/bccache.py": "22974ab96201f06c2a9a24015f775c2e7f52ee135922afd0d56fdc6bfd943863",
+    "jinja2/compiler.py": "356a10b522c83641f955edfef585e747f6fbd9a07441093988ea877107efd3e0",
+    "jinja2/constants.py": "8e3975503a0b20b2c2476494e0a4c1ab9175ba1a9759bfd76cfb17d39cfa4452",
+    "jinja2/debug.py": "096bc1f244a6afda005eb34691269163f36ce2e7e360cdd47643fb79cd9749be",
+    "jinja2/defaults.py": "439f65a753addb984ea109100be8d5023d88ab9e71113c062a15cdd8a3c4122d",
+    "jinja2/environment.py": "f3f16719d606a5b5d901142785389cf581f1677adfb1936e3a2ee22b4b1d6d52",
+    "jinja2/exceptions.py": "261628b8021baec37aec0f0f8e2c6bfae3a30f59bffa1a0c7cd5d99f3f67bdb7",
+    "jinja2/ext.py": "f95350c0a14f7dc897d35b643ef9a4a9948e1aad2f7ba9c5604c40c04a79d3aa",
+    "jinja2/filters.py": "06ba8e0756f240b16115a1b2b74f0c95d7137885a95f6df183859f5afaea452d",
+    "jinja2/idtracking.py": "366712a90c61ccf966ee055271f8096bc88ef5853af7c10d38f5e69526eae364",
+    "jinja2/lexer.py": "74c35205eb6c7eb8dbe96d54e1c617fae2e35d721c9549c22c310bd849d3bf0f",
+    "jinja2/loaders.py": "246fc37b386233de2b7cdd54f13914de606174c0c8abd4a77c4d2765c36d663b",
+    "jinja2/meta.py": "18257baeb1ec0e0600146b07bcb3e037d9e6764f7b0b447b28b04a5c9dc15eaa",
+    "jinja2/nativetypes.py": "5334f0635bd84ba330974e96c1748530d9fb29cd99a9f1495579ea6231265c7b",
+    "jinja2/nodes.py": "1daff056f97ca36ac5d68f635963482b3fab1dd7519fce6c758364549dbdceb9",
+    "jinja2/optimizer.py": "5bed963c6d2a9482866667584089947ac6f36c2ce33fcf521d946b143139a555",
+    "jinja2/parser.py": "b7ce761ed4acf5d5be39d1992fe5e4a069f2e01870e9840324a39c84d6b91f1b",
+    "jinja2/runtime.py": "55833225f3860e962ba8f42e069e0c2ea5aab01d8e6a76d2794be231a39217bb",
+    "jinja2/sandbox.py": "270e66b5ac7495e04b94d3c8e7a683c2a3c972375ce383e2a1cd20de3c4d4a20",
+    "jinja2/tests.py": "3f676caed5571ee9053951d50f912f517435dbaef5d670a53a7e2320199c5a17",
+    "jinja2/utils.py": "816683cd645b0d563f8d23dd17d77e511919ba849eda728750e6d20bdcfd1a25",
+    "jinja2/visitor.py": "f10c81d61a259d3017c9d843f056c70e58f7beb6e85fa9c8f09d4c81f5e28897"
+  },
+  "quac_checksums": {
+    "quac/main.py": "5ffabb5979cbe11fcc73400e88683f167609c96730c6c58e650ffc08c03b9b97",
+    "quac/type_inference.py": "da5abd79d8d7a8467b4f94dd16f98f2327803eaf0d8caab6556557662dd5346d"
+  },
+  "platform_exclusions": [],
+  "duplicate_scopes": [
+    {
+      "scope": [
+        "jinja2.environment",
+        "Environment",
+        "compile"
+      ],
+      "file": "jinja2/environment.py",
+      "line": 707,
+      "annotated_parameters": [
+        "source",
+        "name",
+        "filename",
+        "raw",
+        "defer_init"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.environment",
+        "Environment",
+        "compile"
+      ],
+      "file": "jinja2/environment.py",
+      "line": 718,
+      "annotated_parameters": [
+        "source",
+        "name",
+        "filename",
+        "raw",
+        "defer_init"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.environment",
+        "Environment",
+        "compile"
+      ],
+      "file": "jinja2/environment.py",
+      "line": 729,
+      "annotated_parameters": [
+        "source",
+        "name",
+        "filename",
+        "raw",
+        "defer_init"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.filters",
+        "global",
+        "do_reverse"
+      ],
+      "file": "jinja2/filters.py",
+      "line": 1345,
+      "annotated_parameters": [
+        "value"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.filters",
+        "global",
+        "do_reverse"
+      ],
+      "file": "jinja2/filters.py",
+      "line": 1350,
+      "annotated_parameters": [
+        "value"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.filters",
+        "global",
+        "do_reverse"
+      ],
+      "file": "jinja2/filters.py",
+      "line": 1354,
+      "annotated_parameters": [
+        "value"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.filters",
+        "global",
+        "sync_do_map"
+      ],
+      "file": "jinja2/filters.py",
+      "line": 1404,
+      "annotated_parameters": [
+        "context",
+        "value",
+        "name",
+        "args",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.filters",
+        "global",
+        "sync_do_map"
+      ],
+      "file": "jinja2/filters.py",
+      "line": 1411,
+      "annotated_parameters": [
+        "context",
+        "value",
+        "attribute",
+        "default"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.filters",
+        "global",
+        "sync_do_map"
+      ],
+      "file": "jinja2/filters.py",
+      "line": 1422,
+      "annotated_parameters": [
+        "context",
+        "value",
+        "args",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.filters",
+        "global",
+        "do_map"
+      ],
+      "file": "jinja2/filters.py",
+      "line": 1472,
+      "annotated_parameters": [
+        "context",
+        "value",
+        "name",
+        "args",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.filters",
+        "global",
+        "do_map"
+      ],
+      "file": "jinja2/filters.py",
+      "line": 1483,
+      "annotated_parameters": [
+        "context",
+        "value",
+        "attribute",
+        "default"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.filters",
+        "global",
+        "do_map"
+      ],
+      "file": "jinja2/filters.py",
+      "line": 1494,
+      "annotated_parameters": [
+        "context",
+        "value",
+        "args",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.parser",
+        "Parser",
+        "parse_assign_target"
+      ],
+      "file": "jinja2/parser.py",
+      "line": 456,
+      "annotated_parameters": [
+        "with_tuple",
+        "name_only"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.parser",
+        "Parser",
+        "parse_assign_target"
+      ],
+      "file": "jinja2/parser.py",
+      "line": 462,
+      "annotated_parameters": [
+        "with_tuple",
+        "name_only",
+        "extra_end_rules",
+        "with_namespace"
+      ]
+    },
+    {
+      "scope": [
+        "jinja2.parser",
+        "Parser",
+        "parse_assign_target"
+      ],
+      "file": "jinja2/parser.py",
+      "line": 471,
+      "annotated_parameters": [
+        "with_tuple",
+        "name_only",
+        "extra_end_rules",
+        "with_namespace"
+      ]
+    }
+  ],
+  "failed_module_imports": [],
+  "source_dependency_exports": {},
+  "quac_total_slots": 1859,
+  "native_and_instrumented_differences": 26,
+  "native_exact_top1": 194,
+  "reconstructed_rank1_disagreements": [],
+  "reference_exclusions": {
+    "trivial_annotation": 157,
+    "failed_module_import": 0,
+    "nonunique_parameter_identities": 24
+  },
+  "all_parameters": {
+    "scored_parameters": 978,
+    "parameters_with_candidates": 526,
+    "parameters_with_multiple_candidates": 320,
+    "full_types": {
+      "denominator": 978,
+      "top1": 194,
+      "top5": 229,
+      "wrong_top1_correct_at_ranks_2_to_5": 35,
+      "rescued_by_rank": {
+        "2": 23,
+        "3": 1,
+        "4": 4,
+        "5": 7
+      }
+    },
+    "outer_classes": {
+      "denominator": 703,
+      "top1": 204,
+      "top5": 251,
+      "wrong_top1_correct_at_ranks_2_to_5": 47,
+      "rescued_by_rank": {
+        "2": 23,
+        "3": 2,
+        "4": 13,
+        "5": 9
+      }
+    }
+  },
+  "multiple_candidate_parameters": {
+    "scored_parameters": 320,
+    "parameters_with_candidates": 320,
+    "parameters_with_multiple_candidates": 320,
+    "full_types": {
+      "denominator": 320,
+      "top1": 81,
+      "top5": 116,
+      "wrong_top1_correct_at_ranks_2_to_5": 35,
+      "rescued_by_rank": {
+        "2": 23,
+        "3": 1,
+        "4": 4,
+        "5": 7
+      }
+    },
+    "outer_classes": {
+      "denominator": 235,
+      "top1": 86,
+      "top5": 133,
+      "wrong_top1_correct_at_ranks_2_to_5": 47,
+      "rescued_by_rank": {
+        "2": 23,
+        "3": 2,
+        "4": 13,
+        "5": 9
+      }
+    }
+  },
+  "static_rules": {
+    "baseline_exact": 194,
+    "gate_positions": 320,
+    "static_exact": 194,
+    "rules_changed_rank": 0,
+    "repairs": 0,
+    "regressions": 0,
+    "top5_opportunities": 35,
+    "remaining_top5_opportunities": 35,
+    "model_eligible_after_rules": 320,
+    "model_opportunities_after_rules": 35,
+    "constructor_evidence": 0,
+    "usage_rejected_a_candidate": 0,
+    "usage_known_for_a_candidate": 3,
+    "decisions_unresolved": 320
+  },
+  "api_requests": 0
+}

@@ -1,0 +1,55 @@
+{
+  "dataset": "pre_commit",
+  "module": "pre_commit",
+  "version": "3.3.3",
+  "verification": "local_abstention_replay",
+  "api_requests": 0,
+  "collection_sha256": {
+    "manifest.json": "3509851ae666fa479c0b6db80a20d1a30261e1ab9c0bfec710cc143bf48ba7f5",
+    "native.json": "fa973d78a00be3b14d9afe6abaaaf1218e0abd4482d40a1e40ed74ed47da8bc9",
+    "instrumented.json": "e0683bb2c254fe3225dc9a4807623ca9450f7a937ac18be78bd55867c0b5c412",
+    "candidates.json": "12de14822f01c5a074fae7b3b3a62f8c7e22874a42b4ff138f82445a3f74effa"
+  },
+  "scores": {
+    "scored": 531,
+    "eligible": 173,
+    "recoverable": 31,
+    "at_risk": 43,
+    "eligible_without_exact_candidate": 99,
+    "arms": {
+      "baseline": {
+        "exact": 105,
+        "with_prediction": 269,
+        "eligible_exact": 43
+      },
+      "static": {
+        "exact": 107,
+        "with_prediction": 269,
+        "eligible_exact": 43
+      },
+      "hybrid": {
+        "exact": 107,
+        "with_prediction": 269,
+        "eligible_exact": 43
+      }
+    },
+    "eligible_status_counts": {
+      "abstained": 173
+    },
+    "static_vs_baseline": {
+      "repairs": 2,
+      "regressions": 0,
+      "net": 2
+    },
+    "hybrid_vs_static": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "hybrid_vs_baseline": {
+      "repairs": 2,
+      "regressions": 0,
+      "net": 2
+    }
+  }
+}

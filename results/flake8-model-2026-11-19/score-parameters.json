@@ -1,0 +1,6224 @@
+[
+  {
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "_extract_syntax_information",
+      "exception"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 429
+    },
+    "gold_annotation": "Exception",
+    "candidate_types": [
+      "re.PatternError",
+      "importlib.metadata.PackageNotFoundError",
+      "multiprocessing.pool.RemoteTraceback",
+      "inspect.ClassFoundException",
+      "tokenize.TokenError"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 5,
+    "baseline_type": "re.PatternError",
+    "static_type": "re.PatternError",
+    "hybrid_type": "tokenize.TokenError",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "check_physical_eol",
+      "prev_physical"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 623
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "check_physical_eol",
+      "token"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 623
+    },
+    "gold_annotation": "processor._Token",
+    "candidate_types": [
+      "_typeshed.SupportsGetItem[builtins.int, builtins.str]",
+      "_typeshed.SupportsItemAccess[builtins.int, builtins.str]",
+      "enum.Enum",
+      "typing.Sequence[builtins.str]",
+      "builtins.tuple"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 5,
+    "baseline_type": "_typeshed.SupportsGetItem[builtins.int, builtins.str]",
+    "static_type": "_typeshed.SupportsGetItem[builtins.int, builtins.str]",
+    "hybrid_type": "builtins.tuple",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "report",
+      "column"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 386
+    },
+    "gold_annotation": "int",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "report",
+      "error_code"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 384
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "report",
+      "line_number"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 385
+    },
+    "gold_annotation": "int",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "report",
+      "text"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 387
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "re.Pattern",
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString"
+    ],
+    "exact_ranks": [
+      2
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 2,
+    "baseline_type": "re.Pattern",
+    "static_type": "re.Pattern",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": true,
+    "recoverable": true,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "Manager",
+      "is_path_excluded",
+      "path"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 165
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "Manager",
+      "make_checkers",
+      "paths"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 188
+    },
+    "gold_annotation": "Optional[List[str]]",
+    "candidate_types": [
+      "builtins.list[builtins.str]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.list[builtins.str]",
+    "static_type": "builtins.list[builtins.str]",
+    "hybrid_type": "builtins.list[builtins.str]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "global",
+      "_try_initialize_processpool",
+      "job_count"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 660
+    },
+    "gold_annotation": "int",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "global",
+      "find_offset",
+      "mapping"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 691
+    },
+    "gold_annotation": "processor._LogicalMapping",
+    "candidate_types": [
+      "itertools.combinations[_typeshed.SupportsGetItem[builtins.int, builtins.int]]",
+      "itertools.cycle[_typeshed.SupportsGetItem[builtins.int, builtins.int]]",
+      "itertools.permutations",
+      "itertools.count[_typeshed.SupportsGetItem[builtins.int, builtins.int]]",
+      "itertools.pairwise[_typeshed.SupportsGetItem[builtins.int, builtins.int]]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "itertools.combinations[_typeshed.SupportsGetItem[builtins.int, builtins.int]]",
+    "static_type": "itertools.combinations[_typeshed.SupportsGetItem[builtins.int, builtins.int]]",
+    "hybrid_type": "itertools.combinations[_typeshed.SupportsGetItem[builtins.int, builtins.int]]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "global",
+      "find_offset",
+      "offset"
+    ],
+    "original_source": {
+      "file": "flake8/checker.py",
+      "line": 691
+    },
+    "gold_annotation": "int",
+    "candidate_types": [
+      "builtins.int",
+      "re._ZeroSentinel",
+      "numbers.Integral",
+      "enum.IntEnum",
+      "enum.IntFlag"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.int",
+    "static_type": "builtins.int",
+    "hybrid_type": "builtins.int",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "FailedToLoadPlugin",
+      "__init__",
+      "exception"
+    ],
+    "original_source": {
+      "file": "flake8/exceptions.py",
+      "line": 22
+    },
+    "gold_annotation": "Exception",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "FailedToLoadPlugin",
+      "__init__",
+      "plugin_name"
+    ],
+    "original_source": {
+      "file": "flake8/exceptions.py",
+      "line": 22
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "PluginExecutionFailed",
+      "__init__",
+      "exception"
+    ],
+    "original_source": {
+      "file": "flake8/exceptions.py",
+      "line": 60
+    },
+    "gold_annotation": "Exception",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "PluginExecutionFailed",
+      "__init__",
+      "plugin"
+    ],
+    "original_source": {
+      "file": "flake8/exceptions.py",
+      "line": 60
+    },
+    "gold_annotation": "Dict[str, str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "PluginRequestedUnknownParameters",
+      "__init__",
+      "exception"
+    ],
+    "original_source": {
+      "file": "flake8/exceptions.py",
+      "line": 41
+    },
+    "gold_annotation": "Exception",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "PluginRequestedUnknownParameters",
+      "__init__",
+      "plugin"
+    ],
+    "original_source": {
+      "file": "flake8/exceptions.py",
+      "line": 41
+    },
+    "gold_annotation": "Dict[str, str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "__init__",
+      "options"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/base.py",
+      "line": 38
+    },
+    "gold_annotation": "argparse.Namespace",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "_write",
+      "output"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/base.py",
+      "line": 182
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "json.encoder.JSONEncoder",
+      "_typeshed.SupportsAdd",
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum"
+    ],
+    "exact_ranks": [
+      3
+    ],
+    "static_rule": "local_usage",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 3,
+    "hybrid_rank": 3,
+    "baseline_type": "json.encoder.JSONEncoder",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": false,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "beginning",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/base.py",
+      "line": 59
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "finished",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/base.py",
+      "line": 67
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "format",
+      "error"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/base.py",
+      "line": 102
+    },
+    "gold_annotation": "'Violation'",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "handle",
+      "error"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/base.py",
+      "line": 85
+    },
+    "gold_annotation": "'Violation'",
+    "candidate_types": [
+      "flake8.style_guide.Violation"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.style_guide.Violation",
+    "static_type": "flake8.style_guide.Violation",
+    "hybrid_type": "flake8.style_guide.Violation",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "show_benchmarks",
+      "benchmarks"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/base.py",
+      "line": 130
+    },
+    "gold_annotation": "List[Tuple[str, float]]",
+    "candidate_types": [
+      "itertools.combinations[builtins.tuple[typing.Any, builtins.int]]",
+      "itertools.cycle[builtins.tuple[typing.Any, builtins.int]]",
+      "itertools.permutations",
+      "itertools.count[builtins.tuple[typing.Any, builtins.int]]",
+      "itertools.pairwise[builtins.tuple[typing.Any, builtins.int]]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "itertools.combinations[builtins.tuple[typing.Any, builtins.int]]",
+    "static_type": "itertools.combinations[builtins.tuple[typing.Any, builtins.int]]",
+    "hybrid_type": "itertools.combinations[builtins.tuple[typing.Any, builtins.int]]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "show_source",
+      "error"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/base.py",
+      "line": 151
+    },
+    "gold_annotation": "'Violation'",
+    "candidate_types": [
+      "flake8.style_guide.Violation"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.style_guide.Violation",
+    "static_type": "flake8.style_guide.Violation",
+    "hybrid_type": "flake8.style_guide.Violation",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "show_statistics",
+      "statistics"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/base.py",
+      "line": 121
+    },
+    "gold_annotation": "'Statistics'",
+    "candidate_types": [
+      "flake8.statistics.Statistics"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.statistics.Statistics",
+    "static_type": "flake8.statistics.Statistics",
+    "hybrid_type": "flake8.statistics.Statistics",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "write",
+      "line"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/base.py",
+      "line": 189
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [
+      "json.encoder.JSONEncoder",
+      "_typeshed.SupportsAdd",
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 3,
+    "baseline_type": "json.encoder.JSONEncoder",
+    "static_type": "json.encoder.JSONEncoder",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "write",
+      "source"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/base.py",
+      "line": 189
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [
+      "json.encoder.JSONEncoder",
+      "_typeshed.SupportsAdd",
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 3,
+    "baseline_type": "json.encoder.JSONEncoder",
+    "static_type": "json.encoder.JSONEncoder",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.default",
+      "FilenameOnly",
+      "format",
+      "error"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/default.py",
+      "line": 78
+    },
+    "gold_annotation": "'Violation'",
+    "candidate_types": [
+      "flake8.style_guide.StyleGuide",
+      "signal.itimer_error",
+      "logging.LogRecord",
+      "flake8.formatting.base.BaseFormatter",
+      "flake8.formatting.default.FilenameOnly"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.style_guide.StyleGuide",
+    "static_type": "flake8.style_guide.StyleGuide",
+    "hybrid_type": "flake8.style_guide.StyleGuide",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.default",
+      "FilenameOnly",
+      "show_source",
+      "error"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/default.py",
+      "line": 75
+    },
+    "gold_annotation": "'Violation'",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.default",
+      "Nothing",
+      "format",
+      "error"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/default.py",
+      "line": 90
+    },
+    "gold_annotation": "'Violation'",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.default",
+      "Nothing",
+      "show_source",
+      "error"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/default.py",
+      "line": 93
+    },
+    "gold_annotation": "'Violation'",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.formatting.default",
+      "SimpleFormatter",
+      "format",
+      "error"
+    ],
+    "original_source": {
+      "file": "flake8/formatting/default.py",
+      "line": 30
+    },
+    "gold_annotation": "'Violation'",
+    "candidate_types": [
+      "flake8.style_guide.Violation",
+      "flake8.statistics.Key",
+      "flake8.style_guide.StyleGuide",
+      "signal.itimer_error",
+      "logging.LogRecord"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.style_guide.Violation",
+    "static_type": "flake8.style_guide.Violation",
+    "hybrid_type": "flake8.style_guide.Violation",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "_run",
+      "argv"
+    ],
+    "original_source": {
+      "file": "flake8/main/application.py",
+      "line": 362
+    },
+    "gold_annotation": "List[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "find_plugins",
+      "config_finder"
+    ],
+    "original_source": {
+      "file": "flake8/main/application.py",
+      "line": 144
+    },
+    "gold_annotation": "config.ConfigFileFinder",
+    "candidate_types": [
+      "flake8.options.config.ConfigFileFinder",
+      "flake8.options.config.ConfigParser"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.options.config.ConfigFileFinder",
+    "static_type": "flake8.options.config.ConfigFileFinder",
+    "hybrid_type": "flake8.options.config.ConfigFileFinder",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "initialize",
+      "argv"
+    ],
+    "original_source": {
+      "file": "flake8/main/application.py",
+      "line": 327
+    },
+    "gold_annotation": "List[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "make_formatter",
+      "formatter_class"
+    ],
+    "original_source": {
+      "file": "flake8/main/application.py",
+      "line": 222
+    },
+    "gold_annotation": "Optional[Type['BaseFormatter']]",
+    "candidate_types": [
+      "weakref.ReferenceType",
+      "operator.attrgetter",
+      "typing.Callable[[typing.Any], typing.Any]",
+      "operator.itemgetter",
+      "functools.partial"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 3,
+    "baseline_type": "weakref.ReferenceType",
+    "static_type": "weakref.ReferenceType",
+    "hybrid_type": "typing.Callable[[typing.Any], typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "parse_configuration_and_cli",
+      "argv"
+    ],
+    "original_source": {
+      "file": "flake8/main/application.py",
+      "line": 177
+    },
+    "gold_annotation": "List[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "parse_configuration_and_cli",
+      "config_finder"
+    ],
+    "original_source": {
+      "file": "flake8/main/application.py",
+      "line": 176
+    },
+    "gold_annotation": "config.ConfigFileFinder",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "parse_preliminary_options",
+      "argv"
+    ],
+    "original_source": {
+      "file": "flake8/main/application.py",
+      "line": 102
+    },
+    "gold_annotation": "List[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "run",
+      "argv"
+    ],
+    "original_source": {
+      "file": "flake8/main/application.py",
+      "line": 367
+    },
+    "gold_annotation": "List[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "run_checks",
+      "files"
+    ],
+    "original_source": {
+      "file": "flake8/main/application.py",
+      "line": 256
+    },
+    "gold_annotation": "Optional[List[str]]",
+    "candidate_types": [
+      "builtins.list[typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.list[typing.Any]",
+    "static_type": "builtins.list[typing.Any]",
+    "hybrid_type": "builtins.list[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.main.cli",
+      "global",
+      "main",
+      "argv"
+    ],
+    "original_source": {
+      "file": "flake8/main/cli.py",
+      "line": 9
+    },
+    "gold_annotation": "Optional[List[str]]",
+    "candidate_types": [
+      "typing.Sequence[typing.Any]",
+      "builtins.range",
+      "typing.MutableSequence[typing.Any]",
+      "builtins.tuple",
+      "typing.Mapping[typing.Any, typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "typing.Sequence[typing.Any]",
+    "static_type": "typing.Sequence[typing.Any]",
+    "hybrid_type": "typing.Sequence[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.main.options",
+      "JobsArgument",
+      "__init__",
+      "arg"
+    ],
+    "original_source": {
+      "file": "flake8/main/options.py",
+      "line": 66
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.main.options",
+      "global",
+      "register_preliminary_options",
+      "parser"
+    ],
+    "original_source": {
+      "file": "flake8/main/options.py",
+      "line": 9
+    },
+    "gold_annotation": "argparse.ArgumentParser",
+    "candidate_types": [
+      "argparse._ActionsContainer",
+      "argparse._ArgumentGroup",
+      "argparse.HelpFormatter",
+      "argparse.ArgumentParser"
+    ],
+    "exact_ranks": [
+      4
+    ],
+    "static_rule": "unique_constructor",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 4,
+    "hybrid_rank": 4,
+    "baseline_type": "argparse._ActionsContainer",
+    "static_type": "argparse.ArgumentParser",
+    "hybrid_type": "argparse.ArgumentParser",
+    "baseline_exact": false,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.aggregator",
+      "global",
+      "aggregate_options",
+      "argv"
+    ],
+    "original_source": {
+      "file": "flake8/options/aggregator.py",
+      "line": 20
+    },
+    "gold_annotation": "List[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.aggregator",
+      "global",
+      "aggregate_options",
+      "config_finder"
+    ],
+    "original_source": {
+      "file": "flake8/options/aggregator.py",
+      "line": 19
+    },
+    "gold_annotation": "config.ConfigFileFinder",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.aggregator",
+      "global",
+      "aggregate_options",
+      "manager"
+    ],
+    "original_source": {
+      "file": "flake8/options/aggregator.py",
+      "line": 18
+    },
+    "gold_annotation": "OptionManager",
+    "candidate_types": [
+      "flake8.options.manager.OptionManager",
+      "flake8.options.config.ConfigParser",
+      "argparse.ArgumentParser"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.options.manager.OptionManager",
+    "static_type": "flake8.options.manager.OptionManager",
+    "hybrid_type": "flake8.options.manager.OptionManager",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.options.config",
+      "ConfigFileFinder",
+      "__init__",
+      "config_file"
+    ],
+    "original_source": {
+      "file": "flake8/options/config.py",
+      "line": 24
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.config",
+      "ConfigFileFinder",
+      "__init__",
+      "extra_config_files"
+    ],
+    "original_source": {
+      "file": "flake8/options/config.py",
+      "line": 23
+    },
+    "gold_annotation": "Optional[List[str]]",
+    "candidate_types": [
+      "builtins.list[typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.list[typing.Any]",
+    "static_type": "builtins.list[typing.Any]",
+    "hybrid_type": "builtins.list[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.config",
+      "ConfigFileFinder",
+      "__init__",
+      "ignore_config_files"
+    ],
+    "original_source": {
+      "file": "flake8/options/config.py",
+      "line": 25
+    },
+    "gold_annotation": "bool",
+    "candidate_types": [
+      "builtins.bool"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.bool",
+    "static_type": "builtins.bool",
+    "hybrid_type": "builtins.bool",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.config",
+      "ConfigFileFinder",
+      "__init__",
+      "program_name"
+    ],
+    "original_source": {
+      "file": "flake8/options/config.py",
+      "line": 22
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.config",
+      "ConfigFileFinder",
+      "_read_config",
+      "files"
+    ],
+    "original_source": {
+      "file": "flake8/options/config.py",
+      "line": 59
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.config",
+      "ConfigFileFinder",
+      "cli_config",
+      "files"
+    ],
+    "original_source": {
+      "file": "flake8/options/config.py",
+      "line": 81
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "action"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 106
+    },
+    "gold_annotation": "Union[str, Type[argparse.Action], _ARG]",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "callback"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 116
+    },
+    "gold_annotation": "Union[Callable[..., Any], _ARG]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "callback_args"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 117
+    },
+    "gold_annotation": "Union[Sequence[Any], _ARG]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "callback_kwargs"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 118
+    },
+    "gold_annotation": "Union[Mapping[str, Any], _ARG]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "choices"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 112
+    },
+    "gold_annotation": "Union[Sequence[Any], _ARG]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "comma_separated_list"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 123
+    },
+    "gold_annotation": "bool",
+    "candidate_types": [
+      "builtins.bool"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.bool",
+    "static_type": "builtins.bool",
+    "hybrid_type": "builtins.bool",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "const"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 111
+    },
+    "gold_annotation": "Union[Any, _ARG]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "default"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 107
+    },
+    "gold_annotation": "Union[Any, _ARG]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "dest"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 109
+    },
+    "gold_annotation": "Union[str, _ARG]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "help"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 113
+    },
+    "gold_annotation": "Union[str, _ARG]",
+    "candidate_types": [
+      "enum.Enum",
+      "typing.Collection[builtins.str]",
+      "inspect.Signature",
+      "collections._OrderedDictValuesView",
+      "inspect.Parameter"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 2,
+    "baseline_type": "enum.Enum",
+    "static_type": "enum.Enum",
+    "hybrid_type": "typing.Collection[builtins.str]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "long_option_name"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 104
+    },
+    "gold_annotation": "Union[str, _ARG]",
+    "candidate_types": [
+      "typing.Sequence[typing.Any]",
+      "builtins.range",
+      "typing.MutableSequence[typing.Any]",
+      "builtins.tuple",
+      "typing.Mapping[typing.Any, typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "abstained",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "typing.Sequence[typing.Any]",
+    "static_type": "typing.Sequence[typing.Any]",
+    "hybrid_type": "typing.Sequence[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "metavar"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 114
+    },
+    "gold_annotation": "Union[str, _ARG]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "nargs"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 110
+    },
+    "gold_annotation": "Union[int, str, _ARG]",
+    "candidate_types": [
+      "builtins.int"
+    ],
+    "exact_ranks": [],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.int",
+    "static_type": "builtins.int",
+    "hybrid_type": "builtins.int",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "normalize_paths"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 124
+    },
+    "gold_annotation": "bool",
+    "candidate_types": [
+      "builtins.bool"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.bool",
+    "static_type": "builtins.bool",
+    "hybrid_type": "builtins.bool",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "parse_from_config"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 122
+    },
+    "gold_annotation": "bool",
+    "candidate_types": [
+      "builtins.bool"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.bool",
+    "static_type": "builtins.bool",
+    "hybrid_type": "builtins.bool",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "required"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 120
+    },
+    "gold_annotation": "Union[bool, _ARG]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "short_option_name"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 103
+    },
+    "gold_annotation": "Union[str, _ARG]",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "type"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 108
+    },
+    "gold_annotation": "Union[str, Callable[..., Any], _ARG]",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "normalize",
+      "normalize_args"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 300
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "normalize_from_setuptools",
+      "value"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 314
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "typing.ByteString",
+      "collections.UserString",
+      "enum.StrEnum"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "__init__",
+      "parents"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 355
+    },
+    "gold_annotation": "Optional[List[argparse.ArgumentParser]]",
+    "candidate_types": [
+      "builtins.list[typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.list[typing.Any]",
+    "static_type": "builtins.list[typing.Any]",
+    "hybrid_type": "builtins.list[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "__init__",
+      "prog"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 352
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "__init__",
+      "usage"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 354
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "__init__",
+      "version"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 353
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "extend_default_ignore",
+      "error_codes"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 444
+    },
+    "gold_annotation": "Sequence[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "extend_default_select",
+      "error_codes"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 454
+    },
+    "gold_annotation": "Sequence[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "generate_versions",
+      "format_str"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 465
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "generate_versions",
+      "join_on"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 465
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "group",
+      "name"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 392
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "parse_args",
+      "args"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 488
+    },
+    "gold_annotation": "Optional[List[str]]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "parse_args",
+      "values"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 489
+    },
+    "gold_annotation": "Optional[argparse.Namespace]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "parse_known_args",
+      "args"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 501
+    },
+    "gold_annotation": "Optional[List[str]]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "register_plugin",
+      "local"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 513
+    },
+    "gold_annotation": "bool",
+    "candidate_types": [
+      "builtins.bool"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.bool",
+    "static_type": "builtins.bool",
+    "hybrid_type": "builtins.bool",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "register_plugin",
+      "name"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 513
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "register_plugin",
+      "version"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 513
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "remove_from_default_ignore",
+      "error_codes"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 426
+    },
+    "gold_annotation": "Sequence[str]",
+    "candidate_types": [
+      "itertools.combinations[typing.Any]",
+      "itertools.cycle[typing.Any]",
+      "itertools.permutations",
+      "itertools.count[typing.Any]",
+      "itertools.pairwise[typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "abstained",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "itertools.combinations[typing.Any]",
+    "static_type": "itertools.combinations[typing.Any]",
+    "hybrid_type": "itertools.combinations[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "_CallbackAction",
+      "__call__",
+      "namespace"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 59
+    },
+    "gold_annotation": "argparse.Namespace",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "_CallbackAction",
+      "__call__",
+      "option_string"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 61
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "_CallbackAction",
+      "__call__",
+      "parser"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 58
+    },
+    "gold_annotation": "argparse.ArgumentParser",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "_CallbackAction",
+      "__call__",
+      "values"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 60
+    },
+    "gold_annotation": "Optional[Union[Sequence[str], str]]",
+    "candidate_types": [
+      "builtins.list[typing.Any]",
+      "functools._HashedSeq",
+      "collections.UserList[typing.Any]",
+      "typing.MutableSequence[typing.Any]",
+      "collections.deque[typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.list[typing.Any]",
+    "static_type": "builtins.list[typing.Any]",
+    "hybrid_type": "builtins.list[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "global",
+      "_flake8_normalize",
+      "args"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 78
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "global",
+      "_flake8_normalize",
+      "kwargs"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 78
+    },
+    "gold_annotation": "bool",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "global",
+      "_flake8_normalize",
+      "value"
+    ],
+    "original_source": {
+      "file": "flake8/options/manager.py",
+      "line": 78
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "typing.ByteString",
+      "collections.UserString",
+      "enum.StrEnum"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.plugins.manager",
+      "PluginManager",
+      "__init__",
+      "local_plugins"
+    ],
+    "original_source": {
+      "file": "flake8/plugins/manager.py",
+      "line": 230
+    },
+    "gold_annotation": "Optional[List[str]]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.plugins.manager",
+      "PluginManager",
+      "__init__",
+      "namespace"
+    ],
+    "original_source": {
+      "file": "flake8/plugins/manager.py",
+      "line": 230
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "__init__",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 64
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "__init__",
+      "lines"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 66
+    },
+    "gold_annotation": "Optional[List[str]]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "__init__",
+      "options"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 65
+    },
+    "gold_annotation": "argparse.Namespace",
+    "candidate_types": [
+      "flake8.processor.FileProcessor"
+    ],
+    "exact_ranks": [],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.processor.FileProcessor",
+    "static_type": "flake8.processor.FileProcessor",
+    "hybrid_type": "flake8.processor.FileProcessor",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "_noqa_line_range",
+      "max_line"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 275
+    },
+    "gold_annotation": "int",
+    "candidate_types": [
+      "builtins.int"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.int",
+    "static_type": "builtins.int",
+    "hybrid_type": "builtins.int",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "_noqa_line_range",
+      "min_line"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 275
+    },
+    "gold_annotation": "int",
+    "candidate_types": [
+      "builtins.int"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.int",
+    "static_type": "builtins.int",
+    "hybrid_type": "builtins.int",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "inside_multiline",
+      "line_number"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 138
+    },
+    "gold_annotation": "int",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "keyword_arguments_for",
+      "arguments"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 245
+    },
+    "gold_annotation": "Optional[Dict[str, Any]]",
+    "candidate_types": [
+      "builtins.dict[typing.Any, typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.dict[typing.Any, typing.Any]",
+    "static_type": "builtins.dict[typing.Any, typing.Any]",
+    "hybrid_type": "builtins.dict[typing.Any, typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "keyword_arguments_for",
+      "parameters"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 244
+    },
+    "gold_annotation": "Dict[str, bool]",
+    "candidate_types": [
+      "typing.Mapping[typing.Any, typing.Any]",
+      "typing.MutableMapping[typing.Any, typing.Any]",
+      "builtins.dict[typing.Any, typing.Any]",
+      "configparser.ConverterMapping",
+      "configparser.SectionProxy"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "typing.Mapping[typing.Any, typing.Any]",
+    "static_type": "typing.Mapping[typing.Any, typing.Any]",
+    "hybrid_type": "typing.Mapping[typing.Any, typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "noqa_line_for",
+      "line_number"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 280
+    },
+    "gold_annotation": "int",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "split_line",
+      "token"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 233
+    },
+    "gold_annotation": "_Token",
+    "candidate_types": [
+      "_typeshed.SupportsGetItem[builtins.int, re.Pattern]",
+      "_typeshed.SupportsItemAccess[builtins.int, re.Pattern]",
+      "enum.Enum",
+      "typing.Sequence[re.Pattern]",
+      "builtins.tuple"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "_typeshed.SupportsGetItem[builtins.int, re.Pattern]",
+    "static_type": "_typeshed.SupportsGetItem[builtins.int, re.Pattern]",
+    "hybrid_type": "_typeshed.SupportsGetItem[builtins.int, re.Pattern]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "update_checker_state_for",
+      "plugin"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 166
+    },
+    "gold_annotation": "Dict[str, Any]",
+    "candidate_types": [
+      "_typeshed.SupportsGetItem[builtins.str, typing.Collection[builtins.str]]",
+      "_typeshed.SupportsItemAccess[builtins.str, typing.Collection[builtins.str]]",
+      "enum.Enum",
+      "typing.Sequence[typing.Collection[builtins.str]]",
+      "builtins.tuple"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "_typeshed.SupportsGetItem[builtins.str, typing.Collection[builtins.str]]",
+    "static_type": "_typeshed.SupportsGetItem[builtins.str, typing.Collection[builtins.str]]",
+    "hybrid_type": "_typeshed.SupportsGetItem[builtins.str, typing.Collection[builtins.str]]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "update_state",
+      "mapping"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 158
+    },
+    "gold_annotation": "_LogicalMapping",
+    "candidate_types": [
+      "_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, builtins.tuple[builtins.int, builtins.int]]]",
+      "_typeshed.SupportsItemAccess[builtins.int, _typeshed.SupportsGetItem[builtins.int, builtins.tuple[builtins.int, builtins.int]]]",
+      "enum.Enum",
+      "typing.Sequence[_typeshed.SupportsGetItem[builtins.int, builtins.tuple[builtins.int, builtins.int]]]",
+      "builtins.tuple"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, builtins.tuple[builtins.int, builtins.int]]]",
+    "static_type": "_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, builtins.tuple[builtins.int, builtins.int]]]",
+    "hybrid_type": "_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, builtins.tuple[builtins.int, builtins.int]]]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "global",
+      "count_parentheses",
+      "current_parentheses_count"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 408
+    },
+    "gold_annotation": "int",
+    "candidate_types": [
+      "builtins.int"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.int",
+    "static_type": "builtins.int",
+    "hybrid_type": "builtins.int",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "global",
+      "count_parentheses",
+      "token_text"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 408
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "global",
+      "expand_indent",
+      "line"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 430
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "global",
+      "is_eol_token",
+      "token"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 393
+    },
+    "gold_annotation": "_Token",
+    "candidate_types": [
+      "_typeshed.SupportsGetItem[builtins.int, typing.Sequence[builtins.int]]",
+      "_typeshed.SupportsItemAccess[builtins.int, typing.Sequence[builtins.int]]",
+      "enum.Enum",
+      "typing.Sequence[typing.Sequence[builtins.int]]",
+      "builtins.tuple"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "_typeshed.SupportsGetItem[builtins.int, typing.Sequence[builtins.int]]",
+    "static_type": "_typeshed.SupportsGetItem[builtins.int, typing.Sequence[builtins.int]]",
+    "hybrid_type": "_typeshed.SupportsGetItem[builtins.int, typing.Sequence[builtins.int]]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "global",
+      "is_multiline_string",
+      "token"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 398
+    },
+    "gold_annotation": "_Token",
+    "candidate_types": [
+      "_typeshed.SupportsGetItem[builtins.int, typing.Collection[builtins.str]]",
+      "_typeshed.SupportsItemAccess[builtins.int, typing.Collection[builtins.str]]",
+      "enum.Enum",
+      "typing.Sequence[typing.Collection[builtins.str]]",
+      "builtins.tuple"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "_typeshed.SupportsGetItem[builtins.int, typing.Collection[builtins.str]]",
+    "static_type": "_typeshed.SupportsGetItem[builtins.int, typing.Collection[builtins.str]]",
+    "hybrid_type": "_typeshed.SupportsGetItem[builtins.int, typing.Collection[builtins.str]]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "global",
+      "log_token",
+      "log"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 417
+    },
+    "gold_annotation": "logging.Logger",
+    "candidate_types": [
+      "logging.LoggerAdapter",
+      "logging.Logger"
+    ],
+    "exact_ranks": [
+      2
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "logging.LoggerAdapter",
+    "static_type": "logging.LoggerAdapter",
+    "hybrid_type": "logging.LoggerAdapter",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": true,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "global",
+      "log_token",
+      "token"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 417
+    },
+    "gold_annotation": "_Token",
+    "candidate_types": [
+      "_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, typing.Any]]",
+      "_typeshed.SupportsItemAccess[builtins.int, _typeshed.SupportsGetItem[builtins.int, typing.Any]]",
+      "enum.Enum",
+      "typing.Sequence[_typeshed.SupportsGetItem[builtins.int, typing.Any]]",
+      "builtins.tuple"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 5,
+    "baseline_type": "_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, typing.Any]]",
+    "static_type": "_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, typing.Any]]",
+    "hybrid_type": "builtins.tuple",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "global",
+      "mutate_string",
+      "text"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 450
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "typing.Sequence[typing.Any]",
+      "builtins.range",
+      "builtins.tuple",
+      "importlib.metadata.EntryPoints",
+      "typing.MutableSequence[typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "typing.Sequence[typing.Any]",
+    "static_type": "typing.Sequence[typing.Any]",
+    "hybrid_type": "typing.Sequence[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "global",
+      "token_is_newline",
+      "token"
+    ],
+    "original_source": {
+      "file": "flake8/processor.py",
+      "line": 403
+    },
+    "gold_annotation": "_Token",
+    "candidate_types": [
+      "_typeshed.SupportsGetItem[builtins.int, typing.Any]",
+      "_typeshed.SupportsItemAccess[builtins.int, typing.Any]",
+      "enum.Enum",
+      "typing.Sequence[typing.Any]",
+      "builtins.tuple"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 5,
+    "baseline_type": "_typeshed.SupportsGetItem[builtins.int, typing.Any]",
+    "static_type": "_typeshed.SupportsGetItem[builtins.int, typing.Any]",
+    "hybrid_type": "builtins.tuple",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Key",
+      "create_from",
+      "error"
+    ],
+    "original_source": {
+      "file": "flake8/statistics.py",
+      "line": 87
+    },
+    "gold_annotation": "'Violation'",
+    "candidate_types": [
+      "flake8.statistics.Key",
+      "flake8.style_guide.Violation",
+      "flake8.style_guide.StyleGuide",
+      "signal.itimer_error",
+      "logging.LogRecord"
+    ],
+    "exact_ranks": [
+      2
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 2,
+    "baseline_type": "flake8.statistics.Key",
+    "static_type": "flake8.statistics.Key",
+    "hybrid_type": "flake8.style_guide.Violation",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": true,
+    "recoverable": true,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Key",
+      "matches",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/statistics.py",
+      "line": 91
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Key",
+      "matches",
+      "prefix"
+    ],
+    "original_source": {
+      "file": "flake8/statistics.py",
+      "line": 91
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistic",
+      "__init__",
+      "count"
+    ],
+    "original_source": {
+      "file": "flake8/statistics.py",
+      "line": 119
+    },
+    "gold_annotation": "int",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistic",
+      "__init__",
+      "error_code"
+    ],
+    "original_source": {
+      "file": "flake8/statistics.py",
+      "line": 119
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistic",
+      "__init__",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/statistics.py",
+      "line": 119
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistic",
+      "__init__",
+      "message"
+    ],
+    "original_source": {
+      "file": "flake8/statistics.py",
+      "line": 119
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistic",
+      "create_from",
+      "error"
+    ],
+    "original_source": {
+      "file": "flake8/statistics.py",
+      "line": 128
+    },
+    "gold_annotation": "'Violation'",
+    "candidate_types": [
+      "flake8.style_guide.Violation",
+      "flake8.statistics.Key",
+      "flake8.style_guide.StyleGuide",
+      "signal.itimer_error",
+      "logging.LogRecord"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.style_guide.Violation",
+    "static_type": "flake8.style_guide.Violation",
+    "hybrid_type": "flake8.style_guide.Violation",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistics",
+      "record",
+      "error"
+    ],
+    "original_source": {
+      "file": "flake8/statistics.py",
+      "line": 30
+    },
+    "gold_annotation": "'Violation'",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistics",
+      "statistics_for",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/statistics.py",
+      "line": 45
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistics",
+      "statistics_for",
+      "prefix"
+    ],
+    "original_source": {
+      "file": "flake8/statistics.py",
+      "line": 45
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "__init__",
+      "options"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 156
+    },
+    "gold_annotation": "argparse.Namespace",
+    "candidate_types": [
+      "flake8.options.manager.OptionManager",
+      "importlib.metadata.EntryPoints",
+      "pyflakes.checker.Checker",
+      "flake8.plugins.pyflakes.FlakesChecker"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.options.manager.OptionManager",
+    "static_type": "flake8.options.manager.OptionManager",
+    "hybrid_type": "flake8.options.manager.OptionManager",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "_in_all_selected",
+      "code"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 185
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "_in_extended_selected",
+      "code"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 188
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "decision_for",
+      "code"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 307
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "make_decision",
+      "code"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 281
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "more_specific_decision_for",
+      "code"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 233
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "was_ignored",
+      "code"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 216
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "was_selected",
+      "code"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 193
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "__init__",
+      "decider"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 455
+    },
+    "gold_annotation": "Optional[DecisionEngine]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "__init__",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 454
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "__init__",
+      "formatter"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 452
+    },
+    "gold_annotation": "base_formatter.BaseFormatter",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "__init__",
+      "options"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 451
+    },
+    "gold_annotation": "argparse.Namespace",
+    "candidate_types": [
+      "flake8.options.manager.OptionManager",
+      "importlib.metadata.EntryPoints",
+      "pyflakes.checker.Checker",
+      "flake8.plugins.pyflakes.FlakesChecker"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.options.manager.OptionManager",
+    "static_type": "flake8.options.manager.OptionManager",
+    "hybrid_type": "flake8.options.manager.OptionManager",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "__init__",
+      "stats"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 453
+    },
+    "gold_annotation": "statistics.Statistics",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "add_diff_ranges",
+      "diffinfo"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 586
+    },
+    "gold_annotation": "Dict[str, Set[int]]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "applies_to",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 496
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "copy",
+      "extend_ignore_with"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 477
+    },
+    "gold_annotation": "Optional[Sequence[str]]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "copy",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 476
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "handle_error",
+      "code"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 532
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "handle_error",
+      "column_number"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 535
+    },
+    "gold_annotation": "Optional[int]",
+    "candidate_types": [
+      "builtins.int"
+    ],
+    "exact_ranks": [],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.int",
+    "static_type": "builtins.int",
+    "hybrid_type": "builtins.int",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "handle_error",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 533
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "handle_error",
+      "line_number"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 534
+    },
+    "gold_annotation": "int",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "handle_error",
+      "physical_line"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 537
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "handle_error",
+      "text"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 536
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "processing_file",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 489
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "should_report_error",
+      "code"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 516
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "__init__",
+      "decider"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 336
+    },
+    "gold_annotation": "Optional[DecisionEngine]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "__init__",
+      "formatter"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 335
+    },
+    "gold_annotation": "base_formatter.BaseFormatter",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "__init__",
+      "options"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 334
+    },
+    "gold_annotation": "argparse.Namespace",
+    "candidate_types": [
+      "flake8.options.manager.OptionManager",
+      "importlib.metadata.EntryPoints",
+      "pyflakes.checker.Checker",
+      "flake8.plugins.pyflakes.FlakesChecker"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.options.manager.OptionManager",
+    "static_type": "flake8.options.manager.OptionManager",
+    "hybrid_type": "flake8.options.manager.OptionManager",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "add_diff_ranges",
+      "diffinfo"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 433
+    },
+    "gold_annotation": "Dict[str, Set[int]]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "code"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 399
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "column_number"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 402
+    },
+    "gold_annotation": "Optional[int]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 400
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "line_number"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 401
+    },
+    "gold_annotation": "int",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "physical_line"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 404
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "text"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 403
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "populate_style_guides_with",
+      "options"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 358
+    },
+    "gold_annotation": "argparse.Namespace",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "processing_file",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 390
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "style_guide_for",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 378
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "Violation",
+      "is_in",
+      "diff"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 113
+    },
+    "gold_annotation": "Dict[str, Set[int]]",
+    "candidate_types": [
+      "platform._Processor",
+      "multiprocessing.pool.ApplyResult",
+      "importlib.metadata._meta.PackageMetadata",
+      "typing.Mapping[typing.Any, typing.Any]",
+      "multiprocessing.pool.MapResult"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 4,
+    "baseline_type": "platform._Processor",
+    "static_type": "platform._Processor",
+    "hybrid_type": "typing.Mapping[typing.Any, typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "Violation",
+      "is_inline_ignored",
+      "disable_noqa"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 72
+    },
+    "gold_annotation": "bool",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "global",
+      "find_first_match",
+      "code_list"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 605
+    },
+    "gold_annotation": "Tuple[str, ...]",
+    "candidate_types": [
+      "itertools.combinations[typing.Any]",
+      "itertools.cycle[typing.Any]",
+      "itertools.permutations",
+      "itertools.count[typing.Any]",
+      "itertools.pairwise[typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "abstained",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "itertools.combinations[typing.Any]",
+    "static_type": "itertools.combinations[typing.Any]",
+    "hybrid_type": "itertools.combinations[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "global",
+      "find_first_match",
+      "error_code"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 605
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "global",
+      "find_more_specific",
+      "ignored"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 598
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "global",
+      "find_more_specific",
+      "selected"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 598
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "global",
+      "find_noqa",
+      "physical_line"
+    ],
+    "original_source": {
+      "file": "flake8/style_guide.py",
+      "line": 53
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "_default_predicate",
+      "args"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 308
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "_tokenize_files_to_codes_mapping",
+      "value"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 72
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "typing.Sized"
+    ],
+    "exact_ranks": [],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "typing.Sized",
+    "static_type": "typing.Sized",
+    "hybrid_type": "typing.Sized",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "filenames_from",
+      "arg"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 313
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "filenames_from",
+      "predicate"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 313
+    },
+    "gold_annotation": "Optional[Callable[[str], bool]]",
+    "candidate_types": [
+      "weakref.ReferenceType",
+      "operator.attrgetter",
+      "typing.Callable[..., builtins.bool]",
+      "operator.itemgetter",
+      "functools.partial"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 3,
+    "baseline_type": "weakref.ReferenceType",
+    "static_type": "weakref.ReferenceType",
+    "hybrid_type": "typing.Callable[..., builtins.bool]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "fnmatch",
+      "filename"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 354
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "fnmatch",
+      "patterns"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 354
+    },
+    "gold_annotation": "Sequence[str]",
+    "candidate_types": [
+      "itertools.combinations[typing.Any]",
+      "itertools.cycle[typing.Any]",
+      "itertools.permutations",
+      "itertools.count[typing.Any]",
+      "itertools.pairwise[typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 2,
+    "baseline_type": "itertools.combinations[typing.Any]",
+    "static_type": "itertools.combinations[typing.Any]",
+    "hybrid_type": "itertools.cycle[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "is_using_stdin",
+      "paths"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 295
+    },
+    "gold_annotation": "List[str]",
+    "candidate_types": [
+      "typing.Collection[builtins.str]",
+      "enum.Enum",
+      "collections._OrderedDictValuesView",
+      "typing.Sequence[builtins.str]",
+      "importlib.metadata._meta.PackageMetadata"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "typing.Collection[builtins.str]",
+    "static_type": "typing.Collection[builtins.str]",
+    "hybrid_type": "typing.Collection[builtins.str]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "matches_filename",
+      "log_message"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 409
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "matches_filename",
+      "logger"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 410
+    },
+    "gold_annotation": "logging.Logger",
+    "candidate_types": [
+      "logging.LoggerAdapter",
+      "logging.Logger"
+    ],
+    "exact_ranks": [
+      2
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 2,
+    "baseline_type": "logging.LoggerAdapter",
+    "static_type": "logging.LoggerAdapter",
+    "hybrid_type": "logging.Logger",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": true,
+    "recoverable": true,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "matches_filename",
+      "path"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 407
+    },
+    "gold_annotation": "str",
+    "candidate_types": [],
+    "exact_ranks": [],
+    "static_rule": "no_candidates",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": null,
+    "static_rank": null,
+    "hybrid_rank": null,
+    "baseline_type": null,
+    "static_type": null,
+    "hybrid_type": null,
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "matches_filename",
+      "patterns"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 408
+    },
+    "gold_annotation": "Sequence[str]",
+    "candidate_types": [
+      "itertools.combinations[typing.Any]",
+      "itertools.cycle[typing.Any]",
+      "itertools.permutations",
+      "itertools.count[typing.Any]",
+      "itertools.pairwise[typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "abstained",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "itertools.combinations[typing.Any]",
+    "static_type": "itertools.combinations[typing.Any]",
+    "hybrid_type": "itertools.combinations[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "normalize_path",
+      "parent"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 178
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "normalize_path",
+      "path"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 178
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "typing.Collection[builtins.str]",
+      "enum.Enum",
+      "collections._OrderedDictValuesView",
+      "typing.Sequence[builtins.str]",
+      "importlib.metadata._meta.PackageMetadata"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "typing.Collection[builtins.str]",
+    "static_type": "typing.Collection[builtins.str]",
+    "hybrid_type": "typing.Collection[builtins.str]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "normalize_paths",
+      "parent"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 165
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "normalize_paths",
+      "paths"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 165
+    },
+    "gold_annotation": "Sequence[str]",
+    "candidate_types": [
+      "builtins.list[typing.Any]",
+      "functools._HashedSeq",
+      "collections.UserList[typing.Any]",
+      "collections.deque[typing.Any]",
+      "typing.MutableSequence[typing.Any]"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.list[typing.Any]",
+    "static_type": "builtins.list[typing.Any]",
+    "hybrid_type": "builtins.list[typing.Any]",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "parameters_for",
+      "plugin"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 372
+    },
+    "gold_annotation": "'Plugin'",
+    "candidate_types": [
+      "flake8.plugins.manager.Plugin"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "flake8.plugins.manager.Plugin",
+    "static_type": "flake8.plugins.manager.Plugin",
+    "hybrid_type": "flake8.plugins.manager.Plugin",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "parse_comma_separated_list",
+      "regexp"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 37
+    },
+    "gold_annotation": "Pattern[str]",
+    "candidate_types": [
+      "re.Pattern"
+    ],
+    "exact_ranks": [],
+    "static_rule": "single_candidate",
+    "eligible": false,
+    "status": "not_routed",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "re.Pattern",
+    "static_type": "re.Pattern",
+    "hybrid_type": "re.Pattern",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "parse_comma_separated_list",
+      "value"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 37
+    },
+    "gold_annotation": "str",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [
+      1
+    ],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": true,
+    "static_exact": true,
+    "hybrid_exact": true,
+    "recoverable": false,
+    "at_risk": true
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "parse_files_to_codes_mapping",
+      "value_"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 90
+    },
+    "gold_annotation": "Union[Sequence[str], str]",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "parse_unified_diff",
+      "diff"
+    ],
+    "original_source": {
+      "file": "flake8/utils.py",
+      "line": 217
+    },
+    "gold_annotation": "Optional[str]",
+    "candidate_types": [
+      "builtins.str",
+      "configparser._Line",
+      "enum.StrEnum",
+      "collections.UserString",
+      "enum.EnumCheck"
+    ],
+    "exact_ranks": [],
+    "static_rule": "unresolved",
+    "eligible": true,
+    "status": "ranked",
+    "baseline_rank": 1,
+    "static_rank": 1,
+    "hybrid_rank": 1,
+    "baseline_type": "builtins.str",
+    "static_type": "builtins.str",
+    "hybrid_type": "builtins.str",
+    "baseline_exact": false,
+    "static_exact": false,
+    "hybrid_exact": false,
+    "recoverable": false,
+    "at_risk": false
+  }
+]

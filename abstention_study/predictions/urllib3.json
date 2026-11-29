@@ -1,0 +1,2928 @@
+[
+  {
+    "slot_id": "urllib3._collections/HTTPHeaderDict/__init__/kwargs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/HTTPHeaderDict/__setitem__/val",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/HTTPHeaderDict/_has_value_for_header/potential_value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/HTTPHeaderDict/discard/key",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/HTTPHeaderDict/extend/args",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/HTTPHeaderDict/extend/kwargs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/HTTPHeaderDict/setdefault/key",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/HTTPHeaderDictItemView/__init__/headers",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/RecentlyUsedContainer/__delitem__/key",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/RecentlyUsedContainer/__getitem__/key",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/RecentlyUsedContainer/__init__/dispose_func",
+    "local": {
+      "type": "typing.Callable[[typing.Any], None]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable[[typing.Any], None]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/RecentlyUsedContainer/__setitem__/key",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._collections/RecentlyUsedContainer/__setitem__/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/__init__/headers",
+    "local": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/request/json",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/request_encode_body/method",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/request_encode_body/url",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/request_encode_body/urlopen_kw",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/request_encode_url/fields",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/request_encode_url/headers",
+    "local": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/request_encode_url/method",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/request_encode_url/urlopen_kw",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/urlopen/body",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/urlopen/headers",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/urlopen/method",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/urlopen/multipart_boundary",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3._request_methods/RequestMethods/urlopen/url",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/__init__/host",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/__init__/port",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/__init__/proxy",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/__init__/proxy_config",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/__init__/source_address",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/__init__/timeout",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/putheader/values",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/putrequest/method",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/putrequest/url",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/request/url",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/request_chunked/url",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/set_tunnel/headers",
+    "local": {
+      "type": "collections.abc.Mapping[str, str] | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "collections.abc.Mapping[str, str] | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/set_tunnel/host",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPConnection/set_tunnel/port",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/assert_fingerprint",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/assert_hostname",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/ca_cert_data",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/ca_cert_dir",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/ca_certs",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/cert_file",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/host",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/key_file",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/key_password",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/port",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/proxy",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/proxy_config",
+    "local": {
+      "type": "ProxyConfig | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "ProxyConfig | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/server_hostname",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/source_address",
+    "local": {
+      "type": "tuple[str, int] | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "tuple[str, int] | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/ssl_context",
+    "local": {
+      "type": "ssl.SSLContext | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "ssl.SSLContext | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/ssl_maximum_version",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/ssl_minimum_version",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/ssl_version",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/__init__/timeout",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/_connect_tls_proxy/hostname",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/_connect_tls_proxy/sock",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/set_cert/assert_fingerprint",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/set_cert/assert_hostname",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/set_cert/ca_cert_data",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/set_cert/ca_cert_dir",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/set_cert/ca_certs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/set_cert/cert_file",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/set_cert/key_file",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/HTTPSConnection/set_cert/key_password",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/assert_hostname",
+    "local": {
+      "type": "str | None | bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None | bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/ca_cert_data",
+    "local": {
+      "type": "str | bytes | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | bytes | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/ca_cert_dir",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/ca_certs",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/cert_file",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/key_file",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/key_password",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/sock",
+    "local": {
+      "type": "socket.socket",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "socket.socket",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/ssl_maximum_version",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/ssl_minimum_version",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connection/global/_wrap_proxy_error/err",
+    "local": {
+      "type": "Exception",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Exception",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/ConnectionPool/__exit__/exc_tb",
+    "local": {
+      "type": "types.TracebackType | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "types.TracebackType | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/ConnectionPool/__exit__/exc_type",
+    "local": {
+      "type": "type[BaseException] | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "type[BaseException] | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/ConnectionPool/__exit__/exc_val",
+    "local": {
+      "type": "BaseException | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "BaseException | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/ConnectionPool/__init__/port",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/__init__/_proxy",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/__init__/_proxy_config",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/__init__/_proxy_headers",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/__init__/headers",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/__init__/port",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/_get_conn/timeout",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/_make_request/body",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/_make_request/headers",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/_make_request/method",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/_make_request/response_conn",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/_make_request/retries",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/_make_request/url",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/_prepare_proxy/conn",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/_raise_timeout/timeout_value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/_raise_timeout/url",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/_validate_conn/conn",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPConnectionPool/urlopen/pool_timeout",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/_proxy",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/_proxy_headers",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/assert_fingerprint",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/assert_hostname",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/ca_cert_dir",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/ca_certs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/cert_file",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/cert_reqs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/headers",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/host",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/key_file",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/key_password",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/port",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/retries",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/ssl_maximum_version",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/ssl_minimum_version",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/ssl_version",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.connectionpool/HTTPSConnectionPool/__init__/timeout",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/HeaderParsingError/__init__/defects",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/HeaderParsingError/__init__/unparsed_data",
+    "local": {
+      "type": "bytes | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bytes | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/HostChangedError/__init__/pool",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/HostChangedError/__init__/url",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/IncompleteRead/__init__/expected",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/IncompleteRead/__init__/partial",
+    "local": {
+      "type": "bytes",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bytes",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/InvalidChunkLength/__init__/length",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/LocationParseError/__init__/location",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/MaxRetryError/__init__/pool",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/MaxRetryError/__init__/reason",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/MaxRetryError/__init__/url",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/NameResolutionError/__init__/conn",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/NameResolutionError/__init__/host",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/NameResolutionError/__init__/reason",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/NewConnectionError/__init__/conn",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/NewConnectionError/__init__/message",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/PoolError/__init__/message",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/PoolError/__init__/pool",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/ProxyError/__init__/error",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/ProxyError/__init__/message",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/RequestError/__init__/message",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/RequestError/__init__/pool",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/RequestError/__init__/url",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.exceptions/URLSchemeUnknown/__init__/scheme",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/RequestField/__init__/data",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/RequestField/__init__/filename",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/RequestField/__init__/header_formatter",
+    "local": {
+      "type": "typing.Callable[[str, str], str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable[[str, str], str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/RequestField/__init__/headers",
+    "local": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/RequestField/__init__/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/RequestField/_render_part/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/RequestField/_render_part/value",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/RequestField/from_tuples/fieldname",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/RequestField/from_tuples/header_formatter",
+    "local": {
+      "type": "typing.Callable[[str, str], str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable[[str, str], str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/RequestField/make_multipart/content_location",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/RequestField/make_multipart/content_type",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/global/format_header_param/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/global/format_header_param_html5/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/global/format_header_param_rfc2231/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/global/format_multipart_header_param/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.fields/global/guess_content_type/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/PoolManager/__exit__/exc_tb",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/PoolManager/__exit__/exc_type",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/PoolManager/__exit__/exc_val",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/PoolManager/__init__/headers",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/PoolManager/_new_pool/host",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/PoolManager/_new_pool/port",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/PoolManager/connection_from_host/host",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/PoolManager/connection_from_host/port",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/PoolManager/connection_from_pool_key/pool_key",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/ProxyManager/__init__/headers",
+    "local": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/ProxyManager/__init__/proxy_assert_fingerprint",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/ProxyManager/__init__/proxy_assert_hostname",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/ProxyManager/__init__/proxy_headers",
+    "local": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/ProxyManager/__init__/proxy_ssl_context",
+    "local": {
+      "type": "ssl.SSLContext",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "ssl.SSLContext",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/ProxyManager/_set_proxy_headers/headers",
+    "local": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "collections.abc.Mapping[str, str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/ProxyManager/connection_from_host/host",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/ProxyManager/connection_from_host/pool_kwargs",
+    "local": {
+      "type": "dict[str, typing.Any]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "dict[str, typing.Any]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/ProxyManager/connection_from_host/port",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.poolmanager/ProxyManager/urlopen/method",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/__init__/decode_content",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/__init__/reason",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/__init__/request_url",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/__init__/retries",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/__init__/status",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/__init__/version",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/_decode/decode_content",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/_decode/flush_decoder",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/getheader/default",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/getheader/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/read/amt",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/read/decode_content",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/read_chunked/amt",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/read_chunked/decode_content",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/BaseHTTPResponse/stream/decode_content",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/ContentDecoder/decompress/data",
+    "local": {
+      "type": "bytes",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bytes",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/GzipDecoder/decompress/data",
+    "local": {
+      "type": "bytes",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bytes",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/HTTPResponse/__init__/connection",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/HTTPResponse/__init__/headers",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/HTTPResponse/__init__/msg",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/HTTPResponse/__init__/original_response",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/HTTPResponse/__init__/pool",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/HTTPResponse/__init__/reason",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/HTTPResponse/__init__/request_url",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/HTTPResponse/__init__/retries",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/HTTPResponse/read/decode_content",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/HTTPResponse/read_chunked/decode_content",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/HTTPResponse/stream/decode_content",
+    "local": {
+      "type": "bool | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.response/MultiDecoder/decompress/data",
+    "local": {
+      "type": "bytes",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bytes",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.connection/global/_has_ipv6/host",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.connection/global/create_connection/socket_options",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.connection/global/create_connection/source_address",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.request/global/make_headers/disable_cache",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.request/global/make_headers/keep_alive",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.request/global/make_headers/user_agent",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/__init__/connect",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/__init__/history",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/__init__/other",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/__init__/read",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/__init__/status",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/__init__/status_forcelist",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/from_int/default",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/increment/_pool",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/increment/_stacktrace",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/increment/url",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/is_retry/status_code",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.retry/Retry/parse_retry_after/retry_after",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssl_/global/_is_key_file_encrypted/key_file",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssl_/global/_ssl_wrap_socket_impl/server_hostname",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssl_/global/_ssl_wrap_socket_impl/sock",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssl_/global/_ssl_wrap_socket_impl/tls_in_tls",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssl_/global/assert_fingerprint/cert",
+    "local": {
+      "type": "bytes",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bytes",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssl_/global/create_urllib3_context/cert_reqs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssl_/global/create_urllib3_context/ssl_maximum_version",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssl_/global/create_urllib3_context/ssl_minimum_version",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssl_/global/create_urllib3_context/ssl_version",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssltransport/SSLTransport/__init__/server_hostname",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssltransport/SSLTransport/__init__/socket",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssltransport/SSLTransport/_wrap_ssl_read/buffer",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssltransport/SSLTransport/_wrap_ssl_read/len",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssltransport/SSLTransport/read/buffer",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssltransport/SSLTransport/send/data",
+    "local": {
+      "type": "bytes",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bytes",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssltransport/SSLTransport/sendall/data",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.ssltransport/SSLTransport/settimeout/value",
+    "local": {
+      "type": "float | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "float | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.timeout/Timeout/__init__/total",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.timeout/Timeout/_validate_timeout/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.timeout/Timeout/resolve_default_timeout/timeout",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.url/Url/__new__/auth",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.url/Url/__new__/fragment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.url/Url/__new__/host",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.url/Url/__new__/port",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.url/Url/__new__/query",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.url/global/_encode_target/target",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.util/global/reraise/tb",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.util/global/reraise/tp",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.util/global/to_bytes/encoding",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.util/global/to_bytes/errors",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.util/global/to_str/encoding",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.util/global/to_str/errors",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.wait/global/poll_wait_for_socket/sock",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.wait/global/select_wait_for_socket/sock",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.wait/global/select_wait_for_socket/timeout",
+    "local": {
+      "type": "float | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "float | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.wait/global/wait_for_read/sock",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.wait/global/wait_for_socket/sock",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3.util.wait/global/wait_for_write/sock",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3/global/request/json",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "urllib3/global/request/retries",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "status": "frozen_after_flake8_development",
+  "date_singapore": "2026-11-19T13:56:10+08:00",
+  "protocol_file": "rerank_protocol.json",
+  "version": 1,
+  "request_alias": "x-test-2",
+  "required_response_model": "deepseek-v4.1-flash-1017",
+  "quac_commit": "148886944fb193ed0d061a58b2db8c812479319a",
+  "development_subject": "Flake8 4.0.1",
+  "main_subjects_run": [],
+  "batch_order": "lexicographic four-part slot within a project",
+  "batch_size": 4,
+  "concurrency": 1,
+  "inference_and_scoring_implementation_sha256": {
+    "constructor_rule.py": "42e9550199bef610897239e1c0195b20fcca9f59c91eb393f084b0efbce1097d",
+    "model_inputs.py": "f20ad6e7fc5f17e21101b53d30162dd666750b9bdad62a5fecdad3697d33c245",
+    "model_scoring.py": "6817210f09069f3bc8f79f0ebabb3df5c04564869f55fc46180fc6c935cf4127",
+    "model_transport.py": "fb9933c0cf0405c8a555d68cbdf8bab62b1385235f3f6c70971764355c6c7945",
+    "observe_quac.py": "9aa95b43bc940cf7b70e73125067fdb21f53cc6af890e4250b5b064a9f990ad1",
+    "rerank_protocol.json": "48c2f836cb7a602e49a502609da7ac9689dd47b06b958e051437659f26653848",
+    "run_model_rerank.py": "0c3ad0b7601f731aa2b07b3fbd225cea23e463267a404577048e56d135e6498b",
+    "run_offline_suite.py": "d7ca0604ce66c0a4dc49e90a58c65de6631c11ce1b6cf6039daa79b2e9f1d6b2",
+    "run_pilot.py": "35742ade9b343f13ec95fe04d5b0a2f3df6b2e83ba5c9d255e1fc34cb2de119f",
+    "type_normalization.py": "81900bbd59fb28b425290ea0a71f89e06c94d630fe7f1ba5d30394f6f9d50b71",
+    "usage_rule.py": "7f78db4e84da71beaf79564485692c19f09cb302371f8da6268cab81b45bf87b"
+  },
+  "development_requests_config_digest": "3be21009bb80493b370991027241b6d86b04309b51fd887e42a322e4caa00df1",
+  "development_inputs_digest": "f5674b72ee3fb819a47578197fbcf252807a368281726a53057c4490efca86fe",
+  "development_evidence": "local masked source and admissible full candidate types; 0 routed slots with constructor facts",
+  "resume": "Reuse cached batches only with matching messages and protocol. Verify the returned model version before mixing results.",
+  "verification": "Offline replay produced byte-identical predictions, request summary, per-slot scores and score summary."
+}

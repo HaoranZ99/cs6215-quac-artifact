@@ -1,0 +1,44 @@
+{
+  "error": null,
+  "content": "{\"decisions\": [{\"id\": 1, \"type\": \"bool\"}, {\"id\": 2, \"type\": \"bool\"}, {\"id\": 3, \"type\": \"bool\"}, {\"id\": 4, \"type\": \"str\"}, {\"id\": 5, \"type\": \"str\"}, {\"id\": 6, \"type\": \"str\"}, {\"id\": 7, \"type\": \"str | None\"}, {\"id\": 8, \"type\": \"str\"}, {\"id\": 9, \"type\": \"dict[str, str] | None\"}, {\"id\": 10, \"type\": \"BaseException\"}, {\"id\": 11, \"type\": \"str\"}, {\"id\": 12, \"type\": \"int\"}]}",
+  "model": "deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 4470,
+    "completion_tokens": 161,
+    "total_tokens": 4631,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reasoning_observed": false,
+  "status": "ok",
+  "attempts": [
+    {
+      "error": null,
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "prompt_tokens": 4470,
+        "completion_tokens": 161,
+        "total_tokens": 4631,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "http_status": 200,
+      "finish_reason": "stop",
+      "reasoning_observed": false,
+      "number": 1,
+      "elapsed_seconds": 4.932
+    }
+  ],
+  "request_sha256": "1915e75a5ba7f041956ebd343cc699554decf8e791ac3f148e5a07573063de5e",
+  "elapsed_seconds": 4.934
+}

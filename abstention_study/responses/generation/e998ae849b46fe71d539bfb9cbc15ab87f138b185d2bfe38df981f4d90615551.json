@@ -1,0 +1,44 @@
+{
+  "error": null,
+  "content": "{\"decisions\": [{\"id\": 1, \"type\": \"int\"}, {\"id\": 2, \"type\": \"int | None\"}, {\"id\": 3, \"type\": \"list[str] | None\"}, {\"id\": 4, \"type\": \"int | None\"}, {\"id\": 5, \"type\": \"int | None\"}, {\"id\": 6, \"type\": \"IO[bytes]\"}]}",
+  "model": "deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 1896,
+    "completion_tokens": 92,
+    "total_tokens": 1988,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reasoning_observed": false,
+  "status": "ok",
+  "attempts": [
+    {
+      "error": null,
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "prompt_tokens": 1896,
+        "completion_tokens": 92,
+        "total_tokens": 1988,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "http_status": 200,
+      "finish_reason": "stop",
+      "reasoning_observed": false,
+      "number": 1,
+      "elapsed_seconds": 3.168
+    }
+  ],
+  "request_sha256": "e998ae849b46fe71d539bfb9cbc15ab87f138b185d2bfe38df981f4d90615551",
+  "elapsed_seconds": 3.169
+}

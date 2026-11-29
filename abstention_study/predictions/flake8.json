@@ -1,0 +1,1168 @@
+[
+  {
+    "slot_id": "flake8.checker/FileChecker/check_physical_eol/prev_physical",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.checker/FileChecker/report/column",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.checker/FileChecker/report/error_code",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.checker/FileChecker/report/line_number",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.checker/global/_try_initialize_processpool/job_count",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.exceptions/FailedToLoadPlugin/__init__/exception",
+    "local": {
+      "type": "Exception",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Exception",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.exceptions/FailedToLoadPlugin/__init__/plugin_name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.exceptions/PluginExecutionFailed/__init__/exception",
+    "local": {
+      "type": "Exception",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Exception",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.exceptions/PluginExecutionFailed/__init__/plugin",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.exceptions/PluginRequestedUnknownParameters/__init__/exception",
+    "local": {
+      "type": "Exception",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Exception",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.exceptions/PluginRequestedUnknownParameters/__init__/plugin",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.formatting.base/BaseFormatter/__init__/options",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.formatting.base/BaseFormatter/beginning/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.formatting.base/BaseFormatter/finished/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.formatting.base/BaseFormatter/format/error",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.formatting.default/FilenameOnly/show_source/error",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.formatting.default/Nothing/format/error",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.formatting.default/Nothing/show_source/error",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.main.application/Application/_run/argv",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.main.application/Application/initialize/argv",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.main.application/Application/parse_configuration_and_cli/argv",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.main.application/Application/parse_configuration_and_cli/config_finder",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": "flake8.options.config.ConfigFileFinder",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.main.application/Application/parse_preliminary_options/argv",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.main.application/Application/run/argv",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.aggregator/global/aggregate_options/argv",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.aggregator/global/aggregate_options/config_finder",
+    "local": {
+      "type": "flake8.options.config.ConfigFileFinder",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "flake8.options.config.ConfigFileFinder",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.options.config/ConfigFileFinder/__init__/config_file",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.config/ConfigFileFinder/__init__/program_name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.options.config/ConfigFileFinder/_read_config/files",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.config/ConfigFileFinder/cli_config/files",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/callback",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/callback_args",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/callback_kwargs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/choices",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/const",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/default",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/dest",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/metavar",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/required",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/normalize/normalize_args",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/OptionManager/__init__/prog",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/OptionManager/__init__/version",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/OptionManager/extend_default_ignore/error_codes",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/OptionManager/extend_default_select/error_codes",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/OptionManager/group/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/OptionManager/parse_args/args",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/OptionManager/parse_args/values",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/OptionManager/parse_known_args/args",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/OptionManager/register_plugin/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/OptionManager/register_plugin/version",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/_CallbackAction/__call__/namespace",
+    "local": {
+      "type": "argparse.Namespace",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "argparse.Namespace",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/_CallbackAction/__call__/option_string",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/_CallbackAction/__call__/parser",
+    "local": {
+      "type": "argparse.ArgumentParser",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "argparse.ArgumentParser",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/global/_flake8_normalize/args",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.options.manager/global/_flake8_normalize/kwargs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.plugins.manager/PluginManager/__init__/local_plugins",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.plugins.manager/PluginManager/__init__/namespace",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.processor/FileProcessor/__init__/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.processor/FileProcessor/__init__/lines",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.processor/FileProcessor/inside_multiline/line_number",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.processor/FileProcessor/noqa_line_for/line_number",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.processor/global/count_parentheses/token_text",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.statistics/Key/matches/filename",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.statistics/Key/matches/prefix",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.statistics/Statistic/__init__/count",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.statistics/Statistic/__init__/error_code",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.statistics/Statistic/__init__/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.statistics/Statistic/__init__/message",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.statistics/Statistics/record/error",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.statistics/Statistics/statistics_for/filename",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.statistics/Statistics/statistics_for/prefix",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/DecisionEngine/more_specific_decision_for/code",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/__init__/decider",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/__init__/filename",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/__init__/formatter",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/__init__/stats",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/add_diff_ranges/diffinfo",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/applies_to/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/copy/extend_ignore_with",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/copy/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/handle_error/code",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/handle_error/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/handle_error/line_number",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/handle_error/physical_line",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/handle_error/text",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/processing_file/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/should_report_error/code",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/__init__/decider",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/__init__/formatter",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/add_diff_ranges/diffinfo",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/code",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/column_number",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/line_number",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/physical_line",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/text",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/populate_style_guides_with/options",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/processing_file/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/style_guide_for/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/Violation/is_inline_ignored/disable_noqa",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.style_guide/global/find_noqa/physical_line",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.utils/global/_default_predicate/args",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "flake8.utils/global/filenames_from/arg",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.utils/global/fnmatch/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.utils/global/matches_filename/log_message",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "flake8.utils/global/matches_filename/path",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  }
+]

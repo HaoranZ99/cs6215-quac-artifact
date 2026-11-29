@@ -1,0 +1,47 @@
+{
+  "dataset": "flask",
+  "version": "2.3.2",
+  "verification": "local_abstention_replay",
+  "scores": {
+    "scored": 337,
+    "eligible": 58,
+    "recoverable": 8,
+    "at_risk": 14,
+    "eligible_without_exact_candidate": 36,
+    "arms": {
+      "baseline": {
+        "exact": 64,
+        "with_prediction": 131,
+        "eligible_exact": 14
+      },
+      "static": {
+        "exact": 64,
+        "with_prediction": 131,
+        "eligible_exact": 14
+      },
+      "hybrid": {
+        "exact": 64,
+        "with_prediction": 131,
+        "eligible_exact": 14
+      }
+    },
+    "eligible_status_counts": {
+      "abstained": 58
+    },
+    "static_vs_baseline": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "hybrid_vs_static": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "hybrid_vs_baseline": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    }
+  }
+}

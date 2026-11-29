@@ -1,0 +1,552 @@
+[
+  {
+    "slot_id": "pluggy._callers/global/_multicall/firstresult",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._callers/global/_multicall/hook_impls",
+    "local": {
+      "type": "list[HookImpl]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "list[HookImpl]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._callers/global/_multicall/hook_name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/HookCaller/__init__/hook_execute",
+    "local": {
+      "type": "Callable[[str, Sequence[HookImpl], Mapping[str, Any], bool], Any]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Callable[[str, Sequence[HookImpl], Mapping[str, Any], bool], Any]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/HookCaller/__init__/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/HookCaller/__init__/specmodule_or_class",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/HookCaller/_maybe_apply_history/method",
+    "local": {
+      "type": "HookImpl",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "HookImpl",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/HookCaller/set_specification/specmodule_or_class",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/HookImpl/__init__/function",
+    "local": {
+      "type": "Callable[..., Any]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Callable[..., Any]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/HookImpl/__init__/plugin_name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/HookSpec/__init__/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/HookSpec/__init__/namespace",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/HookimplMarker/__init__/project_name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/HookspecMarker/__init__/project_name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._hooks/_SubsetHookCaller/__init__/remove_plugins",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/DistFacade/__getattr__/attr",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/DistFacade/__init__/dist",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/__init__/project_name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/_hookexec/firstresult",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/_hookexec/hook_name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/_hookexec/kwargs",
+    "local": {
+      "type": "dict",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "dict",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/_hookexec/methods",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/get_plugin/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/has_plugin/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/is_blocked/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/load_setuptools_entrypoints/group",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/load_setuptools_entrypoints/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/parse_hookimpl_opts/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/parse_hookspec_opts/module_or_class",
+    "local": {
+      "type": null,
+      "status": "invalid"
+    },
+    "caller": {
+      "type": null,
+      "status": "invalid"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/parse_hookspec_opts/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/register/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/set_blocked/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/subset_hook_caller/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/unregister/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginManager/unregister/plugin",
+    "local": {
+      "type": null,
+      "status": "invalid"
+    },
+    "caller": {
+      "type": null,
+      "status": "invalid"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/PluginValidationError/__init__/message",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/global/_warn_for_function/function",
+    "local": {
+      "type": "types.FunctionType",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "types.FunctionType",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._manager/global/_warn_for_function/warning",
+    "local": {
+      "type": "Warning",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Warning",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._result/Result/__init__/exception",
+    "local": {
+      "type": "BaseException",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "BaseException",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._result/Result/__init__/result",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "pluggy._result/Result/force_exception/exception",
+    "local": {
+      "type": "BaseException",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "BaseException",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._result/Result/force_result/result",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "pluggy._result/global/_raise_wrapfail/msg",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._result/global/_raise_wrapfail/wrap_controller",
+    "local": {
+      "type": "types.GeneratorType",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "types.GeneratorType",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._tracing/TagTracer/get/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._tracing/TagTracer/setprocessor/processor",
+    "local": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._tracing/TagTracer/setwriter/writer",
+    "local": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._tracing/TagTracerSub/__init__/root",
+    "local": {
+      "type": "TagTracer",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "TagTracer",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._tracing/TagTracerSub/__init__/tags",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": "tuple",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "pluggy._tracing/TagTracerSub/get/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  }
+]

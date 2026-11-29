@@ -1,0 +1,810 @@
+{
+  "project": "pylint",
+  "version": "2.17.4",
+  "python": "3.13.5",
+  "source_checksums": {
+    "pylint/__init__.py": "9ae861680ce5b4b1babe842072ea69dadc37b352df87dd87d062f62de3c9d26b",
+    "pylint/__pkginfo__.py": "bdd6ae215a196219a3e384f0a065a2ba88c79abee103cf7820f767ba87d21606",
+    "pylint/checkers/__init__.py": "9269c706bd1718ea9c1690136be8c1ed2e8b4b2cb085a38798efe5ab7eb5cd86",
+    "pylint/checkers/async.py": "96af8a9ed2f4df77e63803e2eb5b5a1e6aded4bcedf58079bbc08ea7c8bc7434",
+    "pylint/checkers/bad_chained_comparison.py": "88f8b6f6c098267e870baf6a5a6508e947ee29c953c8436191362b5c72f7240b",
+    "pylint/checkers/base/__init__.py": "a24e952796605a43050cabca9e3578551c56c242dc71ed8e8098db69c9b5f835",
+    "pylint/checkers/base/basic_checker.py": "9108d42dcd012e87be2d22bd61d589d81ee0d4b6c30057bc41a64a27496b0c04",
+    "pylint/checkers/base/basic_error_checker.py": "05e1238436fcb36afe3d483864e93b9b6476b5b3d58db9811e6bd45a6b8962d1",
+    "pylint/checkers/base/comparison_checker.py": "682540e2a38d12f29f45d5d3161640b70adb970f8183b5f75330364862646099",
+    "pylint/checkers/base/docstring_checker.py": "3c4c3456df9d544b4ccd51a9bc4a95ab62bf95d69f2e21d72bcb156c689006b7",
+    "pylint/checkers/base/name_checker/__init__.py": "00a7b495f325dce94f97b264209c371404ea0b65e85c9fe4ea17a03c1d7709c6",
+    "pylint/checkers/base/name_checker/checker.py": "2efbc77b20a3e72872ef3be5df80bf43dd015aeae405fc0ba1e4258030b2fc02",
+    "pylint/checkers/base/name_checker/naming_style.py": "455cf9d895919d9d73997b90d42404d29ec19160ecceb6b37c4df3c4370edb4e",
+    "pylint/checkers/base/pass_checker.py": "0c44f0bb7b4ff0382af4c13ab1830f4778ceb41eaae8a2050ed26edea4aaa412",
+    "pylint/checkers/base_checker.py": "bb9000ea85b84f9f630f4e7b238c3a31375bff8d9433c5caccac9ddf700dbf6e",
+    "pylint/checkers/classes/__init__.py": "9b0eb53b0d7940e4f28c9a194fd42e06615dccf7d64a57e04326964ec0870f8c",
+    "pylint/checkers/classes/class_checker.py": "b15e890567386bd6275a7faf0b3633e85c3e4e75713ed43250e9692f1cc246b3",
+    "pylint/checkers/classes/special_methods_checker.py": "c4a03879d7e9848fbc6a72d607ca4e832243b039c2f429ddb3df6102b447959b",
+    "pylint/checkers/deprecated.py": "7a35cf141d1d1aa348461421ad842d79d61db7b9cd46e3e52b7dd3992f8058b3",
+    "pylint/checkers/design_analysis.py": "0af1b7312d69a9b3869245c41f4f356796628ade47a39b9ce76635e423d27d07",
+    "pylint/checkers/dunder_methods.py": "4efd672495578482a96463d1a416808fb73c6636ed572c9a652a26b22fa5bf1a",
+    "pylint/checkers/ellipsis_checker.py": "5a0cb3bcde239c6327c70e82e071f5bebd6c3113032071af1ff1c70b84d15eb7",
+    "pylint/checkers/exceptions.py": "0ab33b51f25386c2f5d54f658fadbb31298c8b6e8c213886a8a74d48382de43c",
+    "pylint/checkers/format.py": "6d3a9434fe2ed8954c67f70b3609eace9e16e52cbd21a0a2f9c578eec56c3cbe",
+    "pylint/checkers/imports.py": "85689e285215a2f8eae4d3a849d82cc8efd2fff1407c440ac113857e6146b5a1",
+    "pylint/checkers/lambda_expressions.py": "17446c6849d8e57b9cf973edc3f6863f9f950f79bb6e060074fa3a2c8ca388e0",
+    "pylint/checkers/logging.py": "4ab043be83942789adfaa53ec3ee205b29b716b7c6887d8b5c9320c699cbe595",
+    "pylint/checkers/mapreduce_checker.py": "557c7bde56f6aefc4af1273ca3553ec1d57df6753561392c456bb0eb72010e61",
+    "pylint/checkers/method_args.py": "10dfc729617889c5060f5d09efcd32ad711d90f6ac6e094a22a5dd40b758b602",
+    "pylint/checkers/misc.py": "e492592da51058b2a2a27bcd90fdb8f8a11dee3bb20f8d862fae62aed52e1f20",
+    "pylint/checkers/modified_iterating_checker.py": "7b870c2739dfe0fa0de71cba21a5a82fe26f3c746dc09920b66633611b27c887",
+    "pylint/checkers/nested_min_max.py": "f02838841d29e6531aa2c48444a6cd944754e80f0af2135b4e28db2744acc8d5",
+    "pylint/checkers/newstyle.py": "60c43c251e83128e76b965ef190718e7264ad2c241998ce4e063ba780461239d",
+    "pylint/checkers/non_ascii_names.py": "4e5b0c52c1beb0b7e6784b2553b2792f4d9ec625979d010a7b1179c3f1b7ead4",
+    "pylint/checkers/raw_metrics.py": "8db14c91e226ed97c30f60aad7e09c9fcc093d1d757dd21d764afaed12e96e44",
+    "pylint/checkers/refactoring/__init__.py": "784029c7892680a3b5de239d2b714202a11cc7cb32dbca8e8bd30c85f82eae26",
+    "pylint/checkers/refactoring/implicit_booleaness_checker.py": "89cd5a123423de43c8d932623b10b65e5325e4d059a974a7620b85f62aadc4d6",
+    "pylint/checkers/refactoring/not_checker.py": "2b11fb701e553ac4ef1222d0c9f181acbb218e76af1787dc007dab3320b7a83f",
+    "pylint/checkers/refactoring/recommendation_checker.py": "fc59c42ed825a293600c068f2326da6b3c179e8832b072cee683b3e2621ba0ef",
+    "pylint/checkers/refactoring/refactoring_checker.py": "f5d58c2a0d4f43d5439e17bcbfda9520e01a9bee113796c917da0f2d1bb8c28e",
+    "pylint/checkers/similar.py": "22d77c4fb588e7202d31fc21282e14da136f919af677b8eccd2cf8294390eef2",
+    "pylint/checkers/spelling.py": "b8175168448d376c419ac8b1e05b52d4069e62a4637707ae7cbc060730b3ce36",
+    "pylint/checkers/stdlib.py": "a6c3e974c4d781d8881221be097bbaa4f0642dff0c33b357391253e853b8a3de",
+    "pylint/checkers/strings.py": "0027b4b5d5ab19808df9adff7224dd2184684004fcd7a0e34fed76a5c00708f6",
+    "pylint/checkers/threading_checker.py": "174b20e91be9044ab0ee2c6a6f474a8386261d8f580a10274512d3b03941de7b",
+    "pylint/checkers/typecheck.py": "0f5ad6cbaf8f1b6793322245a63c54bddff953265a61b68b0e19e039cd2bccb6",
+    "pylint/checkers/unicode.py": "748c27f1e2e2695021705afb082c30f453cc07045bbb1698c87a47b615bbe0d0",
+    "pylint/checkers/unsupported_version.py": "5ebbc76c97520c9c9d5513d7e3f7acd587b3e276e25d3c81c3bd85cde6c37208",
+    "pylint/checkers/utils.py": "771eedbcbcc72501c2f46a627b94b604c52c72f69436165cc9f023f9daf85ca6",
+    "pylint/checkers/variables.py": "918de06952677b1e522d33c78b8da7ae215075457dd99a7fb7f4167db7f703b6",
+    "pylint/config/__init__.py": "de12ed55f6527c764fe1464c1ce24117da8289024f8c70f73c95d0caba47c6bb",
+    "pylint/config/_pylint_config/__init__.py": "d5725b8a0163526236ee3f739fd81915819a0dcf0ca3b3be02c306cf6a8eaf06",
+    "pylint/config/_pylint_config/generate_command.py": "8725c54327973576d113c5dc39968b91c483f21df843b9e22f430b548a6cc92c",
+    "pylint/config/_pylint_config/help_message.py": "ea94fc4788890ce07adc6ff4fe43a15c90c68c2e8e37ec6cc6459400ddd384ae",
+    "pylint/config/_pylint_config/main.py": "b233b9c055b15ef9c1734bd61cf39f2040b3128d9d7f522582114f3b61c58657",
+    "pylint/config/_pylint_config/setup.py": "a712a384e7a7ee9fcf9f8ac16968ac59fa14b1cfa278ae329acac3c9250dc704",
+    "pylint/config/_pylint_config/utils.py": "ed238686f199b630e958495e4295910831013054218a0800435637eaa752bcdf",
+    "pylint/config/argument.py": "03ce18473ca3e71f00b67f106ee59c9b3000bcf911b63abfc7a93de22e893ab6",
+    "pylint/config/arguments_manager.py": "4c6c0a9e3fbfd4e02b5f94fd71f63f0329fddd3a755c53655a5c84dc0b59c67a",
+    "pylint/config/arguments_provider.py": "c92d7c09090f604d8952eabe0e85088b5c95d6ef40e0b42c3aca19e253b98795",
+    "pylint/config/callback_actions.py": "123c8905cfb4900dd0b754a82fbffcb8241fb94bc418890ccf7c529f62aa37f4",
+    "pylint/config/config_file_parser.py": "8cbee82db12b71af75a0f99143d6ec299fffc580b88f01fe630c498c22bf8faa",
+    "pylint/config/config_initialization.py": "3a90791450573292f5b4a29685c778a89be20b304bf07bff24e1e6013344e237",
+    "pylint/config/configuration_mixin.py": "268acd10ce366f5917d3b1182c6f870cf105824d704ba25303829338df6df976",
+    "pylint/config/deprecation_actions.py": "5ce670720fc0c73b631affb9ac446610836ebb3abce45141db111e22bf439362",
+    "pylint/config/environment_variable.py": "6adf54f5348841d7f4c89a46697c7bb16f70bc217cc0c432fd599b6e40333a84",
+    "pylint/config/exceptions.py": "6da535ae7623fdb015d4817e01517e17c4be68e808b82760d8fc54c823e0a16a",
+    "pylint/config/find_default_config_files.py": "4539708fd5ba01cbadcb0dadbb3419f13bde9de5896b38657f4e94adc6e165ac",
+    "pylint/config/help_formatter.py": "9030b00af742d5394c3681fdd92adff13f6769a80fe929113e0fe88a7ed51ff2",
+    "pylint/config/option.py": "92db6447d625a91737990ab895607c3d6940cddd05978b0a3f633433ed455b7c",
+    "pylint/config/option_manager_mixin.py": "6e4a690582bbb5faefef29e231ad1fa561bb87fcc215e408636b026a683d3330",
+    "pylint/config/option_parser.py": "02ba5aca7471263cf9aae7b2ebb4f19b49f5ff9f9a9131c4b4143a66189c2ced",
+    "pylint/config/options_provider_mixin.py": "0b9c39b8f227938443586042f98daab29a176b62c976648c984e1d75c9b972d3",
+    "pylint/config/utils.py": "1b7e8948f62f4343996abf0c7b6c381204c421b8428d4102ccb1ccdf5f7cc009",
+    "pylint/constants.py": "4b306c9c0eb50120259f27d2c49a3d27377674b78a8b3949e650b3c583169eb0",
+    "pylint/epylint.py": "13450320dc034115d67eceec083326598496be4e31069f5f6818444661844417",
+    "pylint/exceptions.py": "956c394e3d187429ca5aef419355247797f5aa89ce597c5ac826223bbbf4197d",
+    "pylint/extensions/__init__.py": "d6eb801470a681a588dd257be9d5cf8248eb90f4d6bf418fa23882e6fb584ee8",
+    "pylint/extensions/_check_docs_utils.py": "81161ff827600d7ae46555ae0529ec4c93e16b1ba1f1d2c41d7c6438134f9dbd",
+    "pylint/extensions/bad_builtin.py": "d2840c5e40f0ce19ab7444bcc42212abc1b9287962c9661daaccc0a9e7fb3a7e",
+    "pylint/extensions/broad_try_clause.py": "ce00443d6cff5f833fbfd475d28ff55c106edcbd3e4e5bb167a7a8843cb6f2e0",
+    "pylint/extensions/check_elif.py": "03c48f140bec29c9ef8e440f95d0d614e2bcfa4d92e798baeff539851d928917",
+    "pylint/extensions/code_style.py": "8247e73b76641eeebc3dddbf7832ad5f5bf192f92fa2c7c5e968f58b3753d13f",
+    "pylint/extensions/comparetozero.py": "1cbe6deed584a2c873e5581691f2ac598e2419166853d111d64c0b81df1ee9ff",
+    "pylint/extensions/comparison_placement.py": "4b9e906aa0ec0ff4f985c87f7f914156a634e3a218047501d46070678f0e4944",
+    "pylint/extensions/confusing_elif.py": "1a7bb612deda06811e698a4347a4d6cd9e78d3a718b34c95f856bed813aec6e8",
+    "pylint/extensions/consider_refactoring_into_while_condition.py": "a5a489591006b972499cd6be7546d6f2deabf6a9ee0afa27759f3a9cc0006653",
+    "pylint/extensions/consider_ternary_expression.py": "466111aab9ad498eac48898edaf3f4c0a3d230dfc64591d8bd1f89a6b273852e",
+    "pylint/extensions/dict_init_mutate.py": "72cb129be2825374a06603ec82f292172679c708f5903bbccaa3f810d0e82d41",
+    "pylint/extensions/docparams.py": "eada0141015fef132c7502ed0309d7d9096d441cf77256f4fd8373e79b2b538d",
+    "pylint/extensions/docstyle.py": "8408f0db266ab9cfbf6ce3df53e3a2417742107fa12ee20e07900888d3a2e15c",
+    "pylint/extensions/dunder.py": "056a33ec4927198da7dd73f880eaf69fb1151d0a01d761c48bea97add34edb68",
+    "pylint/extensions/empty_comment.py": "e89def59bd55b20a9a8a1581ee288b5fd9d654cae263f9b0311805e7942af28f",
+    "pylint/extensions/emptystring.py": "a9c9fe2f6e5585631c1a9c21b58974ed5daf4adf1f1041702563544bd1a869e7",
+    "pylint/extensions/eq_without_hash.py": "32d249ebea14cb63c9866481302b3c6c05d7b08c73270153c9c76b7575d5c82b",
+    "pylint/extensions/for_any_all.py": "35c9a89448c1583f9a2925a66a1a68681383facb49f113529d00783a51f1afd6",
+    "pylint/extensions/magic_value.py": "012c015b7ed27d47032a08d01f2756b657d1208e10bc1faf46b4596dea0130f3",
+    "pylint/extensions/mccabe.py": "22f3f3296b3ad51a38886e948ae5842620a32317d0e510a8b8485c6b7bfa9514",
+    "pylint/extensions/no_self_use.py": "f97e09683f7b765a296c8955519c21b6424f4db8665356b1cd775c9cc391cf0d",
+    "pylint/extensions/overlapping_exceptions.py": "0dedb7b6d1d6246a2d17423126e031994da50e7bc084e1894040f550d6abedb2",
+    "pylint/extensions/private_import.py": "2e3c29483b96b903992ae685bbaf4c79daf18a306e1f74a1f03b7600da007def",
+    "pylint/extensions/redefined_loop_name.py": "a10757269b60d2fcf58c764b85bbdcfc9c5ac7518536a2ecf270844df1437fb4",
+    "pylint/extensions/redefined_variable_type.py": "9e7d535f0bf428c5b259e61b2ae5e973efacd9280ef5923758193efb4cd74a4c",
+    "pylint/extensions/set_membership.py": "40cd0e22f497dc16f968a9dd10ec87c9cfa2a6ca53a7bc009c3f9690ce242cd0",
+    "pylint/extensions/typing.py": "2c91b2c6dbd71867beb0ef8202ced0212e5b6160165da4afb6fe866ee339aca0",
+    "pylint/extensions/while_used.py": "98f24cffdf6cc9cfd4f686c5614fc8a17cc79541e9f3435343570ce189638998",
+    "pylint/graph.py": "f0af691efa16ba958ec87751ab313f08e5e652d3000f9f1ea867d694e85276d2",
+    "pylint/interfaces.py": "d6e668d7e789a28fec72dd34da756796034ab9ff5f75dca92be16d8772daaa1d",
+    "pylint/lint/__init__.py": "3e43d0a941240c9d94bd99313b69c1f96d9fea8ff3be0a6daa3bbe92da829d51",
+    "pylint/lint/base_options.py": "fd2fc67ac55a6af7c363aade7fc178334a52ca7863d5d239efecce5e8966aa41",
+    "pylint/lint/caching.py": "942bb77f4f2744e9f54f7d116a906c77bb4839a30d37615f751406c51d8609d7",
+    "pylint/lint/expand_modules.py": "9ccedb5a7fdf58434472dc336703543382875a4547eec10fee67f92253a95fd1",
+    "pylint/lint/message_state_handler.py": "96b5b1927b6f9d5945c575c879f47363d8a5c6418e992bc25299e041eadcd210",
+    "pylint/lint/parallel.py": "5fd53a253f070f1fe74bb54f00f28e7bd18ca542a8369a6286fb1d7482bcdb35",
+    "pylint/lint/pylinter.py": "2a3009e5e17da08afe5deacfeb75bd309479825e24b3142e37846690dea4fa37",
+    "pylint/lint/report_functions.py": "fb7229330c86b64c4a3a0748e31cace8ac3a3fa1905b474c8c0aee183bc0f4da",
+    "pylint/lint/run.py": "c5a8ec6176b4ff20c4de5ef2c581dd374992e7dd263fb71fee50629440122363",
+    "pylint/lint/utils.py": "5acb0aa1752796fa816059d78ac14439763647c29e4387b7d6202c2e86fe74c5",
+    "pylint/message/__init__.py": "3ab880927c2677eccfd57c6d68065d92cd6b531c085d32e3603f99eb84891ec5",
+    "pylint/message/_deleted_message_ids.py": "fd9a83fc117002118559dd37d343fb514559491d69e35a3480875a78f2e1750a",
+    "pylint/message/message.py": "ccade32608fb5f83185ccfaffe95e1100392b25183a32819bc828c5b09b8e3ef",
+    "pylint/message/message_definition.py": "052229bf472fba3413a22fbdccb5e7e76e3b8eceaebdc4b7f546c991ec7e9372",
+    "pylint/message/message_definition_store.py": "a73e82a98f7b42de84e9f447f070b78069fa586aa703a31a7ec61f59fe9edccd",
+    "pylint/message/message_id_store.py": "3b797e509e4517484882d36fbeaac6a7cc6d343abef1ca617ecec439535974a4",
+    "pylint/pyreverse/__init__.py": "51448c9ab991b81d1ecfaeb7840d2039e5da4ec4c141aaa1951e91cdc6b6b5a3",
+    "pylint/pyreverse/diadefslib.py": "7df24643ba37630c009fd4ddcab329b96f3717e5f2962f9cac25860f07d772d6",
+    "pylint/pyreverse/diagrams.py": "d2877b1d40f307095907b097b6c5095e1602fc72185ff0a8a0f063693b3e0b25",
+    "pylint/pyreverse/dot_printer.py": "7eee448de8afacebb421dd316bb5e772e606ec661115898dc07d5d51cd6a6e44",
+    "pylint/pyreverse/inspector.py": "cd532236cf312414e349eb14decabf1b157f8f884b8b6afeca803242d7edf475",
+    "pylint/pyreverse/main.py": "762ed61b07dda55f1b45a0c09f30015716381df4a2a94f2244de048c8e6c30ec",
+    "pylint/pyreverse/mermaidjs_printer.py": "00db6b49ade65d9414b8a72aafdce6d016e7db36aa75dc6e648e82ae4ac9b5ec",
+    "pylint/pyreverse/plantuml_printer.py": "eaca79c0c0f4d59938e11a453d27384b654c63aaf3db4e9c26a69b48a404fa69",
+    "pylint/pyreverse/printer.py": "29449b47d316a62d1e4650a8b68844bbdd49ded3154a4a6ec026a218bf7d1234",
+    "pylint/pyreverse/printer_factory.py": "957f4d1bc74d414f6055d04b695e8faa8f3dd1c5f8b5508e299ec0cb44a999f4",
+    "pylint/pyreverse/utils.py": "9960d1e46fa576b423198d9432bae228c76265d4107012a2f2aa4e4cb0e56a3c",
+    "pylint/pyreverse/vcg_printer.py": "ba777e3a16046ed7ed6b4ec3d92c5c4a36786f1a5b0951d531e7004f9fcea5fa",
+    "pylint/pyreverse/writer.py": "aed779d4ce9a75de86988a55a854d89b8268b7951427a6321c2a163324014d10",
+    "pylint/reporters/__init__.py": "2a166ea87b9e9d79346e1b6c06f6518115edf422ae40941460f60a70f0cd09e6",
+    "pylint/reporters/base_reporter.py": "9091cc9e8247e0e51eed19bac38fc01e52405ac8eb406814480d5a6223a5fdd1",
+    "pylint/reporters/collecting_reporter.py": "f9929562ba9f04382e192c624ccd6567067b1a93bdd26c75fd237d31e259b1b9",
+    "pylint/reporters/json_reporter.py": "c6caeeb5bf672d0ea6e476736325dbc04eb196b7f89e76c7c337fe5b874fa2e2",
+    "pylint/reporters/multi_reporter.py": "b4e742d02c1e57615be5725bdae52bffdd07616a9e227c06dda82bccd8ec5ec1",
+    "pylint/reporters/reports_handler_mix_in.py": "7ce14cc6ba79e11da157160ea803550e52271fc8c023bb5f109e61efd4ef0bbf",
+    "pylint/reporters/text.py": "7c388e9e83ba1375c5cf91ed32cdb30e8d6a5963f6a1d7dff1526dc9baaeebde",
+    "pylint/reporters/ureports/__init__.py": "963c999ed0c75d938c1cbbd19eb0c932cf18b3407d38aed8a05ac385ac1c39af",
+    "pylint/reporters/ureports/base_writer.py": "1720266461de4de50167affdc5d9493a06e9b974150a67be43a16a4f4b0b9c42",
+    "pylint/reporters/ureports/nodes.py": "5988da03b971ced3121cca68e2be82cbdb0aafedd0f73f91ba13cc79b84e5af3",
+    "pylint/reporters/ureports/text_writer.py": "d8c709bf8e2e58a5f5a5a141d19a902ac9162c6d6891ff9225362038e1b93ff5",
+    "pylint/testutils/__init__.py": "e8a1e62a78bb9df3545f222092ca141a82e05c2084c2b6a9563970ab10877632",
+    "pylint/testutils/_primer/__init__.py": "d468438c07f74b082103635ca15db23425b4fce38a66fe990d1fbe9793e3144f",
+    "pylint/testutils/_primer/package_to_lint.py": "4496d06f3ca80eb3485cf6a32b2af8c0310813d583f5683ca054af709c418ff0",
+    "pylint/testutils/_primer/primer.py": "2e4f4653a0a94fc2ac6c29c7d4845da2832e7f45e5017494cd3aa057b2ddc198",
+    "pylint/testutils/_primer/primer_command.py": "4ab1244e09200d2c67341c47d5beafcd541295966c6ae9cec5ad955994bec1be",
+    "pylint/testutils/_primer/primer_compare_command.py": "340167fc2fd71e10c2dae7f6d0912fae5f4a42fa8b7ee26e1eb1c9de90190d0c",
+    "pylint/testutils/_primer/primer_prepare_command.py": "10ae017d5c204520d816e38da637471e3a6e6cbf467efe8f3ab64cc36afe0334",
+    "pylint/testutils/_primer/primer_run_command.py": "d980e789bdf2168f990b161c21765d2b5e57bc1b1335ce76d2cd52d413220b3f",
+    "pylint/testutils/_run.py": "556934c70a2d4ddbbafb6827fbc12aec6a389c7f5564ac0577bd97887d160822",
+    "pylint/testutils/checker_test_case.py": "224b43805de983eca2162235ea3b6cefe79cc89ef2384d5628b426d63fb46496",
+    "pylint/testutils/configuration_test.py": "52943518594adc0a20ef9394b4bede6e26580ad6349f63bfdfcfc9f789c507d2",
+    "pylint/testutils/constants.py": "9e0805610d74a90e383f832ec6c278ba04d0f0cf18ed9da1cb75c757c4933e11",
+    "pylint/testutils/decorator.py": "db6895097015f77955e534da0d8e59ee5308966a77fe8a4688ee484e71a84036",
+    "pylint/testutils/functional/__init__.py": "0da021e570332216641949f66400c05891d24e1ada66f55a14d114f5478bff96",
+    "pylint/testutils/functional/find_functional_tests.py": "4fd9787ee59919514561ff96ae93363bc96ad236ee71ca5237d6ee59fd139ba2",
+    "pylint/testutils/functional/lint_module_output_update.py": "331e7dbda26cc73fa33d3e25ceee93b121bb26c08bc4ff4a06032a8815aaf530",
+    "pylint/testutils/functional/test_file.py": "28b08ac258323de451ec1c486bbd20e428e3dbddc251c6513defda914d5351ff",
+    "pylint/testutils/functional_test_file.py": "3ec42ae4aa7b5f5b592dce2a8670b9382df8c206515d7033b23b410a98575bb0",
+    "pylint/testutils/get_test_info.py": "6b79504e46880e4f7440f4a004eb7775e5e7f57973c4a03f85b74ae3ffad3159",
+    "pylint/testutils/global_test_linter.py": "92c65f41ada8c67460cdce8e05bce1864dad33c4a8c710e0d337e3869ff07b6d",
+    "pylint/testutils/lint_module_test.py": "d04ce84133c7601357a72f2b06a42b813e667c949b98b734bbe851ab0e9a8672",
+    "pylint/testutils/output_line.py": "44332b3e67a6716417b2243a7a332b8ec380be552bd7631a0affee84023aaf99",
+    "pylint/testutils/pyreverse.py": "8438e84d5b85bf05fe93f589be6792f24c74d20c6ef34f3b8af94b68acadfbe5",
+    "pylint/testutils/reporter_for_tests.py": "d3a1adef1a8c5acdb2a7aacbd3c6ae51a2eaf800693e92718d308807643f9317",
+    "pylint/testutils/tokenize_str.py": "c55d4170cae5fd59a45d580aad4e383ab6264e691f6f2bffa230f3323c5d1272",
+    "pylint/testutils/unittest_linter.py": "419dea7c5491619d90d5a54be297bfd1f2199fa31dac048c36e20be2e462e2d7",
+    "pylint/testutils/utils.py": "7623f5bae9f1842f944a85cab3609914e56f187404e2368d177812275d4fb3b1",
+    "pylint/typing.py": "ee8b2cbc8d03075be6f6b5a931bbb97d29ef2036ae56c59bb02f7a1d6d013ed1",
+    "pylint/utils/__init__.py": "206f700679406c5f4dd53522f25413dd766196e020e57437287aabcf1ea2e126",
+    "pylint/utils/ast_walker.py": "edc40dd972086642efcefb2be983118d4c16be208cbcc9bf3f83917222ddc70d",
+    "pylint/utils/docs.py": "c1b0a4a29648b61097220cdb7767489e0f3939ff9034484d585ca36a29ca8d22",
+    "pylint/utils/file_state.py": "f9b62e31b5b3533471362e5ba3dc65b50f26ba9d878041325a0f73576a559a80",
+    "pylint/utils/linterstats.py": "f464b12a3e1dfd8b2d2ba9ec9c886342e06571baa4aaf5adcb1d30fb9d9afb98",
+    "pylint/utils/pragma_parser.py": "70ffb252e3847fe80718a015ab0a1d81a5c4c8e99a0e4b063b271436fb6a3dfd",
+    "pylint/utils/utils.py": "7cc51b7261c06099c144e9160f8f0922c445e062ea75cff620be4fbdf23fc261"
+  },
+  "masked_checksums": {
+    "pylint/__init__.py": "fd361539a66f91dc402e6eed5dd35cf79745a7941dbe8432d5137a5a42ab7c5e",
+    "pylint/__pkginfo__.py": "172165951220c5fd8829aab9615eb7d76ef5b7a8d1754c0f61c1b8bd1c43ba5c",
+    "pylint/checkers/__init__.py": "1a54c00c6ab6abfe7a0d3305c60eb8b8ca3bfe42ad2aecef640ea3175bcf09e6",
+    "pylint/checkers/async.py": "2a0d16a386e08a1a96f18a53045c613221adb75a30e07da18a491288c991821c",
+    "pylint/checkers/bad_chained_comparison.py": "e30e179b9f7424a455f532c119f4456acb352dff9b13a56c77a1e1314cd75d9f",
+    "pylint/checkers/base/__init__.py": "15f36ab1414db12716978e309620d6bdae687663aed5b894db0595b020f8f6ca",
+    "pylint/checkers/base/basic_checker.py": "4724849f68f80a9969a820920273dc217377c1d241279fb2983cb41461cfaf99",
+    "pylint/checkers/base/basic_error_checker.py": "fa9debf0a916b00acacd3b6c7c7bca52c8db55e388096f9666459d1716d4fa01",
+    "pylint/checkers/base/comparison_checker.py": "360477ed991316a9473201b3c4d0b61f4a1baff6887828eeb2a8d534e11bf183",
+    "pylint/checkers/base/docstring_checker.py": "675ff1c77e4277b5d88db4f2170a9e5a94a398ca6ffa3cfc13b1789c415fb923",
+    "pylint/checkers/base/name_checker/__init__.py": "081bd2b21d35c8d609138f11a0bed79fa511bd10537fdcbb6caa9df31b3b3c13",
+    "pylint/checkers/base/name_checker/checker.py": "9674492a7e23ffbf8d31647c74d5c27c32f2b4003da87cd31e6f2f8f8f3e141d",
+    "pylint/checkers/base/name_checker/naming_style.py": "7078e08ddbf035c486ff17383f65ebffdbe87cf9f344904f1872199ae77415ac",
+    "pylint/checkers/base/pass_checker.py": "ab5c1d5588defedab45cc83d2e955c082d47a275a917d4d8428481dd3f9afac0",
+    "pylint/checkers/base_checker.py": "3df797e9ea8f42897abd9bd6df92c49173b5fd49abe3de7da6acdb7b97076471",
+    "pylint/checkers/classes/__init__.py": "33dfb5072e3799a758e48f2c5af893200e0b4807acdae61fa99c1b1027ae465b",
+    "pylint/checkers/classes/class_checker.py": "bfd3cfce379e42caf812d7cb2c81226c9813e27a03031a8b2ac5ec249401c608",
+    "pylint/checkers/classes/special_methods_checker.py": "a54a09db8c97a8134c9a27887068e91fd5e48864ac664b65ea853f439dc3d2fe",
+    "pylint/checkers/deprecated.py": "f82519a521cfc5ff6cc0a941f7168fd9060e0145a5c1a8db0cf5fef39df42609",
+    "pylint/checkers/design_analysis.py": "3a2b9bc747d9807b696d665759bca4292108292352df5a9e4e2ded5332d56c4c",
+    "pylint/checkers/dunder_methods.py": "37bf5c2216259a9a0cf3e2e6b775f1301b81e154a14e503c2e0e9ab6fb82c8be",
+    "pylint/checkers/ellipsis_checker.py": "9227171cbe9aa14ee1eb8b8932ada12d14cb25f69fa971d7859375d9ee02903d",
+    "pylint/checkers/exceptions.py": "153cc0eadca609f8fd7c9b3efb01f591da5eb95bf5ec6c1d6b924f28869abc82",
+    "pylint/checkers/format.py": "e20b95fec1b72fe0254f4983aab2eb08392671eb93cba3d4b3aa5f114aa2bf17",
+    "pylint/checkers/imports.py": "e00debbd4d3e71d9cffe8eb55c257c5b473461089c08528806af1d6ea0308b29",
+    "pylint/checkers/lambda_expressions.py": "e5114b8842033980fdd2110919ddf6c5ecc1547ab28bc86820845fd8aa432d01",
+    "pylint/checkers/logging.py": "fe39a6b7c8565e2b707a0252319ea0207066e44d5cec363d22150e8f3eb7c340",
+    "pylint/checkers/mapreduce_checker.py": "412750095cd137b30a06d7f6ea7e51e51c9066a1836e44770b71094ce50e78eb",
+    "pylint/checkers/method_args.py": "fc072cd021624261a8ddb0652e7b000f747a5fb2123b4c004733592b4b98a873",
+    "pylint/checkers/misc.py": "af660878492aa10afad95fa382f3b237bd11e2f65cc33f9950c904f095bcf111",
+    "pylint/checkers/modified_iterating_checker.py": "4511aea25ba22ca2a9fdc0860d65dcda8077eb09a28c272544b1edfb8549d59c",
+    "pylint/checkers/nested_min_max.py": "18bae97c98f1e1bcede3ec53df7b3a47c9bc4fc4b193d5931ad88a276896112f",
+    "pylint/checkers/newstyle.py": "2fb9398107d6e030e7af66aa59f163b916d7245fd0a88d728d06d90f86d6d88d",
+    "pylint/checkers/non_ascii_names.py": "4640807af0b05904c229eb82d61bd8afaa584ce6ea8823f296c6aa7050df25ec",
+    "pylint/checkers/raw_metrics.py": "6633f9d7beadf61b7b8fd494e09a41ff4c5954cc8b5740adff12da13d36dda0b",
+    "pylint/checkers/refactoring/__init__.py": "79ff54a48bf8eeb58ae9c1ac6282dc1c8a65a5eeafcdb4e1ce001680f9a2379d",
+    "pylint/checkers/refactoring/implicit_booleaness_checker.py": "a3e1db235d790752861cddf35e194963b003d6e92f9a704b1ac58d48fa1a4c17",
+    "pylint/checkers/refactoring/not_checker.py": "4c91f3ae7db4c9414d84a0a5bf4a0cd5ee6c2415ca5340af50601495a46c0183",
+    "pylint/checkers/refactoring/recommendation_checker.py": "729a543931592fef5c93671ebd3cf3f538045dd4357d14f68ddd0df847f89262",
+    "pylint/checkers/refactoring/refactoring_checker.py": "40286745b7e40877210022959b54d1cbabfc084b15f3ab367b8490c4145b8814",
+    "pylint/checkers/similar.py": "f6252edcdada701be5a2de844177d4fd8d97c27c8443507f1d2348ee7bf08849",
+    "pylint/checkers/spelling.py": "c8e7548a563245f7bf0bb4c424bbfb699a1f9613e0b202cd4ead5f4894093d12",
+    "pylint/checkers/stdlib.py": "60a595114236eeca5e3d962e636630db1d7186e6efc7a66a34dd384780223db0",
+    "pylint/checkers/strings.py": "f761801f249b1e7d251edf44071fcbcfe5e8f66bd7033cba61099b7c0857c76a",
+    "pylint/checkers/threading_checker.py": "77f0cdd7cf1d357b4c21c83e6c7e8c79265161c002ead358bdac949d44c75d29",
+    "pylint/checkers/typecheck.py": "a76562a5ea3ca9c628a9edf9df6802d3101c6900e6f8576778b7243c91b6709a",
+    "pylint/checkers/unicode.py": "396b12a468d541b72437a16fc985e82c7c64f773439249a3803100f3af25079c",
+    "pylint/checkers/unsupported_version.py": "ea009cd004d55951c94e8e05450bb61ac288cec9d29688df54a31e9b9958b06d",
+    "pylint/checkers/utils.py": "eedd62dbe819f2c9227e50dd64cd49c7c236950ddd815b4215e3b5e1ebe70771",
+    "pylint/checkers/variables.py": "45406c093d8cae4324cc3a7c057859f10b94c905f09edf43cf1231eb2d468bb5",
+    "pylint/config/__init__.py": "af6ef82197a4fffc1096ff7b69bb0cd6e5333d5248e13e7486e9c624720e552b",
+    "pylint/config/_pylint_config/__init__.py": "98fb7acf27e414e66a882dd6485e900c4005bb6f4271cd2e1478b6ecb98e2770",
+    "pylint/config/_pylint_config/generate_command.py": "e14804bda4f63ee0449f42026b97661df4111767a22d7123e6d67a75c6385c59",
+    "pylint/config/_pylint_config/help_message.py": "55428dd29e58f20253056c0b7424f659e83a3ee5ea56cf76dd11b7144854abd1",
+    "pylint/config/_pylint_config/main.py": "45c739aa3449dfa362ec463daf098a56e2dfef297ba69b1b4e730404b0d75993",
+    "pylint/config/_pylint_config/setup.py": "f17aa5ae29007975400b8dbae1b73446be9e0270c762bd81909d7a0938167781",
+    "pylint/config/_pylint_config/utils.py": "ea453d02fba9f50faf6669219b1c34e3338dbf2e5ffd330f764290df7b66cea6",
+    "pylint/config/argument.py": "05689fa87b1b1190c1ebea84f0c2dd7c1eb665b4df729bafa4eef13aaf331480",
+    "pylint/config/arguments_manager.py": "412711b597f7810e9e9f6615ec09d982494086e0b0680202957a13d7ad55c2bc",
+    "pylint/config/arguments_provider.py": "53bedc6dd63e1c53bf2bfdafd4947125b073b88646f25c4775ea410582e44603",
+    "pylint/config/callback_actions.py": "15e34eba7ca8fb951a11df5f4875915d8340ec0a7ec454b2b2a6207d3dd9c0ca",
+    "pylint/config/config_file_parser.py": "e75d4a7cd793065628c679c7d6d44615b598249cdfae887bad4d4961162879e5",
+    "pylint/config/config_initialization.py": "542560fee0515953c2c66284a84f59f173bfd57a284f9903f7d7092fcfd50ee8",
+    "pylint/config/configuration_mixin.py": "a1ef30afefcd0abf26db870693cd1820c68fe656e3bee3b45e4fb94a542032d2",
+    "pylint/config/deprecation_actions.py": "03af470cc16ef081d66d393abf5cac01cae30b1b2a7841179685f0334fd36bcd",
+    "pylint/config/environment_variable.py": "f70457edbbe6fe519e27f2b35b206a5794bc0b295bb2be826a76b6283d1aa381",
+    "pylint/config/exceptions.py": "914812f0f60ce891182f59bc2f0b15d606a329e2fb78a8ea52d934e1c0e6e120",
+    "pylint/config/find_default_config_files.py": "a68885b600072c2bae1898446145246c94797f214d94e83c1be3e92c5ba97ce8",
+    "pylint/config/help_formatter.py": "a6d755d2ddd4a9eac6242434784d29429eb050179e699d282dc07f3de164dc15",
+    "pylint/config/option.py": "36be26a8a1d011f772bbcadad0a9b0d9a8b667c0bbcb876f11c02e31372bc68c",
+    "pylint/config/option_manager_mixin.py": "9c6db1a9aaf00aa26d2b24499196d8a1e0822a59b3eb6a4f348380d83190d543",
+    "pylint/config/option_parser.py": "50c8a8fe353867942e3ce1b39072302de07a3cfacd364aea90d9e01cbcccd9c8",
+    "pylint/config/options_provider_mixin.py": "b3e8264840ed065e2d8cea2e48037a740d56cf781d99c58a8dbda06917f58f11",
+    "pylint/config/utils.py": "c63cf9ba2ee64b92b491ed20b7c9ae761da81e4b343eb1af95a5b2fbefe03ec8",
+    "pylint/constants.py": "ebd253242238539e1c2d9332dbfef1bdc4530b57860db94ec2a2b4796631ed86",
+    "pylint/epylint.py": "98d5409f088a7a1a0179904a53b96b8225540aeef461d6763c3dac9b1bf86d21",
+    "pylint/exceptions.py": "3d23e1afbdb630988776c8093e812b142c29ed11b4f37c811b87d68b524ceb02",
+    "pylint/extensions/__init__.py": "321ea7b088aaeb87e82a46357a09048587376bf153836afcb08aa8a62f0f260a",
+    "pylint/extensions/_check_docs_utils.py": "c130b56dd11be32680e55dd5901872e991f5ffb9ee67da26ece8e8ce75ee14e4",
+    "pylint/extensions/bad_builtin.py": "43efbd2a6d690bc0814de92f7446e6a97115b5a999faea82344624b8dcec3f68",
+    "pylint/extensions/broad_try_clause.py": "a0ffe21d6364e05e8fc281b0e2d2ce880eacafcefa6d4148092b582323a6116f",
+    "pylint/extensions/check_elif.py": "ee1e89ea645a88ba32fdaaa014fe85577676f9664e015fbea45f70c7177ad3a8",
+    "pylint/extensions/code_style.py": "063811907329c2bd6b286a5aec6e8830cb00345e754c4c93bcbf3e6cf52ed374",
+    "pylint/extensions/comparetozero.py": "470ad6f2310a596301db5c84903f78446262d29b6e778bcadfb75c2195ad7a53",
+    "pylint/extensions/comparison_placement.py": "034b12c341abbef757b635c2bfd72cba9012583efceb7ddeff4c0d45e73843bd",
+    "pylint/extensions/confusing_elif.py": "5eeb3f66f33d88daebad661999141b662d72da284f1ded369b4a84fca9343480",
+    "pylint/extensions/consider_refactoring_into_while_condition.py": "343c5d90fd7fce4964b8f83dd0f1cdac50f24b90b3f0c72c68dab6670cc9b00c",
+    "pylint/extensions/consider_ternary_expression.py": "989bf303c800776f9b971c1cfcdf87769c69a218f034c03eb69774e8114441d9",
+    "pylint/extensions/dict_init_mutate.py": "9bbcb80c21597d243309c0208f2ee053ceda1b0f434cda29f0342a53d02c431e",
+    "pylint/extensions/docparams.py": "23372245d3c746efccc2cfb119d08fbb8a5f51fbfdea496b4ad4b91e5a03edb2",
+    "pylint/extensions/docstyle.py": "066ab5ae3cf7cb3e8232845b638b22f7f7bb2164aae42cb200febfc76db43d39",
+    "pylint/extensions/dunder.py": "ef692d32eb3f3093a90ea39397eb0e5b119305117d0f2182de6377eda21091fe",
+    "pylint/extensions/empty_comment.py": "8fb30d40a3a5f8af4fee76576ded24d4c3ccb7c0b7618dc1bc459754d450d2c1",
+    "pylint/extensions/emptystring.py": "efd6028d51e68e450365e7968d2c19dd8409ba3665da6661a3bcb6d53e1c7930",
+    "pylint/extensions/eq_without_hash.py": "4f29da9859f7c3a330be461086c5424a989e11e204aadd8ddfdf0427a0972a9f",
+    "pylint/extensions/for_any_all.py": "db4fd516f72ee04c389a9bc33346c6759df387eb65e354339e9688f58b6aff71",
+    "pylint/extensions/magic_value.py": "591f7ccae784efd990b10f245ba999a1efb593c1763ff94eab15aa7d3961ed51",
+    "pylint/extensions/mccabe.py": "92743ad71c6d59a57f98be05c51ac4d95539928939e79a3751c82ecf1fab8829",
+    "pylint/extensions/no_self_use.py": "7c8a0cae637596fdcd4de4697adc28474db9e822c4e709d78378274a83e7dde5",
+    "pylint/extensions/overlapping_exceptions.py": "a51deb2a4eb3adbb1c5a1e45aa8a53ba6d559ec0dff23922333aca98ce3656be",
+    "pylint/extensions/private_import.py": "4f4fc5a9a96006d44f58441a07b40701d19ce4a0809622211c60b5e3b0ebe270",
+    "pylint/extensions/redefined_loop_name.py": "00140e45d75dcfcc8d9b8e9b0e552026635aa92c5d45373453ec9b5f6fb6cada",
+    "pylint/extensions/redefined_variable_type.py": "2629b62fd81cb267e38d9c22426a8c9136f288605857b303dc76d1d7c983768e",
+    "pylint/extensions/set_membership.py": "1a8da16cf8934848d63dfef4f5fba06057028e4af6b69fc4eb96136961d8a2e2",
+    "pylint/extensions/typing.py": "2ae86bca9e4964e4dcadca6ed3d04e13dd7388a18ee38a935580bfb08ce73165",
+    "pylint/extensions/while_used.py": "ca2b6358b9ccea9100643f2babab47448bf5b6f1cd92bd71ec24f84f6d27b736",
+    "pylint/graph.py": "023d4185078f3c003e6866a9456579c8324e540d7953710408a3dafcbde9c045",
+    "pylint/interfaces.py": "274c27bc61828dc75be589c12a0e6be38381af05587401aa09155e8ced0f831b",
+    "pylint/lint/__init__.py": "36d2b5507baa3dc3f9811a2a3a46325eeb67da41c805150dd82311d3c0254886",
+    "pylint/lint/base_options.py": "1a06444abc0c0fc47e14aecd5c8be8419c0c1309d7c491f76800f650389dd5f0",
+    "pylint/lint/caching.py": "669367c657bfb6ee1616361b170ee68d03fe932362d1fc7d2c745a94687926f8",
+    "pylint/lint/expand_modules.py": "60bf1a1b734e9d2a0d421d4dcc323d36f9a7f7bd70545fb6ebbe5fb882dace33",
+    "pylint/lint/message_state_handler.py": "54e04171fc04c8b07598fb3e782cfd2ca344721fe58831ca34ede91ba0190709",
+    "pylint/lint/parallel.py": "b00af572eae26ac28d3547d45bd6f730edb458dce46e7132c945320bf3985cf8",
+    "pylint/lint/pylinter.py": "b8d005c655eeaafbaedfc980cfae317107754d87de4c93b184a698359887f6b9",
+    "pylint/lint/report_functions.py": "58580a6b73088fa1918a64eb6849c3904f84db2de6007997b413e6c8a75081c5",
+    "pylint/lint/run.py": "a961ac2564089b3bfa24d630fa9080a19ed03281801b400a6b20fe0ba797f6a7",
+    "pylint/lint/utils.py": "e01baeafca44f12ed4859527baaab61a185cafec31a219949e4ed958c6dcf4b9",
+    "pylint/message/__init__.py": "88d10c8ed40057d72befc238a602ffe1cb64e968e8b786e7afcce10f20898540",
+    "pylint/message/_deleted_message_ids.py": "7198e167cf0812a2e44dbf23dbe51a9d57f9998f73c3bc79d39c2246cb322835",
+    "pylint/message/message.py": "e277be0082ed157b50eaafe42a9174229b26e02d6531b48f36d0663627509a69",
+    "pylint/message/message_definition.py": "f175d6ac0f1ad03ccdb28aa3775a44f7525a8929b0a3c05e8f2ded93ad4d4f59",
+    "pylint/message/message_definition_store.py": "cf83e3e34f93263703ae7334dbc0eb7c3ecbed4ef915e98a4826f0808988c17d",
+    "pylint/message/message_id_store.py": "fc4b750a820dcd78c2181d98b19535e25d4afcfbd1bdbbd04dd597dea2b0cf10",
+    "pylint/pyreverse/__init__.py": "d96ba101c8562385574e0a59c3f282cc1e1632e3e2d899f94779c5610011f508",
+    "pylint/pyreverse/diadefslib.py": "2d07e33c161ec9c6ad4a92158375906caa0c7b48c06afe9d1ed0569dec2c0aa3",
+    "pylint/pyreverse/diagrams.py": "eda2cc1b3a46928fa96825c6b5c5288e9e3314f5f03315bc5c61594e0fb5b653",
+    "pylint/pyreverse/dot_printer.py": "5c92f03f351233ea807bc25b2016ab9637e9aaa0ed39937f1b2730a513f9d74f",
+    "pylint/pyreverse/inspector.py": "32bab1f4f623f02b043c5237b3c4b8f9882f8f1f559e0d3decdd6dfba0422069",
+    "pylint/pyreverse/main.py": "77465ffed2df4b38c302a6c6bad67d1c21cf1c1e7f076be0f1bdeb32a87d46ed",
+    "pylint/pyreverse/mermaidjs_printer.py": "c5673eb771055ceab7165bcb4b779d5de08dc7840623ecdef60c3b2ecc56e458",
+    "pylint/pyreverse/plantuml_printer.py": "e2219f617bf78d2196db7b5875f5481c21521b03505c4967f35e3748551439e8",
+    "pylint/pyreverse/printer.py": "a649118c5cda4a574db8cba0ffb300ca8db84c2c336a5915c26a998593b1f200",
+    "pylint/pyreverse/printer_factory.py": "58e2d5d20527902b68594f94512ab5d4d93b31046548cf684315b9aa57112697",
+    "pylint/pyreverse/utils.py": "bcac0bbf0822c79847e0d8535fe82c4dcd13e698b40f1c38bec0098c699c7823",
+    "pylint/pyreverse/vcg_printer.py": "19bf81b66a58d42d074e97877a4619a9df2400fced9c9c1dcd3039577f33896f",
+    "pylint/pyreverse/writer.py": "d661a38ee5e2bab2787cb3ac0a2dd9018a411cf5111b14299cc6a7d94d893fdf",
+    "pylint/reporters/__init__.py": "36d21159224b83e4035f6ae85f4aa82ad55adca9d31d5da9da4dfc3c3ac326dc",
+    "pylint/reporters/base_reporter.py": "c23eb64143c20aea748612efca33aced6cd79a522bcd9e76647f3aced1787ed9",
+    "pylint/reporters/collecting_reporter.py": "d5060001d09b4cb693e57dbe8a968843962c507bdfa112d7271b866acefd6b08",
+    "pylint/reporters/json_reporter.py": "f54308084cdef6d66c8413e7744ca9da971a33d09cd39e532ec0f3246e51efbe",
+    "pylint/reporters/multi_reporter.py": "819db49254af574ab58cf970374bdbffc0d22abec90aa6cec26c3c544b03db81",
+    "pylint/reporters/reports_handler_mix_in.py": "6ac0ce0a80638b281a3bc09951c9be450d4b5929e8c8eb2d8bc2305b60207aac",
+    "pylint/reporters/text.py": "61472f7cafcf40dc7b45797b77eefb9002d528924c5ab42198441f9edde88efa",
+    "pylint/reporters/ureports/__init__.py": "91c12d2275c4e9bd43ce487d368ae11fd5dfd33620225278c05044c702fd7e8a",
+    "pylint/reporters/ureports/base_writer.py": "dcf90507ca6588457b3d3a24dc22e749dbe7614bb6d492357bad3ff36dc5ae35",
+    "pylint/reporters/ureports/nodes.py": "d2dc40d6b16eac6490a629f3c3f6d2997793db7e1de0ca75ac3357976f0bc185",
+    "pylint/reporters/ureports/text_writer.py": "bc3869eb95e46b0460f7ff1f51903065d0d15fa50952d0ec5dd784c7d9c1c93f",
+    "pylint/testutils/__init__.py": "fc8b9680c888ffcddba52eca3729362e05461c7624c693cf5b9d08893202b6b0",
+    "pylint/testutils/_primer/__init__.py": "aaf29c5df337159a1a437242957da49912c74aa44ca7368e7460ef74d6a470e2",
+    "pylint/testutils/_primer/package_to_lint.py": "b7ce27175f20de6a0b4e19d55da8924a07e5b2b2b7808d4aad4bc5caf4ecc34c",
+    "pylint/testutils/_primer/primer.py": "7fecae32f518702b43ec234b306e38213a49c9e87860a42e589a5a9b357c2e7c",
+    "pylint/testutils/_primer/primer_command.py": "adf6f7dd2af48feddf0b6684f765420de2741091d0c4ab51c642d7be865a66f1",
+    "pylint/testutils/_primer/primer_compare_command.py": "b2554835ba90df1592c884f442edfb5cf99aae615977ed087b36a5dc4fb6eab6",
+    "pylint/testutils/_primer/primer_prepare_command.py": "5f8654b9cbaf8894ab1a8b05a04726ec488ea3cfa3dba4fc5d4cf0201c1933d2",
+    "pylint/testutils/_primer/primer_run_command.py": "95f48fc0c75846f0bc47c1debf8a13c04735950c76f373f4e6ac8af80588e7e4",
+    "pylint/testutils/_run.py": "55019344281ad29cad742668afcb5281d7851507b6424861a71f34bda13728a1",
+    "pylint/testutils/checker_test_case.py": "0553eeb9db40f169e48357f78581423997059f650e3527bb6ae554e793ebbdee",
+    "pylint/testutils/configuration_test.py": "83889bdf0e57c0b1980e6363adef823c1aff41f5dd687074bcc2f0688bb3e2e8",
+    "pylint/testutils/constants.py": "2228895c4eafe0814f5d71b74aa11ba7a7a188c78eaf8f437bdbb09a0bde3075",
+    "pylint/testutils/decorator.py": "c981440d58bbf8aacb3d60a5fdd4fd43d110b92191c42ebad1c09ae537aee7cc",
+    "pylint/testutils/functional/__init__.py": "737f4f13cc3e48fd9242ff9b6985fee68df08683a8fb5414c4c98024aa06f324",
+    "pylint/testutils/functional/find_functional_tests.py": "44372b1c161fec86bfc839ea0c8758161f8528e8ca16fcb225399afea6872fdc",
+    "pylint/testutils/functional/lint_module_output_update.py": "89ad9e77993fa243b099a0402b67c95cd860283f5fefbb7af07e05c483a56bde",
+    "pylint/testutils/functional/test_file.py": "016fd36d347d965edf2284fb0016de2711a0443c5640809e3e9c149bac922a5a",
+    "pylint/testutils/functional_test_file.py": "589728213f194284d1f4ca6a96680f99f2229223731957de5a9ac522967ba1c8",
+    "pylint/testutils/get_test_info.py": "62bf102d009d1c009157aa9adfb5614fd82e165d49181d3cba1a32739bd388ef",
+    "pylint/testutils/global_test_linter.py": "40ba83417dad024a4db79280f75dc0eddd2a4d5ebf84fccfb291a358309db989",
+    "pylint/testutils/lint_module_test.py": "5554cc20986887f6c7dc5d3da83cc0d9f9829e52d060cefc8e701d4a50ea345d",
+    "pylint/testutils/output_line.py": "7e92858da986a08877c95169a942c236f43e340b50bca896798947509b08ffd3",
+    "pylint/testutils/pyreverse.py": "775be63a184646eb26b087fe747c41cf14f27cc13619c96f69ec03edc15587a9",
+    "pylint/testutils/reporter_for_tests.py": "6ac6bc9eb856eb9b4049405b363f9e473b6271da6e55e453e9e9d7011214a8ce",
+    "pylint/testutils/tokenize_str.py": "af210f8bacca9dba13a56a934b5caea2d5a0bb745bea8eb026cdc084b2d0da2a",
+    "pylint/testutils/unittest_linter.py": "033b2d57aef23e5b7134b16dc3ba672ae3c4b06f28f604c7d57e655d7492b0df",
+    "pylint/testutils/utils.py": "f8d20ac047e7160cb245294f4003c0125252cc397c743364aadec4525a5a516a",
+    "pylint/typing.py": "f82db2518e68bdc9864ccfc57b86ee9f7ebdaea16a063d3db3ef495ce2a199b6",
+    "pylint/utils/__init__.py": "b52c0056cb087f258488232b784a37c7768817b06984730f1b30e698effabc3d",
+    "pylint/utils/ast_walker.py": "fc2cf674a29a033359caa3356c9411f5c80deb515018b484356323887e48d8a6",
+    "pylint/utils/docs.py": "21c0382eb4032172d0480dcfeee372ca854cc1d363d35dc2e12c60a17ad9d118",
+    "pylint/utils/file_state.py": "7e90aed9398d5efa9798e1f2b65e8bccadcab55e27a4476cb47950ab37a7fbda",
+    "pylint/utils/linterstats.py": "a0121987bdd86d6f0cacbd069ce6e9daf14a5768f24bf3acb1362e0cf0f17eda",
+    "pylint/utils/pragma_parser.py": "ec8ec6371ad01ea3a9edda885eabf0758853ce1047db22e088b3aaaed32fd0b6",
+    "pylint/utils/utils.py": "9f54338434f0928b713f5275cfca6b800b57ab4e5db9b838d08d100c9f7dbb43"
+  },
+  "quac_checksums": {
+    "quac/main.py": "5ffabb5979cbe11fcc73400e88683f167609c96730c6c58e650ffc08c03b9b97",
+    "quac/type_inference.py": "da5abd79d8d7a8467b4f94dd16f98f2327803eaf0d8caab6556557662dd5346d"
+  },
+  "platform_exclusions": [],
+  "duplicate_scopes": [
+    {
+      "scope": [
+        "pylint.checkers.similar",
+        "SuccessiveLinesLimits",
+        "end"
+      ],
+      "file": "pylint/checkers/similar.py",
+      "line": 176,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "pylint.checkers.similar",
+        "SuccessiveLinesLimits",
+        "end"
+      ],
+      "file": "pylint/checkers/similar.py",
+      "line": 180,
+      "annotated_parameters": [
+        "value"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.config.arguments_manager",
+        "_ArgumentsManager",
+        "config"
+      ],
+      "file": "pylint/config/arguments_manager.py",
+      "line": 114,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "pylint.config.arguments_manager",
+        "_ArgumentsManager",
+        "config"
+      ],
+      "file": "pylint/config/arguments_manager.py",
+      "line": 119,
+      "annotated_parameters": [
+        "value"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.config.arguments_manager",
+        "_ArgumentsManager",
+        "options_providers"
+      ],
+      "file": "pylint/config/arguments_manager.py",
+      "line": 123,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "pylint.config.arguments_manager",
+        "_ArgumentsManager",
+        "options_providers"
+      ],
+      "file": "pylint/config/arguments_manager.py",
+      "line": 133,
+      "annotated_parameters": [
+        "value"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.config.arguments_provider",
+        "_ArgumentsProvider",
+        "level"
+      ],
+      "file": "pylint/config/arguments_provider.py",
+      "line": 53,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "pylint.config.arguments_provider",
+        "_ArgumentsProvider",
+        "level"
+      ],
+      "file": "pylint/config/arguments_provider.py",
+      "line": 64,
+      "annotated_parameters": [
+        "value"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.epylint",
+        "global",
+        "py_run"
+      ],
+      "file": "pylint/epylint.py",
+      "line": 126,
+      "annotated_parameters": [
+        "command_options",
+        "return_std",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.epylint",
+        "global",
+        "py_run"
+      ],
+      "file": "pylint/epylint.py",
+      "line": 136,
+      "annotated_parameters": [
+        "command_options",
+        "return_std",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.epylint",
+        "global",
+        "py_run"
+      ],
+      "file": "pylint/epylint.py",
+      "line": 145,
+      "annotated_parameters": [
+        "command_options",
+        "return_std",
+        "stdout",
+        "stderr"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.lint.pylinter",
+        "PyLinter",
+        "option_groups"
+      ],
+      "file": "pylint/lint/pylinter.py",
+      "line": 350,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "pylint.lint.pylinter",
+        "PyLinter",
+        "option_groups"
+      ],
+      "file": "pylint/lint/pylinter.py",
+      "line": 360,
+      "annotated_parameters": [
+        "value"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.reporters.multi_reporter",
+        "MultiReporter",
+        "out"
+      ],
+      "file": "pylint/reporters/multi_reporter.py",
+      "line": 47,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "pylint.reporters.multi_reporter",
+        "MultiReporter",
+        "out"
+      ],
+      "file": "pylint/reporters/multi_reporter.py",
+      "line": 51,
+      "annotated_parameters": [
+        "output"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.reporters.multi_reporter",
+        "MultiReporter",
+        "linter"
+      ],
+      "file": "pylint/reporters/multi_reporter.py",
+      "line": 69,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "pylint.reporters.multi_reporter",
+        "MultiReporter",
+        "linter"
+      ],
+      "file": "pylint/reporters/multi_reporter.py",
+      "line": 73,
+      "annotated_parameters": [
+        "value"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.reporters.text",
+        "global",
+        "colorize_ansi"
+      ],
+      "file": "pylint/reporters/text.py",
+      "line": 95,
+      "annotated_parameters": [
+        "msg",
+        "msg_style"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.reporters.text",
+        "global",
+        "colorize_ansi"
+      ],
+      "file": "pylint/reporters/text.py",
+      "line": 103,
+      "annotated_parameters": [
+        "msg",
+        "msg_style",
+        "style",
+        "color"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.reporters.text",
+        "global",
+        "colorize_ansi"
+      ],
+      "file": "pylint/reporters/text.py",
+      "line": 114,
+      "annotated_parameters": [
+        "msg",
+        "msg_style",
+        "style",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.utils.utils",
+        "global",
+        "get_global_option"
+      ],
+      "file": "pylint/utils/utils.py",
+      "line": 219,
+      "annotated_parameters": [
+        "checker",
+        "option",
+        "default"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.utils.utils",
+        "global",
+        "get_global_option"
+      ],
+      "file": "pylint/utils/utils.py",
+      "line": 226,
+      "annotated_parameters": [
+        "checker",
+        "option",
+        "default"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.utils.utils",
+        "global",
+        "get_global_option"
+      ],
+      "file": "pylint/utils/utils.py",
+      "line": 233,
+      "annotated_parameters": [
+        "checker",
+        "option",
+        "default"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.utils.utils",
+        "global",
+        "get_global_option"
+      ],
+      "file": "pylint/utils/utils.py",
+      "line": 242,
+      "annotated_parameters": [
+        "checker",
+        "option",
+        "default"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.utils.utils",
+        "global",
+        "get_global_option"
+      ],
+      "file": "pylint/utils/utils.py",
+      "line": 251,
+      "annotated_parameters": [
+        "checker",
+        "option",
+        "default"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.utils.utils",
+        "global",
+        "get_global_option"
+      ],
+      "file": "pylint/utils/utils.py",
+      "line": 260,
+      "annotated_parameters": [
+        "checker",
+        "option",
+        "default"
+      ]
+    },
+    {
+      "scope": [
+        "pylint.utils.utils",
+        "global",
+        "get_global_option"
+      ],
+      "file": "pylint/utils/utils.py",
+      "line": 268,
+      "annotated_parameters": [
+        "checker",
+        "option",
+        "default"
+      ]
+    }
+  ],
+  "failed_module_imports": [],
+  "source_dependency_exports": {},
+  "quac_total_slots": 4552,
+  "native_and_instrumented_differences": 131,
+  "native_exact_top1": 318,
+  "reconstructed_rank1_disagreements": [],
+  "reference_exclusions": {
+    "unresolved_annotation": 8,
+    "trivial_annotation": 103,
+    "failed_module_import": 0,
+    "nonunique_parameter_identities": 19
+  },
+  "all_parameters": {
+    "scored_parameters": 2546,
+    "parameters_with_candidates": 1667,
+    "parameters_with_multiple_candidates": 1366,
+    "full_types": {
+      "denominator": 2546,
+      "top1": 312,
+      "top5": 366,
+      "wrong_top1_correct_at_ranks_2_to_5": 54,
+      "rescued_by_rank": {
+        "2": 25,
+        "3": 11,
+        "4": 16,
+        "5": 2
+      }
+    },
+    "outer_classes": {
+      "denominator": 2109,
+      "top1": 338,
+      "top5": 432,
+      "wrong_top1_correct_at_ranks_2_to_5": 94,
+      "rescued_by_rank": {
+        "2": 33,
+        "3": 20,
+        "4": 38,
+        "5": 3
+      }
+    }
+  },
+  "multiple_candidate_parameters": {
+    "scored_parameters": 1366,
+    "parameters_with_candidates": 1366,
+    "parameters_with_multiple_candidates": 1366,
+    "full_types": {
+      "denominator": 1366,
+      "top1": 177,
+      "top5": 231,
+      "wrong_top1_correct_at_ranks_2_to_5": 54,
+      "rescued_by_rank": {
+        "2": 25,
+        "3": 11,
+        "4": 16,
+        "5": 2
+      }
+    },
+    "outer_classes": {
+      "denominator": 1203,
+      "top1": 191,
+      "top5": 285,
+      "wrong_top1_correct_at_ranks_2_to_5": 94,
+      "rescued_by_rank": {
+        "2": 33,
+        "3": 20,
+        "4": 38,
+        "5": 3
+      }
+    }
+  },
+  "static_rules": {
+    "baseline_exact": 312,
+    "static_exact": 312,
+    "gate_positions": 1366,
+    "rules_changed_rank": 1,
+    "repairs": 0,
+    "regressions": 0,
+    "top5_opportunities": 54,
+    "remaining_top5_opportunities": 54,
+    "model_eligible_after_rules": 1365,
+    "model_opportunities_after_rules": 54,
+    "constructor_evidence": 2,
+    "usage_rejected_a_candidate": 0,
+    "usage_known_for_a_candidate": 4,
+    "decisions_unresolved": 1365,
+    "decisions_unique_constructor": 1
+  },
+  "api_requests": 0
+}

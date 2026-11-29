@@ -1,0 +1,176 @@
+{
+  "slot": [
+    "flake8.main.options",
+    "global",
+    "register_preliminary_options",
+    "parser"
+  ],
+  "original_order": [
+    {
+      "rank": 1,
+      "class": "argparse._ActionsContainer",
+      "score": 3.3152262454795305,
+      "annotation": "argparse._ActionsContainer",
+      "reconstructed_top1_agrees": true
+    },
+    {
+      "rank": 2,
+      "class": "argparse._ArgumentGroup",
+      "score": 3.244452894935156,
+      "annotation": "argparse._ArgumentGroup",
+      "reconstructed_top1_agrees": null
+    },
+    {
+      "rank": 3,
+      "class": "argparse.HelpFormatter",
+      "score": 2.7215556909157614,
+      "annotation": "argparse.HelpFormatter",
+      "reconstructed_top1_agrees": null
+    },
+    {
+      "rank": 4,
+      "class": "argparse.ArgumentParser",
+      "score": 1.9034820961931755,
+      "annotation": "argparse.ArgumentParser",
+      "reconstructed_top1_agrees": null
+    }
+  ],
+  "hand_order": [
+    {
+      "rank": 4,
+      "class": "argparse.ArgumentParser",
+      "score": 1.9034820961931755,
+      "annotation": "argparse.ArgumentParser",
+      "reconstructed_top1_agrees": null
+    },
+    {
+      "rank": 1,
+      "class": "argparse._ActionsContainer",
+      "score": 3.3152262454795305,
+      "annotation": "argparse._ActionsContainer",
+      "reconstructed_top1_agrees": true
+    },
+    {
+      "rank": 2,
+      "class": "argparse._ArgumentGroup",
+      "score": 3.244452894935156,
+      "annotation": "argparse._ArgumentGroup",
+      "reconstructed_top1_agrees": null
+    },
+    {
+      "rank": 3,
+      "class": "argparse.HelpFormatter",
+      "score": 2.7215556909157614,
+      "annotation": "argparse.HelpFormatter",
+      "reconstructed_top1_agrees": null
+    }
+  ],
+  "checks": [
+    {
+      "rank": 4,
+      "class": "argparse.ArgumentParser",
+      "score": 1.9034820961931755,
+      "annotation": "argparse.ArgumentParser",
+      "reconstructed_top1_agrees": null,
+      "stub_path": "quac/typeshed_client_ex/stdlib/argparse.pyi",
+      "constructor_stub_line": 116,
+      "stub_line": 116,
+      "verdict": "pass",
+      "evidence": "The candidate matches the class constructed at the call site."
+    },
+    {
+      "rank": 1,
+      "class": "argparse._ActionsContainer",
+      "score": 3.3152262454795305,
+      "annotation": "argparse._ActionsContainer",
+      "reconstructed_top1_agrees": true,
+      "stub_path": "quac/typeshed_client_ex/stdlib/argparse.pyi",
+      "constructor_stub_line": 116,
+      "stub_line": 65,
+      "verdict": "pass",
+      "evidence": "The constructed class inherits from argparse._ActionsContainer."
+    },
+    {
+      "rank": 2,
+      "class": "argparse._ArgumentGroup",
+      "score": 3.244452894935156,
+      "annotation": "argparse._ArgumentGroup",
+      "reconstructed_top1_agrees": null,
+      "stub_path": "quac/typeshed_client_ex/stdlib/argparse.pyi",
+      "constructor_stub_line": 116,
+      "stub_line": 346,
+      "verdict": "reject",
+      "evidence": "The constructed class does not inherit from argparse._ArgumentGroup."
+    },
+    {
+      "rank": 3,
+      "class": "argparse.HelpFormatter",
+      "score": 2.7215556909157614,
+      "annotation": "argparse.HelpFormatter",
+      "reconstructed_top1_agrees": null,
+      "stub_path": "quac/typeshed_client_ex/stdlib/argparse.pyi",
+      "constructor_stub_line": 116,
+      "stub_line": 235,
+      "verdict": "reject",
+      "evidence": "The constructed class does not inherit from argparse.HelpFormatter."
+    }
+  ],
+  "ranking_source": "Hand-authored replay that promotes argparse.ArgumentParser on visible caller evidence.",
+  "source_evidence": {
+    "path": "flake8/main/application.py",
+    "callee_path": "flake8/main/options.py",
+    "callee_line": 7,
+    "assignment_line": 43,
+    "assignment": "self.prelim_arg_parser = argparse.ArgumentParser(add_help=False)",
+    "call_line": 44,
+    "call": "options.register_preliminary_options(self.prelim_arg_parser)",
+    "inferred_argument_type": "argparse.ArgumentParser",
+    "requirement": "The candidate must accept the concrete argument at this call site."
+  },
+  "status": "selected",
+  "selected": {
+    "rank": 4,
+    "class": "argparse.ArgumentParser",
+    "score": 1.9034820961931755,
+    "annotation": "argparse.ArgumentParser",
+    "reconstructed_top1_agrees": null,
+    "stub_path": "quac/typeshed_client_ex/stdlib/argparse.pyi",
+    "constructor_stub_line": 116,
+    "stub_line": 116,
+    "verdict": "pass",
+    "evidence": "The candidate matches the class constructed at the call site."
+  },
+  "rule_only_selected": {
+    "rank": 1,
+    "class": "argparse._ActionsContainer",
+    "score": 3.3152262454795305,
+    "annotation": "argparse._ActionsContainer",
+    "reconstructed_top1_agrees": true,
+    "stub_path": "quac/typeshed_client_ex/stdlib/argparse.pyi",
+    "constructor_stub_line": 116,
+    "stub_line": 65,
+    "verdict": "pass",
+    "evidence": "The constructed class inherits from argparse._ActionsContainer."
+  },
+  "constructor_first_selected": {
+    "rank": 4,
+    "class": "argparse.ArgumentParser",
+    "score": 1.9034820961931755,
+    "annotation": "argparse.ArgumentParser",
+    "reconstructed_top1_agrees": null,
+    "stub_path": "quac/typeshed_client_ex/stdlib/argparse.pyi",
+    "constructor_stub_line": 116,
+    "stub_line": 116,
+    "verdict": "pass",
+    "evidence": "The candidate matches the class constructed at the call site."
+  },
+  "evaluation": {
+    "original_source": {
+      "file": "flake8/main/options.py",
+      "line": 9
+    },
+    "original_annotation": "argparse.ArgumentParser",
+    "original_rank": 4,
+    "score_ratio_triggered": true
+  }
+}

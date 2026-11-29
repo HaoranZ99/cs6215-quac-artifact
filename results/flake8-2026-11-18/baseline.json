@@ -1,0 +1,1668 @@
+{
+    "flake8": {
+        "global": {
+            "configure_logging": {
+                "verbosity": [
+                    "builtins.int"
+                ],
+                "filename": [],
+                "logformat": [
+                    "builtins.str"
+                ],
+                "return": []
+            }
+        }
+    },
+    "flake8.processor": {
+        "global": {
+            "is_eol_token": {
+                "token": [
+                    "_typeshed.SupportsGetItem[builtins.int, typing.Sequence[builtins.int]]"
+                ],
+                "return": []
+            },
+            "is_multiline_string": {
+                "token": [
+                    "_typeshed.SupportsGetItem[builtins.int, typing.Collection[builtins.str]]"
+                ],
+                "return": []
+            },
+            "token_is_newline": {
+                "token": [
+                    "_typeshed.SupportsGetItem[builtins.int, typing.Any]"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "count_parentheses": {
+                "current_parentheses_count": [
+                    "builtins.int"
+                ],
+                "token_text": [],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "log_token": {
+                "log": [
+                    "logging.LoggerAdapter"
+                ],
+                "token": [
+                    "_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, typing.Any]]"
+                ],
+                "return": []
+            },
+            "expand_indent": {
+                "line": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "mutate_string": {
+                "text": [
+                    "typing.Sequence[typing.Any]"
+                ],
+                "return": [
+                    "typing.Sequence[typing.Any]"
+                ]
+            }
+        },
+        "FileProcessor": {
+            "__init__": {
+                "filename": [],
+                "options": [
+                    "flake8.processor.FileProcessor"
+                ],
+                "lines": [],
+                "return": []
+            },
+            "file_tokens": {
+                "return": []
+            },
+            "inside_multiline": {
+                "line_number": [],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "reset_blank_before": {
+                "return": []
+            },
+            "delete_first_token": {
+                "return": []
+            },
+            "visited_new_blank_line": {
+                "return": []
+            },
+            "update_state": {
+                "mapping": [
+                    "_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, builtins.tuple[builtins.int, builtins.int]]]"
+                ],
+                "return": []
+            },
+            "update_checker_state_for": {
+                "plugin": [
+                    "_typeshed.SupportsGetItem[builtins.str, typing.Collection[builtins.str]]"
+                ],
+                "return": []
+            },
+            "next_logical_line": {
+                "return": []
+            },
+            "build_logical_line_tokens": {
+                "return": [
+                    "builtins.tuple[builtins.list[typing.Any], builtins.list[typing.Any], builtins.list[builtins.tuple[builtins.int, builtins.tuple[typing.Any, typing.Any]]]]"
+                ]
+            },
+            "build_ast": {
+                "return": []
+            },
+            "build_logical_line": {
+                "return": [
+                    "builtins.tuple[builtins.str, typing.Any, typing.Any]"
+                ]
+            },
+            "split_line": {
+                "token": [
+                    "_typeshed.SupportsGetItem[builtins.int, re.Pattern]"
+                ],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "keyword_arguments_for": {
+                "parameters": [
+                    "typing.Mapping[typing.Any, typing.Any]"
+                ],
+                "arguments": [
+                    "builtins.dict[typing.Any, typing.Any]"
+                ],
+                "return": [
+                    "builtins.dict[typing.Any, typing.Any]"
+                ]
+            },
+            "generate_tokens": {
+                "return": [
+                    "typing.Generator[_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, typing.Any]], typing.Any, typing.Any]"
+                ]
+            },
+            "_noqa_line_range": {
+                "min_line": [
+                    "builtins.int"
+                ],
+                "max_line": [
+                    "builtins.int"
+                ],
+                "return": [
+                    "builtins.dict[typing.Any, typing.Any]"
+                ]
+            },
+            "noqa_line_for": {
+                "line_number": [],
+                "return": []
+            },
+            "next_line": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "read_lines": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "read_lines_from_filename": {
+                "return": []
+            },
+            "read_lines_from_stdin": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "should_ignore_file": {
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "strip_utf_bom": {
+                "return": []
+            }
+        }
+    },
+    "flake8.utils": {
+        "global": {
+            "parse_comma_separated_list": {
+                "value": [
+                    "builtins.str"
+                ],
+                "regexp": [
+                    "re.Pattern"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "_tokenize_files_to_codes_mapping": {
+                "value": [
+                    "typing.Sized"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "parse_files_to_codes_mapping": {
+                "value_": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "normalize_paths": {
+                "paths": [
+                    "builtins.list[typing.Any]"
+                ],
+                "parent": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "normalize_path": {
+                "path": [
+                    "typing.Collection[builtins.str]"
+                ],
+                "parent": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "stdin_get_value": {
+                "return": []
+            },
+            "stdin_get_lines": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "parse_unified_diff": {
+                "diff": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "collections.defaultdict[builtins.str, typing.MutableMapping[typing.Any, typing.Any]]"
+                ]
+            },
+            "is_windows": {
+                "return": []
+            },
+            "is_using_stdin": {
+                "paths": [
+                    "typing.Collection[builtins.str]"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "_default_predicate": {
+                "args": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "filenames_from": {
+                "arg": [],
+                "predicate": [
+                    "weakref.ReferenceType"
+                ],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "fnmatch": {
+                "filename": [],
+                "patterns": [
+                    "itertools.combinations[typing.Any]"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "parameters_for": {
+                "plugin": [
+                    "flake8.plugins.manager.Plugin"
+                ],
+                "return": [
+                    "builtins.dict[typing.Any, typing.Any]"
+                ]
+            },
+            "matches_filename": {
+                "path": [],
+                "patterns": [
+                    "itertools.combinations[typing.Any]"
+                ],
+                "log_message": [],
+                "logger": [
+                    "logging.LoggerAdapter"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "get_python_version": {
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        }
+    },
+    "flake8.exceptions": {
+        "FailedToLoadPlugin": {
+            "__init__": {
+                "plugin_name": [],
+                "exception": [],
+                "return": []
+            },
+            "__str__": {
+                "return": [
+                    "numbers.Real"
+                ]
+            }
+        },
+        "PluginRequestedUnknownParameters": {
+            "__init__": {
+                "plugin": [],
+                "exception": [],
+                "return": []
+            },
+            "__str__": {
+                "return": [
+                    "numbers.Real"
+                ]
+            }
+        },
+        "PluginExecutionFailed": {
+            "__init__": {
+                "plugin": [],
+                "exception": [],
+                "return": []
+            },
+            "__str__": {
+                "return": [
+                    "numbers.Real"
+                ]
+            }
+        }
+    },
+    "flake8.statistics": {
+        "Statistics": {
+            "__init__": {
+                "return": []
+            },
+            "error_codes": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "record": {
+                "error": [],
+                "return": []
+            },
+            "statistics_for": {
+                "prefix": [],
+                "filename": [],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            }
+        },
+        "Key": {
+            "create_from": {
+                "error": [
+                    "flake8.statistics.Key"
+                ],
+                "return": []
+            },
+            "matches": {
+                "prefix": [],
+                "filename": [],
+                "return": []
+            }
+        },
+        "Statistic": {
+            "__init__": {
+                "error_code": [],
+                "filename": [],
+                "message": [],
+                "count": [],
+                "return": []
+            },
+            "create_from": {
+                "error": [
+                    "flake8.style_guide.Violation"
+                ],
+                "return": []
+            },
+            "increment": {
+                "return": []
+            }
+        }
+    },
+    "flake8.style_guide": {
+        "global": {
+            "find_noqa": {
+                "physical_line": [],
+                "return": [
+                    "re.Match"
+                ]
+            },
+            "find_more_specific": {
+                "selected": [
+                    "builtins.str"
+                ],
+                "ignored": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "flake8.style_guide.Decision"
+                ]
+            },
+            "find_first_match": {
+                "error_code": [
+                    "builtins.str"
+                ],
+                "code_list": [
+                    "itertools.combinations[typing.Any]"
+                ],
+                "return": []
+            }
+        },
+        "Violation": {
+            "is_inline_ignored": {
+                "disable_noqa": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "is_in": {
+                "diff": [
+                    "platform._Processor"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            }
+        },
+        "DecisionEngine": {
+            "__init__": {
+                "options": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "return": []
+            },
+            "_in_all_selected": {
+                "code": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "_in_extended_selected": {
+                "code": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "was_selected": {
+                "code": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "was_ignored": {
+                "code": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "more_specific_decision_for": {
+                "code": [],
+                "return": [
+                    "flake8.style_guide.Decision"
+                ]
+            },
+            "make_decision": {
+                "code": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "flake8.style_guide.Decision"
+                ]
+            },
+            "decision_for": {
+                "code": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "flake8.style_guide.Decision"
+                ]
+            }
+        },
+        "StyleGuideManager": {
+            "__init__": {
+                "options": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "formatter": [],
+                "decider": [],
+                "return": []
+            },
+            "populate_style_guides_with": {
+                "options": [],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "style_guide_for": {
+                "filename": [],
+                "return": []
+            },
+            "processing_file": {
+                "filename": [],
+                "return": [
+                    "typing.Generator[flake8.style_guide.StyleGuide, typing.Any, typing.Any]"
+                ]
+            },
+            "handle_error": {
+                "code": [],
+                "filename": [],
+                "line_number": [],
+                "column_number": [],
+                "text": [],
+                "physical_line": [],
+                "return": []
+            },
+            "add_diff_ranges": {
+                "diffinfo": [],
+                "return": []
+            }
+        },
+        "StyleGuide": {
+            "__init__": {
+                "options": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "formatter": [],
+                "stats": [],
+                "filename": [],
+                "decider": [],
+                "return": []
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "copy": {
+                "filename": [],
+                "extend_ignore_with": [],
+                "return": [
+                    "flake8.style_guide.StyleGuide"
+                ]
+            },
+            "processing_file": {
+                "filename": [],
+                "return": [
+                    "typing.Generator[flake8.style_guide.StyleGuide, typing.Any, typing.Any]"
+                ]
+            },
+            "applies_to": {
+                "filename": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "should_report_error": {
+                "code": [],
+                "return": []
+            },
+            "handle_error": {
+                "code": [],
+                "filename": [],
+                "line_number": [],
+                "column_number": [
+                    "builtins.int"
+                ],
+                "text": [],
+                "physical_line": [],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "add_diff_ranges": {
+                "diffinfo": [],
+                "return": []
+            }
+        }
+    },
+    "flake8.checker": {
+        "global": {
+            "_multiprocessing_is_fork": {
+                "return": []
+            },
+            "_pool_init": {
+                "return": []
+            },
+            "_try_initialize_processpool": {
+                "job_count": [],
+                "return": []
+            },
+            "calculate_pool_chunksize": {
+                "num_checkers": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "num_jobs": [
+                    "builtins.tuple"
+                ],
+                "return": []
+            },
+            "_run_checks": {
+                "checker": [
+                    "flake8.checker.FileChecker"
+                ],
+                "return": []
+            },
+            "find_offset": {
+                "offset": [
+                    "builtins.int"
+                ],
+                "mapping": [
+                    "itertools.combinations[_typeshed.SupportsGetItem[builtins.int, builtins.int]]"
+                ],
+                "return": [
+                    "builtins.int"
+                ]
+            }
+        },
+        "Manager": {
+            "__init__": {
+                "style_guide": [
+                    "flake8.api.legacy.StyleGuide"
+                ],
+                "arguments": [],
+                "checker_plugins": [],
+                "return": []
+            },
+            "_process_statistics": {
+                "return": []
+            },
+            "_job_count": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "_handle_results": {
+                "filename": [],
+                "results": [
+                    "itertools.combinations[builtins.tuple[typing.Any, typing.Any, typing.Any, typing.Any, typing.Any]]"
+                ],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "is_path_excluded": {
+                "path": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "make_checkers": {
+                "paths": [
+                    "builtins.list[builtins.str]"
+                ],
+                "return": []
+            },
+            "report": {
+                "return": [
+                    "builtins.tuple[builtins.int, builtins.int]"
+                ]
+            },
+            "run_parallel": {
+                "return": []
+            },
+            "run_serial": {
+                "return": []
+            },
+            "run": {
+                "return": []
+            },
+            "start": {
+                "paths": [
+                    "builtins.list[builtins.str]"
+                ],
+                "return": []
+            },
+            "stop": {
+                "return": []
+            }
+        },
+        "FileChecker": {
+            "__init__": {
+                "filename": [],
+                "checks": [],
+                "options": [],
+                "return": []
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_make_processor": {
+                "return": [
+                    "flake8.processor.FileProcessor"
+                ]
+            },
+            "report": {
+                "error_code": [],
+                "line_number": [],
+                "column": [],
+                "text": [
+                    "re.Pattern"
+                ],
+                "return": []
+            },
+            "run_check": {
+                "plugin": [
+                    "typing.Sequence[weakref.ReferenceType]"
+                ],
+                "arguments": [],
+                "return": []
+            },
+            "_extract_syntax_information": {
+                "exception": [
+                    "re.PatternError"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.int, builtins.int]"
+                ]
+            },
+            "run_ast_checks": {
+                "return": []
+            },
+            "run_logical_checks": {
+                "return": []
+            },
+            "run_physical_checks": {
+                "physical_line": [],
+                "return": []
+            },
+            "process_tokens": {
+                "return": []
+            },
+            "run_checks": {
+                "return": [
+                    "builtins.tuple[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "handle_newline": {
+                "token_type": [],
+                "return": []
+            },
+            "check_physical_eol": {
+                "token": [
+                    "_typeshed.SupportsGetItem[builtins.int, builtins.str]"
+                ],
+                "prev_physical": [],
+                "return": []
+            }
+        }
+    },
+    "flake8.options.config": {
+        "global": {
+            "get_local_plugins": {
+                "config_finder": [
+                    "flake8.options.config.ConfigFileFinder"
+                ],
+                "return": [
+                    "flake8.api.legacy.StyleGuide"
+                ]
+            }
+        },
+        "ConfigFileFinder": {
+            "__init__": {
+                "program_name": [],
+                "extra_config_files": [
+                    "builtins.list[typing.Any]"
+                ],
+                "config_file": [],
+                "ignore_config_files": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "_read_config": {
+                "files": [],
+                "return": [
+                    "builtins.tuple[configparser.RawConfigParser, builtins.list[typing.Any]]"
+                ]
+            },
+            "cli_config": {
+                "files": [],
+                "return": []
+            },
+            "generate_possible_local_files": {
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "local_config_files": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "local_configs_with_files": {
+                "return": [
+                    "builtins.tuple[typing.Any, typing.Any]"
+                ]
+            },
+            "local_configs": {
+                "return": []
+            }
+        },
+        "ConfigParser": {
+            "__init__": {
+                "option_manager": [
+                    "flake8.options.config.ConfigParser"
+                ],
+                "config_finder": [],
+                "return": []
+            },
+            "_normalize_value": {
+                "option": [
+                    "flake8.options.manager.Option"
+                ],
+                "value": [],
+                "parent": [],
+                "return": []
+            },
+            "_parse_config": {
+                "config_parser": [
+                    "configparser.RawConfigParser"
+                ],
+                "parent": [],
+                "return": [
+                    "builtins.dict[typing.Any, typing.Any]"
+                ]
+            },
+            "is_configured_by": {
+                "config": [
+                    "configparser.RawConfigParser"
+                ],
+                "return": []
+            },
+            "parse_local_config": {
+                "return": [
+                    "builtins.dict[typing.Any, typing.Any]"
+                ]
+            },
+            "parse_cli_config": {
+                "config_path": [],
+                "return": [
+                    "builtins.dict[typing.Any, typing.Any]"
+                ]
+            },
+            "parse": {
+                "return": [
+                    "builtins.dict[typing.Any, typing.Any]"
+                ]
+            }
+        }
+    },
+    "flake8.options.aggregator": {
+        "global": {
+            "aggregate_options": {
+                "manager": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "config_finder": [],
+                "argv": [],
+                "return": []
+            }
+        }
+    },
+    "flake8.options.manager": {
+        "global": {
+            "_flake8_normalize": {
+                "value": [
+                    "builtins.str"
+                ],
+                "args": [],
+                "kwargs": [],
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        },
+        "_CallbackAction": {
+            "__init__": {
+                "args": [],
+                "kwargs": [],
+                "return": []
+            },
+            "__call__": {
+                "parser": [],
+                "namespace": [],
+                "values": [
+                    "builtins.list[typing.Any]"
+                ],
+                "option_string": [],
+                "return": []
+            }
+        },
+        "Option": {
+            "__init__": {
+                "short_option_name": [
+                    "builtins.str"
+                ],
+                "long_option_name": [
+                    "typing.Sequence[typing.Any]"
+                ],
+                "action": [
+                    "builtins.str"
+                ],
+                "default": [],
+                "type": [
+                    "builtins.str"
+                ],
+                "dest": [],
+                "nargs": [
+                    "builtins.int"
+                ],
+                "const": [],
+                "choices": [],
+                "help": [
+                    "enum.Enum"
+                ],
+                "metavar": [],
+                "callback": [],
+                "callback_args": [],
+                "callback_kwargs": [],
+                "required": [],
+                "parse_from_config": [
+                    "builtins.bool"
+                ],
+                "comma_separated_list": [
+                    "builtins.bool"
+                ],
+                "normalize_paths": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "filtered_option_kwargs": {
+                "return": [
+                    "builtins.dict[typing.Any, typing.Any]"
+                ]
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "normalize": {
+                "value": [
+                    "builtins.str"
+                ],
+                "normalize_args": [],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "normalize_from_setuptools": {
+                "value": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "to_argparse": {
+                "return": [
+                    "builtins.tuple[typing.Any, typing.Any]"
+                ]
+            },
+            "to_optparse": {
+                "return": []
+            }
+        },
+        "OptionManager": {
+            "__init__": {
+                "prog": [],
+                "version": [],
+                "usage": [
+                    "builtins.str"
+                ],
+                "parents": [
+                    "builtins.list[typing.Any]"
+                ],
+                "return": []
+            },
+            "group": {
+                "name": [],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "add_option": {
+                "args": [],
+                "kwargs": [],
+                "return": []
+            },
+            "remove_from_default_ignore": {
+                "error_codes": [
+                    "itertools.combinations[typing.Any]"
+                ],
+                "return": []
+            },
+            "extend_default_ignore": {
+                "error_codes": [],
+                "return": []
+            },
+            "extend_default_select": {
+                "error_codes": [],
+                "return": []
+            },
+            "generate_versions": {
+                "format_str": [
+                    "builtins.str"
+                ],
+                "join_on": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "update_version_string": {
+                "return": []
+            },
+            "generate_epilog": {
+                "return": []
+            },
+            "parse_args": {
+                "args": [],
+                "values": [],
+                "return": [
+                    "builtins.tuple[typing.Any, typing.Any]"
+                ]
+            },
+            "parse_known_args": {
+                "args": [],
+                "return": []
+            },
+            "register_plugin": {
+                "name": [],
+                "version": [],
+                "local": [
+                    "builtins.bool"
+                ],
+                "return": []
+            }
+        }
+    },
+    "flake8.plugins.pyflakes": {
+        "FlakesChecker": {
+            "__init__": {
+                "tree": [],
+                "file_tokens": [],
+                "filename": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "add_options": {
+                "parser": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "return": []
+            },
+            "parse_options": {
+                "options": [
+                    "inspect.ClosureVars"
+                ],
+                "return": []
+            },
+            "run": {
+                "return": [
+                    "typing.Generator[builtins.tuple[typing.Any, builtins.int, builtins.str, typing.Any], typing.Any, typing.Any]"
+                ]
+            }
+        }
+    },
+    "flake8.plugins.manager": {
+        "global": {
+            "version_for": {
+                "plugin": [
+                    "flake8.plugins.manager.Plugin"
+                ],
+                "return": []
+            }
+        },
+        "Plugin": {
+            "__init__": {
+                "name": [],
+                "entry_point": [],
+                "local": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "to_dictionary": {
+                "return": [
+                    "builtins.dict[builtins.str, typing.Any]"
+                ]
+            },
+            "is_in_a_group": {
+                "return": []
+            },
+            "group": {
+                "return": []
+            },
+            "parameters": {
+                "return": []
+            },
+            "parameter_names": {
+                "return": []
+            },
+            "plugin": {
+                "return": []
+            },
+            "version": {
+                "return": []
+            },
+            "plugin_name": {
+                "return": []
+            },
+            "off_by_default": {
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "execute": {
+                "args": [],
+                "kwargs": [],
+                "return": []
+            },
+            "_load": {
+                "return": []
+            },
+            "load_plugin": {
+                "return": []
+            },
+            "enable": {
+                "optmanager": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "options": [
+                    "pyflakes.checker.Checker"
+                ],
+                "return": []
+            },
+            "disable": {
+                "optmanager": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "return": []
+            },
+            "provide_options": {
+                "optmanager": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "options": [
+                    "pyflakes.checker.Checker"
+                ],
+                "extra_args": [],
+                "return": []
+            },
+            "register_options": {
+                "optmanager": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "return": []
+            }
+        },
+        "PluginManager": {
+            "__init__": {
+                "namespace": [],
+                "local_plugins": [],
+                "return": []
+            },
+            "_load_local_plugins": {
+                "local_plugins": [
+                    "itertools.combinations[builtins.str]"
+                ],
+                "return": []
+            },
+            "_load_entrypoint_plugins": {
+                "return": []
+            },
+            "_load_plugin_from_entrypoint": {
+                "entry_point": [
+                    "pyflakes.checker.VariableKey"
+                ],
+                "local": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "map": {
+                "func": [
+                    "weakref.ReferenceType"
+                ],
+                "args": [],
+                "kwargs": [],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "versions": {
+                "return": [
+                    "typing.Generator[builtins.tuple[typing.Any, typing.Any], typing.Any, typing.Any]"
+                ]
+            }
+        },
+        "PluginTypeManager": {
+            "__init__": {
+                "local_plugins": [],
+                "return": []
+            },
+            "__contains__": {
+                "name": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "__getitem__": {
+                "name": [],
+                "return": []
+            },
+            "get": {
+                "name": [],
+                "default": [],
+                "return": []
+            },
+            "names": {
+                "return": []
+            },
+            "plugins": {
+                "return": []
+            },
+            "_generate_call_function": {
+                "method_name": [],
+                "optmanager": [],
+                "args": [],
+                "kwargs": [],
+                "return": [
+                    "weakref.ReferenceType"
+                ]
+            },
+            "load_plugins": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "register_plugin_versions": {
+                "optmanager": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "return": []
+            },
+            "register_options": {
+                "optmanager": [],
+                "return": []
+            },
+            "provide_options": {
+                "optmanager": [],
+                "options": [],
+                "extra_args": [],
+                "return": []
+            }
+        },
+        "Checkers": {
+            "checks_expecting": {
+                "argument_name": [],
+                "return": [
+                    "typing.Generator[flake8.plugins.manager.Plugin, typing.Any, typing.Any]"
+                ]
+            },
+            "to_dictionary": {
+                "return": [
+                    "builtins.dict[builtins.str, builtins.list[typing.Any]]"
+                ]
+            },
+            "register_options": {
+                "optmanager": [],
+                "return": []
+            },
+            "ast_plugins": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "logical_line_plugins": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "physical_line_plugins": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            }
+        }
+    },
+    "flake8.formatting.default": {
+        "SimpleFormatter": {
+            "format": {
+                "error": [
+                    "flake8.style_guide.Violation"
+                ],
+                "return": [
+                    "numbers.Real"
+                ]
+            }
+        },
+        "Default": {
+            "after_init": {
+                "return": []
+            }
+        },
+        "FilenameOnly": {
+            "after_init": {
+                "return": []
+            },
+            "show_source": {
+                "error": [],
+                "return": []
+            },
+            "format": {
+                "error": [
+                    "flake8.style_guide.StyleGuide"
+                ],
+                "return": []
+            }
+        },
+        "Nothing": {
+            "format": {
+                "error": [],
+                "return": []
+            },
+            "show_source": {
+                "error": [],
+                "return": []
+            }
+        }
+    },
+    "flake8.formatting.base": {
+        "BaseFormatter": {
+            "__init__": {
+                "options": [],
+                "return": []
+            },
+            "after_init": {
+                "return": []
+            },
+            "beginning": {
+                "filename": [],
+                "return": []
+            },
+            "finished": {
+                "filename": [],
+                "return": []
+            },
+            "start": {
+                "return": []
+            },
+            "handle": {
+                "error": [
+                    "flake8.style_guide.Violation"
+                ],
+                "return": []
+            },
+            "format": {
+                "error": [],
+                "return": []
+            },
+            "show_statistics": {
+                "statistics": [
+                    "flake8.statistics.Statistics"
+                ],
+                "return": []
+            },
+            "show_benchmarks": {
+                "benchmarks": [
+                    "itertools.combinations[builtins.tuple[typing.Any, builtins.int]]"
+                ],
+                "return": []
+            },
+            "show_source": {
+                "error": [
+                    "flake8.style_guide.Violation"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_write": {
+                "output": [
+                    "json.encoder.JSONEncoder"
+                ],
+                "return": []
+            },
+            "write": {
+                "line": [
+                    "json.encoder.JSONEncoder"
+                ],
+                "source": [
+                    "json.encoder.JSONEncoder"
+                ],
+                "return": []
+            },
+            "stop": {
+                "return": []
+            }
+        }
+    },
+    "flake8.api.legacy": {
+        "global": {
+            "get_style_guide": {
+                "kwargs": [],
+                "return": []
+            }
+        },
+        "StyleGuide": {
+            "__init__": {
+                "application": [
+                    "flake8.main.application.Application"
+                ],
+                "return": []
+            },
+            "options": {
+                "return": []
+            },
+            "paths": {
+                "return": []
+            },
+            "check_files": {
+                "paths": [],
+                "return": []
+            },
+            "excluded": {
+                "filename": [],
+                "parent": [],
+                "return": []
+            },
+            "init_report": {
+                "reporter": [
+                    "builtins.type"
+                ],
+                "return": []
+            },
+            "input_file": {
+                "filename": [],
+                "lines": [],
+                "expected": [],
+                "line_offset": [
+                    "builtins.int"
+                ],
+                "return": []
+            }
+        },
+        "Report": {
+            "__init__": {
+                "application": [
+                    "flake8.main.application.Application"
+                ],
+                "return": []
+            },
+            "total_errors": {
+                "return": []
+            },
+            "get_statistics": {
+                "violation": [],
+                "return": [
+                    "builtins.list[builtins.str]"
+                ]
+            }
+        }
+    },
+    "flake8.main.options": {
+        "global": {
+            "register_preliminary_options": {
+                "parser": [
+                    "argparse._ActionsContainer"
+                ],
+                "return": []
+            },
+            "register_default_options": {
+                "option_manager": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "return": []
+            }
+        },
+        "JobsArgument": {
+            "__init__": {
+                "arg": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "__str__": {
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        }
+    },
+    "flake8.main.application": {
+        "Application": {
+            "__init__": {
+                "program": [
+                    "builtins.str"
+                ],
+                "version": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "parse_preliminary_options": {
+                "argv": [],
+                "return": [
+                    "builtins.tuple[typing.Any, typing.MutableSequence[typing.Any]]"
+                ]
+            },
+            "exit": {
+                "return": []
+            },
+            "find_plugins": {
+                "config_finder": [
+                    "flake8.options.config.ConfigFileFinder"
+                ],
+                "return": []
+            },
+            "register_plugin_options": {
+                "return": []
+            },
+            "parse_configuration_and_cli": {
+                "config_finder": [],
+                "argv": [],
+                "return": []
+            },
+            "formatter_for": {
+                "formatter_plugin_name": [],
+                "return": []
+            },
+            "make_formatter": {
+                "formatter_class": [
+                    "weakref.ReferenceType"
+                ],
+                "return": []
+            },
+            "make_guide": {
+                "return": []
+            },
+            "make_file_checker_manager": {
+                "return": []
+            },
+            "run_checks": {
+                "files": [
+                    "builtins.list[typing.Any]"
+                ],
+                "return": []
+            },
+            "report_benchmarks": {
+                "return": []
+            },
+            "report_errors": {
+                "return": []
+            },
+            "report_statistics": {
+                "return": []
+            },
+            "initialize": {
+                "argv": [],
+                "return": []
+            },
+            "report": {
+                "return": []
+            },
+            "_run": {
+                "argv": [],
+                "return": []
+            },
+            "run": {
+                "argv": [],
+                "return": []
+            }
+        }
+    },
+    "flake8.main.cli": {
+        "global": {
+            "main": {
+                "argv": [
+                    "typing.Sequence[typing.Any]"
+                ],
+                "return": []
+            }
+        }
+    },
+    "flake8.main.debug": {
+        "global": {
+            "information": {
+                "option_manager": [
+                    "flake8.options.manager.PluginVersion"
+                ],
+                "return": [
+                    "builtins.dict[builtins.str, builtins.dict[builtins.str, builtins.str]]"
+                ]
+            },
+            "plugins_from": {
+                "option_manager": [
+                    "flake8.options.manager.OptionManager"
+                ],
+                "return": [
+                    "builtins.list[builtins.dict[builtins.str, typing.Any]]"
+                ]
+            },
+            "dependencies": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            }
+        },
+        "DebugAction": {
+            "__init__": {
+                "args": [],
+                "kwargs": [],
+                "return": []
+            },
+            "__call__": {
+                "parser": [],
+                "namespace": [],
+                "values": [],
+                "option_string": [],
+                "return": []
+            }
+        }
+    }
+}

@@ -1,0 +1,3543 @@
+[
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "StagesMigrationNoDefault",
+      "remove_default",
+      "dct"
+    ],
+    "slot_id": "pre_commit.clientlib/StagesMigrationNoDefault/remove_default/dct",
+    "local_code": "def remove_default(self, dct):\n    raise NotImplementedError",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "global",
+      "_entry",
+      "modname"
+    ],
+    "slot_id": "pre_commit.clientlib/global/_entry/modname",
+    "local_code": "def _entry(modname):\n    pass\n    return f'{shlex.quote(sys.executable)} -m pre_commit.meta_hooks.{modname}'",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 3,
+        "sources": {
+          "literal": 3
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "global",
+      "check_type_tag",
+      "tag"
+    ],
+    "slot_id": "pre_commit.clientlib/global/check_type_tag/tag",
+    "local_code": "def check_type_tag(tag):\n    if tag not in ALL_TAGS:\n        raise cfgv.ValidationError(f'Type tag {tag!r} is not recognized.  Try upgrading identify and pre-commit?')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "global",
+      "transform_stage",
+      "stage"
+    ],
+    "slot_id": "pre_commit.clientlib/global/transform_stage/stage",
+    "local_code": "def transform_stage(stage):\n    return _STAGES.get(stage, stage)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "global",
+      "warn_unknown_keys_repo",
+      "orig_keys"
+    ],
+    "slot_id": "pre_commit.clientlib/global/warn_unknown_keys_repo/orig_keys",
+    "local_code": "def warn_unknown_keys_repo(extra, orig_keys, dct):\n    logger.warning(f\"Unexpected key(s) present on {dct['repo']}: {', '.join(extra)}\")",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "global",
+      "warn_unknown_keys_root",
+      "dct"
+    ],
+    "slot_id": "pre_commit.clientlib/global/warn_unknown_keys_root/dct",
+    "local_code": "def warn_unknown_keys_root(extra, orig_keys, dct):\n    logger.warning(f\"Unexpected key(s) present at root: {', '.join(extra)}\")",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.clientlib",
+      "global",
+      "warn_unknown_keys_root",
+      "orig_keys"
+    ],
+    "slot_id": "pre_commit.clientlib/global/warn_unknown_keys_root/orig_keys",
+    "local_code": "def warn_unknown_keys_root(extra, orig_keys, dct):\n    logger.warning(f\"Unexpected key(s) present at root: {', '.join(extra)}\")",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.color",
+      "global",
+      "format_color",
+      "color"
+    ],
+    "slot_id": "pre_commit.color/global/format_color/color",
+    "local_code": "def format_color(text, color, use_color_setting):\n    pass\n    if use_color_setting:\n        return f'{color}{text}{NORMAL}'\n    else:\n        return text",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.color",
+      "global",
+      "format_color",
+      "text"
+    ],
+    "slot_id": "pre_commit.color/global/format_color/text",
+    "local_code": "def format_color(text, color, use_color_setting):\n    pass\n    if use_color_setting:\n        return f'{color}{text}{NORMAL}'\n    else:\n        return text",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 3
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.color",
+      "global",
+      "format_color",
+      "use_color_setting"
+    ],
+    "slot_id": "pre_commit.color/global/format_color/use_color_setting",
+    "local_code": "def format_color(text, color, use_color_setting):\n    pass\n    if use_color_setting:\n        return f'{color}{text}{NORMAL}'\n    else:\n        return text",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "RevInfo",
+      "update",
+      "freeze"
+    ],
+    "slot_id": "pre_commit.commands.autoupdate/RevInfo/update/freeze",
+    "local_code": "def update(self, tags_only, freeze):\n    with tempfile.TemporaryDirectory() as tmp:\n        _git = ('git', *git.NO_FS_MONITOR, '-C', tmp)\n        if tags_only:\n            tag_opt = '--abbrev=0'\n        else:\n            tag_opt = '--exact'\n        tag_cmd = (*_git, 'describe', 'FETCH_HEAD', '--tags', tag_opt)\n        git.init_repo(tmp, self.repo)\n        cmd_output_b(*_git, 'config', 'extensions.partialClone', 'true')\n        cmd_output_b(*_git, 'fetch', 'origin', 'HEAD', '--quiet', '--filter=blob:none', '--tags')\n        try:\n            rev = cmd_output(*tag_cmd)[1].strip()\n        except CalledProcessError:\n            rev = cmd_output(*_git, 'rev-parse', 'FETCH_HEAD')[1].strip()\n        else:\n            if tags_only:\n                rev = git.get_best_candidate_tag(rev, tmp)\n        frozen = None\n        if freeze:\n            exact = cmd_output(*_git, 'rev-parse', rev)[1].strip()\n            if exact != rev:\n                rev, frozen = (exact, rev)\n        try:\n            cmd_output_b(*_git, 'show', f'{rev}:{C.MANIFEST_FILE}')\n            cmd_output(*_git, 'checkout', rev, '--', C.MANIFEST_FILE)\n        except CalledProcessError:\n            pass\n        try:\n            manifest = load_manifest(os.path.join(tmp, C.MANIFEST_FILE))\n        except InvalidManifestError as e:\n            raise RepositoryCannotBeUpdatedError(f'[{self.repo}] {e}')\n        else:\n            hook_ids = frozenset((hook['id'] for hook in manifest))\n    return self._replace(rev=rev, frozen=frozen, hook_ids=hook_ids)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "RevInfo",
+      "update",
+      "tags_only"
+    ],
+    "slot_id": "pre_commit.commands.autoupdate/RevInfo/update/tags_only",
+    "local_code": "def update(self, tags_only, freeze):\n    with tempfile.TemporaryDirectory() as tmp:\n        _git = ('git', *git.NO_FS_MONITOR, '-C', tmp)\n        if tags_only:\n            tag_opt = '--abbrev=0'\n        else:\n            tag_opt = '--exact'\n        tag_cmd = (*_git, 'describe', 'FETCH_HEAD', '--tags', tag_opt)\n        git.init_repo(tmp, self.repo)\n        cmd_output_b(*_git, 'config', 'extensions.partialClone', 'true')\n        cmd_output_b(*_git, 'fetch', 'origin', 'HEAD', '--quiet', '--filter=blob:none', '--tags')\n        try:\n            rev = cmd_output(*tag_cmd)[1].strip()\n        except CalledProcessError:\n            rev = cmd_output(*_git, 'rev-parse', 'FETCH_HEAD')[1].strip()\n        else:\n            if tags_only:\n                rev = git.get_best_candidate_tag(rev, tmp)\n        frozen = None\n        if freeze:\n            exact = cmd_output(*_git, 'rev-parse', rev)[1].strip()\n            if exact != rev:\n                rev, frozen = (exact, rev)\n        try:\n            cmd_output_b(*_git, 'show', f'{rev}:{C.MANIFEST_FILE}')\n            cmd_output(*_git, 'checkout', rev, '--', C.MANIFEST_FILE)\n        except CalledProcessError:\n            pass\n        try:\n            manifest = load_manifest(os.path.join(tmp, C.MANIFEST_FILE))\n        except InvalidManifestError as e:\n            raise RepositoryCannotBeUpdatedError(f'[{self.repo}] {e}')\n        else:\n            hook_ids = frozenset((hook['id'] for hook in manifest))\n    return self._replace(rev=rev, frozen=frozen, hook_ids=hook_ids)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "_original_lines",
+      "path"
+    ],
+    "slot_id": "pre_commit.commands.autoupdate/global/_original_lines/path",
+    "local_code": "def _original_lines(path, rev_infos, retry=False):\n    pass\n    with open(path, newline='') as f:\n        original = f.read()\n    lines = original.splitlines(True)\n    idxs = [i for i, line in enumerate(lines) if REV_LINE_RE.match(line)]\n    if len(idxs) == len(rev_infos):\n        return (lines, idxs)\n    elif retry:\n        raise AssertionError('could not find rev lines')\n    else:\n        with open(path, 'w') as f:\n            f.write(yaml_dump(yaml_load(original)))\n        return _original_lines(path, rev_infos, retry=True)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "_update_one",
+      "freeze"
+    ],
+    "slot_id": "pre_commit.commands.autoupdate/global/_update_one/freeze",
+    "local_code": "def _update_one(i, repo, *, tags_only, freeze):\n    old = RevInfo.from_config(repo)\n    new = old.update(tags_only=tags_only, freeze=freeze)\n    _check_hooks_still_exist_at_rev(repo, new)\n    return (i, old, new)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "_update_one",
+      "i"
+    ],
+    "slot_id": "pre_commit.commands.autoupdate/global/_update_one/i",
+    "local_code": "def _update_one(i, repo, *, tags_only, freeze):\n    old = RevInfo.from_config(repo)\n    new = old.update(tags_only=tags_only, freeze=freeze)\n    _check_hooks_still_exist_at_rev(repo, new)\n    return (i, old, new)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "_update_one",
+      "tags_only"
+    ],
+    "slot_id": "pre_commit.commands.autoupdate/global/_update_one/tags_only",
+    "local_code": "def _update_one(i, repo, *, tags_only, freeze):\n    old = RevInfo.from_config(repo)\n    new = old.update(tags_only=tags_only, freeze=freeze)\n    _check_hooks_still_exist_at_rev(repo, new)\n    return (i, old, new)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "_write_new_config",
+      "path"
+    ],
+    "slot_id": "pre_commit.commands.autoupdate/global/_write_new_config/path",
+    "local_code": "def _write_new_config(path, rev_infos):\n    lines, idxs = _original_lines(path, rev_infos)\n    for idx, rev_info in zip(idxs, rev_infos):\n        if rev_info is None:\n            continue\n        match = REV_LINE_RE.match(lines[idx])\n        assert match is not None\n        new_rev_s = yaml_dump({'rev': rev_info.rev}, default_style=match[3])\n        new_rev = new_rev_s.split(':', 1)[1].strip()\n        if rev_info.frozen is not None:\n            comment = f'  # frozen: {rev_info.frozen}'\n        elif match[5].strip().startswith('# frozen:'):\n            comment = ''\n        else:\n            comment = match[5]\n        lines[idx] = f'{match[1]}rev:{match[2]}{new_rev}{comment}{match[6]}'\n    with open(path, 'w', newline='') as f:\n        f.write(''.join(lines))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "autoupdate",
+      "config_file"
+    ],
+    "slot_id": "pre_commit.commands.autoupdate/global/autoupdate/config_file",
+    "local_code": "def autoupdate(config_file, tags_only, freeze, repos=(), jobs=1):\n    pass\n    migrate_config(config_file, quiet=True)\n    changed = False\n    retv = 0\n    config_repos = [repo for repo in load_config(config_file)['repos'] if repo['repo'] not in {LOCAL, META}]\n    rev_infos = [None] * len(config_repos)\n    jobs = jobs or xargs.cpu_count()\n    jobs = min(jobs, len(repos) or len(config_repos))\n    jobs = max(jobs, 1)\n    with concurrent.futures.ThreadPoolExecutor(jobs) as exe:\n        futures = [exe.submit(_update_one, i, repo, tags_only=tags_only, freeze=freeze) for i, repo in enumerate(config_repos) if not repos or repo['repo'] in repos]\n        for future in concurrent.futures.as_completed(futures):\n            try:\n                i, old, new = future.result()\n            except RepositoryCannotBeUpdatedError as e:\n                output.write_line(str(e))\n                retv = 1\n            else:\n                if new.rev != old.rev:\n                    changed = True\n                    if new.frozen:\n                        new_s = f'{new.frozen} (frozen)'\n                    else:\n                        new_s = new.rev\n                    msg = f'updating {old.rev} -> {new_s}'\n                    rev_infos[i] = new\n                else:\n                    msg = 'already up to date!'\n                output.write_line(f'[{old.repo}] {msg}')\n    if changed:\n        _write_new_config(config_file, rev_infos)\n    return retv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "autoupdate",
+      "freeze"
+    ],
+    "slot_id": "pre_commit.commands.autoupdate/global/autoupdate/freeze",
+    "local_code": "def autoupdate(config_file, tags_only, freeze, repos=(), jobs=1):\n    pass\n    migrate_config(config_file, quiet=True)\n    changed = False\n    retv = 0\n    config_repos = [repo for repo in load_config(config_file)['repos'] if repo['repo'] not in {LOCAL, META}]\n    rev_infos = [None] * len(config_repos)\n    jobs = jobs or xargs.cpu_count()\n    jobs = min(jobs, len(repos) or len(config_repos))\n    jobs = max(jobs, 1)\n    with concurrent.futures.ThreadPoolExecutor(jobs) as exe:\n        futures = [exe.submit(_update_one, i, repo, tags_only=tags_only, freeze=freeze) for i, repo in enumerate(config_repos) if not repos or repo['repo'] in repos]\n        for future in concurrent.futures.as_completed(futures):\n            try:\n                i, old, new = future.result()\n            except RepositoryCannotBeUpdatedError as e:\n                output.write_line(str(e))\n                retv = 1\n            else:\n                if new.rev != old.rev:\n                    changed = True\n                    if new.frozen:\n                        new_s = f'{new.frozen} (frozen)'\n                    else:\n                        new_s = new.rev\n                    msg = f'updating {old.rev} -> {new_s}'\n                    rev_infos[i] = new\n                else:\n                    msg = 'already up to date!'\n                output.write_line(f'[{old.repo}] {msg}')\n    if changed:\n        _write_new_config(config_file, rev_infos)\n    return retv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.autoupdate",
+      "global",
+      "autoupdate",
+      "tags_only"
+    ],
+    "slot_id": "pre_commit.commands.autoupdate/global/autoupdate/tags_only",
+    "local_code": "def autoupdate(config_file, tags_only, freeze, repos=(), jobs=1):\n    pass\n    migrate_config(config_file, quiet=True)\n    changed = False\n    retv = 0\n    config_repos = [repo for repo in load_config(config_file)['repos'] if repo['repo'] not in {LOCAL, META}]\n    rev_infos = [None] * len(config_repos)\n    jobs = jobs or xargs.cpu_count()\n    jobs = min(jobs, len(repos) or len(config_repos))\n    jobs = max(jobs, 1)\n    with concurrent.futures.ThreadPoolExecutor(jobs) as exe:\n        futures = [exe.submit(_update_one, i, repo, tags_only=tags_only, freeze=freeze) for i, repo in enumerate(config_repos) if not repos or repo['repo'] in repos]\n        for future in concurrent.futures.as_completed(futures):\n            try:\n                i, old, new = future.result()\n            except RepositoryCannotBeUpdatedError as e:\n                output.write_line(str(e))\n                retv = 1\n            else:\n                if new.rev != old.rev:\n                    changed = True\n                    if new.frozen:\n                        new_s = f'{new.frozen} (frozen)'\n                    else:\n                        new_s = new.rev\n                    msg = f'updating {old.rev} -> {new_s}'\n                    rev_infos[i] = new\n                else:\n                    msg = 'already up to date!'\n                output.write_line(f'[{old.repo}] {msg}')\n    if changed:\n        _write_new_config(config_file, rev_infos)\n    return retv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "checkout_type"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/checkout_type",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "color"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/color",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "commit_msg_filename"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/commit_msg_filename",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "commit_object_name"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/commit_object_name",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "from_ref"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/from_ref",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "hook_type"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/hook_type",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 3,
+        "sources": {
+          "literal": 3
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 10
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "is_squash_merge"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/is_squash_merge",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "local_branch"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/local_branch",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "pre_rebase_branch"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/pre_rebase_branch",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "pre_rebase_upstream"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/pre_rebase_upstream",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "prepare_commit_message_source"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/prepare_commit_message_source",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "remote_branch"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/remote_branch",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "remote_name"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/remote_name",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "remote_url"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/remote_url",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "rewrite_command"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/rewrite_command",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_ns",
+      "to_ref"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_ns/to_ref",
+    "local_code": "def _ns(hook_type, color, *, all_files=False, remote_branch=None, local_branch=None, from_ref=None, to_ref=None, pre_rebase_upstream=None, pre_rebase_branch=None, remote_name=None, remote_url=None, commit_msg_filename=None, prepare_commit_message_source=None, commit_object_nam...\n    return argparse.Namespace(color=color, hook_stage=hook_type, remote_branch=remote_branch, local_branch=local_branch, from_ref=from_ref, to_ref=to_ref, pre_rebase_upstream=pre_rebase_upstream, pre_rebase_branch=pre_rebase_branch, remote_name=remote_name, remote_url=remote_u...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_pre_push_ns",
+      "color"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_pre_push_ns/color",
+    "local_code": "def _pre_push_ns(color, args, stdin):\n    remote_name = args[0]\n    remote_url = args[1]\n    for line in stdin.decode().splitlines():\n        parts = line.rsplit(maxsplit=3)\n        local_branch, local_sha, remote_branch, remote_sha = parts\n        if local_sha == Z40:\n            continue\n        elif remote_sha != Z40 and _rev_exists(remote_sha):\n            return _ns('pre-push', color, from_ref=remote_sha, to_ref=local_sha, remote_branch=remote_branch, local_branch=local_branch, remote_name=remote_name, remote_url=remote_url)\n        else:\n            ancestors = subprocess.check_output(('git', 'rev-list', local_sha, '--topo-order', '--reverse', '--not', f'--remotes={remote_name}')).decode().strip()\n            if not ancestors:\n                continue\n            else:\n                first_ancestor = ancestors.splitlines()[0]\n                cmd = ('git', 'rev-list', '--max-parents=0', local_sha)\n                roots = set(subprocess.check_output(cmd).decode().splitlines())\n                if first_ancestor in roots:\n                    return _ns('pre-push', color, all_files=True, remote_name=remote_name, remote_url=remote_url, remote_branch=remote_branch, local_branch=local_branch)\n                else:\n                    rev_cmd = ('git', 'rev-parse', f'{first_ancestor}^')\n                    source = subprocess.check_output(rev_cmd).decode().strip()\n                    return _ns('pre-push', color, from_ref=source, to_ref=local_sha, remote_name=remote_name, remote_url=remote_url, remote_branch=remote_branch, local_branch=local_branch)\n    return None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_rev_exists",
+      "rev"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_rev_exists/rev",
+    "local_code": "def _rev_exists(rev):\n    return not subprocess.call(('git', 'rev-list', '--quiet', rev))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_run_legacy",
+      "hook_dir"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_run_legacy/hook_dir",
+    "local_code": "def _run_legacy(hook_type, hook_dir, args):\n    if os.environ.get('PRE_COMMIT_RUNNING_LEGACY'):\n        raise SystemExit(f\"bug: pre-commit's script is installed in migration mode\\nrun `pre-commit install -f --hook-type {hook_type}` to fix this\\n\\nPlease report this bug at https://github.com/pre-commit/pre-commit/issues\")\n    if hook_type == 'pre-push':\n        stdin = sys.stdin.buffer.read()\n    else:\n        stdin = b''\n    legacy_hook = os.path.join(hook_dir, f'{hook_type}.legacy')\n    if not os.access(legacy_hook, os.X_OK):\n        return (0, stdin)\n    with envcontext((('PRE_COMMIT_RUNNING_LEGACY', '1'),)):\n        cmd = normalize_cmd((legacy_hook, *args))\n        return (subprocess.run(cmd, input=stdin).returncode, stdin)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_run_ns",
+      "color"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_run_ns/color",
+    "local_code": "def _run_ns(hook_type, color, args, stdin):\n    _check_args_length(hook_type, args)\n    if hook_type == 'pre-push':\n        return _pre_push_ns(color, args, stdin)\n    elif hook_type in 'commit-msg':\n        return _ns(hook_type, color, commit_msg_filename=args[0])\n    elif hook_type == 'prepare-commit-msg' and len(args) == 1:\n        return _ns(hook_type, color, commit_msg_filename=args[0])\n    elif hook_type == 'prepare-commit-msg' and len(args) == 2:\n        return _ns(hook_type, color, commit_msg_filename=args[0], prepare_commit_message_source=args[1])\n    elif hook_type == 'prepare-commit-msg' and len(args) == 3:\n        return _ns(hook_type, color, commit_msg_filename=args[0], prepare_commit_message_source=args[1], commit_object_name=args[2])\n    elif hook_type in {'post-commit', 'pre-merge-commit', 'pre-commit'}:\n        return _ns(hook_type, color)\n    elif hook_type == 'post-checkout':\n        return _ns(hook_type, color, from_ref=args[0], to_ref=args[1], checkout_type=args[2])\n    elif hook_type == 'post-merge':\n        return _ns(hook_type, color, is_squash_merge=args[0])\n    elif hook_type == 'post-rewrite':\n        return _ns(hook_type, color, rewrite_command=args[0])\n    elif hook_type == 'pre-rebase' and len(args) == 1:\n        return _ns(hook_type, color, pre_rebase_upstream=args[0])\n    elif hook_type == 'pre-rebase' and len(args) == 2:\n        return _ns(hook_type, color, pre_rebase_upstream=args[0], pre_rebase_branch=args[1])\n    else:\n        raise AssertionError(f'unexpected hook type: {hook_type}')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_validate_config",
+      "config"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_validate_config/config",
+    "local_code": "def _validate_config(retv, config, skip_on_missing_config):\n    if not os.path.isfile(config):\n        if skip_on_missing_config or os.getenv('PRE_COMMIT_ALLOW_NO_CONFIG'):\n            print(f'`{config}` config file not found. Skipping `pre-commit`.')\n            raise SystemExit(retv)\n        else:\n            print(f'No {config} file was found\\n- To temporarily silence this, run `PRE_COMMIT_ALLOW_NO_CONFIG=1 git ...`\\n- To permanently silence this, install pre-commit with the --allow-missing-config option\\n- To uninstall pre-commit run `pre-commit uninstall`')\n            raise SystemExit(1)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_validate_config",
+      "retv"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_validate_config/retv",
+    "local_code": "def _validate_config(retv, config, skip_on_missing_config):\n    if not os.path.isfile(config):\n        if skip_on_missing_config or os.getenv('PRE_COMMIT_ALLOW_NO_CONFIG'):\n            print(f'`{config}` config file not found. Skipping `pre-commit`.')\n            raise SystemExit(retv)\n        else:\n            print(f'No {config} file was found\\n- To temporarily silence this, run `PRE_COMMIT_ALLOW_NO_CONFIG=1 git ...`\\n- To permanently silence this, install pre-commit with the --allow-missing-config option\\n- To uninstall pre-commit run `pre-commit uninstall`')\n            raise SystemExit(1)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "_validate_config",
+      "skip_on_missing_config"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/_validate_config/skip_on_missing_config",
+    "local_code": "def _validate_config(retv, config, skip_on_missing_config):\n    if not os.path.isfile(config):\n        if skip_on_missing_config or os.getenv('PRE_COMMIT_ALLOW_NO_CONFIG'):\n            print(f'`{config}` config file not found. Skipping `pre-commit`.')\n            raise SystemExit(retv)\n        else:\n            print(f'No {config} file was found\\n- To temporarily silence this, run `PRE_COMMIT_ALLOW_NO_CONFIG=1 git ...`\\n- To permanently silence this, install pre-commit with the --allow-missing-config option\\n- To uninstall pre-commit run `pre-commit uninstall`')\n            raise SystemExit(1)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "hook_impl",
+      "color"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/hook_impl/color",
+    "local_code": "def hook_impl(store, *, config, color, hook_type, hook_dir, skip_on_missing_config, args):\n    retv, stdin = _run_legacy(hook_type, hook_dir, args)\n    _validate_config(retv, config, skip_on_missing_config)\n    ns = _run_ns(hook_type, color, args, stdin)\n    if ns is None:\n        return retv\n    else:\n        return retv | run(config, store, ns)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "hook_impl",
+      "config"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/hook_impl/config",
+    "local_code": "def hook_impl(store, *, config, color, hook_type, hook_dir, skip_on_missing_config, args):\n    retv, stdin = _run_legacy(hook_type, hook_dir, args)\n    _validate_config(retv, config, skip_on_missing_config)\n    ns = _run_ns(hook_type, color, args, stdin)\n    if ns is None:\n        return retv\n    else:\n        return retv | run(config, store, ns)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "hook_impl",
+      "hook_dir"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/hook_impl/hook_dir",
+    "local_code": "def hook_impl(store, *, config, color, hook_type, hook_dir, skip_on_missing_config, args):\n    retv, stdin = _run_legacy(hook_type, hook_dir, args)\n    _validate_config(retv, config, skip_on_missing_config)\n    ns = _run_ns(hook_type, color, args, stdin)\n    if ns is None:\n        return retv\n    else:\n        return retv | run(config, store, ns)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.hook_impl",
+      "global",
+      "hook_impl",
+      "skip_on_missing_config"
+    ],
+    "slot_id": "pre_commit.commands.hook_impl/global/hook_impl/skip_on_missing_config",
+    "local_code": "def hook_impl(store, *, config, color, hook_type, hook_dir, skip_on_missing_config, args):\n    retv, stdin = _run_legacy(hook_type, hook_dir, args)\n    _validate_config(retv, config, skip_on_missing_config)\n    ns = _run_ns(hook_type, color, args, stdin)\n    if ns is None:\n        return retv\n    else:\n        return retv | run(config, store, ns)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.init_templatedir",
+      "global",
+      "init_templatedir",
+      "config_file"
+    ],
+    "slot_id": "pre_commit.commands.init_templatedir/global/init_templatedir/config_file",
+    "local_code": "def init_templatedir(config_file, store, directory, hook_types, skip_on_missing_config=True):\n    install(config_file, store, hook_types=hook_types, overwrite=True, skip_on_missing_config=skip_on_missing_config, git_dir=directory)\n    try:\n        _, out, _ = cmd_output('git', 'config', 'init.templateDir')\n    except CalledProcessError:\n        configured_path = None\n    else:\n        configured_path = os.path.realpath(os.path.expanduser(out.strip()))\n    dest = os.path.realpath(directory)\n    if configured_path != dest:\n        logger.warning('`init.templateDir` not set to the target directory')\n        logger.warning(f'maybe `git config --global init.templateDir {dest}`?')\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.init_templatedir",
+      "global",
+      "init_templatedir",
+      "directory"
+    ],
+    "slot_id": "pre_commit.commands.init_templatedir/global/init_templatedir/directory",
+    "local_code": "def init_templatedir(config_file, store, directory, hook_types, skip_on_missing_config=True):\n    install(config_file, store, hook_types=hook_types, overwrite=True, skip_on_missing_config=skip_on_missing_config, git_dir=directory)\n    try:\n        _, out, _ = cmd_output('git', 'config', 'init.templateDir')\n    except CalledProcessError:\n        configured_path = None\n    else:\n        configured_path = os.path.realpath(os.path.expanduser(out.strip()))\n    dest = os.path.realpath(directory)\n    if configured_path != dest:\n        logger.warning('`init.templateDir` not set to the target directory')\n        logger.warning(f'maybe `git config --global init.templateDir {dest}`?')\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.init_templatedir",
+      "global",
+      "init_templatedir",
+      "hook_types"
+    ],
+    "slot_id": "pre_commit.commands.init_templatedir/global/init_templatedir/hook_types",
+    "local_code": "def init_templatedir(config_file, store, directory, hook_types, skip_on_missing_config=True):\n    install(config_file, store, hook_types=hook_types, overwrite=True, skip_on_missing_config=skip_on_missing_config, git_dir=directory)\n    try:\n        _, out, _ = cmd_output('git', 'config', 'init.templateDir')\n    except CalledProcessError:\n        configured_path = None\n    else:\n        configured_path = os.path.realpath(os.path.expanduser(out.strip()))\n    dest = os.path.realpath(directory)\n    if configured_path != dest:\n        logger.warning('`init.templateDir` not set to the target directory')\n        logger.warning(f'maybe `git config --global init.templateDir {dest}`?')\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.init_templatedir",
+      "global",
+      "init_templatedir",
+      "store"
+    ],
+    "slot_id": "pre_commit.commands.init_templatedir/global/init_templatedir/store",
+    "local_code": "def init_templatedir(config_file, store, directory, hook_types, skip_on_missing_config=True):\n    install(config_file, store, hook_types=hook_types, overwrite=True, skip_on_missing_config=skip_on_missing_config, git_dir=directory)\n    try:\n        _, out, _ = cmd_output('git', 'config', 'init.templateDir')\n    except CalledProcessError:\n        configured_path = None\n    else:\n        configured_path = os.path.realpath(os.path.expanduser(out.strip()))\n    dest = os.path.realpath(directory)\n    if configured_path != dest:\n        logger.warning('`init.templateDir` not set to the target directory')\n        logger.warning(f'maybe `git config --global init.templateDir {dest}`?')\n    return 0",
+    "caller_facts": [
+      {
+        "argument_class": "pre_commit.store.Store",
+        "observed_calls": 1,
+        "sources": {
+          "constructor": 1
+        }
+      }
+    ],
+    "strict_static": "pre_commit.store.Store",
+    "known_only_static": "pre_commit.store.Store"
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "_hook_paths",
+      "git_dir"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/_hook_paths/git_dir",
+    "local_code": "def _hook_paths(hook_type, git_dir=None):\n    git_dir = git_dir if git_dir is not None else git.get_git_common_dir()\n    pth = os.path.join(git_dir, 'hooks', hook_type)\n    return (pth, f'{pth}.legacy')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "_hook_paths",
+      "hook_type"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/_hook_paths/hook_type",
+    "local_code": "def _hook_paths(hook_type, git_dir=None):\n    git_dir = git_dir if git_dir is not None else git.get_git_common_dir()\n    pth = os.path.join(git_dir, 'hooks', hook_type)\n    return (pth, f'{pth}.legacy')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "_hook_types",
+      "cfg_filename"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/_hook_types/cfg_filename",
+    "local_code": "def _hook_types(cfg_filename, hook_types):\n    if hook_types is not None:\n        return hook_types\n    else:\n        try:\n            cfg = load_config(cfg_filename)\n        except InvalidConfigError:\n            return ['pre-commit']\n        else:\n            return cfg['default_install_hook_types']",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "_hook_types",
+      "hook_types"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/_hook_types/hook_types",
+    "local_code": "def _hook_types(cfg_filename, hook_types):\n    if hook_types is not None:\n        return hook_types\n    else:\n        try:\n            cfg = load_config(cfg_filename)\n        except InvalidConfigError:\n            return ['pre-commit']\n        else:\n            return cfg['default_install_hook_types']",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "_install_hook_script",
+      "config_file"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/_install_hook_script/config_file",
+    "local_code": "def _install_hook_script(config_file, hook_type, overwrite=False, skip_on_missing_config=False, git_dir=None):\n    hook_path, legacy_path = _hook_paths(hook_type, git_dir=git_dir)\n    os.makedirs(os.path.dirname(hook_path), exist_ok=True)\n    if os.path.lexists(hook_path) and (not is_our_script(hook_path)):\n        shutil.move(hook_path, legacy_path)\n    if overwrite and os.path.exists(legacy_path):\n        os.remove(legacy_path)\n    elif os.path.exists(legacy_path):\n        output.write_line(f'Running in migration mode with existing hooks at {legacy_path}\\nUse -f to use only pre-commit.')\n    args = ['hook-impl', f'--config={config_file}', f'--hook-type={hook_type}']\n    if skip_on_missing_config:\n        args.append('--skip-on-missing-config')\n    with open(hook_path, 'w') as hook_file:\n        contents = resource_text('hook-tmpl')\n        before, rest = contents.split(TEMPLATE_START)\n        _, after = rest.split(TEMPLATE_END)\n        if sys.platform == 'win32':\n            hook_file.write('#!/bin/sh\\n')\n        hook_file.write(before + TEMPLATE_START)\n        hook_file.write(f'INSTALL_PYTHON={shlex.quote(sys.executable)}\\n')\n        args_s = ' '.join((shlex.quote(part) for part in args))\n        hook_file.write(f'ARGS=({args_s})\\n')\n        hook_file.write(TEMPLATE_END + after)\n    make_executable(hook_path)\n    output.write_line(f'pre-commit installed at {hook_path}')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "_install_hook_script",
+      "git_dir"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/_install_hook_script/git_dir",
+    "local_code": "def _install_hook_script(config_file, hook_type, overwrite=False, skip_on_missing_config=False, git_dir=None):\n    hook_path, legacy_path = _hook_paths(hook_type, git_dir=git_dir)\n    os.makedirs(os.path.dirname(hook_path), exist_ok=True)\n    if os.path.lexists(hook_path) and (not is_our_script(hook_path)):\n        shutil.move(hook_path, legacy_path)\n    if overwrite and os.path.exists(legacy_path):\n        os.remove(legacy_path)\n    elif os.path.exists(legacy_path):\n        output.write_line(f'Running in migration mode with existing hooks at {legacy_path}\\nUse -f to use only pre-commit.')\n    args = ['hook-impl', f'--config={config_file}', f'--hook-type={hook_type}']\n    if skip_on_missing_config:\n        args.append('--skip-on-missing-config')\n    with open(hook_path, 'w') as hook_file:\n        contents = resource_text('hook-tmpl')\n        before, rest = contents.split(TEMPLATE_START)\n        _, after = rest.split(TEMPLATE_END)\n        if sys.platform == 'win32':\n            hook_file.write('#!/bin/sh\\n')\n        hook_file.write(before + TEMPLATE_START)\n        hook_file.write(f'INSTALL_PYTHON={shlex.quote(sys.executable)}\\n')\n        args_s = ' '.join((shlex.quote(part) for part in args))\n        hook_file.write(f'ARGS=({args_s})\\n')\n        hook_file.write(TEMPLATE_END + after)\n    make_executable(hook_path)\n    output.write_line(f'pre-commit installed at {hook_path}')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "_install_hook_script",
+      "hook_type"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/_install_hook_script/hook_type",
+    "local_code": "def _install_hook_script(config_file, hook_type, overwrite=False, skip_on_missing_config=False, git_dir=None):\n    hook_path, legacy_path = _hook_paths(hook_type, git_dir=git_dir)\n    os.makedirs(os.path.dirname(hook_path), exist_ok=True)\n    if os.path.lexists(hook_path) and (not is_our_script(hook_path)):\n        shutil.move(hook_path, legacy_path)\n    if overwrite and os.path.exists(legacy_path):\n        os.remove(legacy_path)\n    elif os.path.exists(legacy_path):\n        output.write_line(f'Running in migration mode with existing hooks at {legacy_path}\\nUse -f to use only pre-commit.')\n    args = ['hook-impl', f'--config={config_file}', f'--hook-type={hook_type}']\n    if skip_on_missing_config:\n        args.append('--skip-on-missing-config')\n    with open(hook_path, 'w') as hook_file:\n        contents = resource_text('hook-tmpl')\n        before, rest = contents.split(TEMPLATE_START)\n        _, after = rest.split(TEMPLATE_END)\n        if sys.platform == 'win32':\n            hook_file.write('#!/bin/sh\\n')\n        hook_file.write(before + TEMPLATE_START)\n        hook_file.write(f'INSTALL_PYTHON={shlex.quote(sys.executable)}\\n')\n        args_s = ' '.join((shlex.quote(part) for part in args))\n        hook_file.write(f'ARGS=({args_s})\\n')\n        hook_file.write(TEMPLATE_END + after)\n    make_executable(hook_path)\n    output.write_line(f'pre-commit installed at {hook_path}')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "_uninstall_hook_script",
+      "hook_type"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/_uninstall_hook_script/hook_type",
+    "local_code": "def _uninstall_hook_script(hook_type):\n    hook_path, legacy_path = _hook_paths(hook_type)\n    if not os.path.exists(hook_path) or not is_our_script(hook_path):\n        return\n    os.remove(hook_path)\n    output.write_line(f'{hook_type} uninstalled')\n    if os.path.exists(legacy_path):\n        os.replace(legacy_path, hook_path)\n        output.write_line(f'Restored previous hooks to {hook_path}')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "install",
+      "config_file"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/install/config_file",
+    "local_code": "def install(config_file, store, hook_types, overwrite=False, hooks=False, skip_on_missing_config=False, git_dir=None):\n    if git_dir is None and git.has_core_hookpaths_set():\n        logger.error('Cowardly refusing to install hooks with `core.hooksPath` set.\\nhint: `git config --unset-all core.hooksPath`')\n        return 1\n    for hook_type in _hook_types(config_file, hook_types):\n        _install_hook_script(config_file, hook_type, overwrite=overwrite, skip_on_missing_config=skip_on_missing_config, git_dir=git_dir)\n    if hooks:\n        install_hooks(config_file, store)\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "install",
+      "git_dir"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/install/git_dir",
+    "local_code": "def install(config_file, store, hook_types, overwrite=False, hooks=False, skip_on_missing_config=False, git_dir=None):\n    if git_dir is None and git.has_core_hookpaths_set():\n        logger.error('Cowardly refusing to install hooks with `core.hooksPath` set.\\nhint: `git config --unset-all core.hooksPath`')\n        return 1\n    for hook_type in _hook_types(config_file, hook_types):\n        _install_hook_script(config_file, hook_type, overwrite=overwrite, skip_on_missing_config=skip_on_missing_config, git_dir=git_dir)\n    if hooks:\n        install_hooks(config_file, store)\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "install",
+      "hook_types"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/install/hook_types",
+    "local_code": "def install(config_file, store, hook_types, overwrite=False, hooks=False, skip_on_missing_config=False, git_dir=None):\n    if git_dir is None and git.has_core_hookpaths_set():\n        logger.error('Cowardly refusing to install hooks with `core.hooksPath` set.\\nhint: `git config --unset-all core.hooksPath`')\n        return 1\n    for hook_type in _hook_types(config_file, hook_types):\n        _install_hook_script(config_file, hook_type, overwrite=overwrite, skip_on_missing_config=skip_on_missing_config, git_dir=git_dir)\n    if hooks:\n        install_hooks(config_file, store)\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "install",
+      "store"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/install/store",
+    "local_code": "def install(config_file, store, hook_types, overwrite=False, hooks=False, skip_on_missing_config=False, git_dir=None):\n    if git_dir is None and git.has_core_hookpaths_set():\n        logger.error('Cowardly refusing to install hooks with `core.hooksPath` set.\\nhint: `git config --unset-all core.hooksPath`')\n        return 1\n    for hook_type in _hook_types(config_file, hook_types):\n        _install_hook_script(config_file, hook_type, overwrite=overwrite, skip_on_missing_config=skip_on_missing_config, git_dir=git_dir)\n    if hooks:\n        install_hooks(config_file, store)\n    return 0",
+    "caller_facts": [
+      {
+        "argument_class": "pre_commit.store.Store",
+        "observed_calls": 1,
+        "sources": {
+          "constructor": 1
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 1
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "pre_commit.store.Store"
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "install_hooks",
+      "config_file"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/install_hooks/config_file",
+    "local_code": "def install_hooks(config_file, store):\n    install_hook_envs(all_hooks(load_config(config_file), store), store)\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "is_our_script",
+      "filename"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/is_our_script/filename",
+    "local_code": "def is_our_script(filename):\n    if not os.path.exists(filename):\n        return False\n    with open(filename, 'rb') as f:\n        contents = f.read()\n    return any((h in contents for h in (CURRENT_HASH,) + PRIOR_HASHES))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "uninstall",
+      "config_file"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/uninstall/config_file",
+    "local_code": "def uninstall(config_file, hook_types):\n    for hook_type in _hook_types(config_file, hook_types):\n        _uninstall_hook_script(hook_type)\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.install_uninstall",
+      "global",
+      "uninstall",
+      "hook_types"
+    ],
+    "slot_id": "pre_commit.commands.install_uninstall/global/uninstall/hook_types",
+    "local_code": "def uninstall(config_file, hook_types):\n    for hook_type in _hook_types(config_file, hook_types):\n        _uninstall_hook_script(hook_type)\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.migrate_config",
+      "global",
+      "_migrate_python_venv",
+      "contents"
+    ],
+    "slot_id": "pre_commit.commands.migrate_config/global/_migrate_python_venv/contents",
+    "local_code": "def _migrate_python_venv(contents):\n    return re.sub('(\\\\n\\\\s+)language: python_venv\\\\b', '\\\\1language: python', contents)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.migrate_config",
+      "global",
+      "_migrate_sha_to_rev",
+      "contents"
+    ],
+    "slot_id": "pre_commit.commands.migrate_config/global/_migrate_sha_to_rev/contents",
+    "local_code": "def _migrate_sha_to_rev(contents):\n    return re.sub('(\\\\n\\\\s+)sha:', '\\\\1rev:', contents)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.migrate_config",
+      "global",
+      "migrate_config",
+      "config_file"
+    ],
+    "slot_id": "pre_commit.commands.migrate_config/global/migrate_config/config_file",
+    "local_code": "def migrate_config(config_file, quiet=False):\n    with open(config_file) as f:\n        orig_contents = contents = f.read()\n    with cfgv.reraise_as(InvalidConfigError):\n        with cfgv.validate_context(f'File {config_file}'):\n            try:\n                yaml_load(orig_contents)\n            except Exception as e:\n                raise cfgv.ValidationError(str(e))\n    contents = _migrate_map(contents)\n    contents = _migrate_sha_to_rev(contents)\n    contents = _migrate_python_venv(contents)\n    if contents != orig_contents:\n        with open(config_file, 'w') as f:\n            f.write(contents)\n        print('Configuration has been migrated.')\n    elif not quiet:\n        print('Configuration is already migrated.')\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "Classifier",
+      "_types_for_file",
+      "filename"
+    ],
+    "slot_id": "pre_commit.commands.run/Classifier/_types_for_file/filename",
+    "local_code": "def _types_for_file(self, filename):\n    return tags_from_path(filename)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "Classifier",
+      "from_config",
+      "exclude"
+    ],
+    "slot_id": "pre_commit.commands.run/Classifier/from_config/exclude",
+    "local_code": "def from_config(cls, filenames, include, exclude):\n    if os.altsep == '/' and os.sep == '\\\\':\n        filenames = [f.replace(os.sep, os.altsep) for f in filenames]\n    filenames = filter_by_include_exclude(filenames, include, exclude)\n    return Classifier(filenames)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "Classifier",
+      "from_config",
+      "include"
+    ],
+    "slot_id": "pre_commit.commands.run/Classifier/from_config/include",
+    "local_code": "def from_config(cls, filenames, include, exclude):\n    if os.altsep == '/' and os.sep == '\\\\':\n        filenames = [f.replace(os.sep, os.altsep) for f in filenames]\n    filenames = filter_by_include_exclude(filenames, include, exclude)\n    return Classifier(filenames)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_full_msg",
+      "end_color"
+    ],
+    "slot_id": "pre_commit.commands.run/global/_full_msg/end_color",
+    "local_code": "def _full_msg(*, start, cols, end_msg, end_color, use_color, postfix=''):\n    dots = '.' * (cols - _len_cjk(start) - len(postfix) - len(end_msg) - 1)\n    end = color.format_color(end_msg, end_color, use_color)\n    return f'{start}{dots}{postfix}{end}\\n'",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_full_msg",
+      "use_color"
+    ],
+    "slot_id": "pre_commit.commands.run/global/_full_msg/use_color",
+    "local_code": "def _full_msg(*, start, cols, end_msg, end_color, use_color, postfix=''):\n    dots = '.' * (cols - _len_cjk(start) - len(postfix) - len(end_msg) - 1)\n    end = color.format_color(end_msg, end_color, use_color)\n    return f'{start}{dots}{postfix}{end}\\n'",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_has_unstaged_config",
+      "config_file"
+    ],
+    "slot_id": "pre_commit.commands.run/global/_has_unstaged_config/config_file",
+    "local_code": "def _has_unstaged_config(config_file):\n    retcode, _, _ = cmd_output_b('git', 'diff', '--quiet', '--no-ext-diff', config_file, check=False)\n    return retcode == 1",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_run_single_hook",
+      "diff_before"
+    ],
+    "slot_id": "pre_commit.commands.run/global/_run_single_hook/diff_before",
+    "local_code": "def _run_single_hook(classifier, hook, skips, cols, diff_before, verbose, use_color):\n    filenames = classifier.filenames_for_hook(hook)\n    if hook.id in skips or hook.alias in skips:\n        output.write(_full_msg(start=hook.name, end_msg=SKIPPED, end_color=color.YELLOW, use_color=use_color, cols=cols))\n        duration = None\n        retcode = 0\n        diff_after = diff_before\n        files_modified = False\n        out = b''\n    elif not filenames and (not hook.always_run):\n        output.write(_full_msg(start=hook.name, postfix=NO_FILES, end_msg=SKIPPED, end_color=color.TURQUOISE, use_color=use_color, cols=cols))\n        duration = None\n        retcode = 0\n        diff_after = diff_before\n        files_modified = False\n        out = b''\n    else:\n        output.write(_start_msg(start=hook.name, end_len=6, cols=cols))\n        if not hook.pass_filenames:\n            filenames = ()\n        time_before = time.time()\n        language = languages[hook.language]\n        with language.in_env(hook.prefix, hook.language_version):\n            retcode, out = language.run_hook(hook.prefix, hook.entry, hook.args, filenames, is_local=hook.src == 'local', require_serial=hook.require_serial, color=use_color)\n        duration = round(time.time() - time_before, 2) or 0\n        diff_after = _get_diff()\n        files_modified = diff_before != diff_after\n        if retcode or files_modified:\n            print_color = color.RED\n            status = 'Failed'\n        else:\n            print_color = color.GREEN\n            status = 'Passed'\n        output.write_line(color.format_color(status, print_color, use_color))\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_run_single_hook",
+      "use_color"
+    ],
+    "slot_id": "pre_commit.commands.run/global/_run_single_hook/use_color",
+    "local_code": "def _run_single_hook(classifier, hook, skips, cols, diff_before, verbose, use_color):\n    filenames = classifier.filenames_for_hook(hook)\n    if hook.id in skips or hook.alias in skips:\n        output.write(_full_msg(start=hook.name, end_msg=SKIPPED, end_color=color.YELLOW, use_color=use_color, cols=cols))\n        duration = None\n        retcode = 0\n        diff_after = diff_before\n        files_modified = False\n        out = b''\n    elif not filenames and (not hook.always_run):\n        output.write(_full_msg(start=hook.name, postfix=NO_FILES, end_msg=SKIPPED, end_color=color.TURQUOISE, use_color=use_color, cols=cols))\n        duration = None\n        retcode = 0\n        diff_after = diff_before\n        files_modified = False\n        out = b''\n    else:\n...\n        with language.in_env(hook.prefix, hook.language_version):\n            retcode, out = language.run_hook(hook.prefix, hook.entry, hook.args, filenames, is_local=hook.src == 'local', require_serial=hook.require_serial, color=use_color)\n        duration = round(time.time() - time_before, 2) or 0\n...\n        else:\n...\n            status = 'Passed'\n        output.write_line(color.format_color(status, print_color, use_color))\n    if verbose or hook.verbose or retcode or files_modified:\n        _subtle_line(f'- hook id: {hook.id}', use_color)\n        if (verbose or hook.verbose) and duration is not None:\n            _subtle_line(f'- duration: {duration}s', use_color)\n        if retcode:\n            _subtle_line(f'- exit code: {retcode}', use_color)\n        if files_modified:\n            _subtle_line('- files were modified by this hook', use_color)\n        if out.strip():\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_run_single_hook",
+      "verbose"
+    ],
+    "slot_id": "pre_commit.commands.run/global/_run_single_hook/verbose",
+    "local_code": "def _run_single_hook(classifier, hook, skips, cols, diff_before, verbose, use_color):\n    filenames = classifier.filenames_for_hook(hook)\n    if hook.id in skips or hook.alias in skips:\n        output.write(_full_msg(start=hook.name, end_msg=SKIPPED, end_color=color.YELLOW, use_color=use_color, cols=cols))\n        duration = None\n        retcode = 0\n        diff_after = diff_before\n        files_modified = False\n        out = b''\n    elif not filenames and (not hook.always_run):\n        output.write(_full_msg(start=hook.name, postfix=NO_FILES, end_msg=SKIPPED, end_color=color.TURQUOISE, use_color=use_color, cols=cols))\n        duration = None\n        retcode = 0\n        diff_after = diff_before\n        files_modified = False\n        out = b''\n    else:\n        output.write(_start_msg(start=hook.name, end_len=6, cols=cols))\n        if not hook.pass_filenames:\n            filenames = ()\n        time_before = time.time()\n        language = languages[hook.language]\n        with language.in_env(hook.prefix, hook.language_version):\n            retcode, out = language.run_hook(hook.prefix, hook.entry, hook.args, filenames, is_local=hook.src == 'local', require_serial=hook.require_serial, color=use_color)\n        duration = round(time.time() - time_before, 2) or 0\n        diff_after = _get_diff()\n...\n        output.write_line(color.format_color(status, print_color, use_color))\n    if verbose or hook.verbose or retcode or files_modified:\n        _subtle_line(f'- hook id: {hook.id}', use_color)\n        if (verbose or hook.verbose) and duration is not None:\n            _subtle_line(f'- duration: {duration}s', use_color)\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_subtle_line",
+      "s"
+    ],
+    "slot_id": "pre_commit.commands.run/global/_subtle_line/s",
+    "local_code": "def _subtle_line(s, use_color):\n    output.write_line(color.format_color(s, color.SUBTLE, use_color))",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 4,
+        "sources": {
+          "literal": 4
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "_subtle_line",
+      "use_color"
+    ],
+    "slot_id": "pre_commit.commands.run/global/_subtle_line/use_color",
+    "local_code": "def _subtle_line(s, use_color):\n    output.write_line(color.format_color(s, color.SUBTLE, use_color))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "filter_by_include_exclude",
+      "exclude"
+    ],
+    "slot_id": "pre_commit.commands.run/global/filter_by_include_exclude/exclude",
+    "local_code": "def filter_by_include_exclude(names, include, exclude):\n    include_re, exclude_re = (re.compile(include), re.compile(exclude))\n    return [filename for filename in names if include_re.search(filename) if not exclude_re.search(filename)]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "filter_by_include_exclude",
+      "include"
+    ],
+    "slot_id": "pre_commit.commands.run/global/filter_by_include_exclude/include",
+    "local_code": "def filter_by_include_exclude(names, include, exclude):\n    include_re, exclude_re = (re.compile(include), re.compile(exclude))\n    return [filename for filename in names if include_re.search(filename) if not exclude_re.search(filename)]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.run",
+      "global",
+      "run",
+      "config_file"
+    ],
+    "slot_id": "pre_commit.commands.run/global/run/config_file",
+    "local_code": "def run(config_file, store, args, environ=os.environ):\n    stash = not args.all_files and (not args.files)\n    if stash and _has_unmerged_paths():\n        logger.error('Unmerged files.  Resolve before committing.')\n        return 1\n    if bool(args.from_ref) != bool(args.to_ref):\n        logger.error('Specify both --from-ref and --to-ref.')\n        return 1\n    if stash and _has_unstaged_config(config_file):\n        logger.error(f'Your pre-commit configuration is unstaged.\\n`git add {config_file}` to fix this.')\n        return 1\n    if args.hook_stage in {'prepare-commit-msg', 'commit-msg'} and (not args.commit_msg_filename):\n        logger.error(f'`--commit-msg-filename` is required for `--hook-stage {args.hook_stage}`')\n        return 1\n    if args.hook_stage == 'post-checkout' and environ.get('_PRE_COMMIT_SKIP_POST_CHECKOUT'):\n        return 0\n    if args.prepare_commit_message_source:\n        environ['PRE_COMMIT_COMMIT_MSG_SOURCE'] = args.prepare_commit_message_source\n    if args.commit_object_name:\n        environ['PRE_COMMIT_COMMIT_OBJECT_NAME'] = args.commit_object_name\n    if args.from_ref and args.to_ref:\n        environ['PRE_COMMIT_ORIGIN'] = args.from_ref\n        environ['PRE_COMMIT_SOURCE'] = args.to_ref\n        environ['PRE_COMMIT_FROM_REF'] = args.from_ref\n        environ['PRE_COMMIT_TO_REF'] = args.to_ref\n...\n    if args.checkout_type:\n...\n            exit_stack.enter_context(staged_files_only(store.directory))\n        config = load_config(config_file)\n        hooks = [hook for hook in all_hooks(config, store) if not args.hook or hook.id == args.hook or hook.alias == args.hook if args.hook_stage in hook.stages]\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.try_repo",
+      "global",
+      "_repo_ref",
+      "ref"
+    ],
+    "slot_id": "pre_commit.commands.try_repo/global/_repo_ref/ref",
+    "local_code": "def _repo_ref(tmpdir, repo, ref):\n    if ref is not None:\n        return (repo, ref)\n    ref = git.head_rev(repo)\n    if os.path.exists(repo) and git.has_diff('HEAD', repo=repo):\n        logger.warning('Creating temporary repo with uncommitted changes...')\n        shadow = os.path.join(tmpdir, 'shadow-repo')\n        cmd_output_b('git', 'clone', repo, shadow)\n        cmd_output_b('git', 'checkout', ref, '-b', '_pc_tmp', cwd=shadow)\n        idx = git.git_path('index', repo=shadow)\n        objs = git.git_path('objects', repo=shadow)\n        env = dict(os.environ, GIT_INDEX_FILE=idx, GIT_OBJECT_DIRECTORY=objs)\n        staged_files = git.get_staged_files(cwd=repo)\n        if staged_files:\n            xargs(('git', 'add', '--'), staged_files, cwd=repo, env=env)\n        cmd_output_b('git', 'add', '-u', cwd=repo, env=env)\n        git.commit(repo=shadow)\n        return (shadow, git.head_rev(shadow))\n    else:\n        return (repo, ref)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.commands.try_repo",
+      "global",
+      "_repo_ref",
+      "tmpdir"
+    ],
+    "slot_id": "pre_commit.commands.try_repo/global/_repo_ref/tmpdir",
+    "local_code": "def _repo_ref(tmpdir, repo, ref):\n    if ref is not None:\n        return (repo, ref)\n    ref = git.head_rev(repo)\n    if os.path.exists(repo) and git.has_diff('HEAD', repo=repo):\n        logger.warning('Creating temporary repo with uncommitted changes...')\n        shadow = os.path.join(tmpdir, 'shadow-repo')\n        cmd_output_b('git', 'clone', repo, shadow)\n        cmd_output_b('git', 'checkout', ref, '-b', '_pc_tmp', cwd=shadow)\n        idx = git.git_path('index', repo=shadow)\n        objs = git.git_path('objects', repo=shadow)\n        env = dict(os.environ, GIT_INDEX_FILE=idx, GIT_OBJECT_DIRECTORY=objs)\n        staged_files = git.get_staged_files(cwd=repo)\n        if staged_files:\n            xargs(('git', 'add', '--'), staged_files, cwd=repo, env=env)\n        cmd_output_b('git', 'add', '-u', cwd=repo, env=env)\n        git.commit(repo=shadow)\n        return (shadow, git.head_rev(shadow))\n    else:\n        return (repo, ref)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.envcontext",
+      "global",
+      "envcontext",
+      "_env"
+    ],
+    "slot_id": "pre_commit.envcontext/global/envcontext/_env",
+    "local_code": "def envcontext(patch, _env=None):\n    pass\n    env = os.environ if _env is None else _env\n    before = dict(env)\n    for k, v in patch:\n        if v is UNSET:\n            env.pop(k, None)\n        elif isinstance(v, tuple):\n            env[k] = format_env(v, before)\n        else:\n            env[k] = v\n    try:\n        yield\n    finally:\n        env.clear()\n        env.update(before)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.error_handler",
+      "global",
+      "_log_and_exit",
+      "exc"
+    ],
+    "slot_id": "pre_commit.error_handler/global/_log_and_exit/exc",
+    "local_code": "def _log_and_exit(msg, ret_code, exc, formatted):\n    error_msg = f'{msg}: {type(exc).__name__}: '.encode() + force_bytes(exc)\n    output.write_line_b(error_msg)\n    _, git_version_b, _ = cmd_output_b('git', '--version', check=False)\n    git_version = git_version_b.decode(errors='backslashreplace').rstrip()\n    storedir = Store().directory\n    log_path = os.path.join(storedir, 'pre-commit.log')\n    with contextlib.ExitStack() as ctx:\n        if os.access(storedir, os.W_OK):\n            output.write_line(f'Check the log at {log_path}')\n            log = ctx.enter_context(open(log_path, 'wb'))\n        else:\n            output.write_line(f'Failed to write to log at {log_path}')\n            log = sys.stdout.buffer\n        _log_line = functools.partial(output.write_line, stream=log)\n        _log_line_b = functools.partial(output.write_line_b, stream=log)\n        _log_line('### version information')\n        _log_line()\n        _log_line('```')\n        _log_line(f'pre-commit version: {C.VERSION}')\n        _log_line(f'git --version: {git_version}')\n        _log_line('sys.version:')\n        for line in sys.version.splitlines():\n            _log_line(f'    {line}')\n        _log_line(f'sys.executable: {sys.executable}')\n        _log_line(f'os.name: {os.name}')\n        _log_line(f'sys.platform: {sys.platform}')\n        _log_line('```')\n        _log_line()\n        _log_line('### error information')\n        _log_line()\n        _log_line('```')\n        _log_line_b(error_msg)\n        _log_line('```')\n        _log_line()\n        _log_line('```')\n        _log_line(formatted.rstrip())\n        _log_line('```')\n    raise SystemExit(ret_code)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.error_handler",
+      "global",
+      "_log_and_exit",
+      "msg"
+    ],
+    "slot_id": "pre_commit.error_handler/global/_log_and_exit/msg",
+    "local_code": "def _log_and_exit(msg, ret_code, exc, formatted):\n    error_msg = f'{msg}: {type(exc).__name__}: '.encode() + force_bytes(exc)\n    output.write_line_b(error_msg)\n    _, git_version_b, _ = cmd_output_b('git', '--version', check=False)\n    git_version = git_version_b.decode(errors='backslashreplace').rstrip()\n    storedir = Store().directory\n    log_path = os.path.join(storedir, 'pre-commit.log')\n    with contextlib.ExitStack() as ctx:\n        if os.access(storedir, os.W_OK):\n            output.write_line(f'Check the log at {log_path}')\n            log = ctx.enter_context(open(log_path, 'wb'))\n        else:\n            output.write_line(f'Failed to write to log at {log_path}')\n            log = sys.stdout.buffer\n        _log_line = functools.partial(output.write_line, stream=log)\n        _log_line_b = functools.partial(output.write_line_b, stream=log)\n        _log_line('### version information')\n        _log_line()\n        _log_line('```')\n        _log_line(f'pre-commit version: {C.VERSION}')\n        _log_line(f'git --version: {git_version}')\n        _log_line('sys.version:')\n        for line in sys.version.splitlines():\n            _log_line(f'    {line}')\n        _log_line(f'sys.executable: {sys.executable}')\n        _log_line(f'os.name: {os.name}')\n        _log_line(f'sys.platform: {sys.platform}')\n        _log_line('```')\n        _log_line()\n        _log_line('### error information')\n        _log_line()\n        _log_line('```')\n        _log_line_b(error_msg)\n        _log_line('```')\n        _log_line()\n        _log_line('```')\n        _log_line(formatted.rstrip())\n        _log_line('```')\n    raise SystemExit(ret_code)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.error_handler",
+      "global",
+      "_log_and_exit",
+      "ret_code"
+    ],
+    "slot_id": "pre_commit.error_handler/global/_log_and_exit/ret_code",
+    "local_code": "def _log_and_exit(msg, ret_code, exc, formatted):\n    error_msg = f'{msg}: {type(exc).__name__}: '.encode() + force_bytes(exc)\n    output.write_line_b(error_msg)\n    _, git_version_b, _ = cmd_output_b('git', '--version', check=False)\n    git_version = git_version_b.decode(errors='backslashreplace').rstrip()\n    storedir = Store().directory\n    log_path = os.path.join(storedir, 'pre-commit.log')\n    with contextlib.ExitStack() as ctx:\n        if os.access(storedir, os.W_OK):\n            output.write_line(f'Check the log at {log_path}')\n            log = ctx.enter_context(open(log_path, 'wb'))\n        else:\n            output.write_line(f'Failed to write to log at {log_path}')\n            log = sys.stdout.buffer\n        _log_line = functools.partial(output.write_line, stream=log)\n        _log_line_b = functools.partial(output.write_line_b, stream=log)\n        _log_line('### version information')\n        _log_line()\n        _log_line('```')\n        _log_line(f'pre-commit version: {C.VERSION}')\n        _log_line(f'git --version: {git_version}')\n        _log_line('sys.version:')\n        for line in sys.version.splitlines():\n            _log_line(f'    {line}')\n        _log_line(f'sys.executable: {sys.executable}')\n        _log_line(f'os.name: {os.name}')\n        _log_line(f'sys.platform: {sys.platform}')\n        _log_line('```')\n        _log_line()\n        _log_line('### error information')\n        _log_line()\n        _log_line('```')\n        _log_line_b(error_msg)\n        _log_line('```')\n        _log_line()\n        _log_line('```')\n        _log_line(formatted.rstrip())\n        _log_line('```')\n    raise SystemExit(ret_code)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.file_lock",
+      "global",
+      "lock",
+      "path"
+    ],
+    "slot_id": "pre_commit.file_lock/global/lock/path",
+    "local_code": "def lock(path, blocked_cb):\n    with open(path, 'a+') as f:\n        with _locked(f.fileno(), blocked_cb):\n            yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "get_best_candidate_tag",
+      "git_repo"
+    ],
+    "slot_id": "pre_commit.git/global/get_best_candidate_tag/git_repo",
+    "local_code": "def get_best_candidate_tag(rev, git_repo):\n    pass\n    tags = cmd_output('git', *NO_FS_MONITOR, 'tag', '--points-at', rev, cwd=git_repo)[1].splitlines()\n    for tag in tags:\n        if '.' in tag:\n            return tag\n    return rev",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "get_best_candidate_tag",
+      "rev"
+    ],
+    "slot_id": "pre_commit.git/global/get_best_candidate_tag/rev",
+    "local_code": "def get_best_candidate_tag(rev, git_repo):\n    pass\n    tags = cmd_output('git', *NO_FS_MONITOR, 'tag', '--points-at', rev, cwd=git_repo)[1].splitlines()\n    for tag in tags:\n        if '.' in tag:\n            return tag\n    return rev",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "get_changed_files",
+      "new"
+    ],
+    "slot_id": "pre_commit.git/global/get_changed_files/new",
+    "local_code": "def get_changed_files(old, new):\n    diff_cmd = ('git', 'diff', '--name-only', '--no-ext-diff', '-z')\n    try:\n        _, out, _ = cmd_output(*diff_cmd, f'{old}...{new}')\n    except CalledProcessError:\n        _, out, _ = cmd_output(*diff_cmd, f'{old}..{new}')\n    return zsplit(out)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "get_changed_files",
+      "old"
+    ],
+    "slot_id": "pre_commit.git/global/get_changed_files/old",
+    "local_code": "def get_changed_files(old, new):\n    diff_cmd = ('git', 'diff', '--name-only', '--no-ext-diff', '-z')\n    try:\n        _, out, _ = cmd_output(*diff_cmd, f'{old}...{new}')\n    except CalledProcessError:\n        _, out, _ = cmd_output(*diff_cmd, f'{old}..{new}')\n    return zsplit(out)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "get_staged_files",
+      "cwd"
+    ],
+    "slot_id": "pre_commit.git/global/get_staged_files/cwd",
+    "local_code": "def get_staged_files(cwd=None):\n    return zsplit(cmd_output('git', 'diff', '--staged', '--name-only', '--no-ext-diff', '-z', '--diff-filter=ACMRTUXB', cwd=cwd)[1])",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "git_path",
+      "name"
+    ],
+    "slot_id": "pre_commit.git/global/git_path/name",
+    "local_code": "def git_path(name, repo='.'):\n    _, out, _ = cmd_output('git', 'rev-parse', '--git-path', name, cwd=repo)\n    return os.path.join(repo, out.strip())",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 2,
+        "sources": {
+          "literal": 2
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "has_diff",
+      "args"
+    ],
+    "slot_id": "pre_commit.git/global/has_diff/args",
+    "local_code": "def has_diff(*args, repo='.'):\n    cmd = ('git', 'diff', '--quiet', '--no-ext-diff', *args)\n    return cmd_output_b(*cmd, cwd=repo, check=False)[0] == 1",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "head_rev",
+      "remote"
+    ],
+    "slot_id": "pre_commit.git/global/head_rev/remote",
+    "local_code": "def head_rev(remote):\n    _, out, _ = cmd_output('git', 'ls-remote', '--exit-code', remote, 'HEAD')\n    return out.split()[0]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "init_repo",
+      "path"
+    ],
+    "slot_id": "pre_commit.git/global/init_repo/path",
+    "local_code": "def init_repo(path, remote):\n    if os.path.isdir(remote):\n        remote = os.path.abspath(remote)\n    git = ('git', *NO_FS_MONITOR)\n    env = no_git_env()\n    cmd_output_b(*git, 'init', '--template=', path, env=env)\n    cmd_output_b(*git, 'remote', 'add', 'origin', remote, cwd=path, env=env)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.git",
+      "global",
+      "init_repo",
+      "remote"
+    ],
+    "slot_id": "pre_commit.git/global/init_repo/remote",
+    "local_code": "def init_repo(path, remote):\n    if os.path.isdir(remote):\n        remote = os.path.abspath(remote)\n    git = ('git', *NO_FS_MONITOR)\n    env = no_git_env()\n    cmd_output_b(*git, 'init', '--template=', path, env=env)\n    cmd_output_b(*git, 'remote', 'add', 'origin', remote, cwd=path, env=env)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.hook",
+      "Hook",
+      "create",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.hook/Hook/create/prefix",
+    "local_code": "def create(cls, src, prefix, dct):\n    extra_keys = set(dct) - _KEYS\n    if extra_keys:\n        logger.warning(f\"Unexpected key(s) present on {src} => {dct['id']}: {', '.join(sorted(extra_keys))}\")\n    return cls(src=src, prefix=prefix, **{k: dct[k] for k in _KEYS})",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.hook",
+      "Hook",
+      "create",
+      "src"
+    ],
+    "slot_id": "pre_commit.hook/Hook/create/src",
+    "local_code": "def create(cls, src, prefix, dct):\n    extra_keys = set(dct) - _KEYS\n    if extra_keys:\n        logger.warning(f\"Unexpected key(s) present on {src} => {dct['id']}: {', '.join(sorted(extra_keys))}\")\n    return cls(src=src, prefix=prefix, **{k: dct[k] for k in _KEYS})",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "health_check",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/health_check/prefix",
+    "local_code": "def health_check(self, prefix, version):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "health_check",
+      "version"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/health_check/version",
+    "local_code": "def health_check(self, prefix, version):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "in_env",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/in_env/prefix",
+    "local_code": "def in_env(self, prefix, version):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "in_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/in_env/version",
+    "local_code": "def in_env(self, prefix, version):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "install_environment",
+      "additional_dependencies"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/install_environment/additional_dependencies",
+    "local_code": "def install_environment(self, prefix, version, additional_dependencies):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "install_environment",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/install_environment/prefix",
+    "local_code": "def install_environment(self, prefix, version, additional_dependencies):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "install_environment",
+      "version"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/install_environment/version",
+    "local_code": "def install_environment(self, prefix, version, additional_dependencies):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "run_hook",
+      "args"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/run_hook/args",
+    "local_code": "def run_hook(self, prefix, entry, args, file_args, *, is_local, require_serial, color):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "run_hook",
+      "color"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/run_hook/color",
+    "local_code": "def run_hook(self, prefix, entry, args, file_args, *, is_local, require_serial, color):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "run_hook",
+      "entry"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/run_hook/entry",
+    "local_code": "def run_hook(self, prefix, entry, args, file_args, *, is_local, require_serial, color):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "run_hook",
+      "file_args"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/run_hook/file_args",
+    "local_code": "def run_hook(self, prefix, entry, args, file_args, *, is_local, require_serial, color):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "run_hook",
+      "is_local"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/run_hook/is_local",
+    "local_code": "def run_hook(self, prefix, entry, args, file_args, *, is_local, require_serial, color):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "run_hook",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/run_hook/prefix",
+    "local_code": "def run_hook(self, prefix, entry, args, file_args, *, is_local, require_serial, color):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "Language",
+      "run_hook",
+      "require_serial"
+    ],
+    "slot_id": "pre_commit.lang_base/Language/run_hook/require_serial",
+    "local_code": "def run_hook(self, prefix, entry, args, file_args, *, is_local, require_serial, color):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "assert_no_additional_deps",
+      "additional_deps"
+    ],
+    "slot_id": "pre_commit.lang_base/global/assert_no_additional_deps/additional_deps",
+    "local_code": "def assert_no_additional_deps(lang, additional_deps):\n    if additional_deps:\n        raise AssertionError(f'for now, pre-commit does not support additional_dependencies for {lang} -- you selected `additional_dependencies: {additional_deps}`')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "assert_no_additional_deps",
+      "lang"
+    ],
+    "slot_id": "pre_commit.lang_base/global/assert_no_additional_deps/lang",
+    "local_code": "def assert_no_additional_deps(lang, additional_deps):\n    if additional_deps:\n        raise AssertionError(f'for now, pre-commit does not support additional_dependencies for {lang} -- you selected `additional_dependencies: {additional_deps}`')",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 3,
+        "sources": {
+          "literal": 3
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "assert_version_default",
+      "binary"
+    ],
+    "slot_id": "pre_commit.lang_base/global/assert_version_default/binary",
+    "local_code": "def assert_version_default(binary, version):\n    if version != C.DEFAULT:\n        raise AssertionError(f'for now, pre-commit requires system-installed {binary} -- you selected `language_version: {version}`')",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 9,
+        "sources": {
+          "literal": 9
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "assert_version_default",
+      "version"
+    ],
+    "slot_id": "pre_commit.lang_base/global/assert_version_default/version",
+    "local_code": "def assert_version_default(binary, version):\n    if version != C.DEFAULT:\n        raise AssertionError(f'for now, pre-commit requires system-installed {binary} -- you selected `language_version: {version}`')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "basic_health_check",
+      "language_version"
+    ],
+    "slot_id": "pre_commit.lang_base/global/basic_health_check/language_version",
+    "local_code": "def basic_health_check(prefix, language_version):\n    return None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "basic_health_check",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.lang_base/global/basic_health_check/prefix",
+    "local_code": "def basic_health_check(prefix, language_version):\n    return None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "basic_run_hook",
+      "is_local"
+    ],
+    "slot_id": "pre_commit.lang_base/global/basic_run_hook/is_local",
+    "local_code": "def basic_run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    return run_xargs(hook_cmd(entry, args), file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "basic_run_hook",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.lang_base/global/basic_run_hook/prefix",
+    "local_code": "def basic_run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    return run_xargs(hook_cmd(entry, args), file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "basic_run_hook",
+      "require_serial"
+    ],
+    "slot_id": "pre_commit.lang_base/global/basic_run_hook/require_serial",
+    "local_code": "def basic_run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    return run_xargs(hook_cmd(entry, args), file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "environment_dir",
+      "d"
+    ],
+    "slot_id": "pre_commit.lang_base/global/environment_dir/d",
+    "local_code": "def environment_dir(prefix, d, language_version):\n    return prefix.path(f'{d}-{language_version}')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "environment_dir",
+      "language_version"
+    ],
+    "slot_id": "pre_commit.lang_base/global/environment_dir/language_version",
+    "local_code": "def environment_dir(prefix, d, language_version):\n    return prefix.path(f'{d}-{language_version}')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "no_env",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.lang_base/global/no_env/prefix",
+    "local_code": "def no_env(prefix, version):\n    yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "no_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.lang_base/global/no_env/version",
+    "local_code": "def no_env(prefix, version):\n    yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "no_install",
+      "additional_dependencies"
+    ],
+    "slot_id": "pre_commit.lang_base/global/no_install/additional_dependencies",
+    "local_code": "def no_install(prefix, version, additional_dependencies):\n    raise AssertionError('This language is not installable')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "no_install",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.lang_base/global/no_install/prefix",
+    "local_code": "def no_install(prefix, version, additional_dependencies):\n    raise AssertionError('This language is not installable')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "no_install",
+      "version"
+    ],
+    "slot_id": "pre_commit.lang_base/global/no_install/version",
+    "local_code": "def no_install(prefix, version, additional_dependencies):\n    raise AssertionError('This language is not installable')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.lang_base",
+      "global",
+      "run_xargs",
+      "require_serial"
+    ],
+    "slot_id": "pre_commit.lang_base/global/run_xargs/require_serial",
+    "local_code": "def run_xargs(cmd, file_args, *, require_serial, color):\n    if require_serial:\n        jobs = 1\n    else:\n        file_args = _shuffled(file_args)\n        jobs = target_concurrency()\n    return xargs.xargs(cmd, file_args, target_concurrency=jobs, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.conda",
+      "global",
+      "get_env_patch",
+      "env"
+    ],
+    "slot_id": "pre_commit.languages.conda/global/get_env_patch/env",
+    "local_code": "def get_env_patch(env):\n    path = (os.path.join(env, 'bin'), os.pathsep, Var('PATH'))\n    if sys.platform == 'win32':\n        path = (env, os.pathsep, *path)\n        path = (os.path.join(env, 'Scripts'), os.pathsep, *path)\n        path = (os.path.join(env, 'Library', 'bin'), os.pathsep, *path)\n    return (('PYTHONHOME', UNSET), ('VIRTUAL_ENV', UNSET), ('CONDA_PREFIX', env), ('PATH', path))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.conda",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.conda/global/in_env/version",
+    "local_code": "def in_env(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    with envcontext(get_env_patch(envdir)):\n        yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.conda",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.conda/global/install_environment/version",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('conda', version)\n    conda_exe = _conda_exe()\n    env_dir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    cmd_output_b(conda_exe, 'env', 'create', '-p', env_dir, '--file', 'environment.yml', cwd=prefix.prefix_dir)\n    if additional_dependencies:\n        cmd_output_b(conda_exe, 'install', '-p', env_dir, *additional_dependencies, cwd=prefix.prefix_dir)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.coursier",
+      "global",
+      "get_env_patch",
+      "target_dir"
+    ],
+    "slot_id": "pre_commit.languages.coursier/global/get_env_patch/target_dir",
+    "local_code": "def get_env_patch(target_dir):\n    return (('PATH', (target_dir, os.pathsep, Var('PATH'))), ('COURSIER_CACHE', os.path.join(target_dir, '.cs-cache')))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.coursier",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.coursier/global/in_env/version",
+    "local_code": "def in_env(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    with envcontext(get_env_patch(envdir)):\n        yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.coursier",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.coursier/global/install_environment/version",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('coursier', version)\n    cs = find_executable('cs') or find_executable('coursier')\n    if cs is None:\n        raise AssertionError('pre-commit requires system-installed \"cs\" or \"coursier\" executables in the application search path')\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n\n    def _install(*opts):\n        assert cs is not None\n        lang_base.setup_cmd(prefix, (cs, 'fetch', *opts))\n        lang_base.setup_cmd(prefix, (cs, 'install', '--dir', envdir, *opts))\n    with in_env(prefix, version):\n        channel = prefix.path('.pre-commit-channel')\n        if os.path.isdir(channel):\n            for app_descriptor in os.listdir(channel):\n                _, app_file = os.path.split(app_descriptor)\n                app, _ = os.path.splitext(app_file)\n                _install('--default-channels=false', '--channel', channel, app)\n        elif not additional_dependencies:\n            raise FatalError('expected .pre-commit-channel dir or additional_dependencies')\n        if additional_dependencies:\n            _install(*additional_dependencies)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dart",
+      "global",
+      "get_env_patch",
+      "venv"
+    ],
+    "slot_id": "pre_commit.languages.dart/global/get_env_patch/venv",
+    "local_code": "def get_env_patch(venv):\n    return (('PATH', (os.path.join(venv, 'bin'), os.pathsep, Var('PATH'))),)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dart",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.dart/global/in_env/version",
+    "local_code": "def in_env(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    with envcontext(get_env_patch(envdir)):\n        yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dart",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.dart/global/install_environment/version",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('dart', version)\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    bin_dir = os.path.join(envdir, 'bin')\n\n    def _install_dir(prefix_p, pub_cache):\n        dart_env = {**os.environ, 'PUB_CACHE': pub_cache}\n        with open(prefix_p.path('pubspec.yaml')) as f:\n            pubspec_contents = yaml_load(f)\n        lang_base.setup_cmd(prefix_p, ('dart', 'pub', 'get'), env=dart_env)\n        for executable in pubspec_contents['executables']:\n            lang_base.setup_cmd(prefix_p, ('dart', 'compile', 'exe', '--output', os.path.join(bin_dir, win_exe(executable)), prefix_p.path('bin', f'{executable}.dart')), env=dart_env)\n    os.makedirs(bin_dir)\n    with tempfile.TemporaryDirectory() as tmp:\n        _install_dir(prefix, tmp)\n    for dep_s in additional_dependencies:\n        with tempfile.TemporaryDirectory() as dep_tmp:\n            dep, _, version = dep_s.partition(':')\n            if version:\n                dep_cmd = (dep, '--version', version)\n            else:\n                dep_cmd = (dep,)\n            lang_base.setup_cmd(prefix, ('dart', 'pub', 'cache', 'add', *dep_cmd), env={**os.environ, 'PUB_CACHE': dep_tmp})\n            for root, _, filenames in os.walk(dep_tmp):\n                if 'pubspec.yaml' in filenames:\n                    with tempfile.TemporaryDirectory() as copied:\n                        pkg = os.path.join(copied, 'pkg')\n                        shutil.copytree(root, pkg)\n                        _install_dir(Prefix(pkg), dep_tmp)\n                    break\n            else:\n                raise AssertionError(f'could not find pubspec.yaml for {dep_s}')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker",
+      "global",
+      "build_docker_image",
+      "pull"
+    ],
+    "slot_id": "pre_commit.languages.docker/global/build_docker_image/pull",
+    "local_code": "def build_docker_image(prefix, *, pull):\n    cmd = ('docker', 'build', '--tag', docker_tag(prefix), '--label', PRE_COMMIT_LABEL)\n    if pull:\n        cmd += ('--pull',)\n    cmd += ('.',)\n    lang_base.setup_cmd(prefix, cmd)",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.bool",
+        "observed_calls": 2,
+        "sources": {
+          "literal": 2
+        }
+      }
+    ],
+    "strict_static": "builtins.bool",
+    "known_only_static": "builtins.bool"
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker",
+      "global",
+      "install_environment",
+      "additional_dependencies"
+    ],
+    "slot_id": "pre_commit.languages.docker/global/install_environment/additional_dependencies",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('docker', version)\n    lang_base.assert_no_additional_deps('docker', additional_dependencies)\n    directory = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    build_docker_image(prefix, pull=True)\n    os.mkdir(directory)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.docker/global/install_environment/version",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('docker', version)\n    lang_base.assert_no_additional_deps('docker', additional_dependencies)\n    directory = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    build_docker_image(prefix, pull=True)\n    os.mkdir(directory)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker",
+      "global",
+      "run_hook",
+      "is_local"
+    ],
+    "slot_id": "pre_commit.languages.docker/global/run_hook/is_local",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    build_docker_image(prefix, pull=False)\n    entry_exe, *cmd_rest = lang_base.hook_cmd(entry, args)\n    entry_tag = ('--entrypoint', entry_exe, docker_tag(prefix))\n    return lang_base.run_xargs((*docker_cmd(), *entry_tag, *cmd_rest), file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker",
+      "global",
+      "run_hook",
+      "require_serial"
+    ],
+    "slot_id": "pre_commit.languages.docker/global/run_hook/require_serial",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    build_docker_image(prefix, pull=False)\n    entry_exe, *cmd_rest = lang_base.hook_cmd(entry, args)\n    entry_tag = ('--entrypoint', entry_exe, docker_tag(prefix))\n    return lang_base.run_xargs((*docker_cmd(), *entry_tag, *cmd_rest), file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker_image",
+      "global",
+      "run_hook",
+      "is_local"
+    ],
+    "slot_id": "pre_commit.languages.docker_image/global/run_hook/is_local",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    cmd = docker_cmd() + lang_base.hook_cmd(entry, args)\n    return lang_base.run_xargs(cmd, file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker_image",
+      "global",
+      "run_hook",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.languages.docker_image/global/run_hook/prefix",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    cmd = docker_cmd() + lang_base.hook_cmd(entry, args)\n    return lang_base.run_xargs(cmd, file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.docker_image",
+      "global",
+      "run_hook",
+      "require_serial"
+    ],
+    "slot_id": "pre_commit.languages.docker_image/global/run_hook/require_serial",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    cmd = docker_cmd() + lang_base.hook_cmd(entry, args)\n    return lang_base.run_xargs(cmd, file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dotnet",
+      "global",
+      "get_env_patch",
+      "venv"
+    ],
+    "slot_id": "pre_commit.languages.dotnet/global/get_env_patch/venv",
+    "local_code": "def get_env_patch(venv):\n    return (('PATH', (os.path.join(venv, BIN_DIR), os.pathsep, Var('PATH'))),)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dotnet",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.dotnet/global/in_env/version",
+    "local_code": "def in_env(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    with envcontext(get_env_patch(envdir)):\n        yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dotnet",
+      "global",
+      "install_environment",
+      "additional_dependencies"
+    ],
+    "slot_id": "pre_commit.languages.dotnet/global/install_environment/additional_dependencies",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('dotnet', version)\n    lang_base.assert_no_additional_deps('dotnet', additional_dependencies)\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    build_dir = prefix.path('pre-commit-build')\n    lang_base.setup_cmd(prefix, ('dotnet', 'pack', '--configuration', 'Release', '--property', f'PackageOutputPath={build_dir}'))\n    nupkg_dir = prefix.path(build_dir)\n    nupkgs = [x for x in os.listdir(nupkg_dir) if x.endswith('.nupkg')]\n    if not nupkgs:\n        raise AssertionError('could not find any build outputs to install')\n    for nupkg in nupkgs:\n        with zipfile.ZipFile(os.path.join(nupkg_dir, nupkg)) as f:\n            nuspec, = (x for x in f.namelist() if x.endswith('.nuspec'))\n            with f.open(nuspec) as spec:\n                tree = xml.etree.ElementTree.parse(spec)\n        namespace = re.match('{.*}', tree.getroot().tag)\n        if not namespace:\n            raise AssertionError('could not parse namespace from nuspec')\n        tool_id_element = tree.find(f'.//{namespace[0]}id')\n        if tool_id_element is None:\n            raise AssertionError('expected to find an \"id\" element')\n        tool_id = tool_id_element.text\n        if not tool_id:\n            raise AssertionError('\"id\" element missing tool name')\n        with _nuget_config_no_sources() as nuget_config:\n            lang_base.setup_cmd(prefix, ('dotnet', 'tool', 'install', '--configfile', nuget_config, '--tool-path', os.path.join(envdir, BIN_DIR), '--add-source', build_dir, tool_id))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.dotnet",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.dotnet/global/install_environment/version",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('dotnet', version)\n    lang_base.assert_no_additional_deps('dotnet', additional_dependencies)\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    build_dir = prefix.path('pre-commit-build')\n    lang_base.setup_cmd(prefix, ('dotnet', 'pack', '--configuration', 'Release', '--property', f'PackageOutputPath={build_dir}'))\n    nupkg_dir = prefix.path(build_dir)\n    nupkgs = [x for x in os.listdir(nupkg_dir) if x.endswith('.nupkg')]\n    if not nupkgs:\n        raise AssertionError('could not find any build outputs to install')\n    for nupkg in nupkgs:\n        with zipfile.ZipFile(os.path.join(nupkg_dir, nupkg)) as f:\n            nuspec, = (x for x in f.namelist() if x.endswith('.nuspec'))\n            with f.open(nuspec) as spec:\n                tree = xml.etree.ElementTree.parse(spec)\n        namespace = re.match('{.*}', tree.getroot().tag)\n        if not namespace:\n            raise AssertionError('could not parse namespace from nuspec')\n        tool_id_element = tree.find(f'.//{namespace[0]}id')\n        if tool_id_element is None:\n            raise AssertionError('expected to find an \"id\" element')\n        tool_id = tool_id_element.text\n        if not tool_id:\n            raise AssertionError('\"id\" element missing tool name')\n        with _nuget_config_no_sources() as nuget_config:\n            lang_base.setup_cmd(prefix, ('dotnet', 'tool', 'install', '--configfile', nuget_config, '--tool-path', os.path.join(envdir, BIN_DIR), '--add-source', build_dir, tool_id))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.fail",
+      "global",
+      "run_hook",
+      "args"
+    ],
+    "slot_id": "pre_commit.languages.fail/global/run_hook/args",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    out = f'{entry}\\n\\n'.encode()\n    out += b'\\n'.join((f.encode() for f in file_args)) + b'\\n'\n    return (1, out)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.fail",
+      "global",
+      "run_hook",
+      "color"
+    ],
+    "slot_id": "pre_commit.languages.fail/global/run_hook/color",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    out = f'{entry}\\n\\n'.encode()\n    out += b'\\n'.join((f.encode() for f in file_args)) + b'\\n'\n    return (1, out)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.fail",
+      "global",
+      "run_hook",
+      "entry"
+    ],
+    "slot_id": "pre_commit.languages.fail/global/run_hook/entry",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    out = f'{entry}\\n\\n'.encode()\n    out += b'\\n'.join((f.encode() for f in file_args)) + b'\\n'\n    return (1, out)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.fail",
+      "global",
+      "run_hook",
+      "is_local"
+    ],
+    "slot_id": "pre_commit.languages.fail/global/run_hook/is_local",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    out = f'{entry}\\n\\n'.encode()\n    out += b'\\n'.join((f.encode() for f in file_args)) + b'\\n'\n    return (1, out)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.fail",
+      "global",
+      "run_hook",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.languages.fail/global/run_hook/prefix",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    out = f'{entry}\\n\\n'.encode()\n    out += b'\\n'.join((f.encode() for f in file_args)) + b'\\n'\n    return (1, out)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.fail",
+      "global",
+      "run_hook",
+      "require_serial"
+    ],
+    "slot_id": "pre_commit.languages.fail/global/run_hook/require_serial",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    out = f'{entry}\\n\\n'.encode()\n    out += b'\\n'.join((f.encode() for f in file_args)) + b'\\n'\n    return (1, out)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "ExtractAll",
+      "extractall",
+      "path"
+    ],
+    "slot_id": "pre_commit.languages.golang/ExtractAll/extractall/path",
+    "local_code": "def extractall(self, path):\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "global",
+      "_infer_go_version",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.golang/global/_infer_go_version/version",
+    "local_code": "def _infer_go_version(version):\n    if version != C.DEFAULT:\n        return version\n    resp = urllib.request.urlopen('https://go.dev/dl/?mode=json')\n    return json.load(resp)[0]['version'][2:]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "global",
+      "_install_go",
+      "dest"
+    ],
+    "slot_id": "pre_commit.languages.golang/global/_install_go/dest",
+    "local_code": "def _install_go(version, dest):\n    try:\n        resp = urllib.request.urlopen(_get_url(version))\n    except urllib.error.HTTPError as e:\n        if e.code == 404:\n            raise ValueError(f'Could not find a version matching your system requirements (os={platform.system().lower()}; arch={_ARCH})') from e\n        else:\n            raise\n    else:\n        with tempfile.TemporaryFile() as f:\n            shutil.copyfileobj(resp, f)\n            f.seek(0)\n            with _open_archive(f) as archive:\n                archive.extractall(dest)\n        shutil.move(os.path.join(dest, 'go'), os.path.join(dest, '.go'))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.golang",
+      "global",
+      "get_env_patch",
+      "venv"
+    ],
+    "slot_id": "pre_commit.languages.golang/global/get_env_patch/venv",
+    "local_code": "def get_env_patch(venv, version):\n    if version == 'system':\n        return (('PATH', (os.path.join(venv, 'bin'), os.pathsep, Var('PATH'))),)\n    return (('GOROOT', os.path.join(venv, '.go')), ('PATH', (os.path.join(venv, 'bin'), os.pathsep, os.path.join(venv, '.go', 'bin'), os.pathsep, Var('PATH'))))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.lua",
+      "global",
+      "get_env_patch",
+      "d"
+    ],
+    "slot_id": "pre_commit.languages.lua/global/get_env_patch/d",
+    "local_code": "def get_env_patch(d):\n    version = _get_lua_version()\n    so_ext = 'dll' if sys.platform == 'win32' else 'so'\n    return (('PATH', (os.path.join(d, 'bin'), os.pathsep, Var('PATH'))), ('LUA_PATH', (os.path.join(d, 'share', 'lua', version, '?.lua;'), os.path.join(d, 'share', 'lua', version, '?', 'init.lua;;'))), ('LUA_CPATH', (os.path.join(d, 'lib', 'lua', version, f'?.{so_ext};;'),)))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.lua",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.lua/global/in_env/version",
+    "local_code": "def in_env(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    with envcontext(get_env_patch(envdir)):\n        yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.lua",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.lua/global/install_environment/version",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('lua', version)\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    with in_env(prefix, version):\n        os.makedirs(envdir, exist_ok=True)\n        for rockspec in prefix.star('.rockspec'):\n            make_cmd = ('luarocks', '--tree', envdir, 'make', rockspec)\n            lang_base.setup_cmd(prefix, make_cmd)\n        for dependency in additional_dependencies:\n            cmd = ('luarocks', '--tree', envdir, 'install', dependency)\n            lang_base.setup_cmd(prefix, cmd)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.node",
+      "global",
+      "health_check",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.node/global/health_check/version",
+    "local_code": "def health_check(prefix, version):\n    with in_env(prefix, version):\n        retcode, _, _ = cmd_output_b('node', '--version', check=False)\n        if retcode != 0:\n            return f'`node --version` returned {retcode}'\n        else:\n            return None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.node",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.node/global/in_env/version",
+    "local_code": "def in_env(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    with envcontext(get_env_patch(envdir)):\n        yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.node",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.node/global/install_environment/version",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    assert prefix.exists('package.json')\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    if sys.platform == 'win32':\n        envdir = f'\\\\\\\\?\\\\{os.path.normpath(envdir)}'\n    cmd = [sys.executable, '-mnodeenv', '--prebuilt', '--clean-src', envdir]\n    if version != C.DEFAULT:\n        cmd.extend(['-n', version])\n    cmd_output_b(*cmd)\n    with in_env(prefix, version):\n        local_install_cmd = ('npm', 'install', '--dev', '--prod', '--ignore-prepublish', '--no-progress', '--no-save')\n        lang_base.setup_cmd(prefix, local_install_cmd)\n        _, pkg, _ = cmd_output('npm', 'pack', cwd=prefix.prefix_dir)\n        pkg = prefix.path(pkg.strip())\n        install = ('npm', 'install', '-g', pkg, *additional_dependencies)\n        lang_base.setup_cmd(prefix, install)\n        if prefix.exists('node_modules'):\n            rmtree(prefix.path('node_modules'))\n        os.remove(pkg)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.perl",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.perl/global/in_env/version",
+    "local_code": "def in_env(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    with envcontext(get_env_patch(envdir)):\n        yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.perl",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.perl/global/install_environment/version",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('perl', version)\n    with in_env(prefix, version):\n        lang_base.setup_cmd(prefix, ('cpan', '-T', '.', *additional_dependencies))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "_process_filename_at_once",
+      "filename"
+    ],
+    "slot_id": "pre_commit.languages.pygrep/global/_process_filename_at_once/filename",
+    "local_code": "def _process_filename_at_once(pattern, filename):\n    retv = 0\n    with open(filename, 'rb') as f:\n        contents = f.read()\n        match = pattern.search(contents)\n        if match:\n            retv = 1\n            line_no = contents[:match.start()].count(b'\\n')\n            output.write(f'{filename}:{line_no + 1}:')\n            matched_lines = match[0].split(b'\\n')\n            matched_lines[0] = contents.split(b'\\n')[line_no]\n            output.write_line_b(b'\\n'.join(matched_lines))\n    return retv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "_process_filename_by_line",
+      "filename"
+    ],
+    "slot_id": "pre_commit.languages.pygrep/global/_process_filename_by_line/filename",
+    "local_code": "def _process_filename_by_line(pattern, filename):\n    retv = 0\n    with open(filename, 'rb') as f:\n        for line_no, line in enumerate(f, start=1):\n            if pattern.search(line):\n                retv = 1\n                output.write(f'{filename}:{line_no}:')\n                output.write_line_b(line.rstrip(b'\\r\\n'))\n    return retv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "run_hook",
+      "entry"
+    ],
+    "slot_id": "pre_commit.languages.pygrep/global/run_hook/entry",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    cmd = (sys.executable, '-m', __name__, *args, entry)\n    return xargs(cmd, file_args, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "run_hook",
+      "is_local"
+    ],
+    "slot_id": "pre_commit.languages.pygrep/global/run_hook/is_local",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    cmd = (sys.executable, '-m', __name__, *args, entry)\n    return xargs(cmd, file_args, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "run_hook",
+      "prefix"
+    ],
+    "slot_id": "pre_commit.languages.pygrep/global/run_hook/prefix",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    cmd = (sys.executable, '-m', __name__, *args, entry)\n    return xargs(cmd, file_args, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.pygrep",
+      "global",
+      "run_hook",
+      "require_serial"
+    ],
+    "slot_id": "pre_commit.languages.pygrep/global/run_hook/require_serial",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    cmd = (sys.executable, '-m', __name__, *args, entry)\n    return xargs(cmd, file_args, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "_read_pyvenv_cfg",
+      "filename"
+    ],
+    "slot_id": "pre_commit.languages.python/global/_read_pyvenv_cfg/filename",
+    "local_code": "def _read_pyvenv_cfg(filename):\n    ret = {}\n    with open(filename, encoding='UTF-8') as f:\n        for line in f:\n            try:\n                k, v = line.split('=')\n            except ValueError:\n                continue\n            else:\n                ret[k.strip()] = v.strip()\n    return ret",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "_version_info",
+      "exe"
+    ],
+    "slot_id": "pre_commit.languages.python/global/_version_info/exe",
+    "local_code": "def _version_info(exe):\n    prog = 'import sys;print(\".\".join(str(p) for p in sys.version_info))'\n    try:\n        return cmd_output(exe, '-S', '-c', prog)[1].strip()\n    except CalledProcessError:\n        return f'<<error retrieving version from {exe}>>'",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "bin_dir",
+      "venv"
+    ],
+    "slot_id": "pre_commit.languages.python/global/bin_dir/venv",
+    "local_code": "def bin_dir(venv):\n    pass\n    bin_part = 'Scripts' if sys.platform == 'win32' else 'bin'\n    return os.path.join(venv, bin_part)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "get_env_patch",
+      "venv"
+    ],
+    "slot_id": "pre_commit.languages.python/global/get_env_patch/venv",
+    "local_code": "def get_env_patch(venv):\n    return (('PIP_DISABLE_PIP_VERSION_CHECK', '1'), ('PYTHONHOME', UNSET), ('VIRTUAL_ENV', venv), ('PATH', (bin_dir(venv), os.pathsep, Var('PATH'))))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "health_check",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.python/global/health_check/version",
+    "local_code": "def health_check(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    pyvenv_cfg = os.path.join(envdir, 'pyvenv.cfg')\n    if not os.path.exists(pyvenv_cfg):\n        return 'pyvenv.cfg does not exist (old virtualenv?)'\n    exe_name = win_exe('python')\n    py_exe = prefix.path(bin_dir(envdir), exe_name)\n    cfg = _read_pyvenv_cfg(pyvenv_cfg)\n    if 'version_info' not in cfg:\n        return \"created virtualenv's pyvenv.cfg is missing `version_info`\"\n    virtualenv_version = _version_info.__wrapped__(py_exe)\n    if virtualenv_version != cfg['version_info']:\n        return f\"virtualenv python version did not match created version:\\n- actual version: {virtualenv_version}\\n- expected version: {cfg['version_info']}\\n\"\n    if 'base-executable' not in cfg:\n        return None\n    base_exe_version = _version_info(cfg['base-executable'])\n    if base_exe_version != cfg['version_info']:\n        return f\"base executable python version does not match created version:\\n- base-executable version: {base_exe_version}\\n- expected version: {cfg['version_info']}\\n\"\n    else:\n        return None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.python",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.python/global/in_env/version",
+    "local_code": "def in_env(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    with envcontext(get_env_patch(envdir)):\n        yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "_cmd_from_hook",
+      "is_local"
+    ],
+    "slot_id": "pre_commit.languages.r/global/_cmd_from_hook/is_local",
+    "local_code": "def _cmd_from_hook(prefix, entry, args, *, is_local):\n    cmd = shlex.split(entry)\n    _entry_validate(cmd)\n    cmd_part = _prefix_if_file_entry(cmd, prefix, is_local=is_local)\n    return (cmd[0], *RSCRIPT_OPTS, *cmd_part, *args)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "_inline_r_setup",
+      "code"
+    ],
+    "slot_id": "pre_commit.languages.r/global/_inline_r_setup/code",
+    "local_code": "def _inline_r_setup(code):\n    pass\n    with_option = [textwrap.dedent('        options(\\n            install.packages.compile.from.source = \"never\",\\n            pkgType = \"binary\"\\n        )\\n        '), code]\n    return '\\n'.join(with_option)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "_prefix_if_file_entry",
+      "is_local"
+    ],
+    "slot_id": "pre_commit.languages.r/global/_prefix_if_file_entry/is_local",
+    "local_code": "def _prefix_if_file_entry(entry, prefix, *, is_local):\n    if entry[1] == '-e' or is_local:\n        return entry[1:]\n    else:\n        return (prefix.path(entry[1]),)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "get_env_patch",
+      "venv"
+    ],
+    "slot_id": "pre_commit.languages.r/global/get_env_patch/venv",
+    "local_code": "def get_env_patch(venv):\n    return (('R_PROFILE_USER', os.path.join(venv, 'activate.R')), ('RENV_PROJECT', UNSET))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.r/global/in_env/version",
+    "local_code": "def in_env(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    with envcontext(get_env_patch(envdir)):\n        yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.r/global/install_environment/version",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('r', version)\n    env_dir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    os.makedirs(env_dir, exist_ok=True)\n    shutil.copy(prefix.path('renv.lock'), env_dir)\n    shutil.copytree(prefix.path('renv'), os.path.join(env_dir, 'renv'))\n    r_code_inst_environment = f\"\"\"        prefix_dir <- {prefix.prefix_dir!r}\\n        options(\\n            repos = c(CRAN = \"https://cran.rstudio.com\"),\\n            renv.consent = TRUE\\n        )\\n        source(\"renv/activate.R\")\\n        renv::restore()\\n        activate_...\n    with _r_code_in_tempfile(r_code_inst_environment) as f:\n        cmd_output_b(_rscript_exec(), '--vanilla', f, cwd=env_dir)\n    if additional_dependencies:\n        r_code_inst_add = 'renv::install(commandArgs(trailingOnly = TRUE))'\n        with in_env(prefix, version):\n            with _r_code_in_tempfile(r_code_inst_add) as f:\n                cmd_output_b(_rscript_exec(), *RSCRIPT_OPTS, f, *additional_dependencies, cwd=env_dir)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "run_hook",
+      "is_local"
+    ],
+    "slot_id": "pre_commit.languages.r/global/run_hook/is_local",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    cmd = _cmd_from_hook(prefix, entry, args, is_local=is_local)\n    return lang_base.run_xargs(cmd, file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.r",
+      "global",
+      "run_hook",
+      "require_serial"
+    ],
+    "slot_id": "pre_commit.languages.r/global/run_hook/require_serial",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    cmd = _cmd_from_hook(prefix, entry, args, is_local=is_local)\n    return lang_base.run_xargs(cmd, file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "_extract_resource",
+      "dest"
+    ],
+    "slot_id": "pre_commit.languages.ruby/global/_extract_resource/dest",
+    "local_code": "def _extract_resource(filename, dest):\n    with _resource_bytesio(filename) as bio:\n        with tarfile.open(fileobj=bio) as tf:\n            tf.extractall(dest)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "_extract_resource",
+      "filename"
+    ],
+    "slot_id": "pre_commit.languages.ruby/global/_extract_resource/filename",
+    "local_code": "def _extract_resource(filename, dest):\n    with _resource_bytesio(filename) as bio:\n        with tarfile.open(fileobj=bio) as tf:\n            tf.extractall(dest)",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 3,
+        "sources": {
+          "literal": 3
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "_install_rbenv",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.ruby/global/_install_rbenv/version",
+    "local_code": "def _install_rbenv(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    _extract_resource('rbenv.tar.gz', prefix.path('.'))\n    shutil.move(prefix.path('rbenv'), envdir)\n    if version != C.DEFAULT:\n        plugins_dir = os.path.join(envdir, 'plugins')\n        _extract_resource('ruby-download.tar.gz', plugins_dir)\n        _extract_resource('ruby-build.tar.gz', plugins_dir)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "_install_ruby",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.ruby/global/_install_ruby/version",
+    "local_code": "def _install_ruby(prefix, version):\n    try:\n        lang_base.setup_cmd(prefix, ('rbenv', 'download', version))\n    except CalledProcessError:\n        lang_base.setup_cmd(prefix, ('rbenv', 'install', version))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "_resource_bytesio",
+      "filename"
+    ],
+    "slot_id": "pre_commit.languages.ruby/global/_resource_bytesio/filename",
+    "local_code": "def _resource_bytesio(filename):\n    return importlib.resources.open_binary('pre_commit.resources', filename)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.ruby",
+      "global",
+      "get_env_patch",
+      "venv"
+    ],
+    "slot_id": "pre_commit.languages.ruby/global/get_env_patch/venv",
+    "local_code": "def get_env_patch(venv, language_version):\n    patches = (('GEM_HOME', os.path.join(venv, 'gems')), ('GEM_PATH', UNSET), ('BUNDLE_IGNORE_CONFIG', '1'))\n    if language_version == 'system':\n        patches += (('PATH', (os.path.join(venv, 'gems', 'bin'), os.pathsep, Var('PATH'))),)\n    else:\n        patches += (('RBENV_ROOT', venv), ('PATH', (os.path.join(venv, 'gems', 'bin'), os.pathsep, os.path.join(venv, 'shims'), os.pathsep, os.path.join(venv, 'bin'), os.pathsep, Var('PATH'))))\n    if language_version not in {'system', 'default'}:\n        patches += (('RBENV_VERSION', language_version),)\n    return patches",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.rust",
+      "global",
+      "_rust_toolchain",
+      "language_version"
+    ],
+    "slot_id": "pre_commit.languages.rust/global/_rust_toolchain/language_version",
+    "local_code": "def _rust_toolchain(language_version):\n    pass\n    if language_version == C.DEFAULT:\n        return 'stable'\n    else:\n        return language_version",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.rust",
+      "global",
+      "get_env_patch",
+      "target_dir"
+    ],
+    "slot_id": "pre_commit.languages.rust/global/get_env_patch/target_dir",
+    "local_code": "def get_env_patch(target_dir, version):\n    return (('PATH', (os.path.join(target_dir, 'bin'), os.pathsep, Var('PATH'))), *((('RUSTUP_TOOLCHAIN', _rust_toolchain(version)),) if version != 'system' else ()))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.rust",
+      "global",
+      "install_rust_with_toolchain",
+      "envdir"
+    ],
+    "slot_id": "pre_commit.languages.rust/global/install_rust_with_toolchain/envdir",
+    "local_code": "def install_rust_with_toolchain(toolchain, envdir):\n    with tempfile.TemporaryDirectory() as rustup_dir:\n        with envcontext((('CARGO_HOME', envdir), ('RUSTUP_HOME', rustup_dir))):\n            if parse_shebang.find_executable('rustup') is None:\n                if sys.platform == 'win32':\n                    url = 'https://win.rustup.rs/x86_64'\n                else:\n                    url = 'https://sh.rustup.rs'\n                resp = urllib.request.urlopen(url)\n                rustup_init = os.path.join(rustup_dir, win_exe('rustup-init'))\n                with open(rustup_init, 'wb') as f:\n                    shutil.copyfileobj(resp, f)\n                make_executable(rustup_init)\n                cmd_output_b(rustup_init, '-y', '--quiet', '--no-modify-path', '--default-toolchain', 'none')\n            cmd_output_b('rustup', 'toolchain', 'install', '--no-self-update', toolchain)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.rust",
+      "global",
+      "install_rust_with_toolchain",
+      "toolchain"
+    ],
+    "slot_id": "pre_commit.languages.rust/global/install_rust_with_toolchain/toolchain",
+    "local_code": "def install_rust_with_toolchain(toolchain, envdir):\n    with tempfile.TemporaryDirectory() as rustup_dir:\n        with envcontext((('CARGO_HOME', envdir), ('RUSTUP_HOME', rustup_dir))):\n            if parse_shebang.find_executable('rustup') is None:\n                if sys.platform == 'win32':\n                    url = 'https://win.rustup.rs/x86_64'\n                else:\n                    url = 'https://sh.rustup.rs'\n                resp = urllib.request.urlopen(url)\n                rustup_init = os.path.join(rustup_dir, win_exe('rustup-init'))\n                with open(rustup_init, 'wb') as f:\n                    shutil.copyfileobj(resp, f)\n                make_executable(rustup_init)\n                cmd_output_b(rustup_init, '-y', '--quiet', '--no-modify-path', '--default-toolchain', 'none')\n            cmd_output_b('rustup', 'toolchain', 'install', '--no-self-update', toolchain)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.script",
+      "global",
+      "run_hook",
+      "is_local"
+    ],
+    "slot_id": "pre_commit.languages.script/global/run_hook/is_local",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    cmd = lang_base.hook_cmd(entry, args)\n    cmd = (prefix.path(cmd[0]), *cmd[1:])\n    return lang_base.run_xargs(cmd, file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.script",
+      "global",
+      "run_hook",
+      "require_serial"
+    ],
+    "slot_id": "pre_commit.languages.script/global/run_hook/require_serial",
+    "local_code": "def run_hook(prefix, entry, args, file_args, *, is_local, require_serial, color):\n    cmd = lang_base.hook_cmd(entry, args)\n    cmd = (prefix.path(cmd[0]), *cmd[1:])\n    return lang_base.run_xargs(cmd, file_args, require_serial=require_serial, color=color)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.swift",
+      "global",
+      "get_env_patch",
+      "venv"
+    ],
+    "slot_id": "pre_commit.languages.swift/global/get_env_patch/venv",
+    "local_code": "def get_env_patch(venv):\n    bin_path = os.path.join(venv, BUILD_DIR, BUILD_CONFIG)\n    return (('PATH', (bin_path, os.pathsep, Var('PATH'))),)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.swift",
+      "global",
+      "in_env",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.swift/global/in_env/version",
+    "local_code": "def in_env(prefix, version):\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    with envcontext(get_env_patch(envdir)):\n        yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.swift",
+      "global",
+      "install_environment",
+      "additional_dependencies"
+    ],
+    "slot_id": "pre_commit.languages.swift/global/install_environment/additional_dependencies",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('swift', version)\n    lang_base.assert_no_additional_deps('swift', additional_dependencies)\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    os.mkdir(envdir)\n    cmd_output_b('swift', 'build', '--package-path', prefix.prefix_dir, '-c', BUILD_CONFIG, '--build-path', os.path.join(envdir, BUILD_DIR))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.languages.swift",
+      "global",
+      "install_environment",
+      "version"
+    ],
+    "slot_id": "pre_commit.languages.swift/global/install_environment/version",
+    "local_code": "def install_environment(prefix, version, additional_dependencies):\n    lang_base.assert_version_default('swift', version)\n    lang_base.assert_no_additional_deps('swift', additional_dependencies)\n    envdir = lang_base.environment_dir(prefix, ENVIRONMENT_DIR, version)\n    os.mkdir(envdir)\n    cmd_output_b('swift', 'build', '--package-path', prefix.prefix_dir, '-c', BUILD_CONFIG, '--build-path', os.path.join(envdir, BUILD_DIR))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.logging_handler",
+      "LoggingHandler",
+      "__init__",
+      "use_color"
+    ],
+    "slot_id": "pre_commit.logging_handler/LoggingHandler/__init__/use_color",
+    "local_code": "def __init__(self, use_color):\n    super().__init__()\n    self.use_color = use_color",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.logging_handler",
+      "global",
+      "logging_handler",
+      "use_color"
+    ],
+    "slot_id": "pre_commit.logging_handler/global/logging_handler/use_color",
+    "local_code": "def logging_handler(use_color):\n    handler = LoggingHandler(use_color)\n    logger.addHandler(handler)\n    logger.setLevel(logging.INFO)\n    try:\n        yield\n    finally:\n        logger.removeHandler(handler)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.meta_hooks.check_hooks_apply",
+      "global",
+      "check_all_hooks_match_files",
+      "config_file"
+    ],
+    "slot_id": "pre_commit.meta_hooks.check_hooks_apply/global/check_all_hooks_match_files/config_file",
+    "local_code": "def check_all_hooks_match_files(config_file):\n    config = load_config(config_file)\n    classifier = Classifier.from_config(git.get_all_files(), config['files'], config['exclude'])\n    retv = 0\n    for hook in all_hooks(config, Store()):\n        if hook.always_run or hook.language == 'fail':\n            continue\n        elif not classifier.filenames_for_hook(hook):\n            print(f'{hook.id} does not apply to this repository')\n            retv = 1\n    return retv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.meta_hooks.check_useless_excludes",
+      "global",
+      "check_useless_excludes",
+      "config_file"
+    ],
+    "slot_id": "pre_commit.meta_hooks.check_useless_excludes/global/check_useless_excludes/config_file",
+    "local_code": "def check_useless_excludes(config_file):\n    config = load_config(config_file)\n    filenames = git.get_all_files()\n    classifier = Classifier.from_config(filenames, config['files'], config['exclude'])\n    retv = 0\n    exclude = config['exclude']\n    if not exclude_matches_any(filenames, '', exclude):\n        print(f'The global exclude pattern {exclude!r} does not match any files')\n        retv = 1\n    for repo in config['repos']:\n        for hook in repo['hooks']:\n            hook.setdefault('types', [])\n            hook = apply_defaults(hook, MANIFEST_HOOK_DICT)\n            names = classifier.filenames\n            types = hook['types']\n            types_or = hook['types_or']\n            exclude_types = hook['exclude_types']\n            names = classifier.by_types(names, types, types_or, exclude_types)\n            include, exclude = (hook['files'], hook['exclude'])\n            if not exclude_matches_any(names, include, exclude):\n                print(f\"The exclude pattern {exclude!r} for {hook['id']} does not match any files\")\n                retv = 1\n    return retv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.meta_hooks.check_useless_excludes",
+      "global",
+      "exclude_matches_any",
+      "include"
+    ],
+    "slot_id": "pre_commit.meta_hooks.check_useless_excludes/global/exclude_matches_any/include",
+    "local_code": "def exclude_matches_any(filenames, include, exclude):\n    if exclude == '^$':\n        return True\n    include_re, exclude_re = (re.compile(include), re.compile(exclude))\n    for filename in filenames:\n        if include_re.search(filename) and exclude_re.search(filename):\n            return True\n    return False",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 1
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.output",
+      "global",
+      "write_line_b",
+      "logfile_name"
+    ],
+    "slot_id": "pre_commit.output/global/write_line_b/logfile_name",
+    "local_code": "def write_line_b(s=None, stream=sys.stdout.buffer, logfile_name=None):\n    with contextlib.ExitStack() as exit_stack:\n        output_streams = [stream]\n        if logfile_name:\n            stream = exit_stack.enter_context(open(logfile_name, 'ab'))\n            output_streams.append(stream)\n        for output_stream in output_streams:\n            if s is not None:\n                output_stream.write(s)\n            output_stream.write(b'\\n')\n            output_stream.flush()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.output",
+      "global",
+      "write_line_b",
+      "s"
+    ],
+    "slot_id": "pre_commit.output/global/write_line_b/s",
+    "local_code": "def write_line_b(s=None, stream=sys.stdout.buffer, logfile_name=None):\n    with contextlib.ExitStack() as exit_stack:\n        output_streams = [stream]\n        if logfile_name:\n            stream = exit_stack.enter_context(open(logfile_name, 'ab'))\n            output_streams.append(stream)\n        for output_stream in output_streams:\n            if s is not None:\n                output_stream.write(s)\n            output_stream.write(b'\\n')\n            output_stream.flush()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.output",
+      "global",
+      "write_line_b",
+      "stream"
+    ],
+    "slot_id": "pre_commit.output/global/write_line_b/stream",
+    "local_code": "def write_line_b(s=None, stream=sys.stdout.buffer, logfile_name=None):\n    with contextlib.ExitStack() as exit_stack:\n        output_streams = [stream]\n        if logfile_name:\n            stream = exit_stack.enter_context(open(logfile_name, 'ab'))\n            output_streams.append(stream)\n        for output_stream in output_streams:\n            if s is not None:\n                output_stream.write(s)\n            output_stream.write(b'\\n')\n            output_stream.flush()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.parse_shebang",
+      "global",
+      "find_executable",
+      "env"
+    ],
+    "slot_id": "pre_commit.parse_shebang/global/find_executable/env",
+    "local_code": "def find_executable(exe, *, env=None):\n    exe = os.path.normpath(exe)\n    if os.sep in exe:\n        return exe\n    environ = env if env is not None else os.environ\n    if 'PATHEXT' in environ:\n        exts = environ['PATHEXT'].split(os.pathsep)\n        possible_exe_names = tuple((f'{exe}{ext}' for ext in exts)) + (exe,)\n    else:\n        possible_exe_names = (exe,)\n    for path in environ.get('PATH', '').split(os.pathsep):\n        for possible_exe_name in possible_exe_names:\n            joined = os.path.join(path, possible_exe_name)\n            if os.path.isfile(joined) and os.access(joined, os.X_OK):\n                return joined\n    else:\n        return None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.parse_shebang",
+      "global",
+      "normalize_cmd",
+      "env"
+    ],
+    "slot_id": "pre_commit.parse_shebang/global/normalize_cmd/env",
+    "local_code": "def normalize_cmd(cmd, *, env=None):\n    pass\n    exe = normexe(cmd[0], env=env)\n    cmd = parse_filename(exe) + (exe,) + cmd[1:]\n    exe = normexe(cmd[0], env=env)\n    return (exe,) + cmd[1:]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.parse_shebang",
+      "global",
+      "normexe",
+      "env"
+    ],
+    "slot_id": "pre_commit.parse_shebang/global/normexe/env",
+    "local_code": "def normexe(orig, *, env=None):\n\n    def _error(msg):\n        raise ExecutableNotFoundError(f'Executable `{orig}` {msg}')\n    if os.sep not in orig and (not os.altsep or os.altsep not in orig):\n        exe = find_executable(orig, env=env)\n        if exe is None:\n            _error('not found')\n        return exe\n    elif os.path.isdir(orig):\n        _error('is a directory')\n    elif not os.path.isfile(orig):\n        _error('not found')\n    elif not os.access(orig, os.X_OK):\n        _error('is not executable')\n    else:\n        return orig",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.parse_shebang",
+      "global",
+      "parse_filename",
+      "filename"
+    ],
+    "slot_id": "pre_commit.parse_shebang/global/parse_filename/filename",
+    "local_code": "def parse_filename(filename):\n    if not os.path.exists(filename):\n        return ()\n    else:\n        return parse_shebang_from_file(filename)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.prefix",
+      "Prefix",
+      "exists",
+      "parts"
+    ],
+    "slot_id": "pre_commit.prefix/Prefix/exists/parts",
+    "local_code": "def exists(self, *parts):\n    return os.path.exists(self.path(*parts))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.prefix",
+      "Prefix",
+      "path",
+      "parts"
+    ],
+    "slot_id": "pre_commit.prefix/Prefix/path/parts",
+    "local_code": "def path(self, *parts):\n    return os.path.normpath(os.path.join(self.prefix_dir, *parts))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.prefix",
+      "Prefix",
+      "star",
+      "end"
+    ],
+    "slot_id": "pre_commit.prefix/Prefix/star/end",
+    "local_code": "def star(self, end):\n    paths = os.listdir(self.prefix_dir)\n    return tuple((path for path in paths if path.endswith(end)))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_hook",
+      "hook_dicts"
+    ],
+    "slot_id": "pre_commit.repository/global/_hook/hook_dicts",
+    "local_code": "def _hook(*hook_dicts, root_config):\n    ret, rest = (dict(hook_dicts[0]), hook_dicts[1:])\n    for dct in rest:\n        ret.update(dct)\n    version = ret['minimum_pre_commit_version']\n    if parse_version(version) > parse_version(C.VERSION):\n        logger.error(f\"The hook `{ret['id']}` requires pre-commit version {version} but version {C.VERSION} is installed.  Perhaps run `pip install --upgrade pre-commit`.\")\n        exit(1)\n    lang = ret['language']\n    if ret['language_version'] == C.DEFAULT:\n        ret['language_version'] = root_config['default_language_version'][lang]\n    if ret['language_version'] == C.DEFAULT:\n        ret['language_version'] = languages[lang].get_default_version()\n    if not ret['stages']:\n        ret['stages'] = root_config['default_stages']\n    if languages[lang].ENVIRONMENT_DIR is None:\n        if ret['language_version'] != C.DEFAULT:\n            logger.error(f\"The hook `{ret['id']}` specifies `language_version` but is using language `{lang}` which does not install an environment.  Perhaps you meant to use a specific language?\")\n            exit(1)\n        if ret['additional_dependencies']:\n            logger.error(f\"The hook `{ret['id']}` specifies `additional_dependencies` but is using language `{lang}` which does not install an environment.  Perhaps you meant to use a specific language?\")\n            exit(1)\n    return ret",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_read_state",
+      "venv"
+    ],
+    "slot_id": "pre_commit.repository/global/_read_state/venv",
+    "local_code": "def _read_state(venv):\n    filename = _state_filename_v1(venv)\n    if not os.path.exists(filename):\n        return None\n    else:\n        with open(filename) as f:\n            return json.load(f)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_state",
+      "additional_deps"
+    ],
+    "slot_id": "pre_commit.repository/global/_state/additional_deps",
+    "local_code": "def _state(additional_deps):\n    return {'additional_dependencies': additional_deps}",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_state_filename_v1",
+      "venv"
+    ],
+    "slot_id": "pre_commit.repository/global/_state_filename_v1/venv",
+    "local_code": "def _state_filename_v1(venv):\n    return os.path.join(venv, '.install_state_v1')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.repository",
+      "global",
+      "_state_filename_v2",
+      "venv"
+    ],
+    "slot_id": "pre_commit.repository/global/_state_filename_v2/venv",
+    "local_code": "def _state_filename_v2(venv):\n    return os.path.join(venv, '.install_state_v2')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.staged_files_only",
+      "global",
+      "_git_apply",
+      "patch"
+    ],
+    "slot_id": "pre_commit.staged_files_only/global/_git_apply/patch",
+    "local_code": "def _git_apply(patch):\n    args = ('apply', '--whitespace=nowarn', patch)\n    try:\n        cmd_output_b('git', *args)\n    except CalledProcessError:\n        cmd_output_b('git', '-c', 'core.autocrlf=false', *args)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.staged_files_only",
+      "global",
+      "_unstaged_changes_cleared",
+      "patch_dir"
+    ],
+    "slot_id": "pre_commit.staged_files_only/global/_unstaged_changes_cleared/patch_dir",
+    "local_code": "def _unstaged_changes_cleared(patch_dir):\n    tree = cmd_output('git', 'write-tree')[1].strip()\n    diff_cmd = ('git', 'diff-index', '--ignore-submodules', '--binary', '--exit-code', '--no-color', '--no-ext-diff', tree, '--')\n    retcode, diff_stdout, diff_stderr = cmd_output_b(*diff_cmd, check=False)\n    if retcode == 0:\n        yield\n    elif retcode == 1 and diff_stdout.strip():\n        patch_filename = f'patch{int(time.time())}-{os.getpid()}'\n        patch_filename = os.path.join(patch_dir, patch_filename)\n        logger.warning('Unstaged files detected.')\n        logger.info(f'Stashing unstaged files to {patch_filename}.')\n        os.makedirs(patch_dir, exist_ok=True)\n        with open(patch_filename, 'wb') as patch_file:\n            patch_file.write(diff_stdout)\n        no_checkout_env = dict(os.environ, _PRE_COMMIT_SKIP_POST_CHECKOUT='1')\n        try:\n            cmd_output_b(*_CHECKOUT_CMD, env=no_checkout_env)\n            yield\n        finally:\n            try:\n                _git_apply(patch_filename)\n            except CalledProcessError:\n                logger.warning('Stashed changes conflicted with hook auto-fixes... Rolling back fixes...')\n                cmd_output_b(*_CHECKOUT_CMD, env=no_checkout_env)\n                _git_apply(patch_filename)\n            logger.info(f'Restored changes from {patch_filename}.')\n    else:\n        e = CalledProcessError(retcode, diff_cmd, b'', diff_stderr)\n        raise FatalError(f'pre-commit failed to diff -- perhaps due to permissions?\\n\\n{e}')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.staged_files_only",
+      "global",
+      "staged_files_only",
+      "patch_dir"
+    ],
+    "slot_id": "pre_commit.staged_files_only/global/staged_files_only/patch_dir",
+    "local_code": "def staged_files_only(patch_dir):\n    pass\n    with _intent_to_add_cleared(), _unstaged_changes_cleared(patch_dir):\n        yield",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "__init__",
+      "directory"
+    ],
+    "slot_id": "pre_commit.store/Store/__init__/directory",
+    "local_code": "def __init__(self, directory=None):\n    self.directory = directory or Store.get_default_directory()\n    self.db_path = os.path.join(self.directory, 'db.db')\n    self.readonly = os.path.exists(self.directory) and (not os.access(self.directory, os.W_OK))\n    if not os.path.exists(self.directory):\n        os.makedirs(self.directory, exist_ok=True)\n        with open(os.path.join(self.directory, 'README'), 'w') as f:\n            f.write('This directory is maintained by the pre-commit project.\\nLearn more: https://github.com/pre-commit/pre-commit\\n')\n    if os.path.exists(self.db_path):\n        return\n    with self.exclusive_lock():\n        if os.path.exists(self.db_path):\n            return\n        fd, tmpfile = tempfile.mkstemp(dir=self.directory)\n        os.close(fd)\n        with self.connect(db_path=tmpfile) as db:\n            db.executescript('CREATE TABLE repos (    repo TEXT NOT NULL,    ref TEXT NOT NULL,    path TEXT NOT NULL,    PRIMARY KEY (repo, ref));')\n            self._create_config_table(db)\n        os.replace(tmpfile, self.db_path)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "_complete_clone",
+      "ref"
+    ],
+    "slot_id": "pre_commit.store/Store/_complete_clone/ref",
+    "local_code": "def _complete_clone(self, ref, git_cmd):\n    pass\n    git_cmd('fetch', 'origin', '--tags')\n    git_cmd('checkout', ref)\n    git_cmd('submodule', 'update', '--init', '--recursive')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "_new_repo",
+      "deps"
+    ],
+    "slot_id": "pre_commit.store/Store/_new_repo/deps",
+    "local_code": "def _new_repo(self, repo, ref, deps, make_strategy):\n    repo = self.db_repo_name(repo, deps)\n\n    def _get_result():\n        with self.connect() as db:\n            result = db.execute('SELECT path FROM repos WHERE repo = ? AND ref = ?', (repo, ref)).fetchone()\n            return result[0] if result else None\n    result = _get_result()\n    if result:\n        return result\n    with self.exclusive_lock():\n        result = _get_result()\n        if result:\n            return result\n        logger.info(f'Initializing environment for {repo}.')\n        directory = tempfile.mkdtemp(prefix='repo', dir=self.directory)\n        with clean_path_on_failure(directory):\n            make_strategy(directory)\n        with self.connect() as db:\n            db.execute('INSERT INTO repos (repo, ref, path) VALUES (?, ?, ?)', [repo, ref, directory])\n    return directory",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "_new_repo",
+      "ref"
+    ],
+    "slot_id": "pre_commit.store/Store/_new_repo/ref",
+    "local_code": "def _new_repo(self, repo, ref, deps, make_strategy):\n    repo = self.db_repo_name(repo, deps)\n\n    def _get_result():\n        with self.connect() as db:\n            result = db.execute('SELECT path FROM repos WHERE repo = ? AND ref = ?', (repo, ref)).fetchone()\n            return result[0] if result else None\n    result = _get_result()\n    if result:\n        return result\n    with self.exclusive_lock():\n        result = _get_result()\n        if result:\n            return result\n        logger.info(f'Initializing environment for {repo}.')\n        directory = tempfile.mkdtemp(prefix='repo', dir=self.directory)\n        with clean_path_on_failure(directory):\n            make_strategy(directory)\n        with self.connect() as db:\n            db.execute('INSERT INTO repos (repo, ref, path) VALUES (?, ?, ?)', [repo, ref, directory])\n    return directory",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "_new_repo",
+      "repo"
+    ],
+    "slot_id": "pre_commit.store/Store/_new_repo/repo",
+    "local_code": "def _new_repo(self, repo, ref, deps, make_strategy):\n    repo = self.db_repo_name(repo, deps)\n\n    def _get_result():\n        with self.connect() as db:\n            result = db.execute('SELECT path FROM repos WHERE repo = ? AND ref = ?', (repo, ref)).fetchone()\n            return result[0] if result else None\n    result = _get_result()\n    if result:\n        return result\n    with self.exclusive_lock():\n        result = _get_result()\n        if result:\n            return result\n        logger.info(f'Initializing environment for {repo}.')\n        directory = tempfile.mkdtemp(prefix='repo', dir=self.directory)\n        with clean_path_on_failure(directory):\n            make_strategy(directory)\n        with self.connect() as db:\n            db.execute('INSERT INTO repos (repo, ref, path) VALUES (?, ?, ?)', [repo, ref, directory])\n    return directory",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 1
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "_shallow_clone",
+      "ref"
+    ],
+    "slot_id": "pre_commit.store/Store/_shallow_clone/ref",
+    "local_code": "def _shallow_clone(self, ref, git_cmd):\n    pass\n    git_config = 'protocol.version=2'\n    git_cmd('-c', git_config, 'fetch', 'origin', ref, '--depth=1')\n    git_cmd('checkout', 'FETCH_HEAD')\n    git_cmd('-c', git_config, 'submodule', 'update', '--init', '--recursive', '--depth=1')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "clone",
+      "ref"
+    ],
+    "slot_id": "pre_commit.store/Store/clone/ref",
+    "local_code": "def clone(self, repo, ref, deps=()):\n    pass\n\n    def clone_strategy(directory):\n        git.init_repo(directory, repo)\n        env = git.no_git_env()\n\n        def _git_cmd(*args):\n            cmd_output_b('git', *args, cwd=directory, env=env)\n        try:\n            self._shallow_clone(ref, _git_cmd)\n        except CalledProcessError:\n            self._complete_clone(ref, _git_cmd)\n    return self._new_repo(repo, ref, deps, clone_strategy)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "clone",
+      "repo"
+    ],
+    "slot_id": "pre_commit.store/Store/clone/repo",
+    "local_code": "def clone(self, repo, ref, deps=()):\n    pass\n\n    def clone_strategy(directory):\n        git.init_repo(directory, repo)\n        env = git.no_git_env()\n\n        def _git_cmd(*args):\n            cmd_output_b('git', *args, cwd=directory, env=env)\n        try:\n            self._shallow_clone(ref, _git_cmd)\n        except CalledProcessError:\n            self._complete_clone(ref, _git_cmd)\n    return self._new_repo(repo, ref, deps, clone_strategy)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "connect",
+      "db_path"
+    ],
+    "slot_id": "pre_commit.store/Store/connect/db_path",
+    "local_code": "def connect(self, db_path=None):\n    db_path = db_path or self.db_path\n    with contextlib.closing(sqlite3.connect(db_path)) as db:\n        with db:\n            yield db",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "db_repo_name",
+      "repo"
+    ],
+    "slot_id": "pre_commit.store/Store/db_repo_name/repo",
+    "local_code": "def db_repo_name(cls, repo, deps):\n    if deps:\n        return f\"{repo}:{','.join(deps)}\"\n    else:\n        return repo",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "delete_repo",
+      "db_repo_name"
+    ],
+    "slot_id": "pre_commit.store/Store/delete_repo/db_repo_name",
+    "local_code": "def delete_repo(self, db_repo_name, ref, path):\n    with self.connect() as db:\n        db.execute('DELETE FROM repos WHERE repo = ? and ref = ?', (db_repo_name, ref))\n    rmtree(path)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "delete_repo",
+      "path"
+    ],
+    "slot_id": "pre_commit.store/Store/delete_repo/path",
+    "local_code": "def delete_repo(self, db_repo_name, ref, path):\n    with self.connect() as db:\n        db.execute('DELETE FROM repos WHERE repo = ? and ref = ?', (db_repo_name, ref))\n    rmtree(path)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "delete_repo",
+      "ref"
+    ],
+    "slot_id": "pre_commit.store/Store/delete_repo/ref",
+    "local_code": "def delete_repo(self, db_repo_name, ref, path):\n    with self.connect() as db:\n        db.execute('DELETE FROM repos WHERE repo = ? and ref = ?', (db_repo_name, ref))\n    rmtree(path)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "make_local",
+      "deps"
+    ],
+    "slot_id": "pre_commit.store/Store/make_local/deps",
+    "local_code": "def make_local(self, deps):\n    return self._new_repo('local', C.LOCAL_REPO_VERSION, deps, _make_local_repo)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "Store",
+      "mark_config_used",
+      "path"
+    ],
+    "slot_id": "pre_commit.store/Store/mark_config_used/path",
+    "local_code": "def mark_config_used(self, path):\n    if self.readonly:\n        return\n    path = os.path.realpath(path)\n    if not os.path.exists(path):\n        return\n    with self.connect() as db:\n        self._create_config_table(db)\n        db.execute('INSERT OR IGNORE INTO configs VALUES (?)', (path,))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.store",
+      "global",
+      "_make_local_repo",
+      "directory"
+    ],
+    "slot_id": "pre_commit.store/global/_make_local_repo/directory",
+    "local_code": "def _make_local_repo(directory):\n    for resource in _LOCAL_RESOURCES:\n        resource_dirname, resource_basename = os.path.split(resource)\n        contents = resource_text(f'empty_template_{resource_basename}')\n        target_dir = os.path.join(directory, resource_dirname)\n        target_file = os.path.join(target_dir, resource_basename)\n        os.makedirs(target_dir, exist_ok=True)\n        with open(target_file, 'w') as f:\n            f.write(contents)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "CalledProcessError",
+      "__init__",
+      "cmd"
+    ],
+    "slot_id": "pre_commit.util/CalledProcessError/__init__/cmd",
+    "local_code": "def __init__(self, returncode, cmd, stdout, stderr):\n    super().__init__(returncode, cmd, stdout, stderr)\n    self.returncode = returncode\n    self.cmd = cmd\n    self.stdout = stdout\n    self.stderr = stderr",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "CalledProcessError",
+      "__init__",
+      "returncode"
+    ],
+    "slot_id": "pre_commit.util/CalledProcessError/__init__/returncode",
+    "local_code": "def __init__(self, returncode, cmd, stdout, stderr):\n    super().__init__(returncode, cmd, stdout, stderr)\n    self.returncode = returncode\n    self.cmd = cmd\n    self.stdout = stdout\n    self.stderr = stderr",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "CalledProcessError",
+      "__init__",
+      "stderr"
+    ],
+    "slot_id": "pre_commit.util/CalledProcessError/__init__/stderr",
+    "local_code": "def __init__(self, returncode, cmd, stdout, stderr):\n    super().__init__(returncode, cmd, stdout, stderr)\n    self.returncode = returncode\n    self.cmd = cmd\n    self.stdout = stdout\n    self.stderr = stderr",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "CalledProcessError",
+      "__init__",
+      "stdout"
+    ],
+    "slot_id": "pre_commit.util/CalledProcessError/__init__/stdout",
+    "local_code": "def __init__(self, returncode, cmd, stdout, stderr):\n    super().__init__(returncode, cmd, stdout, stderr)\n    self.returncode = returncode\n    self.cmd = cmd\n    self.stdout = stdout\n    self.stderr = stderr",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "global",
+      "_oserror_to_output",
+      "e"
+    ],
+    "slot_id": "pre_commit.util/global/_oserror_to_output/e",
+    "local_code": "def _oserror_to_output(e):\n    return (1, force_bytes(e).rstrip(b'\\n') + b'\\n', None)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "global",
+      "clean_path_on_failure",
+      "path"
+    ],
+    "slot_id": "pre_commit.util/global/clean_path_on_failure/path",
+    "local_code": "def clean_path_on_failure(path):\n    pass\n    try:\n        yield\n    except BaseException:\n        if os.path.exists(path):\n            rmtree(path)\n        raise",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "global",
+      "cmd_output",
+      "cmd"
+    ],
+    "slot_id": "pre_commit.util/global/cmd_output/cmd",
+    "local_code": "def cmd_output(*cmd, **kwargs):\n    returncode, stdout_b, stderr_b = cmd_output_b(*cmd, **kwargs)\n    stdout = stdout_b.decode() if stdout_b is not None else None\n    stderr = stderr_b.decode() if stderr_b is not None else None\n    return (returncode, stdout, stderr)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "global",
+      "cmd_output_b",
+      "cmd"
+    ],
+    "slot_id": "pre_commit.util/global/cmd_output_b/cmd",
+    "local_code": "def cmd_output_b(*cmd, check=True, **kwargs):\n    _setdefault_kwargs(kwargs)\n    try:\n        cmd = parse_shebang.normalize_cmd(cmd, env=kwargs.get('env'))\n    except parse_shebang.ExecutableNotFoundError as e:\n        returncode, stdout_b, stderr_b = e.to_output()\n    else:\n        try:\n            proc = subprocess.Popen(cmd, **kwargs)\n        except OSError as e:\n            returncode, stdout_b, stderr_b = _oserror_to_output(e)\n        else:\n            stdout_b, stderr_b = proc.communicate()\n            returncode = proc.returncode\n    if check and returncode:\n        raise CalledProcessError(returncode, cmd, stdout_b, stderr_b)\n    return (returncode, stdout_b, stderr_b)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "global",
+      "make_executable",
+      "filename"
+    ],
+    "slot_id": "pre_commit.util/global/make_executable/filename",
+    "local_code": "def make_executable(filename):\n    original_mode = os.stat(filename).st_mode\n    new_mode = original_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH\n    os.chmod(filename, new_mode)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "global",
+      "resource_text",
+      "filename"
+    ],
+    "slot_id": "pre_commit.util/global/resource_text/filename",
+    "local_code": "def resource_text(filename):\n    return importlib.resources.read_text('pre_commit.resources', filename)",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 2,
+        "sources": {
+          "literal": 2
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "global",
+      "rmtree",
+      "path"
+    ],
+    "slot_id": "pre_commit.util/global/rmtree/path",
+    "local_code": "def rmtree(path):\n    pass\n\n    def handle_remove_readonly(func, path, exc):\n        excvalue = exc[1]\n        if func in (os.rmdir, os.remove, os.unlink) and excvalue.errno in {errno.EACCES, errno.EPERM}:\n            for p in (path, os.path.dirname(path)):\n                os.chmod(p, os.stat(p).st_mode | stat.S_IWUSR)\n            func(path)\n        else:\n            raise\n    shutil.rmtree(path, ignore_errors=False, onerror=handle_remove_readonly)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.util",
+      "global",
+      "win_exe",
+      "s"
+    ],
+    "slot_id": "pre_commit.util/global/win_exe/s",
+    "local_code": "def win_exe(s):\n    return s if sys.platform != 'win32' else f'{s}.exe'",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 3,
+        "sources": {
+          "literal": 3
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pre_commit.xargs",
+      "global",
+      "_command_length",
+      "cmd"
+    ],
+    "slot_id": "pre_commit.xargs/global/_command_length/cmd",
+    "local_code": "def _command_length(*cmd):\n    full_cmd = ' '.join(cmd)\n    if sys.platform == 'win32':\n        return len(full_cmd.encode('utf-16le')) // 2\n    else:\n        return len(full_cmd.encode(sys.getfilesystemencoding()))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pre_commit.xargs",
+      "global",
+      "_environ_size",
+      "_env"
+    ],
+    "slot_id": "pre_commit.xargs/global/_environ_size/_env",
+    "local_code": "def _environ_size(_env=None):\n    environ = _env if _env is not None else getattr(os, 'environb', os.environ)\n    size = 8 * len(environ)\n    for k, v in environ.items():\n        size += len(k) + len(v) + 2\n    return size",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  }
+]

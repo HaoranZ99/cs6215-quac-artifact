@@ -1,0 +1,1444 @@
+[
+  {
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "check_physical_eol",
+      "prev_physical"
+    ],
+    "slot_id": "flake8.checker/FileChecker/check_physical_eol/prev_physical",
+    "local_code": "def check_physical_eol(self, token, prev_physical):\n    pass\n    assert self.processor is not None\n    if processor.is_eol_token(token):\n        if token[4] == '':\n            self.run_physical_checks(prev_physical)\n        else:\n            self.run_physical_checks(token[4])\n    elif processor.is_multiline_string(token):\n        line_no = token[2][0]\n        with self.processor.inside_multiline(line_number=line_no):\n            for line in self.processor.split_line(token):\n                self.run_physical_checks(line + '\\n')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "report",
+      "column"
+    ],
+    "slot_id": "flake8.checker/FileChecker/report/column",
+    "local_code": "def report(self, error_code, line_number, column, text):\n    pass\n    if error_code is None:\n        error_code, text = text.split(' ', 1)\n    if hasattr(self, 'processor') and self.processor is not None:\n        line = self.processor.noqa_line_for(line_number)\n    else:\n        line = None\n    self.results.append((error_code, line_number, column, text, line))\n    return error_code",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.int",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 4
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.int"
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "report",
+      "error_code"
+    ],
+    "slot_id": "flake8.checker/FileChecker/report/error_code",
+    "local_code": "def report(self, error_code, line_number, column, text):\n    pass\n    if error_code is None:\n        error_code, text = text.split(' ', 1)\n    if hasattr(self, 'processor') and self.processor is not None:\n        line = self.processor.noqa_line_for(line_number)\n    else:\n        line = None\n    self.results.append((error_code, line_number, column, text, line))\n    return error_code",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.NoneType",
+        "observed_calls": 3,
+        "sources": {
+          "literal": 3
+        }
+      },
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 1
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "report",
+      "line_number"
+    ],
+    "slot_id": "flake8.checker/FileChecker/report/line_number",
+    "local_code": "def report(self, error_code, line_number, column, text):\n    pass\n    if error_code is None:\n        error_code, text = text.split(' ', 1)\n    if hasattr(self, 'processor') and self.processor is not None:\n        line = self.processor.noqa_line_for(line_number)\n    else:\n        line = None\n    self.results.append((error_code, line_number, column, text, line))\n    return error_code",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.int",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 4
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.int"
+  },
+  {
+    "slot": [
+      "flake8.checker",
+      "global",
+      "_try_initialize_processpool",
+      "job_count"
+    ],
+    "slot_id": "flake8.checker/global/_try_initialize_processpool/job_count",
+    "local_code": "def _try_initialize_processpool(job_count):\n    pass\n    try:\n        return multiprocessing.Pool(job_count, _pool_init)\n    except OSError as err:\n        if err.errno not in SERIAL_RETRY_ERRNOS:\n            raise\n    except ImportError:\n        pass\n    return None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "FailedToLoadPlugin",
+      "__init__",
+      "exception"
+    ],
+    "slot_id": "flake8.exceptions/FailedToLoadPlugin/__init__/exception",
+    "local_code": "def __init__(self, plugin_name, exception):\n    pass\n    self.plugin_name = plugin_name\n    self.original_exception = exception\n    super().__init__(plugin_name, exception)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "FailedToLoadPlugin",
+      "__init__",
+      "plugin_name"
+    ],
+    "slot_id": "flake8.exceptions/FailedToLoadPlugin/__init__/plugin_name",
+    "local_code": "def __init__(self, plugin_name, exception):\n    pass\n    self.plugin_name = plugin_name\n    self.original_exception = exception\n    super().__init__(plugin_name, exception)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "PluginExecutionFailed",
+      "__init__",
+      "exception"
+    ],
+    "slot_id": "flake8.exceptions/PluginExecutionFailed/__init__/exception",
+    "local_code": "def __init__(self, plugin, exception):\n    pass\n    self.plugin = plugin\n    self.original_exception = exception\n    super().__init__(plugin, exception)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "PluginExecutionFailed",
+      "__init__",
+      "plugin"
+    ],
+    "slot_id": "flake8.exceptions/PluginExecutionFailed/__init__/plugin",
+    "local_code": "def __init__(self, plugin, exception):\n    pass\n    self.plugin = plugin\n    self.original_exception = exception\n    super().__init__(plugin, exception)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "PluginRequestedUnknownParameters",
+      "__init__",
+      "exception"
+    ],
+    "slot_id": "flake8.exceptions/PluginRequestedUnknownParameters/__init__/exception",
+    "local_code": "def __init__(self, plugin, exception):\n    pass\n    self.plugin = plugin\n    self.original_exception = exception\n    super().__init__(plugin, exception)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.exceptions",
+      "PluginRequestedUnknownParameters",
+      "__init__",
+      "plugin"
+    ],
+    "slot_id": "flake8.exceptions/PluginRequestedUnknownParameters/__init__/plugin",
+    "local_code": "def __init__(self, plugin, exception):\n    pass\n    self.plugin = plugin\n    self.original_exception = exception\n    super().__init__(plugin, exception)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "__init__",
+      "options"
+    ],
+    "slot_id": "flake8.formatting.base/BaseFormatter/__init__/options",
+    "local_code": "def __init__(self, options):\n    pass\n    self.options = options\n    self.filename = options.output_file\n    self.output_fd = None\n    self.newline = '\\n'\n    self.after_init()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "beginning",
+      "filename"
+    ],
+    "slot_id": "flake8.formatting.base/BaseFormatter/beginning/filename",
+    "local_code": "def beginning(self, filename):\n    pass",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "finished",
+      "filename"
+    ],
+    "slot_id": "flake8.formatting.base/BaseFormatter/finished/filename",
+    "local_code": "def finished(self, filename):\n    pass",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "format",
+      "error"
+    ],
+    "slot_id": "flake8.formatting.base/BaseFormatter/format/error",
+    "local_code": "def format(self, error):\n    pass\n    raise NotImplementedError('Subclass of BaseFormatter did not implement format.')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.formatting.default",
+      "FilenameOnly",
+      "show_source",
+      "error"
+    ],
+    "slot_id": "flake8.formatting.default/FilenameOnly/show_source/error",
+    "local_code": "def show_source(self, error):\n    pass",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.formatting.default",
+      "Nothing",
+      "format",
+      "error"
+    ],
+    "slot_id": "flake8.formatting.default/Nothing/format/error",
+    "local_code": "def format(self, error):\n    pass",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.formatting.default",
+      "Nothing",
+      "show_source",
+      "error"
+    ],
+    "slot_id": "flake8.formatting.default/Nothing/show_source/error",
+    "local_code": "def show_source(self, error):\n    pass",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "_run",
+      "argv"
+    ],
+    "slot_id": "flake8.main.application/Application/_run/argv",
+    "local_code": "def _run(self, argv):\n    self.initialize(argv)\n    self.run_checks()\n    self.report()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "initialize",
+      "argv"
+    ],
+    "slot_id": "flake8.main.application/Application/initialize/argv",
+    "local_code": "def initialize(self, argv):\n    pass\n    prelim_opts, remaining_args = self.parse_preliminary_options(argv)\n    flake8.configure_logging(prelim_opts.verbose, prelim_opts.output_file)\n    config_finder = config.ConfigFileFinder(self.program, prelim_opts.append_config, config_file=prelim_opts.config, ignore_config_files=prelim_opts.isolated)\n    self.find_plugins(config_finder)\n    self.register_plugin_options()\n    self.parse_configuration_and_cli(config_finder, remaining_args)\n    self.make_formatter()\n    self.make_guide()\n    self.make_file_checker_manager()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "parse_configuration_and_cli",
+      "argv"
+    ],
+    "slot_id": "flake8.main.application/Application/parse_configuration_and_cli/argv",
+    "local_code": "def parse_configuration_and_cli(self, config_finder, argv):\n    pass\n    self.options, self.args = aggregator.aggregate_options(self.option_manager, config_finder, argv)\n    self.running_against_diff = self.options.diff\n    if self.running_against_diff:\n        self.parsed_diff = utils.parse_unified_diff()\n        if not self.parsed_diff:\n            self.exit()\n    assert self.check_plugins is not None\n    self.check_plugins.provide_options(self.option_manager, self.options, self.args)\n    assert self.formatting_plugins is not None\n    self.formatting_plugins.provide_options(self.option_manager, self.options, self.args)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "parse_configuration_and_cli",
+      "config_finder"
+    ],
+    "slot_id": "flake8.main.application/Application/parse_configuration_and_cli/config_finder",
+    "local_code": "def parse_configuration_and_cli(self, config_finder, argv):\n    pass\n    self.options, self.args = aggregator.aggregate_options(self.option_manager, config_finder, argv)\n    self.running_against_diff = self.options.diff\n    if self.running_against_diff:\n        self.parsed_diff = utils.parse_unified_diff()\n        if not self.parsed_diff:\n            self.exit()\n    assert self.check_plugins is not None\n    self.check_plugins.provide_options(self.option_manager, self.options, self.args)\n    assert self.formatting_plugins is not None\n    self.formatting_plugins.provide_options(self.option_manager, self.options, self.args)",
+    "caller_facts": [
+      {
+        "argument_class": "flake8.options.config.ConfigFileFinder",
+        "observed_calls": 1,
+        "sources": {
+          "constructor": 1
+        }
+      }
+    ],
+    "strict_static": "flake8.options.config.ConfigFileFinder",
+    "known_only_static": "flake8.options.config.ConfigFileFinder"
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "parse_preliminary_options",
+      "argv"
+    ],
+    "slot_id": "flake8.main.application/Application/parse_preliminary_options/argv",
+    "local_code": "def parse_preliminary_options(self, argv):\n    pass\n    args, rest = self.prelim_arg_parser.parse_known_args(argv)\n    if args.output_file:\n        rest.extend(('--output-file', args.output_file))\n    return (args, rest)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "run",
+      "argv"
+    ],
+    "slot_id": "flake8.main.application/Application/run/argv",
+    "local_code": "def run(self, argv):\n    pass\n    try:\n        self._run(argv)\n    except KeyboardInterrupt as exc:\n        print('... stopped')\n        LOG.critical('Caught keyboard interrupt from user')\n        LOG.exception(exc)\n        self.catastrophic_failure = True\n    except exceptions.ExecutionError as exc:\n        print('There was a critical error during execution of Flake8:')\n        print(exc)\n        LOG.exception(exc)\n        self.catastrophic_failure = True\n    except exceptions.EarlyQuit:\n        self.catastrophic_failure = True\n        print('... stopped while processing files')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.aggregator",
+      "global",
+      "aggregate_options",
+      "argv"
+    ],
+    "slot_id": "flake8.options.aggregator/global/aggregate_options/argv",
+    "local_code": "def aggregate_options(manager, config_finder, argv):\n    pass\n    default_values, _ = manager.parse_args([])\n    config_parser = config.ConfigParser(option_manager=manager, config_finder=config_finder)\n    parsed_config = config_parser.parse()\n    extended_default_ignore = manager.extended_default_ignore.copy()\n    default_values.extended_default_ignore = manager.extended_default_ignore.copy()\n    LOG.debug('Extended default ignore list: %s', list(extended_default_ignore))\n    extended_default_ignore.update(default_values.ignore)\n    default_values.ignore = list(extended_default_ignore)\n    LOG.debug('Merged default ignore list: %s', default_values.ignore)\n    extended_default_select = manager.extended_default_select.copy()\n    LOG.debug('Extended default select list: %s', list(extended_default_select))\n    default_values.extended_default_select = extended_default_select\n    for config_name, value in parsed_config.items():\n        dest_name = config_name\n        if not hasattr(default_values, config_name):\n            dest_name = config_parser.config_options[config_name].dest\n        LOG.debug('Overriding default value of (%s) for \"%s\" with (%s)', getattr(default_values, dest_name, None), dest_name, value)\n        setattr(default_values, dest_name, value)\n    return manager.parse_args(argv, default_values)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.aggregator",
+      "global",
+      "aggregate_options",
+      "config_finder"
+    ],
+    "slot_id": "flake8.options.aggregator/global/aggregate_options/config_finder",
+    "local_code": "def aggregate_options(manager, config_finder, argv):\n    pass\n    default_values, _ = manager.parse_args([])\n    config_parser = config.ConfigParser(option_manager=manager, config_finder=config_finder)\n    parsed_config = config_parser.parse()\n    extended_default_ignore = manager.extended_default_ignore.copy()\n    default_values.extended_default_ignore = manager.extended_default_ignore.copy()\n    LOG.debug('Extended default ignore list: %s', list(extended_default_ignore))\n    extended_default_ignore.update(default_values.ignore)\n    default_values.ignore = list(extended_default_ignore)\n    LOG.debug('Merged default ignore list: %s', default_values.ignore)\n    extended_default_select = manager.extended_default_select.copy()\n    LOG.debug('Extended default select list: %s', list(extended_default_select))\n    default_values.extended_default_select = extended_default_select\n    for config_name, value in parsed_config.items():\n        dest_name = config_name\n        if not hasattr(default_values, config_name):\n            dest_name = config_parser.config_options[config_name].dest\n        LOG.debug('Overriding default value of (%s) for \"%s\" with (%s)', getattr(default_values, dest_name, None), dest_name, value)\n        setattr(default_values, dest_name, value)\n    return manager.parse_args(argv, default_values)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.config",
+      "ConfigFileFinder",
+      "__init__",
+      "config_file"
+    ],
+    "slot_id": "flake8.options.config/ConfigFileFinder/__init__/config_file",
+    "local_code": "def __init__(self, program_name, extra_config_files=None, config_file=None, ignore_config_files=False):\n    pass\n    if extra_config_files is None:\n        extra_config_files = []\n    self.extra_config_files = utils.normalize_paths(extra_config_files)\n    self.config_file = config_file\n    self.ignore_config_files = ignore_config_files\n    self.program_name = program_name\n    self.project_filenames = ('setup.cfg', 'tox.ini', f'.{program_name}')\n    self.local_directory = os.path.abspath(os.curdir)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.config",
+      "ConfigFileFinder",
+      "__init__",
+      "program_name"
+    ],
+    "slot_id": "flake8.options.config/ConfigFileFinder/__init__/program_name",
+    "local_code": "def __init__(self, program_name, extra_config_files=None, config_file=None, ignore_config_files=False):\n    pass\n    if extra_config_files is None:\n        extra_config_files = []\n    self.extra_config_files = utils.normalize_paths(extra_config_files)\n    self.config_file = config_file\n    self.ignore_config_files = ignore_config_files\n    self.program_name = program_name\n    self.project_filenames = ('setup.cfg', 'tox.ini', f'.{program_name}')\n    self.local_directory = os.path.abspath(os.curdir)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.config",
+      "ConfigFileFinder",
+      "_read_config",
+      "files"
+    ],
+    "slot_id": "flake8.options.config/ConfigFileFinder/_read_config/files",
+    "local_code": "def _read_config(*files):\n    config = configparser.RawConfigParser()\n    found_files = []\n    for filename in files:\n        try:\n            found_files.extend(config.read(filename))\n        except UnicodeDecodeError:\n            LOG.exception('There was an error decoding a config file.The file with a problem was %s.', filename)\n        except configparser.ParsingError:\n            LOG.exception('There was an error trying to parse a config file. The file with a problem was %s.', filename)\n    return (config, found_files)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.config",
+      "ConfigFileFinder",
+      "cli_config",
+      "files"
+    ],
+    "slot_id": "flake8.options.config/ConfigFileFinder/cli_config/files",
+    "local_code": "def cli_config(self, files):\n    pass\n    config, found_files = self._read_config(files)\n    if found_files:\n        LOG.debug('Found cli configuration files: %s', found_files)\n    return config",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "callback"
+    ],
+    "slot_id": "flake8.options.manager/Option/__init__/callback",
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n...\n    self.action = action\n...\n    self.choices = choices\n    self.callback = callback\n    self.callback_args = callback_args\n...\n    self.required = required\n    self.option_kwargs = {'action': self.action, 'default': self.default, 'type': self.type, 'dest': self.dest, 'nargs': self.nargs, 'const': self.const, 'choices': self.choices, 'callback': self.callback, 'callback_args': self.callback_args, 'callback_kwargs': self.callback_k...\n    self.parse_from_config = parse_from_config\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "callback_args"
+    ],
+    "slot_id": "flake8.options.manager/Option/__init__/callback_args",
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n...\n    self.callback = callback\n    self.callback_args = callback_args\n    self.callback_kwargs = callback_kwargs\n...\n    self.required = required\n    self.option_kwargs = {'action': self.action, 'default': self.default, 'type': self.type, 'dest': self.dest, 'nargs': self.nargs, 'const': self.const, 'choices': self.choices, 'callback': self.callback, 'callback_args': self.callback_args, 'callback_kwargs': self.callback_k...\n    self.parse_from_config = parse_from_config\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "callback_kwargs"
+    ],
+    "slot_id": "flake8.options.manager/Option/__init__/callback_kwargs",
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n...\n    self.type = type\n...\n    self.callback_args = callback_args\n    self.callback_kwargs = callback_kwargs\n    self.help = help\n...\n    self.required = required\n    self.option_kwargs = {'action': self.action, 'default': self.default, 'type': self.type, 'dest': self.dest, 'nargs': self.nargs, 'const': self.const, 'choices': self.choices, 'callback': self.callback, 'callback_args': self.callback_args, 'callback_kwargs': self.callback_k...\n    self.parse_from_config = parse_from_config\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "choices"
+    ],
+    "slot_id": "flake8.options.manager/Option/__init__/choices",
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n        type = _optparse_callable_map[type]\n...\n    self.const = const\n    self.choices = choices\n    self.callback = callback\n...\n    self.required = required\n    self.option_kwargs = {'action': self.action, 'default': self.default, 'type': self.type, 'dest': self.dest, 'nargs': self.nargs, 'const': self.const, 'choices': self.choices, 'callback': self.callback, 'callback_args': self.callback_args, 'callback_kwargs': self.callback_k...\n    self.parse_from_config = parse_from_config\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "const"
+    ],
+    "slot_id": "flake8.options.manager/Option/__init__/const",
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n        type = _optparse_callable_map[type]\n...\n    self.nargs = nargs\n    self.const = const\n    self.choices = choices\n...\n    self.required = required\n    self.option_kwargs = {'action': self.action, 'default': self.default, 'type': self.type, 'dest': self.dest, 'nargs': self.nargs, 'const': self.const, 'choices': self.choices, 'callback': self.callback, 'callback_args': self.callback_args, 'callback_kwargs': self.callback_k...\n    self.parse_from_config = parse_from_config\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "default"
+    ],
+    "slot_id": "flake8.options.manager/Option/__init__/default",
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n        type = _optparse_callable_map[type]\n...\n    self.action = action\n    self.default = default\n    self.type = type\n...\n    self.required = required\n    self.option_kwargs = {'action': self.action, 'default': self.default, 'type': self.type, 'dest': self.dest, 'nargs': self.nargs, 'const': self.const, 'choices': self.choices, 'callback': self.callback, 'callback_args': self.callback_args, 'callback_kwargs': self.callback_k...\n    self.parse_from_config = parse_from_config\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "dest"
+    ],
+    "slot_id": "flake8.options.manager/Option/__init__/dest",
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n        type = _optparse_callable_map[type]\n...\n    self.type = type\n    self.dest = dest\n    self.nargs = nargs\n...\n    self.required = required\n    self.option_kwargs = {'action': self.action, 'default': self.default, 'type': self.type, 'dest': self.dest, 'nargs': self.nargs, 'const': self.const, 'choices': self.choices, 'callback': self.callback, 'callback_args': self.callback_args, 'callback_kwargs': self.callback_k...\n    self.parse_from_config = parse_from_config\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "metavar"
+    ],
+    "slot_id": "flake8.options.manager/Option/__init__/metavar",
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n        type = _optparse_callable_map[type]\n    if comma_separated_list or normalize_paths:\n        type = functools.partial(_flake8_normalize, comma_separated_list=comma_separated_list, normalize_paths=normalize_paths)\n    self.short_option_name = short_option_name\n    self.long_option_name = long_option_name\n...\n    self.action = action\n    self.default = default\n    self.type = type\n...\n    self.help = help\n    self.metavar = metavar\n    self.required = required\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "required"
+    ],
+    "slot_id": "flake8.options.manager/Option/__init__/required",
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n        type = _optparse_callable_map[type]\n    if comma_separated_list or normalize_paths:\n...\n    self.short_option_name = short_option_name\n...\n    self.metavar = metavar\n    self.required = required\n    self.option_kwargs = {'action': self.action, 'default': self.default, 'type': self.type, 'dest': self.dest, 'nargs': self.nargs, 'const': self.const, 'choices': self.choices, 'callback': self.callback, 'callback_args': self.callback_args, 'callback_kwargs': self.callback_k...\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "normalize",
+      "normalize_args"
+    ],
+    "slot_id": "flake8.options.manager/Option/normalize/normalize_args",
+    "local_code": "def normalize(self, value, *normalize_args):\n    pass\n    if self.comma_separated_list and isinstance(value, str):\n        value = utils.parse_comma_separated_list(value)\n    if self.normalize_paths:\n        if isinstance(value, list):\n            value = utils.normalize_paths(value, *normalize_args)\n        else:\n            value = utils.normalize_path(value, *normalize_args)\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "__init__",
+      "prog"
+    ],
+    "slot_id": "flake8.options.manager/OptionManager/__init__/prog",
+    "local_code": "def __init__(self, prog, version, usage='%(prog)s [options] file file ...', parents=None):\n    pass\n    if parents is None:\n        parents = []\n    self.parser = argparse.ArgumentParser(prog=prog, usage=usage, parents=parents)\n    self._current_group = None\n    self.version_action = self.parser.add_argument('--version', action='version', version=version)\n    self.parser.add_argument('filenames', nargs='*', metavar='filename')\n    self.config_options_dict = {}\n    self.options = []\n    self.program_name = prog\n    self.version = version\n    self.registered_plugins = set()\n    self.extended_default_ignore = set()\n    self.extended_default_select = set()",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "__init__",
+      "version"
+    ],
+    "slot_id": "flake8.options.manager/OptionManager/__init__/version",
+    "local_code": "def __init__(self, prog, version, usage='%(prog)s [options] file file ...', parents=None):\n    pass\n    if parents is None:\n        parents = []\n    self.parser = argparse.ArgumentParser(prog=prog, usage=usage, parents=parents)\n    self._current_group = None\n    self.version_action = self.parser.add_argument('--version', action='version', version=version)\n    self.parser.add_argument('filenames', nargs='*', metavar='filename')\n    self.config_options_dict = {}\n    self.options = []\n    self.program_name = prog\n    self.version = version\n    self.registered_plugins = set()\n    self.extended_default_ignore = set()\n    self.extended_default_select = set()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "extend_default_ignore",
+      "error_codes"
+    ],
+    "slot_id": "flake8.options.manager/OptionManager/extend_default_ignore/error_codes",
+    "local_code": "def extend_default_ignore(self, error_codes):\n    pass\n    LOG.debug('Extending default ignore list with %r', error_codes)\n    self.extended_default_ignore.update(error_codes)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "extend_default_select",
+      "error_codes"
+    ],
+    "slot_id": "flake8.options.manager/OptionManager/extend_default_select/error_codes",
+    "local_code": "def extend_default_select(self, error_codes):\n    pass\n    LOG.debug('Extending default select list with %r', error_codes)\n    self.extended_default_select.update(error_codes)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "group",
+      "name"
+    ],
+    "slot_id": "flake8.options.manager/OptionManager/group/name",
+    "local_code": "def group(self, name):\n    pass\n    group = self.parser.add_argument_group(name)\n    self._current_group, orig_group = (group, self._current_group)\n    try:\n        yield\n    finally:\n        self._current_group = orig_group",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "parse_args",
+      "args"
+    ],
+    "slot_id": "flake8.options.manager/OptionManager/parse_args/args",
+    "local_code": "def parse_args(self, args=None, values=None):\n    pass\n    self.generate_epilog()\n    self.update_version_string()\n    if values:\n        self.parser.set_defaults(**vars(values))\n    parsed_args = self.parser.parse_args(args)\n    return (parsed_args, parsed_args.filenames)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "parse_args",
+      "values"
+    ],
+    "slot_id": "flake8.options.manager/OptionManager/parse_args/values",
+    "local_code": "def parse_args(self, args=None, values=None):\n    pass\n    self.generate_epilog()\n    self.update_version_string()\n    if values:\n        self.parser.set_defaults(**vars(values))\n    parsed_args = self.parser.parse_args(args)\n    return (parsed_args, parsed_args.filenames)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "parse_known_args",
+      "args"
+    ],
+    "slot_id": "flake8.options.manager/OptionManager/parse_known_args/args",
+    "local_code": "def parse_known_args(self, args=None):\n    pass\n    self.generate_epilog()\n    self.update_version_string()\n    return self.parser.parse_known_args(args)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "register_plugin",
+      "name"
+    ],
+    "slot_id": "flake8.options.manager/OptionManager/register_plugin/name",
+    "local_code": "def register_plugin(self, name, version, local=False):\n    pass\n    self.registered_plugins.add(PluginVersion(name, version, local))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "register_plugin",
+      "version"
+    ],
+    "slot_id": "flake8.options.manager/OptionManager/register_plugin/version",
+    "local_code": "def register_plugin(self, name, version, local=False):\n    pass\n    self.registered_plugins.add(PluginVersion(name, version, local))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "_CallbackAction",
+      "__call__",
+      "namespace"
+    ],
+    "slot_id": "flake8.options.manager/_CallbackAction/__call__/namespace",
+    "local_code": "def __call__(self, parser, namespace, values, option_string=None):\n    if not values:\n        values = None\n    elif isinstance(values, list) and len(values) > 1:\n        values = tuple(values)\n    self._callback(self, option_string, values, parser, *self._callback_args, **self._callback_kwargs)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "_CallbackAction",
+      "__call__",
+      "option_string"
+    ],
+    "slot_id": "flake8.options.manager/_CallbackAction/__call__/option_string",
+    "local_code": "def __call__(self, parser, namespace, values, option_string=None):\n    if not values:\n        values = None\n    elif isinstance(values, list) and len(values) > 1:\n        values = tuple(values)\n    self._callback(self, option_string, values, parser, *self._callback_args, **self._callback_kwargs)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "_CallbackAction",
+      "__call__",
+      "parser"
+    ],
+    "slot_id": "flake8.options.manager/_CallbackAction/__call__/parser",
+    "local_code": "def __call__(self, parser, namespace, values, option_string=None):\n    if not values:\n        values = None\n    elif isinstance(values, list) and len(values) > 1:\n        values = tuple(values)\n    self._callback(self, option_string, values, parser, *self._callback_args, **self._callback_kwargs)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "global",
+      "_flake8_normalize",
+      "args"
+    ],
+    "slot_id": "flake8.options.manager/global/_flake8_normalize/args",
+    "local_code": "def _flake8_normalize(value, *args, **kwargs):\n    comma_separated_list = kwargs.pop('comma_separated_list', False)\n    normalize_paths = kwargs.pop('normalize_paths', False)\n    if kwargs:\n        raise TypeError(f'Unexpected keyword args: {kwargs}')\n    ret = value\n    if comma_separated_list and isinstance(ret, str):\n        ret = utils.parse_comma_separated_list(value)\n    if normalize_paths:\n        if isinstance(ret, str):\n            ret = utils.normalize_path(ret, *args)\n        else:\n            ret = utils.normalize_paths(ret, *args)\n    return ret",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.options.manager",
+      "global",
+      "_flake8_normalize",
+      "kwargs"
+    ],
+    "slot_id": "flake8.options.manager/global/_flake8_normalize/kwargs",
+    "local_code": "def _flake8_normalize(value, *args, **kwargs):\n    comma_separated_list = kwargs.pop('comma_separated_list', False)\n    normalize_paths = kwargs.pop('normalize_paths', False)\n    if kwargs:\n        raise TypeError(f'Unexpected keyword args: {kwargs}')\n    ret = value\n    if comma_separated_list and isinstance(ret, str):\n        ret = utils.parse_comma_separated_list(value)\n    if normalize_paths:\n        if isinstance(ret, str):\n            ret = utils.normalize_path(ret, *args)\n        else:\n            ret = utils.normalize_paths(ret, *args)\n    return ret",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.plugins.manager",
+      "PluginManager",
+      "__init__",
+      "local_plugins"
+    ],
+    "slot_id": "flake8.plugins.manager/PluginManager/__init__/local_plugins",
+    "local_code": "def __init__(self, namespace, local_plugins=None):\n    pass\n    self.namespace = namespace\n    self.plugins = {}\n    self.names = []\n    self._load_local_plugins(local_plugins or [])\n    self._load_entrypoint_plugins()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.plugins.manager",
+      "PluginManager",
+      "__init__",
+      "namespace"
+    ],
+    "slot_id": "flake8.plugins.manager/PluginManager/__init__/namespace",
+    "local_code": "def __init__(self, namespace, local_plugins=None):\n    pass\n    self.namespace = namespace\n    self.plugins = {}\n    self.names = []\n    self._load_local_plugins(local_plugins or [])\n    self._load_entrypoint_plugins()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "__init__",
+      "filename"
+    ],
+    "slot_id": "flake8.processor/FileProcessor/__init__/filename",
+    "local_code": "def __init__(self, filename, options, lines=None):\n    pass\n    self.options = options\n    self.filename = filename\n    self.lines = lines if lines is not None else self.read_lines()\n    self.strip_utf_bom()\n    self.blank_before = 0\n    self.blank_lines = 0\n    self._checker_states = {}\n    self.checker_state = {}\n    self.hang_closing = options.hang_closing\n    self.indent_char = None\n    self.indent_level = 0\n    self.indent_size = options.indent_size\n    self.indent_size_str = str(self.indent_size)\n    self.line_number = 0\n    self.logical_line = ''\n    self.max_line_length = options.max_line_length\n    self.max_doc_length = options.max_doc_length\n    self.multiline = False\n    self.previous_indent_level = 0\n    self.previous_logical = ''\n    self.previous_unindented_logical_line = ''\n    self.tokens = []\n    self.total_lines = len(self.lines)\n    self.verbose = options.verbose\n    self.statistics = {'logical lines': 0}\n    self._file_tokens = None\n    self._noqa_line_mapping = None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "__init__",
+      "lines"
+    ],
+    "slot_id": "flake8.processor/FileProcessor/__init__/lines",
+    "local_code": "def __init__(self, filename, options, lines=None):\n    pass\n    self.options = options\n    self.filename = filename\n    self.lines = lines if lines is not None else self.read_lines()\n    self.strip_utf_bom()\n    self.blank_before = 0\n    self.blank_lines = 0\n    self._checker_states = {}\n    self.checker_state = {}\n    self.hang_closing = options.hang_closing\n    self.indent_char = None\n    self.indent_level = 0\n    self.indent_size = options.indent_size\n    self.indent_size_str = str(self.indent_size)\n    self.line_number = 0\n    self.logical_line = ''\n    self.max_line_length = options.max_line_length\n    self.max_doc_length = options.max_doc_length\n    self.multiline = False\n    self.previous_indent_level = 0\n    self.previous_logical = ''\n    self.previous_unindented_logical_line = ''\n    self.tokens = []\n    self.total_lines = len(self.lines)\n    self.verbose = options.verbose\n    self.statistics = {'logical lines': 0}\n    self._file_tokens = None\n    self._noqa_line_mapping = None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "inside_multiline",
+      "line_number"
+    ],
+    "slot_id": "flake8.processor/FileProcessor/inside_multiline/line_number",
+    "local_code": "def inside_multiline(self, line_number):\n    pass\n    self.line_number = line_number\n    self.multiline = True\n    yield\n    self.multiline = False",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "noqa_line_for",
+      "line_number"
+    ],
+    "slot_id": "flake8.processor/FileProcessor/noqa_line_for/line_number",
+    "local_code": "def noqa_line_for(self, line_number):\n    pass\n    if self._noqa_line_mapping is None:\n        try:\n            file_tokens = self.file_tokens\n        except (tokenize.TokenError, SyntaxError):\n            self._noqa_line_mapping = {}\n        else:\n            ret = {}\n            min_line = len(self.lines) + 2\n            max_line = -1\n            for tp, _, (s_line, _), (e_line, _), _ in file_tokens:\n                if tp == tokenize.ENDMARKER:\n                    break\n                min_line = min(min_line, s_line)\n                max_line = max(max_line, e_line)\n                if tp in (tokenize.NL, tokenize.NEWLINE):\n                    ret.update(self._noqa_line_range(min_line, max_line))\n                    min_line = len(self.lines) + 2\n                    max_line = -1\n            if max_line != -1:\n                ret.update(self._noqa_line_range(min_line, max_line))\n            self._noqa_line_mapping = ret\n    return self._noqa_line_mapping.get(line_number)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.processor",
+      "global",
+      "count_parentheses",
+      "token_text"
+    ],
+    "slot_id": "flake8.processor/global/count_parentheses/token_text",
+    "local_code": "def count_parentheses(current_parentheses_count, token_text):\n    pass\n    if token_text in '([{':\n        return current_parentheses_count + 1\n    elif token_text in '}])':\n        return current_parentheses_count - 1\n    return current_parentheses_count",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Key",
+      "matches",
+      "filename"
+    ],
+    "slot_id": "flake8.statistics/Key/matches/filename",
+    "local_code": "def matches(self, prefix, filename):\n    pass\n    return self.code.startswith(prefix) and (filename is None or self.filename == filename)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Key",
+      "matches",
+      "prefix"
+    ],
+    "slot_id": "flake8.statistics/Key/matches/prefix",
+    "local_code": "def matches(self, prefix, filename):\n    pass\n    return self.code.startswith(prefix) and (filename is None or self.filename == filename)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistic",
+      "__init__",
+      "count"
+    ],
+    "slot_id": "flake8.statistics/Statistic/__init__/count",
+    "local_code": "def __init__(self, error_code, filename, message, count):\n    pass\n    self.error_code = error_code\n    self.filename = filename\n    self.message = message\n    self.count = count",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistic",
+      "__init__",
+      "error_code"
+    ],
+    "slot_id": "flake8.statistics/Statistic/__init__/error_code",
+    "local_code": "def __init__(self, error_code, filename, message, count):\n    pass\n    self.error_code = error_code\n    self.filename = filename\n    self.message = message\n    self.count = count",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistic",
+      "__init__",
+      "filename"
+    ],
+    "slot_id": "flake8.statistics/Statistic/__init__/filename",
+    "local_code": "def __init__(self, error_code, filename, message, count):\n    pass\n    self.error_code = error_code\n    self.filename = filename\n    self.message = message\n    self.count = count",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistic",
+      "__init__",
+      "message"
+    ],
+    "slot_id": "flake8.statistics/Statistic/__init__/message",
+    "local_code": "def __init__(self, error_code, filename, message, count):\n    pass\n    self.error_code = error_code\n    self.filename = filename\n    self.message = message\n    self.count = count",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistics",
+      "record",
+      "error"
+    ],
+    "slot_id": "flake8.statistics/Statistics/record/error",
+    "local_code": "def record(self, error):\n    pass\n    key = Key.create_from(error)\n    if key not in self._store:\n        self._store[key] = Statistic.create_from(error)\n    self._store[key].increment()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistics",
+      "statistics_for",
+      "filename"
+    ],
+    "slot_id": "flake8.statistics/Statistics/statistics_for/filename",
+    "local_code": "def statistics_for(self, prefix, filename=None):\n    pass\n    matching_errors = sorted((key for key in self._store if key.matches(prefix, filename)))\n    for error_code in matching_errors:\n        yield self._store[error_code]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.statistics",
+      "Statistics",
+      "statistics_for",
+      "prefix"
+    ],
+    "slot_id": "flake8.statistics/Statistics/statistics_for/prefix",
+    "local_code": "def statistics_for(self, prefix, filename=None):\n    pass\n    matching_errors = sorted((key for key in self._store if key.matches(prefix, filename)))\n    for error_code in matching_errors:\n        yield self._store[error_code]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "more_specific_decision_for",
+      "code"
+    ],
+    "slot_id": "flake8.style_guide/DecisionEngine/more_specific_decision_for/code",
+    "local_code": "def more_specific_decision_for(self, code):\n    select = find_first_match(code, self.all_selected)\n    extra_select = find_first_match(code, self.extended_selected)\n    ignore = find_first_match(code, self.ignored)\n    if select and ignore:\n        if self.using_default_ignore and (not self.using_default_select):\n            return Decision.Selected\n        return find_more_specific(select, ignore)\n    if extra_select and ignore:\n        return find_more_specific(extra_select, ignore)\n    if select or (extra_select and self.using_default_select):\n        return Decision.Selected\n    if select is None and (extra_select is None or not self.using_default_ignore):\n        return Decision.Ignored\n    if (select is None and (not self.using_default_select)) and (ignore is None and self.using_default_ignore):\n        return Decision.Ignored\n    return Decision.Selected",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "__init__",
+      "decider"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/__init__/decider",
+    "local_code": "def __init__(self, options, formatter, stats, filename=None, decider=None):\n    pass\n    self.options = options\n    self.formatter = formatter\n    self.stats = stats\n    self.decider = decider or DecisionEngine(options)\n    self.filename = filename\n    if self.filename:\n        self.filename = utils.normalize_path(self.filename)\n    self._parsed_diff = {}",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "__init__",
+      "filename"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/__init__/filename",
+    "local_code": "def __init__(self, options, formatter, stats, filename=None, decider=None):\n    pass\n    self.options = options\n    self.formatter = formatter\n    self.stats = stats\n    self.decider = decider or DecisionEngine(options)\n    self.filename = filename\n    if self.filename:\n        self.filename = utils.normalize_path(self.filename)\n    self._parsed_diff = {}",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "__init__",
+      "formatter"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/__init__/formatter",
+    "local_code": "def __init__(self, options, formatter, stats, filename=None, decider=None):\n    pass\n    self.options = options\n    self.formatter = formatter\n    self.stats = stats\n    self.decider = decider or DecisionEngine(options)\n    self.filename = filename\n    if self.filename:\n        self.filename = utils.normalize_path(self.filename)\n    self._parsed_diff = {}",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "__init__",
+      "stats"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/__init__/stats",
+    "local_code": "def __init__(self, options, formatter, stats, filename=None, decider=None):\n    pass\n    self.options = options\n    self.formatter = formatter\n    self.stats = stats\n    self.decider = decider or DecisionEngine(options)\n    self.filename = filename\n    if self.filename:\n        self.filename = utils.normalize_path(self.filename)\n    self._parsed_diff = {}",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "add_diff_ranges",
+      "diffinfo"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/add_diff_ranges/diffinfo",
+    "local_code": "def add_diff_ranges(self, diffinfo):\n    pass\n    self._parsed_diff = diffinfo",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "applies_to",
+      "filename"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/applies_to/filename",
+    "local_code": "def applies_to(self, filename):\n    pass\n    if self.filename is None:\n        return True\n    return utils.matches_filename(filename, patterns=[self.filename], log_message=f'{self!r} does %(whether)smatch \"%(path)s\"', logger=LOG)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "copy",
+      "extend_ignore_with"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/copy/extend_ignore_with",
+    "local_code": "def copy(self, filename=None, extend_ignore_with=None):\n    pass\n    filename = filename or self.filename\n    options = copy.deepcopy(self.options)\n    options.ignore.extend(extend_ignore_with or [])\n    return StyleGuide(options, self.formatter, self.stats, filename=filename)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "copy",
+      "filename"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/copy/filename",
+    "local_code": "def copy(self, filename=None, extend_ignore_with=None):\n    pass\n    filename = filename or self.filename\n    options = copy.deepcopy(self.options)\n    options.ignore.extend(extend_ignore_with or [])\n    return StyleGuide(options, self.formatter, self.stats, filename=filename)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "handle_error",
+      "code"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/handle_error/code",
+    "local_code": "def handle_error(self, code, filename, line_number, column_number, text, physical_line=None):\n    pass\n    disable_noqa = self.options.disable_noqa\n    if not column_number:\n        column_number = 0\n    error = Violation(code, filename, line_number, column_number + 1, text, physical_line)\n    error_is_selected = self.should_report_error(error.code) is Decision.Selected\n    is_not_inline_ignored = error.is_inline_ignored(disable_noqa) is False\n    is_included_in_diff = error.is_in(self._parsed_diff)\n    if error_is_selected and is_not_inline_ignored and is_included_in_diff:\n        self.formatter.handle(error)\n        self.stats.record(error)\n        return 1\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "handle_error",
+      "filename"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/handle_error/filename",
+    "local_code": "def handle_error(self, code, filename, line_number, column_number, text, physical_line=None):\n    pass\n    disable_noqa = self.options.disable_noqa\n    if not column_number:\n        column_number = 0\n    error = Violation(code, filename, line_number, column_number + 1, text, physical_line)\n    error_is_selected = self.should_report_error(error.code) is Decision.Selected\n    is_not_inline_ignored = error.is_inline_ignored(disable_noqa) is False\n    is_included_in_diff = error.is_in(self._parsed_diff)\n    if error_is_selected and is_not_inline_ignored and is_included_in_diff:\n        self.formatter.handle(error)\n        self.stats.record(error)\n        return 1\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "handle_error",
+      "line_number"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/handle_error/line_number",
+    "local_code": "def handle_error(self, code, filename, line_number, column_number, text, physical_line=None):\n    pass\n    disable_noqa = self.options.disable_noqa\n    if not column_number:\n        column_number = 0\n    error = Violation(code, filename, line_number, column_number + 1, text, physical_line)\n    error_is_selected = self.should_report_error(error.code) is Decision.Selected\n    is_not_inline_ignored = error.is_inline_ignored(disable_noqa) is False\n    is_included_in_diff = error.is_in(self._parsed_diff)\n    if error_is_selected and is_not_inline_ignored and is_included_in_diff:\n        self.formatter.handle(error)\n        self.stats.record(error)\n        return 1\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "handle_error",
+      "physical_line"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/handle_error/physical_line",
+    "local_code": "def handle_error(self, code, filename, line_number, column_number, text, physical_line=None):\n    pass\n    disable_noqa = self.options.disable_noqa\n    if not column_number:\n        column_number = 0\n    error = Violation(code, filename, line_number, column_number + 1, text, physical_line)\n    error_is_selected = self.should_report_error(error.code) is Decision.Selected\n    is_not_inline_ignored = error.is_inline_ignored(disable_noqa) is False\n    is_included_in_diff = error.is_in(self._parsed_diff)\n    if error_is_selected and is_not_inline_ignored and is_included_in_diff:\n        self.formatter.handle(error)\n        self.stats.record(error)\n        return 1\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "handle_error",
+      "text"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/handle_error/text",
+    "local_code": "def handle_error(self, code, filename, line_number, column_number, text, physical_line=None):\n    pass\n    disable_noqa = self.options.disable_noqa\n    if not column_number:\n        column_number = 0\n    error = Violation(code, filename, line_number, column_number + 1, text, physical_line)\n    error_is_selected = self.should_report_error(error.code) is Decision.Selected\n    is_not_inline_ignored = error.is_inline_ignored(disable_noqa) is False\n    is_included_in_diff = error.is_in(self._parsed_diff)\n    if error_is_selected and is_not_inline_ignored and is_included_in_diff:\n        self.formatter.handle(error)\n        self.stats.record(error)\n        return 1\n    return 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "processing_file",
+      "filename"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/processing_file/filename",
+    "local_code": "def processing_file(self, filename):\n    pass\n    self.formatter.beginning(filename)\n    yield self\n    self.formatter.finished(filename)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "should_report_error",
+      "code"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuide/should_report_error/code",
+    "local_code": "def should_report_error(self, code):\n    pass\n    return self.decider.decision_for(code)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "__init__",
+      "decider"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/__init__/decider",
+    "local_code": "def __init__(self, options, formatter, decider=None):\n    pass\n    self.options = options\n    self.formatter = formatter\n    self.stats = statistics.Statistics()\n    self.decider = decider or DecisionEngine(options)\n    self.style_guides = []\n    self.default_style_guide = StyleGuide(options, formatter, self.stats, decider=decider)\n    self.style_guides = list(itertools.chain([self.default_style_guide], self.populate_style_guides_with(options)))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "__init__",
+      "formatter"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/__init__/formatter",
+    "local_code": "def __init__(self, options, formatter, decider=None):\n    pass\n    self.options = options\n    self.formatter = formatter\n    self.stats = statistics.Statistics()\n    self.decider = decider or DecisionEngine(options)\n    self.style_guides = []\n    self.default_style_guide = StyleGuide(options, formatter, self.stats, decider=decider)\n    self.style_guides = list(itertools.chain([self.default_style_guide], self.populate_style_guides_with(options)))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "add_diff_ranges",
+      "diffinfo"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/add_diff_ranges/diffinfo",
+    "local_code": "def add_diff_ranges(self, diffinfo):\n    pass\n    for guide in self.style_guides:\n        guide.add_diff_ranges(diffinfo)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "code"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/code",
+    "local_code": "def handle_error(self, code, filename, line_number, column_number, text, physical_line=None):\n    pass\n    guide = self.style_guide_for(filename)\n    return guide.handle_error(code, filename, line_number, column_number, text, physical_line)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "column_number"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/column_number",
+    "local_code": "def handle_error(self, code, filename, line_number, column_number, text, physical_line=None):\n    pass\n    guide = self.style_guide_for(filename)\n    return guide.handle_error(code, filename, line_number, column_number, text, physical_line)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "filename"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/filename",
+    "local_code": "def handle_error(self, code, filename, line_number, column_number, text, physical_line=None):\n    pass\n    guide = self.style_guide_for(filename)\n    return guide.handle_error(code, filename, line_number, column_number, text, physical_line)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "line_number"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/line_number",
+    "local_code": "def handle_error(self, code, filename, line_number, column_number, text, physical_line=None):\n    pass\n    guide = self.style_guide_for(filename)\n    return guide.handle_error(code, filename, line_number, column_number, text, physical_line)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "physical_line"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/physical_line",
+    "local_code": "def handle_error(self, code, filename, line_number, column_number, text, physical_line=None):\n    pass\n    guide = self.style_guide_for(filename)\n    return guide.handle_error(code, filename, line_number, column_number, text, physical_line)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "handle_error",
+      "text"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/handle_error/text",
+    "local_code": "def handle_error(self, code, filename, line_number, column_number, text, physical_line=None):\n    pass\n    guide = self.style_guide_for(filename)\n    return guide.handle_error(code, filename, line_number, column_number, text, physical_line)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "populate_style_guides_with",
+      "options"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/populate_style_guides_with/options",
+    "local_code": "def populate_style_guides_with(self, options):\n    pass\n    per_file = utils.parse_files_to_codes_mapping(options.per_file_ignores)\n    for filename, violations in per_file:\n        yield self.default_style_guide.copy(filename=filename, extend_ignore_with=violations)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "processing_file",
+      "filename"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/processing_file/filename",
+    "local_code": "def processing_file(self, filename):\n    pass\n    guide = self.style_guide_for(filename)\n    with guide.processing_file(filename):\n        yield guide",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "style_guide_for",
+      "filename"
+    ],
+    "slot_id": "flake8.style_guide/StyleGuideManager/style_guide_for/filename",
+    "local_code": "def style_guide_for(self, filename):\n    pass\n    guides = sorted((g for g in self.style_guides if g.applies_to(filename)), key=lambda g: len(g.filename or ''))\n    if len(guides) > 1:\n        return guides[-1]\n    return guides[0]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "Violation",
+      "is_inline_ignored",
+      "disable_noqa"
+    ],
+    "slot_id": "flake8.style_guide/Violation/is_inline_ignored/disable_noqa",
+    "local_code": "def is_inline_ignored(self, disable_noqa):\n    pass\n    physical_line = self.physical_line\n    if disable_noqa:\n        return False\n    if physical_line is None:\n        physical_line = linecache.getline(self.filename, self.line_number)\n    noqa_match = find_noqa(physical_line)\n    if noqa_match is None:\n        LOG.debug('%r is not inline ignored', self)\n        return False\n    codes_str = noqa_match.groupdict()['codes']\n    if codes_str is None:\n        LOG.debug('%r is ignored by a blanket ``# noqa``', self)\n        return True\n    codes = set(utils.parse_comma_separated_list(codes_str))\n    if self.code in codes or self.code.startswith(tuple(codes)):\n        LOG.debug('%r is ignored specifically inline with ``# noqa: %s``', self, codes_str)\n        return True\n    LOG.debug('%r is not ignored inline with ``# noqa: %s``', self, codes_str)\n    return False",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.style_guide",
+      "global",
+      "find_noqa",
+      "physical_line"
+    ],
+    "slot_id": "flake8.style_guide/global/find_noqa/physical_line",
+    "local_code": "def find_noqa(physical_line):\n    return defaults.NOQA_INLINE_REGEXP.search(physical_line)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "_default_predicate",
+      "args"
+    ],
+    "slot_id": "flake8.utils/global/_default_predicate/args",
+    "local_code": "def _default_predicate(*args):\n    return False",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "filenames_from",
+      "arg"
+    ],
+    "slot_id": "flake8.utils/global/filenames_from/arg",
+    "local_code": "def filenames_from(arg, predicate=None):\n    pass\n    if predicate is None:\n        predicate = _default_predicate\n    if predicate(arg):\n        return\n    if os.path.isdir(arg):\n        for root, sub_directories, files in os.walk(arg):\n            if predicate(root):\n                sub_directories[:] = []\n                continue\n            for directory in sub_directories:\n                joined = os.path.join(root, directory)\n                if predicate(joined):\n                    sub_directories.remove(directory)\n            for filename in files:\n                joined = os.path.join(root, filename)\n                if not predicate(joined):\n                    yield joined\n    else:\n        yield arg",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "fnmatch",
+      "filename"
+    ],
+    "slot_id": "flake8.utils/global/fnmatch/filename",
+    "local_code": "def fnmatch(filename, patterns):\n    pass\n    if not patterns:\n        return True\n    return any((_fnmatch.fnmatch(filename, pattern) for pattern in patterns))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "matches_filename",
+      "log_message"
+    ],
+    "slot_id": "flake8.utils/global/matches_filename/log_message",
+    "local_code": "def matches_filename(path, patterns, log_message, logger):\n    pass\n    if not patterns:\n        return False\n    basename = os.path.basename(path)\n    if basename not in {'.', '..'} and fnmatch(basename, patterns):\n        logger.debug(log_message, {'path': basename, 'whether': ''})\n        return True\n    absolute_path = os.path.abspath(path)\n    match = fnmatch(absolute_path, patterns)\n    logger.debug(log_message, {'path': absolute_path, 'whether': '' if match else 'not '})\n    return match",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 2,
+        "sources": {
+          "literal": 2
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "flake8.utils",
+      "global",
+      "matches_filename",
+      "path"
+    ],
+    "slot_id": "flake8.utils/global/matches_filename/path",
+    "local_code": "def matches_filename(path, patterns, log_message, logger):\n    pass\n    if not patterns:\n        return False\n    basename = os.path.basename(path)\n    if basename not in {'.', '..'} and fnmatch(basename, patterns):\n        logger.debug(log_message, {'path': basename, 'whether': ''})\n        return True\n    absolute_path = os.path.abspath(path)\n    match = fnmatch(absolute_path, patterns)\n    logger.debug(log_message, {'path': absolute_path, 'whether': '' if match else 'not '})\n    return match",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  }
+]

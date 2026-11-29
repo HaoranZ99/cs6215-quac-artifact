@@ -1,0 +1,1992 @@
+[
+  {
+    "slot_id": "flake8.checker/FileChecker/_extract_syntax_information/exception",
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "_extract_syntax_information",
+      "exception"
+    ],
+    "local_code": "def _extract_syntax_information(exception):\n    if len(exception.args) > 1 and exception.args[1] and (len(exception.args[1]) > 2):\n        token = exception.args[1]\n        row, column = token[1:3]\n    elif isinstance(exception, tokenize.TokenError) and len(exception.args) == 2 and (len(exception.args[1]) == 2):\n        token = ()\n        row, column = exception.args[1]\n    else:\n        token = ()\n        row, column = (1, 0)\n    if column > 0 and token and isinstance(exception, SyntaxError) and (len(token) == 4):\n        column_offset = 1\n        row_offset = 0\n        physical_line = token[3]\n        if physical_line is not None:\n            lines = physical_line.rstrip('\\n').split('\\n')\n            row_offset = len(lines) - 1\n            logical_line = lines[0]\n            logical_line_length = len(logical_line)\n            if column > logical_line_length:\n                column = logical_line_length\n        row -= row_offset\n        column -= column_offset\n    return (row, column)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "re.PatternError"
+      },
+      {
+        "id": "c2",
+        "type": "importlib.metadata.PackageNotFoundError"
+      },
+      {
+        "id": "c3",
+        "type": "multiprocessing.pool.RemoteTraceback"
+      },
+      {
+        "id": "c4",
+        "type": "inspect.ClassFoundException"
+      },
+      {
+        "id": "c5",
+        "type": "tokenize.TokenError"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.checker/FileChecker/check_physical_eol/token",
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "check_physical_eol",
+      "token"
+    ],
+    "local_code": "def check_physical_eol(self, token, prev_physical):\n    pass\n    assert self.processor is not None\n    if processor.is_eol_token(token):\n        if token[4] == '':\n            self.run_physical_checks(prev_physical)\n        else:\n            self.run_physical_checks(token[4])\n    elif processor.is_multiline_string(token):\n        line_no = token[2][0]\n        with self.processor.inside_multiline(line_number=line_no):\n            for line in self.processor.split_line(token):\n                self.run_physical_checks(line + '\\n')",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "_typeshed.SupportsGetItem[builtins.int, builtins.str]"
+      },
+      {
+        "id": "c2",
+        "type": "_typeshed.SupportsItemAccess[builtins.int, builtins.str]"
+      },
+      {
+        "id": "c3",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[builtins.str]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.tuple"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.checker/FileChecker/report/text",
+    "slot": [
+      "flake8.checker",
+      "FileChecker",
+      "report",
+      "text"
+    ],
+    "local_code": "def report(self, error_code, line_number, column, text):\n    pass\n    if error_code is None:\n        error_code, text = text.split(' ', 1)\n    if hasattr(self, 'processor') and self.processor is not None:\n        line = self.processor.noqa_line_for(line_number)\n    else:\n        line = None\n    self.results.append((error_code, line_number, column, text, line))\n    return error_code",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "re.Pattern"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c3",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c4",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c5",
+        "type": "collections.UserString"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.checker/Manager/is_path_excluded/path",
+    "slot": [
+      "flake8.checker",
+      "Manager",
+      "is_path_excluded",
+      "path"
+    ],
+    "local_code": "def is_path_excluded(self, path):\n    pass\n    if path == '-':\n        if self.options.stdin_display_name == 'stdin':\n            return False\n        path = self.options.stdin_display_name\n    return utils.matches_filename(path, patterns=self.exclude, log_message='\"%(path)s\" has %(whether)sbeen excluded', logger=LOG)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.checker/global/find_offset/mapping",
+    "slot": [
+      "flake8.checker",
+      "global",
+      "find_offset",
+      "mapping"
+    ],
+    "local_code": "def find_offset(offset, mapping):\n    pass\n    if isinstance(offset, tuple):\n        return offset\n    for token in mapping:\n        token_offset = token[0]\n        if offset <= token_offset:\n            position = token[1]\n            break\n    else:\n        position = (0, 0)\n        offset = token_offset = 0\n    return (position[0], position[1] + offset - token_offset)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.combinations[_typeshed.SupportsGetItem[builtins.int, builtins.int]]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.cycle[_typeshed.SupportsGetItem[builtins.int, builtins.int]]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.permutations"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.count[_typeshed.SupportsGetItem[builtins.int, builtins.int]]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.pairwise[_typeshed.SupportsGetItem[builtins.int, builtins.int]]"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.checker/global/find_offset/offset",
+    "slot": [
+      "flake8.checker",
+      "global",
+      "find_offset",
+      "offset"
+    ],
+    "local_code": "def find_offset(offset, mapping):\n    pass\n    if isinstance(offset, tuple):\n        return offset\n    for token in mapping:\n        token_offset = token[0]\n        if offset <= token_offset:\n            position = token[1]\n            break\n    else:\n        position = (0, 0)\n        offset = token_offset = 0\n    return (position[0], position[1] + offset - token_offset)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.int"
+      },
+      {
+        "id": "c2",
+        "type": "re._ZeroSentinel"
+      },
+      {
+        "id": "c3",
+        "type": "numbers.Integral"
+      },
+      {
+        "id": "c4",
+        "type": "enum.IntEnum"
+      },
+      {
+        "id": "c5",
+        "type": "enum.IntFlag"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.formatting.base/BaseFormatter/show_benchmarks/benchmarks",
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "show_benchmarks",
+      "benchmarks"
+    ],
+    "local_code": "def show_benchmarks(self, benchmarks):\n    pass\n    float_format = '{value:<10.3} {statistic}'.format\n    int_format = '{value:<10} {statistic}'.format\n    for statistic, value in benchmarks:\n        if isinstance(value, int):\n            benchmark = int_format(statistic=statistic, value=value)\n        else:\n            benchmark = float_format(statistic=statistic, value=value)\n        self._write(benchmark)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.combinations[builtins.tuple[typing.Any, builtins.int]]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.cycle[builtins.tuple[typing.Any, builtins.int]]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.permutations"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.count[builtins.tuple[typing.Any, builtins.int]]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.pairwise[builtins.tuple[typing.Any, builtins.int]]"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.formatting.base/BaseFormatter/write/line",
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "write",
+      "line"
+    ],
+    "local_code": "def write(self, line, source):\n    pass\n    if line:\n        self._write(line)\n    if source:\n        self._write(source)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "json.encoder.JSONEncoder"
+      },
+      {
+        "id": "c2",
+        "type": "_typeshed.SupportsAdd"
+      },
+      {
+        "id": "c3",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c4",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.formatting.base/BaseFormatter/write/source",
+    "slot": [
+      "flake8.formatting.base",
+      "BaseFormatter",
+      "write",
+      "source"
+    ],
+    "local_code": "def write(self, line, source):\n    pass\n    if line:\n        self._write(line)\n    if source:\n        self._write(source)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "json.encoder.JSONEncoder"
+      },
+      {
+        "id": "c2",
+        "type": "_typeshed.SupportsAdd"
+      },
+      {
+        "id": "c3",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c4",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.formatting.default/FilenameOnly/format/error",
+    "slot": [
+      "flake8.formatting.default",
+      "FilenameOnly",
+      "format",
+      "error"
+    ],
+    "local_code": "def format(self, error):\n    pass\n    if error.filename not in self.filenames_already_printed:\n        self.filenames_already_printed.add(error.filename)\n        return super().format(error)\n    else:\n        return None",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "flake8.style_guide.StyleGuide"
+      },
+      {
+        "id": "c2",
+        "type": "signal.itimer_error"
+      },
+      {
+        "id": "c3",
+        "type": "logging.LogRecord"
+      },
+      {
+        "id": "c4",
+        "type": "flake8.formatting.base.BaseFormatter"
+      },
+      {
+        "id": "c5",
+        "type": "flake8.formatting.default.FilenameOnly"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.formatting.default/SimpleFormatter/format/error",
+    "slot": [
+      "flake8.formatting.default",
+      "SimpleFormatter",
+      "format",
+      "error"
+    ],
+    "local_code": "def format(self, error):\n    pass\n    return self.error_format % {'code': error.code, 'text': error.text, 'path': error.filename, 'row': error.line_number, 'col': error.column_number}",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "flake8.style_guide.Violation"
+      },
+      {
+        "id": "c2",
+        "type": "flake8.statistics.Key"
+      },
+      {
+        "id": "c3",
+        "type": "flake8.style_guide.StyleGuide"
+      },
+      {
+        "id": "c4",
+        "type": "signal.itimer_error"
+      },
+      {
+        "id": "c5",
+        "type": "logging.LogRecord"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.main.application/Application/find_plugins/config_finder",
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "find_plugins",
+      "config_finder"
+    ],
+    "local_code": "def find_plugins(self, config_finder):\n    pass\n    local_plugins = config.get_local_plugins(config_finder)\n    sys.path.extend(local_plugins.paths)\n    self.check_plugins = plugin_manager.Checkers(local_plugins.extension)\n    self.formatting_plugins = plugin_manager.ReportFormatters(local_plugins.report)\n    self.check_plugins.load_plugins()\n    self.formatting_plugins.load_plugins()",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "flake8.options.config.ConfigFileFinder"
+      },
+      {
+        "id": "c2",
+        "type": "flake8.options.config.ConfigParser"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.main.application/Application/make_formatter/formatter_class",
+    "slot": [
+      "flake8.main.application",
+      "Application",
+      "make_formatter",
+      "formatter_class"
+    ],
+    "local_code": "def make_formatter(self, formatter_class=None):\n    pass\n    assert self.options is not None\n    format_plugin = self.options.format\n    if 1 <= self.options.quiet < 2:\n        format_plugin = 'quiet-filename'\n    elif 2 <= self.options.quiet:\n        format_plugin = 'quiet-nothing'\n    if formatter_class is None:\n        formatter_class = self.formatter_for(format_plugin)\n    self.formatter = formatter_class(self.options)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "weakref.ReferenceType"
+      },
+      {
+        "id": "c2",
+        "type": "operator.attrgetter"
+      },
+      {
+        "id": "c3",
+        "type": "typing.Callable[[typing.Any], typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "operator.itemgetter"
+      },
+      {
+        "id": "c5",
+        "type": "functools.partial"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.main.cli/global/main/argv",
+    "slot": [
+      "flake8.main.cli",
+      "global",
+      "main",
+      "argv"
+    ],
+    "local_code": "def main(argv=None):\n    pass\n    if argv is None:\n        argv = sys.argv[1:]\n    app = application.Application()\n    app.run(argv)\n    app.exit()",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.range"
+      },
+      {
+        "id": "c3",
+        "type": "typing.MutableSequence[typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "builtins.tuple"
+      },
+      {
+        "id": "c5",
+        "type": "typing.Mapping[typing.Any, typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.main.options/JobsArgument/__init__/arg",
+    "slot": [
+      "flake8.main.options",
+      "JobsArgument",
+      "__init__",
+      "arg"
+    ],
+    "local_code": "def __init__(self, arg):\n    pass\n    self.is_auto = False\n    self.n_jobs = -1\n    if arg == 'auto':\n        self.is_auto = True\n    elif arg.isdigit():\n        self.n_jobs = int(arg)\n    else:\n        raise argparse.ArgumentTypeError(f\"{arg!r} must be 'auto' or an integer.\")",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.options.aggregator/global/aggregate_options/manager",
+    "slot": [
+      "flake8.options.aggregator",
+      "global",
+      "aggregate_options",
+      "manager"
+    ],
+    "local_code": "def aggregate_options(manager, config_finder, argv):\n    pass\n    default_values, _ = manager.parse_args([])\n    config_parser = config.ConfigParser(option_manager=manager, config_finder=config_finder)\n    parsed_config = config_parser.parse()\n    extended_default_ignore = manager.extended_default_ignore.copy()\n    default_values.extended_default_ignore = manager.extended_default_ignore.copy()\n    LOG.debug('Extended default ignore list: %s', list(extended_default_ignore))\n    extended_default_ignore.update(default_values.ignore)\n    default_values.ignore = list(extended_default_ignore)\n    LOG.debug('Merged default ignore list: %s', default_values.ignore)\n    extended_default_select = manager.extended_default_select.copy()\n    LOG.debug('Extended default select list: %s', list(extended_default_select))\n    default_values.extended_default_select = extended_default_select\n    for config_name, value in parsed_config.items():\n        dest_name = config_name\n        if not hasattr(default_values, config_name):\n            dest_name = config_parser.config_options[config_name].dest\n        LOG.debug('Overriding default value of (%s) for \"%s\" with (%s)', getattr(default_values, dest_name, None), dest_name, value)\n        setattr(default_values, dest_name, value)\n    return manager.parse_args(argv, default_values)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "flake8.options.manager.OptionManager"
+      },
+      {
+        "id": "c2",
+        "type": "flake8.options.config.ConfigParser"
+      },
+      {
+        "id": "c3",
+        "type": "argparse.ArgumentParser"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/action",
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "action"
+    ],
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n...\n        type = _optparse_callable_map[type]\n    if comma_separated_list or normalize_paths:\n...\n    self.long_option_name = long_option_name\n    self.option_args = [x for x in (short_option_name, long_option_name) if x is not _ARG.NO]\n    self.action = action\n    self.default = default\n...\n    self.required = required\n    self.option_kwargs = {'action': self.action, 'default': self.default, 'type': self.type, 'dest': self.dest, 'nargs': self.nargs, 'const': self.const, 'choices': self.choices, 'callback': self.callback, 'callback_args': self.callback_args, 'callback_kwargs': self.callback_k...\n    self.parse_from_config = parse_from_config\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/help",
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "help"
+    ],
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n        type = _optparse_callable_map[type]\n    if comma_separated_list or normalize_paths:\n        type = functools.partial(_flake8_normalize, comma_separated_list=comma_separated_list, normalize_paths=normalize_paths)\n    self.short_option_name = short_option_name\n    self.long_option_name = long_option_name\n...\n    self.action = action\n    self.default = default\n...\n    self.callback_kwargs = callback_kwargs\n    self.help = help\n    self.metavar = metavar\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c2",
+        "type": "typing.Collection[builtins.str]"
+      },
+      {
+        "id": "c3",
+        "type": "inspect.Signature"
+      },
+      {
+        "id": "c4",
+        "type": "collections._OrderedDictValuesView"
+      },
+      {
+        "id": "c5",
+        "type": "inspect.Parameter"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/long_option_name",
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "long_option_name"
+    ],
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n...\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n        type = _optparse_callable_map[type]\n...\n    self.short_option_name = short_option_name\n    self.long_option_name = long_option_name\n    self.option_args = [x for x in (short_option_name, long_option_name) if x is not _ARG.NO]\n    self.action = action\n...\n    if parse_from_config:\n        if long_option_name is _ARG.NO:\n            raise ValueError('When specifying parse_from_config=True, a long_option_name must also be specified.')\n        self.config_name = long_option_name[2:].replace('-', '_')\n    self._opt = None",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.range"
+      },
+      {
+        "id": "c3",
+        "type": "typing.MutableSequence[typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "builtins.tuple"
+      },
+      {
+        "id": "c5",
+        "type": "typing.Mapping[typing.Any, typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/short_option_name",
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "short_option_name"
+    ],
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n        help = help.replace('%default', '%(default)s')\n    if action == 'callback':\n        LOG.warning(\"option %s: please update from optparse `action='callback'` to argparse action classes -- this will be an error in the future\", long_option_name)\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n        type = _optparse_callable_map[type]\n    if comma_separated_list or normalize_paths:\n        type = functools.partial(_flake8_normalize, comma_separated_list=comma_separated_list, normalize_paths=normalize_paths)\n    self.short_option_name = short_option_name\n    self.long_option_name = long_option_name\n    self.option_args = [x for x in (short_option_name, long_option_name) if x is not _ARG.NO]\n    self.action = action\n    self.default = default\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/__init__/type",
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "__init__",
+      "type"
+    ],
+    "local_code": "def __init__(self, short_option_name=_ARG.NO, long_option_name=_ARG.NO, action=_ARG.NO, default=_ARG.NO, type=_ARG.NO, dest=_ARG.NO, nargs=_ARG.NO, const=_ARG.NO, choices=_ARG.NO, help=_ARG.NO, metavar=_ARG.NO, callback=_ARG.NO, callback_args=_ARG.NO, callback_kwargs=_ARG.NO, ...\n    pass\n    if long_option_name is _ARG.NO and short_option_name is not _ARG.NO and short_option_name.startswith('--'):\n        short_option_name, long_option_name = (_ARG.NO, short_option_name)\n    if help is not _ARG.NO and '%default' in help:\n        LOG.warning('option %s: please update `help=` text to use %%(default)s instead of %%default -- this will be an error in the future', long_option_name)\n...\n    if action == 'callback':\n...\n        action = _CallbackAction\n        if type is _ARG.NO:\n            nargs = 0\n    if isinstance(type, str):\n        LOG.warning('option %s: please update from optparse string `type=` to argparse callable `type=` -- this will be an error in the future', long_option_name)\n        type = _optparse_callable_map[type]\n    if comma_separated_list or normalize_paths:\n        type = functools.partial(_flake8_normalize, comma_separated_list=comma_separated_list, normalize_paths=normalize_paths)\n    self.short_option_name = short_option_name\n...\n    self.default = default\n    self.type = type\n    self.dest = dest\n...\n    self.required = required\n    self.option_kwargs = {'action': self.action, 'default': self.default, 'type': self.type, 'dest': self.dest, 'nargs': self.nargs, 'const': self.const, 'choices': self.choices, 'callback': self.callback, 'callback_args': self.callback_args, 'callback_kwargs': self.callback_k...\n    self.parse_from_config = parse_from_config\n...",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.options.manager/Option/normalize_from_setuptools/value",
+    "slot": [
+      "flake8.options.manager",
+      "Option",
+      "normalize_from_setuptools",
+      "value"
+    ],
+    "local_code": "def normalize_from_setuptools(self, value):\n    pass\n    value = self.normalize(value)\n    if self.type is int or self.action == 'count':\n        return int(value)\n    elif self.type is float:\n        return float(value)\n    elif self.type is complex:\n        return complex(value)\n    if self.action in ('store_true', 'store_false'):\n        value = str(value).upper()\n        if value in ('1', 'T', 'TRUE', 'ON'):\n            return True\n        if value in ('0', 'F', 'FALSE', 'OFF'):\n            return False\n    return value",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "typing.ByteString"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.options.manager/OptionManager/remove_from_default_ignore/error_codes",
+    "slot": [
+      "flake8.options.manager",
+      "OptionManager",
+      "remove_from_default_ignore",
+      "error_codes"
+    ],
+    "local_code": "def remove_from_default_ignore(self, error_codes):\n    pass\n    LOG.debug('Removing %r from the default ignore list', error_codes)\n    for error_code in error_codes:\n        try:\n            self.extended_default_ignore.remove(error_code)\n        except (ValueError, KeyError):\n            LOG.debug('Attempted to remove %s from default ignore but it was not a member of the list.', error_code)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.combinations[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.cycle[typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.permutations"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.count[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.pairwise[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.options.manager/_CallbackAction/__call__/values",
+    "slot": [
+      "flake8.options.manager",
+      "_CallbackAction",
+      "__call__",
+      "values"
+    ],
+    "local_code": "def __call__(self, parser, namespace, values, option_string=None):\n    if not values:\n        values = None\n    elif isinstance(values, list) and len(values) > 1:\n        values = tuple(values)\n    self._callback(self, option_string, values, parser, *self._callback_args, **self._callback_kwargs)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.list[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "functools._HashedSeq"
+      },
+      {
+        "id": "c3",
+        "type": "collections.UserList[typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "typing.MutableSequence[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "collections.deque[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.options.manager/global/_flake8_normalize/value",
+    "slot": [
+      "flake8.options.manager",
+      "global",
+      "_flake8_normalize",
+      "value"
+    ],
+    "local_code": "def _flake8_normalize(value, *args, **kwargs):\n    comma_separated_list = kwargs.pop('comma_separated_list', False)\n    normalize_paths = kwargs.pop('normalize_paths', False)\n    if kwargs:\n        raise TypeError(f'Unexpected keyword args: {kwargs}')\n    ret = value\n    if comma_separated_list and isinstance(ret, str):\n        ret = utils.parse_comma_separated_list(value)\n    if normalize_paths:\n        if isinstance(ret, str):\n            ret = utils.normalize_path(ret, *args)\n        else:\n            ret = utils.normalize_paths(ret, *args)\n    return ret",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "typing.ByteString"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.StrEnum"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.processor/FileProcessor/keyword_arguments_for/parameters",
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "keyword_arguments_for",
+      "parameters"
+    ],
+    "local_code": "def keyword_arguments_for(self, parameters, arguments=None):\n    pass\n    if arguments is None:\n        arguments = {}\n    for param, required in parameters.items():\n        if param in arguments:\n            continue\n        try:\n            arguments[param] = getattr(self, param)\n        except AttributeError as exc:\n            if required:\n                LOG.exception(exc)\n                raise\n            else:\n                LOG.warning('Plugin requested optional parameter \"%s\" but this is not an available parameter.', param)\n    return arguments",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Mapping[typing.Any, typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "typing.MutableMapping[typing.Any, typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "builtins.dict[typing.Any, typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "configparser.ConverterMapping"
+      },
+      {
+        "id": "c5",
+        "type": "configparser.SectionProxy"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.processor/FileProcessor/split_line/token",
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "split_line",
+      "token"
+    ],
+    "local_code": "def split_line(self, token):\n    pass\n    for line in token[1].split('\\n')[:-1]:\n        yield line\n        self.line_number += 1",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "_typeshed.SupportsGetItem[builtins.int, re.Pattern]"
+      },
+      {
+        "id": "c2",
+        "type": "_typeshed.SupportsItemAccess[builtins.int, re.Pattern]"
+      },
+      {
+        "id": "c3",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[re.Pattern]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.tuple"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.processor/FileProcessor/update_checker_state_for/plugin",
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "update_checker_state_for",
+      "plugin"
+    ],
+    "local_code": "def update_checker_state_for(self, plugin):\n    pass\n    if 'checker_state' in plugin['parameters']:\n        self.checker_state = self._checker_states.setdefault(plugin['name'], {})",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "_typeshed.SupportsGetItem[builtins.str, typing.Collection[builtins.str]]"
+      },
+      {
+        "id": "c2",
+        "type": "_typeshed.SupportsItemAccess[builtins.str, typing.Collection[builtins.str]]"
+      },
+      {
+        "id": "c3",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[typing.Collection[builtins.str]]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.tuple"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.processor/FileProcessor/update_state/mapping",
+    "slot": [
+      "flake8.processor",
+      "FileProcessor",
+      "update_state",
+      "mapping"
+    ],
+    "local_code": "def update_state(self, mapping):\n    pass\n    start_row, start_col = mapping[0][1]\n    start_line = self.lines[start_row - 1]\n    self.indent_level = expand_indent(start_line[:start_col])\n    if self.blank_before < self.blank_lines:\n        self.blank_before = self.blank_lines",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, builtins.tuple[builtins.int, builtins.int]]]"
+      },
+      {
+        "id": "c2",
+        "type": "_typeshed.SupportsItemAccess[builtins.int, _typeshed.SupportsGetItem[builtins.int, builtins.tuple[builtins.int, builtins.int]]]"
+      },
+      {
+        "id": "c3",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[_typeshed.SupportsGetItem[builtins.int, builtins.tuple[builtins.int, builtins.int]]]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.tuple"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.processor/global/expand_indent/line",
+    "slot": [
+      "flake8.processor",
+      "global",
+      "expand_indent",
+      "line"
+    ],
+    "local_code": "def expand_indent(line):\n    pass\n    return len(line.expandtabs(8))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.processor/global/is_eol_token/token",
+    "slot": [
+      "flake8.processor",
+      "global",
+      "is_eol_token",
+      "token"
+    ],
+    "local_code": "def is_eol_token(token):\n    pass\n    return token[0] in NEWLINE or token[4][token[3][1]:].lstrip() == '\\\\\\n'",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "_typeshed.SupportsGetItem[builtins.int, typing.Sequence[builtins.int]]"
+      },
+      {
+        "id": "c2",
+        "type": "_typeshed.SupportsItemAccess[builtins.int, typing.Sequence[builtins.int]]"
+      },
+      {
+        "id": "c3",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[typing.Sequence[builtins.int]]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.tuple"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.processor/global/is_multiline_string/token",
+    "slot": [
+      "flake8.processor",
+      "global",
+      "is_multiline_string",
+      "token"
+    ],
+    "local_code": "def is_multiline_string(token):\n    pass\n    return token[0] == tokenize.STRING and '\\n' in token[1]",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "_typeshed.SupportsGetItem[builtins.int, typing.Collection[builtins.str]]"
+      },
+      {
+        "id": "c2",
+        "type": "_typeshed.SupportsItemAccess[builtins.int, typing.Collection[builtins.str]]"
+      },
+      {
+        "id": "c3",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[typing.Collection[builtins.str]]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.tuple"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.processor/global/log_token/log",
+    "slot": [
+      "flake8.processor",
+      "global",
+      "log_token",
+      "log"
+    ],
+    "local_code": "def log_token(log, token):\n    pass\n    if token[2][0] == token[3][0]:\n        pos = '[{}:{}]'.format(token[2][1] or '', token[3][1])\n    else:\n        pos = f'l.{token[3][0]}'\n    log.log(flake8._EXTRA_VERBOSE, 'l.%s\\t%s\\t%s\\t%r' % (token[2][0], pos, tokenize.tok_name[token[0]], token[1]))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "logging.LoggerAdapter"
+      },
+      {
+        "id": "c2",
+        "type": "logging.Logger"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.processor/global/log_token/token",
+    "slot": [
+      "flake8.processor",
+      "global",
+      "log_token",
+      "token"
+    ],
+    "local_code": "def log_token(log, token):\n    pass\n    if token[2][0] == token[3][0]:\n        pos = '[{}:{}]'.format(token[2][1] or '', token[3][1])\n    else:\n        pos = f'l.{token[3][0]}'\n    log.log(flake8._EXTRA_VERBOSE, 'l.%s\\t%s\\t%s\\t%r' % (token[2][0], pos, tokenize.tok_name[token[0]], token[1]))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "_typeshed.SupportsGetItem[builtins.int, _typeshed.SupportsGetItem[builtins.int, typing.Any]]"
+      },
+      {
+        "id": "c2",
+        "type": "_typeshed.SupportsItemAccess[builtins.int, _typeshed.SupportsGetItem[builtins.int, typing.Any]]"
+      },
+      {
+        "id": "c3",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[_typeshed.SupportsGetItem[builtins.int, typing.Any]]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.tuple"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.processor/global/mutate_string/text",
+    "slot": [
+      "flake8.processor",
+      "global",
+      "mutate_string",
+      "text"
+    ],
+    "local_code": "def mutate_string(text):\n    pass\n    start = text.index(text[-1]) + 1\n    end = len(text) - 1\n    if text[-3:] in ('\"\"\"', \"'''\"):\n        start += 2\n        end -= 2\n    return text[:start] + 'x' * (end - start) + text[end:]",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "builtins.range"
+      },
+      {
+        "id": "c3",
+        "type": "builtins.tuple"
+      },
+      {
+        "id": "c4",
+        "type": "importlib.metadata.EntryPoints"
+      },
+      {
+        "id": "c5",
+        "type": "typing.MutableSequence[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.processor/global/token_is_newline/token",
+    "slot": [
+      "flake8.processor",
+      "global",
+      "token_is_newline",
+      "token"
+    ],
+    "local_code": "def token_is_newline(token):\n    pass\n    return token[0] in NEWLINE",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "_typeshed.SupportsGetItem[builtins.int, typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "_typeshed.SupportsItemAccess[builtins.int, typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "builtins.tuple"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.statistics/Key/create_from/error",
+    "slot": [
+      "flake8.statistics",
+      "Key",
+      "create_from",
+      "error"
+    ],
+    "local_code": "def create_from(cls, error):\n    pass\n    return cls(filename=error.filename, code=error.code)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "flake8.statistics.Key"
+      },
+      {
+        "id": "c2",
+        "type": "flake8.style_guide.Violation"
+      },
+      {
+        "id": "c3",
+        "type": "flake8.style_guide.StyleGuide"
+      },
+      {
+        "id": "c4",
+        "type": "signal.itimer_error"
+      },
+      {
+        "id": "c5",
+        "type": "logging.LogRecord"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.statistics/Statistic/create_from/error",
+    "slot": [
+      "flake8.statistics",
+      "Statistic",
+      "create_from",
+      "error"
+    ],
+    "local_code": "def create_from(cls, error):\n    pass\n    return cls(error_code=error.code, filename=error.filename, message=error.text, count=0)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "flake8.style_guide.Violation"
+      },
+      {
+        "id": "c2",
+        "type": "flake8.statistics.Key"
+      },
+      {
+        "id": "c3",
+        "type": "flake8.style_guide.StyleGuide"
+      },
+      {
+        "id": "c4",
+        "type": "signal.itimer_error"
+      },
+      {
+        "id": "c5",
+        "type": "logging.LogRecord"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/DecisionEngine/__init__/options",
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "__init__",
+      "options"
+    ],
+    "local_code": "def __init__(self, options):\n    pass\n    self.cache = {}\n    self.selected = tuple(options.select)\n    self.extended_selected = tuple(sorted(options.extended_default_select, reverse=True))\n    self.enabled_extensions = tuple(options.enable_extensions)\n    self.all_selected = tuple(sorted(itertools.chain(self.selected, options.extend_select, self.enabled_extensions), reverse=True))\n    self.ignored = tuple(sorted(itertools.chain(options.ignore, options.extend_ignore), reverse=True))\n    self.using_default_ignore = set(self.ignored) == set(defaults.IGNORE).union(options.extended_default_ignore)\n    self.using_default_select = set(self.selected) == set(defaults.SELECT)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "flake8.options.manager.OptionManager"
+      },
+      {
+        "id": "c2",
+        "type": "importlib.metadata.EntryPoints"
+      },
+      {
+        "id": "c3",
+        "type": "pyflakes.checker.Checker"
+      },
+      {
+        "id": "c4",
+        "type": "flake8.plugins.pyflakes.FlakesChecker"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/DecisionEngine/_in_all_selected/code",
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "_in_all_selected",
+      "code"
+    ],
+    "local_code": "def _in_all_selected(self, code):\n    return bool(self.all_selected) and code.startswith(self.all_selected)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/DecisionEngine/_in_extended_selected/code",
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "_in_extended_selected",
+      "code"
+    ],
+    "local_code": "def _in_extended_selected(self, code):\n    return bool(self.extended_selected) and code.startswith(self.extended_selected)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/DecisionEngine/decision_for/code",
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "decision_for",
+      "code"
+    ],
+    "local_code": "def decision_for(self, code):\n    pass\n    decision = self.cache.get(code)\n    if decision is None:\n        decision = self.make_decision(code)\n        self.cache[code] = decision\n        LOG.debug('\"%s\" will be \"%s\"', code, decision)\n    return decision",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/DecisionEngine/make_decision/code",
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "make_decision",
+      "code"
+    ],
+    "local_code": "def make_decision(self, code):\n    pass\n    LOG.debug('Deciding if \"%s\" should be reported', code)\n    selected = self.was_selected(code)\n    ignored = self.was_ignored(code)\n    LOG.debug('The user configured \"%s\" to be \"%s\", \"%s\"', code, selected, ignored)\n    if (selected is Selected.Explicitly or selected is Selected.Implicitly) and ignored is Selected.Implicitly:\n        decision = Decision.Selected\n    elif selected is Selected.Explicitly and ignored is Ignored.Explicitly or (selected is Ignored.Implicitly and ignored is Selected.Implicitly):\n        decision = self.more_specific_decision_for(code)\n    elif selected is Ignored.Implicitly or ignored is Ignored.Explicitly:\n        decision = Decision.Ignored\n    return decision",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/DecisionEngine/was_ignored/code",
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "was_ignored",
+      "code"
+    ],
+    "local_code": "def was_ignored(self, code):\n    pass\n    if self.ignored and code.startswith(self.ignored):\n        return Ignored.Explicitly\n    return Selected.Implicitly",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/DecisionEngine/was_selected/code",
+    "slot": [
+      "flake8.style_guide",
+      "DecisionEngine",
+      "was_selected",
+      "code"
+    ],
+    "local_code": "def was_selected(self, code):\n    pass\n    if self._in_all_selected(code):\n        return Selected.Explicitly\n    if not self.all_selected and self._in_extended_selected(code):\n        return Selected.Implicitly\n    return Ignored.Implicitly",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuide/__init__/options",
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuide",
+      "__init__",
+      "options"
+    ],
+    "local_code": "def __init__(self, options, formatter, stats, filename=None, decider=None):\n    pass\n    self.options = options\n    self.formatter = formatter\n    self.stats = stats\n    self.decider = decider or DecisionEngine(options)\n    self.filename = filename\n    if self.filename:\n        self.filename = utils.normalize_path(self.filename)\n    self._parsed_diff = {}",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "flake8.options.manager.OptionManager"
+      },
+      {
+        "id": "c2",
+        "type": "importlib.metadata.EntryPoints"
+      },
+      {
+        "id": "c3",
+        "type": "pyflakes.checker.Checker"
+      },
+      {
+        "id": "c4",
+        "type": "flake8.plugins.pyflakes.FlakesChecker"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/StyleGuideManager/__init__/options",
+    "slot": [
+      "flake8.style_guide",
+      "StyleGuideManager",
+      "__init__",
+      "options"
+    ],
+    "local_code": "def __init__(self, options, formatter, decider=None):\n    pass\n    self.options = options\n    self.formatter = formatter\n    self.stats = statistics.Statistics()\n    self.decider = decider or DecisionEngine(options)\n    self.style_guides = []\n    self.default_style_guide = StyleGuide(options, formatter, self.stats, decider=decider)\n    self.style_guides = list(itertools.chain([self.default_style_guide], self.populate_style_guides_with(options)))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "flake8.options.manager.OptionManager"
+      },
+      {
+        "id": "c2",
+        "type": "importlib.metadata.EntryPoints"
+      },
+      {
+        "id": "c3",
+        "type": "pyflakes.checker.Checker"
+      },
+      {
+        "id": "c4",
+        "type": "flake8.plugins.pyflakes.FlakesChecker"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/Violation/is_in/diff",
+    "slot": [
+      "flake8.style_guide",
+      "Violation",
+      "is_in",
+      "diff"
+    ],
+    "local_code": "def is_in(self, diff):\n    pass\n    if not diff:\n        return True\n    line_numbers = diff.get(self.filename)\n    if not line_numbers:\n        return False\n    return self.line_number in line_numbers",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "platform._Processor"
+      },
+      {
+        "id": "c2",
+        "type": "multiprocessing.pool.ApplyResult"
+      },
+      {
+        "id": "c3",
+        "type": "importlib.metadata._meta.PackageMetadata"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Mapping[typing.Any, typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "multiprocessing.pool.MapResult"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/global/find_first_match/code_list",
+    "slot": [
+      "flake8.style_guide",
+      "global",
+      "find_first_match",
+      "code_list"
+    ],
+    "local_code": "def find_first_match(error_code, code_list):\n    startswith = error_code.startswith\n    for code in code_list:\n        if startswith(code):\n            break\n    else:\n        return None\n    return code",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.combinations[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.cycle[typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.permutations"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.count[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.pairwise[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/global/find_first_match/error_code",
+    "slot": [
+      "flake8.style_guide",
+      "global",
+      "find_first_match",
+      "error_code"
+    ],
+    "local_code": "def find_first_match(error_code, code_list):\n    startswith = error_code.startswith\n    for code in code_list:\n        if startswith(code):\n            break\n    else:\n        return None\n    return code",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/global/find_more_specific/ignored",
+    "slot": [
+      "flake8.style_guide",
+      "global",
+      "find_more_specific",
+      "ignored"
+    ],
+    "local_code": "def find_more_specific(selected, ignored):\n    if selected.startswith(ignored) and selected != ignored:\n        return Decision.Selected\n    return Decision.Ignored",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.style_guide/global/find_more_specific/selected",
+    "slot": [
+      "flake8.style_guide",
+      "global",
+      "find_more_specific",
+      "selected"
+    ],
+    "local_code": "def find_more_specific(selected, ignored):\n    if selected.startswith(ignored) and selected != ignored:\n        return Decision.Selected\n    return Decision.Ignored",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.utils/global/filenames_from/predicate",
+    "slot": [
+      "flake8.utils",
+      "global",
+      "filenames_from",
+      "predicate"
+    ],
+    "local_code": "def filenames_from(arg, predicate=None):\n    pass\n    if predicate is None:\n        predicate = _default_predicate\n    if predicate(arg):\n        return\n    if os.path.isdir(arg):\n        for root, sub_directories, files in os.walk(arg):\n            if predicate(root):\n                sub_directories[:] = []\n                continue\n            for directory in sub_directories:\n                joined = os.path.join(root, directory)\n                if predicate(joined):\n                    sub_directories.remove(directory)\n            for filename in files:\n                joined = os.path.join(root, filename)\n                if not predicate(joined):\n                    yield joined\n    else:\n        yield arg",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "weakref.ReferenceType"
+      },
+      {
+        "id": "c2",
+        "type": "operator.attrgetter"
+      },
+      {
+        "id": "c3",
+        "type": "typing.Callable[..., builtins.bool]"
+      },
+      {
+        "id": "c4",
+        "type": "operator.itemgetter"
+      },
+      {
+        "id": "c5",
+        "type": "functools.partial"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.utils/global/fnmatch/patterns",
+    "slot": [
+      "flake8.utils",
+      "global",
+      "fnmatch",
+      "patterns"
+    ],
+    "local_code": "def fnmatch(filename, patterns):\n    pass\n    if not patterns:\n        return True\n    return any((_fnmatch.fnmatch(filename, pattern) for pattern in patterns))",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.combinations[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.cycle[typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.permutations"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.count[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.pairwise[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.utils/global/is_using_stdin/paths",
+    "slot": [
+      "flake8.utils",
+      "global",
+      "is_using_stdin",
+      "paths"
+    ],
+    "local_code": "def is_using_stdin(paths):\n    pass\n    return '-' in paths",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Collection[builtins.str]"
+      },
+      {
+        "id": "c2",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c3",
+        "type": "collections._OrderedDictValuesView"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[builtins.str]"
+      },
+      {
+        "id": "c5",
+        "type": "importlib.metadata._meta.PackageMetadata"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.utils/global/matches_filename/logger",
+    "slot": [
+      "flake8.utils",
+      "global",
+      "matches_filename",
+      "logger"
+    ],
+    "local_code": "def matches_filename(path, patterns, log_message, logger):\n    pass\n    if not patterns:\n        return False\n    basename = os.path.basename(path)\n    if basename not in {'.', '..'} and fnmatch(basename, patterns):\n        logger.debug(log_message, {'path': basename, 'whether': ''})\n        return True\n    absolute_path = os.path.abspath(path)\n    match = fnmatch(absolute_path, patterns)\n    logger.debug(log_message, {'path': absolute_path, 'whether': '' if match else 'not '})\n    return match",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "logging.LoggerAdapter"
+      },
+      {
+        "id": "c2",
+        "type": "logging.Logger"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.utils/global/matches_filename/patterns",
+    "slot": [
+      "flake8.utils",
+      "global",
+      "matches_filename",
+      "patterns"
+    ],
+    "local_code": "def matches_filename(path, patterns, log_message, logger):\n    pass\n    if not patterns:\n        return False\n    basename = os.path.basename(path)\n    if basename not in {'.', '..'} and fnmatch(basename, patterns):\n        logger.debug(log_message, {'path': basename, 'whether': ''})\n        return True\n    absolute_path = os.path.abspath(path)\n    match = fnmatch(absolute_path, patterns)\n    logger.debug(log_message, {'path': absolute_path, 'whether': '' if match else 'not '})\n    return match",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "itertools.combinations[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "itertools.cycle[typing.Any]"
+      },
+      {
+        "id": "c3",
+        "type": "itertools.permutations"
+      },
+      {
+        "id": "c4",
+        "type": "itertools.count[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "itertools.pairwise[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.utils/global/normalize_path/path",
+    "slot": [
+      "flake8.utils",
+      "global",
+      "normalize_path",
+      "path"
+    ],
+    "local_code": "def normalize_path(path, parent=os.curdir):\n    pass\n    separator = os.path.sep\n    alternate_separator = os.path.altsep or ''\n    if separator in path or (alternate_separator and alternate_separator in path):\n        path = os.path.abspath(os.path.join(parent, path))\n    return path.rstrip(separator + alternate_separator)",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "typing.Collection[builtins.str]"
+      },
+      {
+        "id": "c2",
+        "type": "enum.Enum"
+      },
+      {
+        "id": "c3",
+        "type": "collections._OrderedDictValuesView"
+      },
+      {
+        "id": "c4",
+        "type": "typing.Sequence[builtins.str]"
+      },
+      {
+        "id": "c5",
+        "type": "importlib.metadata._meta.PackageMetadata"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.utils/global/normalize_paths/paths",
+    "slot": [
+      "flake8.utils",
+      "global",
+      "normalize_paths",
+      "paths"
+    ],
+    "local_code": "def normalize_paths(paths, parent=os.curdir):\n    pass\n    assert isinstance(paths, list), paths\n    return [normalize_path(p, parent) for p in paths]",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.list[typing.Any]"
+      },
+      {
+        "id": "c2",
+        "type": "functools._HashedSeq"
+      },
+      {
+        "id": "c3",
+        "type": "collections.UserList[typing.Any]"
+      },
+      {
+        "id": "c4",
+        "type": "collections.deque[typing.Any]"
+      },
+      {
+        "id": "c5",
+        "type": "typing.MutableSequence[typing.Any]"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.utils/global/parse_comma_separated_list/value",
+    "slot": [
+      "flake8.utils",
+      "global",
+      "parse_comma_separated_list",
+      "value"
+    ],
+    "local_code": "def parse_comma_separated_list(value, regexp=COMMA_SEPARATED_LIST_RE):\n    pass\n    assert isinstance(value, str), value\n    separated = regexp.split(value)\n    item_gen = (item.strip() for item in separated)\n    return [item for item in item_gen if item]",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.utils/global/parse_files_to_codes_mapping/value_",
+    "slot": [
+      "flake8.utils",
+      "global",
+      "parse_files_to_codes_mapping",
+      "value_"
+    ],
+    "local_code": "def parse_files_to_codes_mapping(value_):\n    pass\n    if not isinstance(value_, str):\n        value = '\\n'.join(value_)\n    else:\n        value = value_\n    ret = []\n    if not value.strip():\n        return ret\n\n    class State:\n        seen_sep = True\n        seen_colon = False\n        filenames = []\n        codes = []\n\n    def _reset():\n        if State.codes:\n            for filename in State.filenames:\n                ret.append((filename, State.codes))\n        State.seen_sep = True\n        State.seen_colon = False\n        State.filenames = []\n        State.codes = []\n\n    def _unexpected_token():\n        return exceptions.ExecutionError(f\"Expected `per-file-ignores` to be a mapping from file exclude patterns to ignore codes.\\n\\nConfigured `per-file-ignores` setting:\\n\\n{textwrap.indent(value.strip(), '    ')}\")\n    for token in _tokenize_files_to_codes_mapping(value):\n        if token.tp in {_COMMA, _WS}:\n            State.seen_sep = True\n        elif not State.seen_colon:\n            if token.tp == _COLON:\n                State.seen_colon = True\n                State.seen_sep = True\n            elif State.seen_sep and token.tp == _FILE:\n                State.filenames.append(token.src)\n                State.seen_sep = False\n            else:\n                raise _unexpected_token()\n        elif token.tp == _EOF:\n            _reset()\n        elif State.seen_sep and token.tp == _CODE:\n            State.codes.append(token.src)\n            State.seen_sep = False\n        elif State.seen_sep and token.tp == _FILE:\n            _reset()\n            State.filenames.append(token.src)\n            State.seen_sep = False\n        else:\n            raise _unexpected_token()\n    return ret",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  },
+  {
+    "slot_id": "flake8.utils/global/parse_unified_diff/diff",
+    "slot": [
+      "flake8.utils",
+      "global",
+      "parse_unified_diff",
+      "diff"
+    ],
+    "local_code": "def parse_unified_diff(diff=None):\n    pass\n    if diff is None:\n        diff = stdin_get_value()\n    number_of_rows = None\n    current_path = None\n    parsed_paths = collections.defaultdict(set)\n    for line in diff.splitlines():\n        if number_of_rows:\n            if not line or line[0] != '-':\n                number_of_rows -= 1\n            continue\n        if line[:3] == '+++':\n            current_path = line[4:].split('\\t', 1)[0]\n            if current_path[:2] == 'b/':\n                current_path = current_path[2:]\n            continue\n        hunk_match = DIFF_HUNK_REGEXP.match(line)\n        if hunk_match:\n            row, number_of_rows = (1 if not group else int(group) for group in hunk_match.groups())\n            assert current_path is not None\n            parsed_paths[current_path].update(range(row, row + number_of_rows))\n    return parsed_paths",
+    "caller_facts": [],
+    "candidates": [
+      {
+        "id": "c1",
+        "type": "builtins.str"
+      },
+      {
+        "id": "c2",
+        "type": "configparser._Line"
+      },
+      {
+        "id": "c3",
+        "type": "enum.StrEnum"
+      },
+      {
+        "id": "c4",
+        "type": "collections.UserString"
+      },
+      {
+        "id": "c5",
+        "type": "enum.EnumCheck"
+      }
+    ]
+  }
+]

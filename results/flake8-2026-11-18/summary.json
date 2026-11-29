@@ -1,0 +1,303 @@
+{
+  "flake8_version": "4.0.1",
+  "python": "3.13.5",
+  "dependency_versions": {
+    "flake8": "4.0.1",
+    "mccabe": "0.6.1",
+    "pycodestyle": "2.8.0",
+    "pyflakes": "2.4.0",
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "ordered-set": "4.1.0",
+    "pandas": "3.1.1",
+    "python-dateutil": "4.0.0",
+    "scipy": "1.18.1",
+    "typeshed-client": "2.15.0",
+    "typing-extensions": "4.16.0",
+    "tzdata": "2026.6"
+  },
+  "quac_file_sha256": {
+    "main.py": "5ffabb5979cbe11fcc73400e88683f167609c96730c6c58e650ffc08c03b9b97",
+    "type_inference.py": "da5abd79d8d7a8467b4f94dd16f98f2327803eaf0d8caab6556557662dd5346d",
+    "typeshed_client_ex/stdlib/argparse.pyi": "b4f9c8f9f9f4acbfa36b434370d3b27e16046dc7179d26b9c6fe14d5b71c9d89"
+  },
+  "source_checksums": {
+    "flake8/__init__.py": "265a591ec2587d99cbac84f10249d31413b04da19fefb918ec92002ef805a00d",
+    "flake8/_compat.py": "b6caa2bfede12f17ff8332fba418622a3e10bce654cb8bff16c544a0ca662a42",
+    "flake8/api/__init__.py": "fb012ce7714c6ae24e0bd29e3012bb06b9a514993cec81121aa32b2b4aff6e80",
+    "flake8/api/legacy.py": "b5a46ada9b96863ad4a3a196799aad01cbc43a3181e1d11bc6090a8c40b16fc2",
+    "flake8/checker.py": "2c709d380b57108e5481250ebe000501551d40df58e0799f35f06e94197b6158",
+    "flake8/defaults.py": "6b109c9e2446b1ac350d34a988d52dd9f79d3350c90bc2596c3d217e2b727865",
+    "flake8/exceptions.py": "ed1bbca07300332686751f90e04372319c355afe1c5523ebee605c539da6bd87",
+    "flake8/formatting/__init__.py": "75e3bcc55f2d3a4dfe55edc92ec905270fb6c35271ba0cc300ce24b55b195033",
+    "flake8/formatting/base.py": "d741238396b4a3d0cd1bd7f39cab8cd369c29b0603bcabb0c0129124088d814d",
+    "flake8/formatting/default.py": "9286a20a123afec22081807917dbec614fca288085911feef592f266de196479",
+    "flake8/main/__init__.py": "fead747862109c57ecfbfa22429d36e1dab7a0ce40ca55c7ba1f8df27d05e1f6",
+    "flake8/main/application.py": "3e78942b5859d0c344c48fddbff938862c7166470f3480735009163817c4c7d4",
+    "flake8/main/cli.py": "436c438552d18b15c772ab39695140a29afcf4f30614350c81b198f0570605d7",
+    "flake8/main/debug.py": "d91f56c31e13bea386c05cb51c1f9335c4c00f3cf75d3a5641a3f7abd856b234",
+    "flake8/main/options.py": "587516790427be78854b41b451d6e75783ccbde73c1a1a0f577291173f3d203a",
+    "flake8/options/__init__.py": "d081d233fe02bf79dfe4e057d497a950184eb4f61d568afae8037d1d4ac6e598",
+    "flake8/options/aggregator.py": "bf02f8ae84e464de01abf10f10b11b4d0945b097fad3b0b7115c9347ee021df0",
+    "flake8/options/config.py": "52102c7bf9c3ffc184b46ca831eae074c555b4d295820510aac842171dc4a3ba",
+    "flake8/options/manager.py": "3e89dce7ebebb5e6da484e7d29cdbd8740f9e7f69607ae77efde01b4ff47efee",
+    "flake8/plugins/__init__.py": "fe2bae6686add79d2e3b506310ebba4b6fed877ad2ed458c9767916ceee26267",
+    "flake8/plugins/manager.py": "3b98347d281edcdd229b9141e437e00dc2f703eb483a5b8f92ceece096497b2f",
+    "flake8/plugins/pyflakes.py": "b5154f13a3c371d2d7c08a636e4b3701e4486b0be5d0ca50add06d82bc48ab32",
+    "flake8/processor.py": "da1ae679d2fa6d6d4ddf49806361ef58f4971cb61674dd0c26d770173ca42b49",
+    "flake8/statistics.py": "74d18743afdfa6f49b55eb8636f3004b595e5e93985d7102688235c26cd2de74",
+    "flake8/style_guide.py": "fd6029fbe0edcaed746c447b95df66ae8986b4e6c7b7cb4b02ed0bc998f954d0",
+    "flake8/utils.py": "fd3fb783f0a14d9a9956a9609ec572d6461077c0bbcd601679634dd5799694c5"
+  },
+  "quac_total_slots": 558,
+  "native_and_instrumented_differences": [
+    {
+      "slot": [
+        "flake8.processor",
+        "global",
+        "is_multiline_string",
+        "token"
+      ],
+      "native": [
+        "_typeshed.SupportsGetItem[builtins.int, enum.Enum]"
+      ],
+      "instrumented": [
+        "_typeshed.SupportsGetItem[builtins.int, typing.Collection[builtins.str]]"
+      ]
+    },
+    {
+      "slot": [
+        "flake8.processor",
+        "FileProcessor",
+        "update_checker_state_for",
+        "plugin"
+      ],
+      "native": [
+        "_typeshed.SupportsGetItem[builtins.str, enum.Enum]"
+      ],
+      "instrumented": [
+        "_typeshed.SupportsGetItem[builtins.str, typing.Collection[builtins.str]]"
+      ]
+    },
+    {
+      "slot": [
+        "flake8.utils",
+        "global",
+        "is_using_stdin",
+        "paths"
+      ],
+      "native": [
+        "enum.Enum"
+      ],
+      "instrumented": [
+        "typing.Collection[builtins.str]"
+      ]
+    },
+    {
+      "slot": [
+        "flake8.utils",
+        "global",
+        "fnmatch",
+        "patterns"
+      ],
+      "native": [
+        "collections._deque_iterator"
+      ],
+      "instrumented": [
+        "itertools.combinations[typing.Any]"
+      ]
+    },
+    {
+      "slot": [
+        "flake8.utils",
+        "global",
+        "matches_filename",
+        "patterns"
+      ],
+      "native": [
+        "collections._deque_iterator"
+      ],
+      "instrumented": [
+        "itertools.combinations[typing.Any]"
+      ]
+    },
+    {
+      "slot": [
+        "flake8.style_guide",
+        "global",
+        "find_first_match",
+        "code_list"
+      ],
+      "native": [
+        "collections._deque_iterator"
+      ],
+      "instrumented": [
+        "itertools.combinations[typing.Any]"
+      ]
+    },
+    {
+      "slot": [
+        "flake8.checker",
+        "global",
+        "find_offset",
+        "mapping"
+      ],
+      "native": [
+        "collections._deque_iterator"
+      ],
+      "instrumented": [
+        "itertools.combinations[_typeshed.SupportsGetItem[builtins.int, builtins.int]]"
+      ]
+    },
+    {
+      "slot": [
+        "flake8.checker",
+        "Manager",
+        "_handle_results",
+        "results"
+      ],
+      "native": [
+        "collections._deque_iterator"
+      ],
+      "instrumented": [
+        "itertools.combinations[builtins.tuple[typing.Any, typing.Any, typing.Any, typing.Any, typing.Any]]"
+      ]
+    },
+    {
+      "slot": [
+        "flake8.options.manager",
+        "OptionManager",
+        "remove_from_default_ignore",
+        "error_codes"
+      ],
+      "native": [
+        "collections._deque_iterator"
+      ],
+      "instrumented": [
+        "itertools.combinations[typing.Any]"
+      ]
+    },
+    {
+      "slot": [
+        "flake8.plugins.manager",
+        "PluginManager",
+        "_load_local_plugins",
+        "local_plugins"
+      ],
+      "native": [
+        "collections._deque_iterator"
+      ],
+      "instrumented": [
+        "itertools.combinations[builtins.str]"
+      ]
+    },
+    {
+      "slot": [
+        "flake8.formatting.base",
+        "BaseFormatter",
+        "show_benchmarks",
+        "benchmarks"
+      ],
+      "native": [
+        "collections._deque_iterator"
+      ],
+      "instrumented": [
+        "itertools.combinations[builtins.tuple[typing.Any, builtins.int]]"
+      ]
+    }
+  ],
+  "native_exact_top1": 37,
+  "reconstructed_rank1_disagreements": [],
+  "excluded_annotations": {
+    "trivial_annotation": 5
+  },
+  "api_requests": 0,
+  "score_ratio_threshold": 0.9,
+  "all_parameters": {
+    "scored_parameters": 197,
+    "parameters_with_candidates": 97,
+    "parameters_with_multiple_candidates": 64,
+    "full_types": {
+      "denominator": 197,
+      "top1": 37,
+      "top5": 43,
+      "wrong_top1_correct_at_ranks_2_to_5": 6,
+      "rescued_by_rank": {
+        "2": 4,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      }
+    },
+    "outer_classes": {
+      "denominator": 150,
+      "top1": 38,
+      "top5": 51,
+      "wrong_top1_correct_at_ranks_2_to_5": 13,
+      "rescued_by_rank": {
+        "2": 4,
+        "3": 2,
+        "4": 1,
+        "5": 6
+      }
+    }
+  },
+  "parameters_with_multiple_candidates": {
+    "scored_parameters": 64,
+    "parameters_with_candidates": 64,
+    "parameters_with_multiple_candidates": 64,
+    "full_types": {
+      "denominator": 64,
+      "top1": 20,
+      "top5": 26,
+      "wrong_top1_correct_at_ranks_2_to_5": 6,
+      "rescued_by_rank": {
+        "2": 4,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      }
+    },
+    "outer_classes": {
+      "denominator": 51,
+      "top1": 20,
+      "top5": 33,
+      "wrong_top1_correct_at_ranks_2_to_5": 13,
+      "rescued_by_rank": {
+        "2": 4,
+        "3": 2,
+        "4": 1,
+        "5": 6
+      }
+    }
+  },
+  "ambiguous_parameters": {
+    "scored_parameters": 46,
+    "parameters_with_candidates": 46,
+    "parameters_with_multiple_candidates": 46,
+    "full_types": {
+      "denominator": 46,
+      "top1": 16,
+      "top5": 18,
+      "wrong_top1_correct_at_ranks_2_to_5": 2,
+      "rescued_by_rank": {
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      }
+    },
+    "outer_classes": {
+      "denominator": 37,
+      "top1": 16,
+      "top5": 24,
+      "wrong_top1_correct_at_ranks_2_to_5": 8,
+      "rescued_by_rank": {
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 6
+      }
+    }
+  }
+}

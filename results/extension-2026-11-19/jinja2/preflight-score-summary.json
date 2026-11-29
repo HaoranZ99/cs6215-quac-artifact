@@ -1,0 +1,55 @@
+{
+  "dataset": "jinja2",
+  "module": "jinja2",
+  "version": "3.1.2",
+  "verification": "local_abstention_replay",
+  "api_requests": 0,
+  "collection_sha256": {
+    "manifest.json": "bfcc8216d24929012a84c6ec12703603a3c995e4815afb692df42259566001a3",
+    "native.json": "3cec8a5eebb3bb2a5b230defa414d0d67ba9006761e28881c978480296b981fd",
+    "instrumented.json": "2db26b3ad54716e296c0741a6dd4c908ac9db11e70f6b1fe6c93eecb2bd17de7",
+    "candidates.json": "2bd8840b40de95ab5fa75b58eb63895b0a4f288bd3da0c74e084cfac2edbfb14"
+  },
+  "scores": {
+    "scored": 978,
+    "eligible": 320,
+    "recoverable": 35,
+    "at_risk": 81,
+    "eligible_without_exact_candidate": 204,
+    "arms": {
+      "baseline": {
+        "exact": 194,
+        "with_prediction": 522,
+        "eligible_exact": 81
+      },
+      "static": {
+        "exact": 194,
+        "with_prediction": 522,
+        "eligible_exact": 81
+      },
+      "hybrid": {
+        "exact": 194,
+        "with_prediction": 522,
+        "eligible_exact": 81
+      }
+    },
+    "eligible_status_counts": {
+      "abstained": 320
+    },
+    "static_vs_baseline": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "hybrid_vs_static": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "hybrid_vs_baseline": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    }
+  }
+}

@@ -1,0 +1,591 @@
+{
+  "project": "click",
+  "version": "8.1.6",
+  "python": "3.13.5",
+  "source_checksums": {
+    "click/__init__.py": "f3914fc6d3c82373d042623ef82fcb10e7a554e97f4fac3ddf9bd50c6f891b60",
+    "click/_compat.py": "2062a1fc9e5075f2842e2b6745f4c61e779e8d6c680b0fcd5fdb5f31b75c837c",
+    "click/_termui_impl.py": "ddd158bf8e38e4dc3eac5bd939304c04f6300756f19e6364f43bba0e6fe80525",
+    "click/_textwrap.py": "d747d0eb839c05432e2bb985be1f37eb7feea0ec4f95122d64198acd12438286",
+    "click/core.py": "8faa045ad1a01a76bc25aac3e96c615e6367c4b9df463c178256c173ef23afb5",
+    "click/decorators.py": "f9995b198815fa823c8ebfe81f8469b8bd4f152fb94267ae100b0b0c0620c6dc",
+    "click/exceptions.py": "7f244e3bee3b1d61438eddaaba9a3b037277d9596933ea2f2677e8c2ef762b7b",
+    "click/formatting.py": "16b7f4fb95b7dfe968c98fe2f6aaf05d1f3e4939d6de6e60bf2c4b554772c729",
+    "click/globals.py": "4cffaa33cf124f373b7f5dbb877e530ffbfddb41607ce0f6130cea034a04f175",
+    "click/parser.py": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+    "click/shell_completion.py": "6b30f1a990154ba4914c5eda945085a0231a9b783923268c50ef8fa0e4f88a66",
+    "click/termui.py": "1fb43c16998f7a5849da8bce85f09186332d0a93728c55ebc8030b64e0eab1d7",
+    "click/testing.py": "d50778912e5bb9c9f586c34846bc9dd16b5332e0a9900f7782b916c53f0f3ac5",
+    "click/types.py": "4d9bf3de12af073b5ff87a5ad9e9ce98fe1ece748f2f38a38e28396ffd173311",
+    "click/utils.py": "d78efa51db94358e9478f194e26d7cbb35472edd6c28cd8f3f7c96b1085b22d3"
+  },
+  "masked_checksums": {
+    "click/__init__.py": "5a6aa9b50309feb82cea0e16591673660ed7c03bcf96bb07205d9e0b7846d7be",
+    "click/_compat.py": "02de188ad89705cb42162bb191c3ab1933eec51062645d9e4ccc57a09bb7d398",
+    "click/_termui_impl.py": "40e8d74cf7662257d7af3f05ed123eab2ae1b6ce302af23837c1131436954de0",
+    "click/_textwrap.py": "eba3dafdc3bf8eefc55de5eb3ea4e783bf13d19856f99a0368be49bccde043ab",
+    "click/core.py": "9f641252a2f4f7cd768c93dde505ecf926a271d111d99455f7cfaf4a1b318daf",
+    "click/decorators.py": "119dfa802296802935b285a6d9287b28d8bc451160556b0493c416e185ca6c82",
+    "click/exceptions.py": "d1c5fb4ca5bd819ec961ce1031d29fb719ae682ebea168a9dd09bbbf1a3b5eee",
+    "click/formatting.py": "7967625becc2464d62eb1be5a30b7fd9a2ced4ad8962eacbfca27ac964cbd4ca",
+    "click/globals.py": "6359fda853837847121528b74f4a4bb28d335d24adfa404f5b34a9ceef84d252",
+    "click/parser.py": "29cef9650ee9f2ab3458a94d06405148d34ec5a20d8396924cdaf040f3ad5000",
+    "click/shell_completion.py": "4c2ea46833a46523618d8a242f7c7bd9482f044a3346af1c334ab514aac694ec",
+    "click/termui.py": "2c256d91a643e0efa197f74d2c1d8a3dd600b73d42197b926ad0a651ec5fad38",
+    "click/testing.py": "b818833eb559ac7570c2c50d7b2b250a67ae559c33fdf33cacf090dbec5f80c7",
+    "click/types.py": "bc143f04bfc27b073919e512792b7b4df919fb9a3721d5ef5bdbbf93293ca484",
+    "click/utils.py": "e5d5f4160f938572738d6256c3b95b6e73e7798c87e7ac21afb73bd2ff1dd1f8"
+  },
+  "quac_checksums": {
+    "quac/main.py": "5ffabb5979cbe11fcc73400e88683f167609c96730c6c58e650ffc08c03b9b97",
+    "quac/type_inference.py": "da5abd79d8d7a8467b4f94dd16f98f2327803eaf0d8caab6556557662dd5346d"
+  },
+  "platform_exclusions": [
+    "click/_winconsole.py"
+  ],
+  "duplicate_scopes": [
+    {
+      "scope": [
+        "click.core",
+        "Context",
+        "lookup_default"
+      ],
+      "file": "click/core.py",
+      "line": 647,
+      "annotated_parameters": [
+        "name",
+        "call"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Context",
+        "lookup_default"
+      ],
+      "file": "click/core.py",
+      "line": 653,
+      "annotated_parameters": [
+        "name",
+        "call"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Context",
+        "lookup_default"
+      ],
+      "file": "click/core.py",
+      "line": 658,
+      "annotated_parameters": [
+        "name",
+        "call"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Context",
+        "invoke"
+      ],
+      "file": "click/core.py",
+      "line": 715,
+      "annotated_parameters": [
+        "__callback",
+        "args",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Context",
+        "invoke"
+      ],
+      "file": "click/core.py",
+      "line": 724,
+      "annotated_parameters": [
+        "__callback",
+        "args",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Context",
+        "invoke"
+      ],
+      "file": "click/core.py",
+      "line": 732,
+      "annotated_parameters": [
+        "__callback",
+        "args",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "BaseCommand",
+        "main"
+      ],
+      "file": "click/core.py",
+      "line": 989,
+      "annotated_parameters": [
+        "args",
+        "prog_name",
+        "complete_var",
+        "standalone_mode",
+        "extra"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "BaseCommand",
+        "main"
+      ],
+      "file": "click/core.py",
+      "line": 1000,
+      "annotated_parameters": [
+        "args",
+        "prog_name",
+        "complete_var",
+        "standalone_mode",
+        "extra"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "BaseCommand",
+        "main"
+      ],
+      "file": "click/core.py",
+      "line": 1010,
+      "annotated_parameters": [
+        "args",
+        "prog_name",
+        "complete_var",
+        "standalone_mode",
+        "windows_expand_args",
+        "extra"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Group",
+        "command"
+      ],
+      "file": "click/core.py",
+      "line": 1846,
+      "annotated_parameters": [
+        "__func"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Group",
+        "command"
+      ],
+      "file": "click/core.py",
+      "line": 1850,
+      "annotated_parameters": [
+        "args",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Group",
+        "command"
+      ],
+      "file": "click/core.py",
+      "line": 1855,
+      "annotated_parameters": [
+        "args",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Group",
+        "group"
+      ],
+      "file": "click/core.py",
+      "line": 1897,
+      "annotated_parameters": [
+        "__func"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Group",
+        "group"
+      ],
+      "file": "click/core.py",
+      "line": 1901,
+      "annotated_parameters": [
+        "args",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Group",
+        "group"
+      ],
+      "file": "click/core.py",
+      "line": 1906,
+      "annotated_parameters": [
+        "args",
+        "kwargs"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Parameter",
+        "get_default"
+      ],
+      "file": "click/core.py",
+      "line": 2228,
+      "annotated_parameters": [
+        "ctx",
+        "call"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Parameter",
+        "get_default"
+      ],
+      "file": "click/core.py",
+      "line": 2234,
+      "annotated_parameters": [
+        "ctx",
+        "call"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Parameter",
+        "get_default"
+      ],
+      "file": "click/core.py",
+      "line": 2239,
+      "annotated_parameters": [
+        "ctx",
+        "call"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Option",
+        "get_default"
+      ],
+      "file": "click/core.py",
+      "line": 2843,
+      "annotated_parameters": [
+        "ctx",
+        "call"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Option",
+        "get_default"
+      ],
+      "file": "click/core.py",
+      "line": 2849,
+      "annotated_parameters": [
+        "ctx",
+        "call"
+      ]
+    },
+    {
+      "scope": [
+        "click.core",
+        "Option",
+        "get_default"
+      ],
+      "file": "click/core.py",
+      "line": 2854,
+      "annotated_parameters": [
+        "ctx",
+        "call"
+      ]
+    },
+    {
+      "scope": [
+        "click.decorators",
+        "global",
+        "command"
+      ],
+      "file": "click/decorators.py",
+      "line": 137,
+      "annotated_parameters": [
+        "name"
+      ]
+    },
+    {
+      "scope": [
+        "click.decorators",
+        "global",
+        "command"
+      ],
+      "file": "click/decorators.py",
+      "line": 144,
+      "annotated_parameters": [
+        "name",
+        "cls",
+        "attrs"
+      ]
+    },
+    {
+      "scope": [
+        "click.decorators",
+        "global",
+        "command"
+      ],
+      "file": "click/decorators.py",
+      "line": 154,
+      "annotated_parameters": [
+        "name",
+        "cls",
+        "attrs"
+      ]
+    },
+    {
+      "scope": [
+        "click.decorators",
+        "global",
+        "command"
+      ],
+      "file": "click/decorators.py",
+      "line": 165,
+      "annotated_parameters": [
+        "name",
+        "cls",
+        "attrs"
+      ]
+    },
+    {
+      "scope": [
+        "click.decorators",
+        "global",
+        "command"
+      ],
+      "file": "click/decorators.py",
+      "line": 171,
+      "annotated_parameters": [
+        "name",
+        "cls",
+        "attrs"
+      ]
+    },
+    {
+      "scope": [
+        "click.decorators",
+        "global",
+        "group"
+      ],
+      "file": "click/decorators.py",
+      "line": 258,
+      "annotated_parameters": [
+        "name"
+      ]
+    },
+    {
+      "scope": [
+        "click.decorators",
+        "global",
+        "group"
+      ],
+      "file": "click/decorators.py",
+      "line": 265,
+      "annotated_parameters": [
+        "name",
+        "cls",
+        "attrs"
+      ]
+    },
+    {
+      "scope": [
+        "click.decorators",
+        "global",
+        "group"
+      ],
+      "file": "click/decorators.py",
+      "line": 275,
+      "annotated_parameters": [
+        "name",
+        "cls",
+        "attrs"
+      ]
+    },
+    {
+      "scope": [
+        "click.decorators",
+        "global",
+        "group"
+      ],
+      "file": "click/decorators.py",
+      "line": 286,
+      "annotated_parameters": [
+        "name",
+        "cls",
+        "attrs"
+      ]
+    },
+    {
+      "scope": [
+        "click.decorators",
+        "global",
+        "group"
+      ],
+      "file": "click/decorators.py",
+      "line": 292,
+      "annotated_parameters": [
+        "name",
+        "cls",
+        "attrs"
+      ]
+    },
+    {
+      "scope": [
+        "click.globals",
+        "global",
+        "get_current_context"
+      ],
+      "file": "click/globals.py",
+      "line": 12,
+      "annotated_parameters": [
+        "silent"
+      ]
+    },
+    {
+      "scope": [
+        "click.globals",
+        "global",
+        "get_current_context"
+      ],
+      "file": "click/globals.py",
+      "line": 17,
+      "annotated_parameters": [
+        "silent"
+      ]
+    },
+    {
+      "scope": [
+        "click.globals",
+        "global",
+        "get_current_context"
+      ],
+      "file": "click/globals.py",
+      "line": 21,
+      "annotated_parameters": [
+        "silent"
+      ]
+    }
+  ],
+  "failed_module_imports": [],
+  "source_dependency_exports": {},
+  "quac_total_slots": 1208,
+  "native_and_instrumented_differences": 16,
+  "native_exact_top1": 184,
+  "reconstructed_rank1_disagreements": [],
+  "reference_exclusions": {
+    "trivial_annotation": 46,
+    "failed_module_import": 0,
+    "nonunique_parameter_identities": 28
+  },
+  "all_parameters": {
+    "scored_parameters": 709,
+    "parameters_with_candidates": 384,
+    "parameters_with_multiple_candidates": 161,
+    "full_types": {
+      "denominator": 709,
+      "top1": 184,
+      "top5": 197,
+      "wrong_top1_correct_at_ranks_2_to_5": 13,
+      "rescued_by_rank": {
+        "2": 11,
+        "3": 2,
+        "4": 0,
+        "5": 0
+      }
+    },
+    "outer_classes": {
+      "denominator": 447,
+      "top1": 194,
+      "top5": 214,
+      "wrong_top1_correct_at_ranks_2_to_5": 20,
+      "rescued_by_rank": {
+        "2": 13,
+        "3": 6,
+        "4": 0,
+        "5": 1
+      }
+    }
+  },
+  "multiple_candidate_parameters": {
+    "scored_parameters": 161,
+    "parameters_with_candidates": 161,
+    "parameters_with_multiple_candidates": 161,
+    "full_types": {
+      "denominator": 161,
+      "top1": 30,
+      "top5": 43,
+      "wrong_top1_correct_at_ranks_2_to_5": 13,
+      "rescued_by_rank": {
+        "2": 11,
+        "3": 2,
+        "4": 0,
+        "5": 0
+      }
+    },
+    "outer_classes": {
+      "denominator": 106,
+      "top1": 36,
+      "top5": 56,
+      "wrong_top1_correct_at_ranks_2_to_5": 20,
+      "rescued_by_rank": {
+        "2": 13,
+        "3": 6,
+        "4": 0,
+        "5": 1
+      }
+    }
+  },
+  "static_rules": {
+    "baseline_exact": 184,
+    "static_exact": 185,
+    "gate_positions": 161,
+    "rules_changed_rank": 1,
+    "repairs": 1,
+    "regressions": 0,
+    "top5_opportunities": 13,
+    "remaining_top5_opportunities": 12,
+    "model_eligible_after_rules": 160,
+    "model_opportunities_after_rules": 12,
+    "constructor_evidence": 1,
+    "usage_rejected_a_candidate": 1,
+    "usage_known_for_a_candidate": 1,
+    "decisions_unresolved": 160,
+    "decisions_local_usage": 1
+  },
+  "api_requests": 0
+}

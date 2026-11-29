@@ -1,0 +1,47 @@
+{
+  "dataset": "urllib3",
+  "version": "2.0.4",
+  "verification": "local_abstention_replay",
+  "scores": {
+    "scored": 534,
+    "eligible": 140,
+    "recoverable": 4,
+    "at_risk": 42,
+    "eligible_without_exact_candidate": 94,
+    "arms": {
+      "baseline": {
+        "exact": 115,
+        "with_prediction": 268,
+        "eligible_exact": 42
+      },
+      "static": {
+        "exact": 115,
+        "with_prediction": 268,
+        "eligible_exact": 42
+      },
+      "hybrid": {
+        "exact": 115,
+        "with_prediction": 268,
+        "eligible_exact": 42
+      }
+    },
+    "eligible_status_counts": {
+      "abstained": 140
+    },
+    "static_vs_baseline": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "hybrid_vs_static": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "hybrid_vs_baseline": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    }
+  }
+}

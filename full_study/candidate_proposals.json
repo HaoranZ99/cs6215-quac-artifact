@@ -1,0 +1,621 @@
+{
+  "schema": 1,
+  "projects": {
+    "click": {
+      "click.core/Group/__init__/commands": {
+        "type": "None | abc.Sequence",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 1827,
+            "code": "commands is None"
+          },
+          {
+            "line": 1829,
+            "code": "isinstance(commands, abc.Sequence)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "click.termui/global/_interpret_color/color": {
+        "type": "int | list | tuple",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 452,
+            "code": "isinstance(color, int)"
+          },
+          {
+            "line": 455,
+            "code": "isinstance(color, (tuple, list))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "click.testing/global/make_input_stream/input": {
+        "type": "None | str",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 93,
+            "code": "input is None"
+          },
+          {
+            "line": 95,
+            "code": "isinstance(input, str)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      }
+    },
+    "flake8": {},
+    "flask": {},
+    "ipython": {
+      "IPython.terminal.shortcuts.filters/global/eval_node/node": {
+        "type": "None | ast.Expression",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 287,
+            "code": "node is None"
+          },
+          {
+            "line": 289,
+            "code": "isinstance(node, ast.Expression)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      }
+    },
+    "jinja2": {
+      "jinja2.environment/Environment/get_or_select_template/template_name_or_list": {
+        "type": "Template | Undefined | str",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 1080,
+            "code": "isinstance(template_name_or_list, (str, Undefined))"
+          },
+          {
+            "line": 1082,
+            "code": "isinstance(template_name_or_list, Template)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "jinja2.filters/global/_prepare_attribute_parts/attr": {
+        "type": "None | str",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 127,
+            "code": "attr is None"
+          },
+          {
+            "line": 130,
+            "code": "isinstance(attr, str)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      }
+    },
+    "pre_commit": {},
+    "pylint": {
+      "pylint.checkers.classes.special_methods_checker/SpecialMethodsChecker/_is_iterator/node": {
+        "type": "bases.Generator | bases.Instance | nodes.ClassDef | nodes.ComprehensionScope",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 299,
+            "code": "isinstance(node, bases.Generator)"
+          },
+          {
+            "line": 302,
+            "code": "isinstance(node, nodes.ComprehensionScope)"
+          },
+          {
+            "line": 306,
+            "code": "isinstance(node, bases.Instance)"
+          },
+          {
+            "line": 312,
+            "code": "isinstance(node, nodes.ClassDef)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.exceptions/global/_annotated_unpack_infer/stmt": {
+        "type": "nodes.List | nodes.Tuple",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 46,
+            "code": "isinstance(stmt, (nodes.List, nodes.Tuple))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.refactoring.refactoring_checker/ConsiderUsingWithStack/get_stack_for_frame/frame": {
+        "type": "nodes.ClassDef | nodes.FunctionDef",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 220,
+            "code": "isinstance(frame, nodes.FunctionDef)"
+          },
+          {
+            "line": 222,
+            "code": "isinstance(frame, nodes.ClassDef)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.refactoring.refactoring_checker/RefactoringChecker/_get_start_value/node": {
+        "type": "nodes.Const | nodes.UnaryOp",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 2368,
+            "code": "isinstance(node, nodes.UnaryOp)"
+          },
+          {
+            "line": 2370,
+            "code": "isinstance(node, nodes.Const)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.stdlib/StdlibChecker/_check_invalid_envvar_value/call_arg": {
+        "type": "None | util.UninferableBase",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 808,
+            "code": "call_arg is None or isinstance(call_arg, util.UninferableBase)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.typecheck/global/_emit_no_member/owner": {
+        "type": "astroid.Instance | nodes.ClassDef",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 458,
+            "code": "isinstance(owner, (astroid.Instance, nodes.ClassDef))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.typecheck/global/_determine_callable/callable_obj": {
+        "type": "bases.BoundMethod | bases.UnboundMethod | nodes.ClassDef | nodes.FunctionDef | nodes.Lambda",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 619,
+            "code": "isinstance(callable_obj, bases.BoundMethod)"
+          },
+          {
+            "line": 622,
+            "code": "isinstance(callable_obj, bases.UnboundMethod)"
+          },
+          {
+            "line": 624,
+            "code": "isinstance(callable_obj, nodes.FunctionDef)"
+          },
+          {
+            "line": 626,
+            "code": "isinstance(callable_obj, nodes.Lambda)"
+          },
+          {
+            "line": 628,
+            "code": "isinstance(callable_obj, nodes.ClassDef)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.utils/global/get_all_elements/node": {
+        "type": "nodes.List | nodes.Tuple",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 267,
+            "code": "isinstance(node, (nodes.Tuple, nodes.List))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.utils/global/find_inferred_fn_from_register/node": {
+        "type": "nodes.Attribute | nodes.Call",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 1511,
+            "code": "isinstance(node, nodes.Call)"
+          },
+          {
+            "line": 1513,
+            "code": "isinstance(node, nodes.Attribute)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.utils/global/is_typing_member/node": {
+        "type": "nodes.Attribute | nodes.Name",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 2017,
+            "code": "isinstance(node, nodes.Name)"
+          },
+          {
+            "line": 2028,
+            "code": "isinstance(node, nodes.Attribute)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.utils/global/find_assigned_names_recursive/target": {
+        "type": "nodes.AssignName | nodes.BaseContainer",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 2050,
+            "code": "isinstance(target, nodes.AssignName)"
+          },
+          {
+            "line": 2053,
+            "code": "isinstance(target, nodes.BaseContainer)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.utils/global/has_starred_node_recursive/node": {
+        "type": "nodes.Comprehension | nodes.For | nodes.Set | nodes.Starred",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 2062,
+            "code": "isinstance(node, nodes.Starred)"
+          },
+          {
+            "line": 2064,
+            "code": "isinstance(node, nodes.Set)"
+          },
+          {
+            "line": 2067,
+            "code": "isinstance(node, (nodes.For, nodes.Comprehension))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.utils/global/not_condition_as_string/test_node": {
+        "type": "nodes.BoolOp | nodes.Compare | nodes.UnaryOp",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 2292,
+            "code": "isinstance(test_node, nodes.UnaryOp)"
+          },
+          {
+            "line": 2294,
+            "code": "isinstance(test_node, nodes.BoolOp)"
+          },
+          {
+            "line": 2296,
+            "code": "isinstance(test_node, nodes.Compare)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.variables/NamesConsumer/_exhaustively_define_name_raise_or_return/node": {
+        "type": "nodes.TryExcept | nodes.TryFinally | nodes.With",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 725,
+            "code": "isinstance(node, (nodes.TryExcept, nodes.TryFinally))"
+          },
+          {
+            "line": 737,
+            "code": "isinstance(node, nodes.With)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.variables/NamesConsumer/_defines_name_raises_or_returns/node": {
+        "type": "nodes.Assert | nodes.Raise | nodes.Return",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 902,
+            "code": "isinstance(node, (nodes.Raise, nodes.Assert, nodes.Return))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.variables/VariablesChecker/_maybe_used_and_assigned_at_once/defstmt": {
+        "type": "nodes.IfExp | nodes.Match",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 2249,
+            "code": "isinstance(defstmt, nodes.Match)"
+          },
+          {
+            "line": 2251,
+            "code": "isinstance(defstmt, nodes.IfExp)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.variables/VariablesChecker/_check_is_unused/stmt": {
+        "type": "nodes.Global | nodes.Import | nodes.ImportFrom",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 2589,
+            "code": "isinstance(stmt, (nodes.Global, nodes.Import, nodes.ImportFrom))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.checkers.variables/VariablesChecker/_store_type_annotation_node/type_annotation": {
+        "type": "nodes.Attribute | nodes.Name",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 2812,
+            "code": "isinstance(type_annotation, nodes.Name)"
+          },
+          {
+            "line": 2816,
+            "code": "isinstance(type_annotation, nodes.Attribute)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.config.callback_actions/_ExtendAction/__call__/values": {
+        "type": "list | tuple",
+        "rule": "explicit_assertion",
+        "evidence": [
+          {
+            "line": 72,
+            "code": "isinstance(values, (tuple, list))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.config.callback_actions/_MessageHelpAction/__call__/values": {
+        "type": "list | tuple",
+        "rule": "explicit_assertion",
+        "evidence": [
+          {
+            "line": 160,
+            "code": "isinstance(values, (list, tuple))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.config.callback_actions/_XableAction/_call/values": {
+        "type": "list | tuple",
+        "rule": "explicit_assertion",
+        "evidence": [
+          {
+            "line": 382,
+            "code": "isinstance(values, (tuple, list))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.config.callback_actions/_OutputFormatAction/__call__/values": {
+        "type": "list | tuple",
+        "rule": "explicit_assertion",
+        "evidence": [
+          {
+            "line": 445,
+            "code": "isinstance(values, (tuple, list))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.extensions.private_import/PrivateImportChecker/_populate_type_annotations_annotation/node": {
+        "type": "nodes.Attribute | nodes.Subscript",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 200,
+            "code": "isinstance(node, nodes.Subscript)"
+          },
+          {
+            "line": 209,
+            "code": "isinstance(node, nodes.Attribute)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.pyreverse.diagrams/ClassDiagram/assign_association_relationship/value": {
+        "type": "astroid.Instance | util.UninferableBase",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 236,
+            "code": "isinstance(value, util.UninferableBase)"
+          },
+          {
+            "line": 238,
+            "code": "isinstance(value, astroid.Instance)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "pylint.utils.utils/global/_check_csv/value": {
+        "type": "list | tuple",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 328,
+            "code": "isinstance(value, (list, tuple))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      }
+    },
+    "sphinx": {
+      "sphinx.config/ENUM/match/value": {
+        "type": "list | tuple",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 65,
+            "code": "isinstance(value, (list, tuple))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      }
+    },
+    "urllib3": {
+      "urllib3.util.request/global/body_to_chunks/body": {
+        "type": "None | bytes | str",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 207,
+            "code": "body is None"
+          },
+          {
+            "line": 215,
+            "code": "isinstance(body, (str, bytes))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "urllib3.util.ssl_/global/resolve_cert_reqs/candidate": {
+        "type": "None | str",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 190,
+            "code": "candidate is None"
+          },
+          {
+            "line": 193,
+            "code": "isinstance(candidate, str)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "urllib3.util.ssl_/global/resolve_ssl_version/candidate": {
+        "type": "None | str",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 206,
+            "code": "candidate is None"
+          },
+          {
+            "line": 209,
+            "code": "isinstance(candidate, str)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      }
+    },
+    "werkzeug": {
+      "werkzeug._internal/global/_to_bytes/x": {
+        "type": "None | bytearray | bytes | memoryview | str",
+        "rule": "successive_return_dispatch",
+        "evidence": [
+          {
+            "line": 66,
+            "code": "x is None or isinstance(x, bytes)"
+          },
+          {
+            "line": 69,
+            "code": "isinstance(x, (bytearray, memoryview))"
+          },
+          {
+            "line": 72,
+            "code": "isinstance(x, str)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "werkzeug.http/global/parse_cookie/header": {
+        "type": "bytes | dict",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 1312,
+            "code": "isinstance(header, dict)"
+          },
+          {
+            "line": 1314,
+            "code": "isinstance(header, bytes)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "werkzeug.local/LocalManager/__init__/locals": {
+        "type": "Local | None",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 210,
+            "code": "locals is None"
+          },
+          {
+            "line": 212,
+            "code": "isinstance(locals, Local)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "werkzeug.local/LocalProxy/__init__/local": {
+        "type": "ContextVar | Local | LocalStack",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 482,
+            "code": "isinstance(local, Local)"
+          },
+          {
+            "line": 492,
+            "code": "isinstance(local, LocalStack)"
+          },
+          {
+            "line": 502,
+            "code": "isinstance(local, ContextVar)"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "werkzeug.sansio.response/Response/_clean_status/value": {
+        "type": "HTTPStatus | int",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 194,
+            "code": "isinstance(value, (int, HTTPStatus))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      },
+      "werkzeug.wrappers.response/Response/__init__/response": {
+        "type": "None | bytearray | bytes | str",
+        "rule": "positive_dispatch",
+        "evidence": [
+          {
+            "line": 172,
+            "code": "response is None"
+          },
+          {
+            "line": 174,
+            "code": "isinstance(response, (str, bytes, bytearray))"
+          }
+        ],
+        "equivalent_old_ranks": []
+      }
+    }
+  }
+}

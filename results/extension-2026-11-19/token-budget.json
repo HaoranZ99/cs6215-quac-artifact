@@ -1,0 +1,110 @@
+{
+  "method": "Fit prompt and completion tokens separately against archived UTF-8 length proxies.",
+  "backend": "deepseek-v4.1-flash-1017",
+  "protocol_sha256": "3be21009bb80493b370991027241b6d86b04309b51fd887e42a322e4caa00df1",
+  "calibration_batches": 106,
+  "calibration_actual_tokens": 166215,
+  "calibration_prompt_user_bytes": [
+    2148,
+    8836
+  ],
+  "leave_one_project_out": {
+    "flake8": {
+      "actual_total_tokens": 22398,
+      "predicted_total_tokens": 22642,
+      "relative_error": 0.0109
+    },
+    "click": {
+      "actual_total_tokens": 63913,
+      "predicted_total_tokens": 64365,
+      "relative_error": 0.0071
+    },
+    "flask": {
+      "actual_total_tokens": 21712,
+      "predicted_total_tokens": 21752,
+      "relative_error": 0.0018
+    },
+    "urllib3": {
+      "actual_total_tokens": 58192,
+      "predicted_total_tokens": 57487,
+      "relative_error": -0.0121
+    }
+  },
+  "projects": {
+    "ipython": {
+      "slots": 117,
+      "batches": 30,
+      "estimated_prompt_tokens": 43656,
+      "estimated_completion_tokens": 4795,
+      "estimated_total_tokens": 48451,
+      "maximum_completion_tokens_one_attempt_per_batch": 61440,
+      "batches_outside_calibration_prompt_size": 1,
+      "inputs_digest": "ff19141cd193325f08422902ebed6666d6dc6150e020f41891d99664bb919921"
+    },
+    "jinja2": {
+      "slots": 320,
+      "batches": 80,
+      "estimated_prompt_tokens": 102201,
+      "estimated_completion_tokens": 11411,
+      "estimated_total_tokens": 113612,
+      "maximum_completion_tokens_one_attempt_per_batch": 163840,
+      "batches_outside_calibration_prompt_size": 4,
+      "inputs_digest": "0e5b36ba90a3f74650bbc5b4da58a3613e5f57bdbe7a914934ea2d55056f1ca2"
+    },
+    "pre_commit": {
+      "slots": 173,
+      "batches": 44,
+      "estimated_prompt_tokens": 59849,
+      "estimated_completion_tokens": 6566,
+      "estimated_total_tokens": 66415,
+      "maximum_completion_tokens_one_attempt_per_batch": 90112,
+      "batches_outside_calibration_prompt_size": 1,
+      "inputs_digest": "725967fac2fe046923fadd57bf3720f1c47c0344bb30ee27c60f36dab40d5a0e"
+    },
+    "pylint": {
+      "slots": 1365,
+      "batches": 342,
+      "estimated_prompt_tokens": 504583,
+      "estimated_completion_tokens": 58002,
+      "estimated_total_tokens": 562585,
+      "maximum_completion_tokens_one_attempt_per_batch": 700416,
+      "batches_outside_calibration_prompt_size": 5,
+      "inputs_digest": "6e731ad6c1ed04cab6ddddbba75c1c173555c8ee0a1f0025a6973d672d1489d3"
+    },
+    "sphinx": {
+      "slots": 1694,
+      "batches": 424,
+      "estimated_prompt_tokens": 614824,
+      "estimated_completion_tokens": 65338,
+      "estimated_total_tokens": 680162,
+      "maximum_completion_tokens_one_attempt_per_batch": 868352,
+      "batches_outside_calibration_prompt_size": 4,
+      "inputs_digest": "3a08d3ea78d886bd7f048df6b45e01f120730fedca919e04e1f7ad24ee00e60b"
+    },
+    "werkzeug": {
+      "slots": 308,
+      "batches": 77,
+      "estimated_prompt_tokens": 120833,
+      "estimated_completion_tokens": 11354,
+      "estimated_total_tokens": 132187,
+      "maximum_completion_tokens_one_attempt_per_batch": 157696,
+      "batches_outside_calibration_prompt_size": 0,
+      "inputs_digest": "9119d8f472d0acc3a69c35e120a295985693dc4dec33de740a4db8bb8e014321"
+    }
+  },
+  "totals": {
+    "slots": 3977,
+    "batches": 997,
+    "estimated_prompt_tokens": 1445946,
+    "estimated_completion_tokens": 157466,
+    "estimated_total_tokens": 1603412,
+    "maximum_completion_tokens_one_attempt_per_batch": 2041856,
+    "batches_outside_calibration_prompt_size": 15
+  },
+  "planning_range": {
+    "margin": 0.1,
+    "low_tokens": 1443070,
+    "high_tokens": 1763754,
+    "basis": "Operational margin around one successful attempt per batch. Actual usage can differ."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "dataset": "werkzeug",
+  "module": "werkzeug",
+  "version": "2.3.6",
+  "verification": "local_abstention_replay",
+  "api_requests": 0,
+  "collection_sha256": {
+    "manifest.json": "7d0b55a672f7a7abd8937271d3371c71cdc824af513b8551967fb14ef7dc4497",
+    "native.json": "2fba989a4f472090e7f88cc5bbe394741dc1dc99ade34fac9b7f7e8a15d58860",
+    "instrumented.json": "15a8dde2c03bf634e78c22299203a43a18d3fa37247b03da5516cc5f50265e13",
+    "candidates.json": "250dfd387e2351702be5887f9a16b022535c0d30f110b410b255d4949ea3f597"
+  },
+  "scores": {
+    "scored": 993,
+    "eligible": 308,
+    "recoverable": 14,
+    "at_risk": 61,
+    "eligible_without_exact_candidate": 233,
+    "arms": {
+      "baseline": {
+        "exact": 238,
+        "with_prediction": 567,
+        "eligible_exact": 61
+      },
+      "static": {
+        "exact": 238,
+        "with_prediction": 567,
+        "eligible_exact": 61
+      },
+      "hybrid": {
+        "exact": 238,
+        "with_prediction": 567,
+        "eligible_exact": 61
+      }
+    },
+    "eligible_status_counts": {
+      "abstained": 308
+    },
+    "static_vs_baseline": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "hybrid_vs_static": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "hybrid_vs_baseline": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    }
+  }
+}

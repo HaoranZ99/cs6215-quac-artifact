@@ -1,0 +1,1410 @@
+{
+    "packaging.tags": {
+        "global": {
+            "parse_tag": {
+                "tag": [
+                    "re.Pattern"
+                ],
+                "return": [
+                    "builtins.frozenset[typing.Any]"
+                ]
+            },
+            "_get_config_var": {
+                "name": [
+                    "builtins.str"
+                ],
+                "warn": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "_normalize_string": {
+                "string": [
+                    "types.CodeType"
+                ],
+                "return": []
+            },
+            "_abi3_applies": {
+                "python_version": [
+                    "typing.Collection[typing.Any]"
+                ],
+                "return": []
+            },
+            "_cpython_abis": {
+                "py_version": [
+                    "builtins.tuple[builtins.int, builtins.int]"
+                ],
+                "warn": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "cpython_tags": {
+                "python_version": [
+                    "builtins.tuple[builtins.int, builtins.int]"
+                ],
+                "abis": [
+                    "builtins.list[ast.Slice]"
+                ],
+                "platforms": [
+                    "builtins.list[ast.Slice]"
+                ],
+                "warn": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "typing.Generator[packaging.tags.Tag, typing.Any, typing.Any]"
+                ]
+            },
+            "_generic_abi": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "generic_tags": {
+                "interpreter": [
+                    "builtins.str"
+                ],
+                "abis": [
+                    "builtins.list[builtins.str]"
+                ],
+                "platforms": [
+                    "builtins.list[ast.Slice]"
+                ],
+                "warn": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "typing.Generator[packaging.tags.Tag, typing.Any, typing.Any]"
+                ]
+            },
+            "_py_interpreter_range": {
+                "py_version": [
+                    "typing.Sequence[builtins.int]"
+                ],
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            },
+            "compatible_tags": {
+                "python_version": [
+                    "typing.Sequence[builtins.int]"
+                ],
+                "interpreter": [
+                    "ast.Slice"
+                ],
+                "platforms": [
+                    "builtins.list[ast.Slice]"
+                ],
+                "return": [
+                    "typing.Generator[packaging.tags.Tag, typing.Any, typing.Any]"
+                ]
+            },
+            "_mac_arch": {
+                "arch": [
+                    "builtins.str"
+                ],
+                "is_32bit": [],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_mac_binary_formats": {
+                "version": [
+                    "builtins.tuple[builtins.int, builtins.int]"
+                ],
+                "cpu_arch": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.list[builtins.str]"
+                ]
+            },
+            "mac_platforms": {
+                "version": [
+                    "builtins.tuple[builtins.int, builtins.int]"
+                ],
+                "arch": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            },
+            "_linux_platforms": {
+                "is_32bit": [],
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            },
+            "_generic_platforms": {
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "platform_tags": {
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            },
+            "interpreter_name": {
+                "return": []
+            },
+            "interpreter_version": {
+                "warn": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_version_nodot": {
+                "version": [],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "sys_tags": {
+                "warn": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            }
+        },
+        "Tag": {
+            "__init__": {
+                "interpreter": [
+                    "ast.Slice"
+                ],
+                "abi": [
+                    "ast.Slice"
+                ],
+                "platform": [
+                    "ast.Slice"
+                ],
+                "return": []
+            },
+            "interpreter": {
+                "return": []
+            },
+            "abi": {
+                "return": []
+            },
+            "platform": {
+                "return": []
+            },
+            "__eq__": {
+                "other": [
+                    "packaging.tags.Tag"
+                ],
+                "return": []
+            },
+            "__hash__": {
+                "return": []
+            },
+            "__str__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        }
+    },
+    "packaging._musllinux": {
+        "global": {
+            "_parse_musl_version": {
+                "output": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "packaging._musllinux._MuslVersion"
+                ]
+            },
+            "_get_musl_version": {
+                "executable": [],
+                "return": [
+                    "packaging._musllinux._MuslVersion"
+                ]
+            },
+            "platform_tags": {
+                "archs": [
+                    "itertools.filterfalse[typing.Any]"
+                ],
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            }
+        }
+    },
+    "packaging.metadata": {
+        "global": {
+            "_parse_keywords": {
+                "data": [
+                    "re.Pattern"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "_parse_project_urls": {
+                "data": [
+                    "itertools.filterfalse[re.Pattern]"
+                ],
+                "return": [
+                    "builtins.dict[typing.Any, typing.Any]"
+                ]
+            },
+            "_get_payload": {
+                "msg": [
+                    "email.message.Message"
+                ],
+                "source": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "parse_email": {
+                "data": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.tuple[typing.Any, builtins.dict[builtins.str, builtins.list[re.Pattern]]]"
+                ]
+            }
+        },
+        "InvalidMetadata": {
+            "__init__": {
+                "field": [],
+                "message": [],
+                "return": []
+            }
+        },
+        "_Validator": {
+            "__init__": {
+                "added": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "__set_name__": {
+                "_owner": [],
+                "name": [],
+                "return": []
+            },
+            "__get__": {
+                "instance": [],
+                "_owner": [],
+                "return": []
+            },
+            "_invalid_metadata": {
+                "msg": [
+                    "builtins.str"
+                ],
+                "cause": [],
+                "return": [
+                    "packaging.metadata.InvalidMetadata"
+                ]
+            },
+            "_process_metadata_version": {
+                "value": [],
+                "return": []
+            },
+            "_process_name": {
+                "value": [],
+                "return": []
+            },
+            "_process_version": {
+                "value": [],
+                "return": []
+            },
+            "_process_summary": {
+                "value": [
+                    "enum.Enum"
+                ],
+                "return": [
+                    "enum.Enum"
+                ]
+            },
+            "_process_description_content_type": {
+                "value": [
+                    "ast.Slice"
+                ],
+                "return": [
+                    "ast.Slice"
+                ]
+            },
+            "_process_dynamic": {
+                "value": [],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "_process_provides_extra": {
+                "value": [
+                    "itertools.filterfalse[typing.Any]"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "_process_requires_python": {
+                "value": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "packaging.specifiers.SpecifierSet"
+                ]
+            },
+            "_process_requires_dist": {
+                "value": [
+                    "itertools.filterfalse[typing.Any]"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            }
+        },
+        "Metadata": {
+            "from_raw": {
+                "data": [
+                    "builtins.frozenset[typing.Any]"
+                ],
+                "validate": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "packaging.metadata.Metadata"
+                ]
+            },
+            "from_email": {
+                "data": [
+                    "builtins.str"
+                ],
+                "validate": [
+                    "builtins.bool"
+                ],
+                "return": []
+            }
+        }
+    },
+    "packaging.version": {
+        "global": {
+            "parse": {
+                "version": [],
+                "return": []
+            },
+            "_parse_letter_version": {
+                "letter": [
+                    "builtins.str"
+                ],
+                "number": [
+                    "builtins.int"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.str, builtins.int]"
+                ]
+            },
+            "_parse_local_version": {
+                "local": [],
+                "return": [
+                    "builtins.tuple"
+                ]
+            },
+            "_cmpkey": {
+                "epoch": [],
+                "release": [],
+                "pre": [
+                    "builtins.tuple"
+                ],
+                "post": [
+                    "builtins.tuple"
+                ],
+                "dev": [
+                    "builtins.tuple"
+                ],
+                "local": [
+                    "itertools.filterfalse[builtins.int]"
+                ],
+                "return": [
+                    "builtins.tuple[typing.Any, builtins.tuple, builtins.tuple, builtins.tuple, builtins.tuple, builtins.tuple]"
+                ]
+            }
+        },
+        "_BaseVersion": {
+            "__hash__": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "__lt__": {
+                "other": [
+                    "packaging.version.Version"
+                ],
+                "return": []
+            },
+            "__le__": {
+                "other": [
+                    "packaging.version.Version"
+                ],
+                "return": []
+            },
+            "__eq__": {
+                "other": [
+                    "packaging.version.Version"
+                ],
+                "return": []
+            },
+            "__ge__": {
+                "other": [
+                    "packaging.version.Version"
+                ],
+                "return": []
+            },
+            "__gt__": {
+                "other": [
+                    "packaging.version.Version"
+                ],
+                "return": []
+            },
+            "__ne__": {
+                "other": [
+                    "packaging.version.Version"
+                ],
+                "return": []
+            }
+        },
+        "Version": {
+            "__init__": {
+                "version": [],
+                "return": []
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__str__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "epoch": {
+                "return": []
+            },
+            "release": {
+                "return": []
+            },
+            "pre": {
+                "return": []
+            },
+            "post": {
+                "return": []
+            },
+            "dev": {
+                "return": []
+            },
+            "local": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "public": {
+                "return": []
+            },
+            "base_version": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "is_prerelease": {
+                "return": []
+            },
+            "is_postrelease": {
+                "return": []
+            },
+            "is_devrelease": {
+                "return": []
+            },
+            "major": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "minor": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "micro": {
+                "return": [
+                    "builtins.int"
+                ]
+            }
+        }
+    },
+    "packaging._parser": {
+        "global": {
+            "parse_requirement": {
+                "source": [],
+                "return": []
+            },
+            "_parse_requirement": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": [
+                    "packaging._parser.ParsedRequirement"
+                ]
+            },
+            "_parse_requirement_details": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.str, builtins.str, typing.Any]"
+                ]
+            },
+            "_parse_requirement_marker": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "span_start": [],
+                "after": [],
+                "return": []
+            },
+            "_parse_extras": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "_parse_extras_list": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "_parse_specifier": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": []
+            },
+            "_parse_version_many": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "parse_marker": {
+                "source": [],
+                "return": []
+            },
+            "_parse_full_marker": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": []
+            },
+            "_parse_marker": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "_parse_marker_atom": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "_parse_marker_item": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": [
+                    "builtins.tuple[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "_parse_marker_var": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": []
+            },
+            "process_env_var": {
+                "env_var": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "packaging._parser.Variable"
+                ]
+            },
+            "process_python_str": {
+                "python_str": [],
+                "return": [
+                    "packaging._parser.Value"
+                ]
+            },
+            "_parse_marker_op": {
+                "tokenizer": [
+                    "packaging._tokenizer.Tokenizer"
+                ],
+                "return": [
+                    "packaging._parser.Op"
+                ]
+            }
+        },
+        "Node": {
+            "__init__": {
+                "value": [],
+                "return": []
+            },
+            "__str__": {
+                "return": []
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "serialize": {
+                "return": []
+            }
+        },
+        "Variable": {
+            "serialize": {
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        },
+        "Value": {
+            "serialize": {
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        },
+        "Op": {
+            "serialize": {
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        }
+    },
+    "packaging.utils": {
+        "global": {
+            "canonicalize_name": {
+                "name": [],
+                "validate": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "is_normalized_name": {
+                "name": [],
+                "return": []
+            },
+            "canonicalize_version": {
+                "version": [
+                    "builtins.str"
+                ],
+                "strip_trailing_zero": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "parse_wheel_filename": {
+                "filename": [
+                    "typing.Sequence[typing.Any]"
+                ],
+                "return": [
+                    "builtins.tuple[typing.Any, packaging.version.Version, builtins.tuple, builtins.frozenset[typing.Any]]"
+                ]
+            },
+            "parse_sdist_filename": {
+                "filename": [
+                    "typing.Sequence[typing.Any]"
+                ],
+                "return": [
+                    "builtins.tuple[typing.Any, packaging.version.Version]"
+                ]
+            }
+        }
+    },
+    "packaging.requirements": {
+        "Requirement": {
+            "__init__": {
+                "requirement_string": [],
+                "return": []
+            },
+            "_iter_parts": {
+                "name": [],
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            },
+            "__str__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__hash__": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "__eq__": {
+                "other": [
+                    "packaging.requirements.Requirement"
+                ],
+                "return": []
+            }
+        }
+    },
+    "packaging._structures": {
+        "InfinityType": {
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__hash__": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "__lt__": {
+                "other": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "__le__": {
+                "other": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "__eq__": {
+                "other": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "__gt__": {
+                "other": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "__ge__": {
+                "other": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "__neg__": {
+                "return": []
+            }
+        },
+        "NegativeInfinityType": {
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__hash__": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "__lt__": {
+                "other": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "__le__": {
+                "other": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "__eq__": {
+                "other": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "__gt__": {
+                "other": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "__ge__": {
+                "other": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "__neg__": {
+                "return": [
+                    "packaging._structures.InfinityType"
+                ]
+            }
+        }
+    },
+    "packaging.markers": {
+        "global": {
+            "_normalize_extra_values": {
+                "results": [
+                    "_typeshed.SupportsItemAccess[builtins.int, builtins.tuple[packaging._parser.Node, typing.Any, packaging._parser.Node]]"
+                ],
+                "return": [
+                    "_typeshed.SupportsItemAccess[builtins.int, builtins.tuple[packaging._parser.Node, typing.Any, packaging._parser.Node]]"
+                ]
+            },
+            "_format_marker": {
+                "marker": [
+                    "builtins.str"
+                ],
+                "first": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_eval_op": {
+                "lhs": [
+                    "packaging.version.Version"
+                ],
+                "op": [
+                    "packaging._parser.Node"
+                ],
+                "rhs": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "_normalize": {
+                "values": [],
+                "key": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.tuple"
+                ]
+            },
+            "_evaluate_markers": {
+                "markers": [
+                    "itertools.filterfalse[builtins.str]"
+                ],
+                "environment": [
+                    "_typeshed.SupportsGetItem[builtins.str, packaging.version.Version]"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "format_full_version": {
+                "info": [],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "default_environment": {
+                "return": [
+                    "builtins.dict[builtins.str, builtins.str]"
+                ]
+            }
+        },
+        "Marker": {
+            "__init__": {
+                "marker": [],
+                "return": []
+            },
+            "__str__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__hash__": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "__eq__": {
+                "other": [
+                    "packaging.markers.Marker"
+                ],
+                "return": []
+            },
+            "evaluate": {
+                "environment": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            }
+        }
+    },
+    "packaging._manylinux": {
+        "global": {
+            "_parse_elf": {
+                "path": [],
+                "return": [
+                    "typing.Generator[packaging._elffile.ELFFile, typing.Any, typing.Any]"
+                ]
+            },
+            "_is_linux_armhf": {
+                "executable": [],
+                "return": []
+            },
+            "_is_linux_i686": {
+                "executable": [],
+                "return": []
+            },
+            "_have_compatible_abi": {
+                "executable": [],
+                "archs": [
+                    "enum.Enum"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "_glibc_version_string_confstr": {
+                "return": []
+            },
+            "_glibc_version_string_ctypes": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_glibc_version_string": {
+                "return": []
+            },
+            "_parse_glibc_version": {
+                "version_str": [],
+                "return": [
+                    "builtins.tuple[builtins.int, builtins.int]"
+                ]
+            },
+            "_get_glibc_version": {
+                "return": [
+                    "builtins.tuple[builtins.int, builtins.int]"
+                ]
+            },
+            "_is_compatible": {
+                "arch": [],
+                "version": [
+                    "packaging._manylinux._GLibCVersion"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "platform_tags": {
+                "archs": [
+                    "typing.Collection[builtins.str]"
+                ],
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            }
+        }
+    },
+    "packaging._tokenizer": {
+        "ParserSyntaxError": {
+            "__init__": {
+                "message": [],
+                "source": [],
+                "span": [],
+                "return": []
+            },
+            "__str__": {
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        },
+        "Tokenizer": {
+            "__init__": {
+                "source": [],
+                "rules": [
+                    "typing.Mapping[typing.Any, typing.Any]"
+                ],
+                "return": []
+            },
+            "consume": {
+                "name": [],
+                "return": []
+            },
+            "check": {
+                "name": [],
+                "peek": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "expect": {
+                "name": [],
+                "expected": [],
+                "return": []
+            },
+            "read": {
+                "return": []
+            },
+            "raise_syntax_error": {
+                "message": [],
+                "span_start": [],
+                "span_end": [],
+                "return": []
+            },
+            "enclosing_tokens": {
+                "open_token": [],
+                "close_token": [],
+                "around": [],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            }
+        }
+    },
+    "packaging.specifiers": {
+        "global": {
+            "_coerce_version": {
+                "version": [
+                    "packaging.version.Version"
+                ],
+                "return": [
+                    "packaging.version.Version"
+                ]
+            },
+            "_version_split": {
+                "version": [
+                    "re.Pattern"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "_is_not_suffix": {
+                "segment": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "_pad_version": {
+                "left": [
+                    "typing.Sequence[typing.Any]"
+                ],
+                "right": [
+                    "typing.Sequence[typing.Any]"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.list[typing.Any], builtins.list[typing.Any]]"
+                ]
+            }
+        },
+        "BaseSpecifier": {
+            "__str__": {
+                "return": []
+            },
+            "__hash__": {
+                "return": []
+            },
+            "__eq__": {
+                "other": [],
+                "return": []
+            },
+            "prereleases": {
+                "value": [],
+                "return": []
+            },
+            "contains": {
+                "item": [],
+                "prereleases": [],
+                "return": []
+            },
+            "filter": {
+                "iterable": [],
+                "prereleases": [],
+                "return": []
+            }
+        },
+        "Specifier": {
+            "__init__": {
+                "spec": [
+                    "builtins.str"
+                ],
+                "prereleases": [],
+                "return": []
+            },
+            "prereleases": {
+                "value": [],
+                "return": []
+            },
+            "operator": {
+                "return": []
+            },
+            "version": {
+                "return": []
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__str__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_canonical_spec": {
+                "return": [
+                    "builtins.tuple[typing.Any, builtins.str]"
+                ]
+            },
+            "__hash__": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "__eq__": {
+                "other": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "_get_operator": {
+                "op": [],
+                "return": []
+            },
+            "_compare_compatible": {
+                "prospective": [],
+                "spec": [],
+                "return": []
+            },
+            "_compare_equal": {
+                "prospective": [
+                    "packaging.version.Version"
+                ],
+                "spec": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "_compare_not_equal": {
+                "prospective": [
+                    "packaging.version.Version"
+                ],
+                "spec": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "_compare_less_than_equal": {
+                "prospective": [
+                    "packaging.version.Version"
+                ],
+                "spec": [],
+                "return": []
+            },
+            "_compare_greater_than_equal": {
+                "prospective": [
+                    "packaging.version.Version"
+                ],
+                "spec": [],
+                "return": []
+            },
+            "_compare_less_than": {
+                "prospective": [
+                    "packaging.version.Version"
+                ],
+                "spec_str": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "_compare_greater_than": {
+                "prospective": [
+                    "packaging.version.Version"
+                ],
+                "spec_str": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "_compare_arbitrary": {
+                "prospective": [],
+                "spec": [],
+                "return": []
+            },
+            "__contains__": {
+                "item": [
+                    "packaging.version.Version"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "contains": {
+                "item": [
+                    "packaging.version.Version"
+                ],
+                "prereleases": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "filter": {
+                "iterable": [
+                    "itertools.filterfalse[packaging.version.Version]"
+                ],
+                "prereleases": [],
+                "return": [
+                    "typing.Generator[packaging.version.Version, typing.Any, typing.Any]"
+                ]
+            }
+        },
+        "SpecifierSet": {
+            "__init__": {
+                "specifiers": [
+                    "builtins.str"
+                ],
+                "prereleases": [],
+                "return": []
+            },
+            "prereleases": {
+                "value": [],
+                "return": []
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__str__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__hash__": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "__and__": {
+                "other": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "packaging.specifiers.SpecifierSet"
+                ]
+            },
+            "__eq__": {
+                "other": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "__len__": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "__iter__": {
+                "return": [
+                    "typing.Iterator[typing.Any]"
+                ]
+            },
+            "__contains__": {
+                "item": [
+                    "packaging.version.Version"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "contains": {
+                "item": [
+                    "packaging.version.Version"
+                ],
+                "prereleases": [],
+                "installed": [],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "filter": {
+                "iterable": [
+                    "itertools.filterfalse[packaging.version.Version]"
+                ],
+                "prereleases": [
+                    "builtins.object"
+                ],
+                "return": [
+                    "typing.Iterator[typing.Any]"
+                ]
+            }
+        }
+    },
+    "packaging._elffile": {
+        "ELFFile": {
+            "__init__": {
+                "f": [],
+                "return": []
+            },
+            "_read": {
+                "fmt": [],
+                "return": []
+            },
+            "interpreter": {
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        }
+    }
+}

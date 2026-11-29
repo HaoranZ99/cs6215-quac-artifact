@@ -1,0 +1,44 @@
+{
+  "error": null,
+  "content": "{\"decisions\":[{\"slot_id\":\"pylint.checkers.utils/global/not_condition_as_string/test_node\",\"accepted\":[\"f1\",\"f2\",\"f3\"]},{\"slot_id\":\"pylint.checkers.variables/NamesConsumer/_defines_name_raises_or_returns/node\",\"accepted\":[\"f1\",\"f2\",\"f3\",\"f4\",\"f5\",\"f6\"]},{\"slot_id\":\"pylint.checkers.variables/NamesConsumer/_exhaustively_define_name_raise_or_return/node\",\"accepted\":[\"f1\",\"f2\",\"f3\",\"f4\"]},{\"slot_id\":\"pylint.checkers.variables/NamesConsumer/_recursive_search_for_continue_before_break/stmt\",\"accepted\":[\"f1\"]}]}",
+  "model": "deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 1836,
+    "completion_tokens": 167,
+    "total_tokens": 2003,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reasoning_observed": false,
+  "status": "ok",
+  "attempts": [
+    {
+      "error": null,
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "prompt_tokens": 1836,
+        "completion_tokens": 167,
+        "total_tokens": 2003,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "http_status": 200,
+      "finish_reason": "stop",
+      "reasoning_observed": false,
+      "number": 1,
+      "elapsed_seconds": 2.274
+    }
+  ],
+  "request_sha256": "aecf90879e68fe81b13ccfd6e701553b1cbf33a7f6d4db5d8bfbbbf33c95ac6c",
+  "elapsed_seconds": 2.275
+}

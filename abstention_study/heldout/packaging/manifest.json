@@ -1,0 +1,131 @@
+{
+  "project": "packaging",
+  "version": "23.2",
+  "quac_commit": "148886944fb193ed0d061a58b2db8c812479319a",
+  "python": "3.13.5",
+  "dependencies": {
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "ordered-set": "4.1.0",
+    "pandas": "3.1.1",
+    "python-dateutil": "4.0.0",
+    "scipy": "1.18.1",
+    "typeshed-client": "2.15.0",
+    "typing-extensions": "4.16.0",
+    "tzdata": "2026.6"
+  },
+  "source_sha256": {
+    "packaging/__init__.py": "12108cb824b3eb4220409f776ffe302720281e953d27eb9d746e1068c4f43eee",
+    "packaging/_elffile.py": "85b98af0e0fa67b7d8ea1c229c7114703d5bcbb73390688d62eed28671449369",
+    "packaging/_manylinux.py": "46aea9a570311fc5c5b4d7fab42f81fb548abaf08e0cf06f702a12ba532d6ed9",
+    "packaging/_musllinux.py": "92098118b1726e9cbceb4f7e293bf39addb30a108f598be1a790563f8257edd1",
+    "packaging/_parser.py": "e4384aff3609138538cb34a4804053e05eed4f6c59e8f931e204912b2bd79de4",
+    "packaging/_structures.py": "ab77953666d62461bf4b40e2b7f4b7028f2a42acffe4f6135c500a0597b9cabe",
+    "packaging/_tokenizer.py": "6a50ad6f05e138502614667a050fb0093485a11009db3fb2b087fbfff31327f9",
+    "packaging/markers.py": "787fadc52db3ab51dd3694ddf4b71951c548c1ec0088d53482b9aae708ca9ce9",
+    "packaging/metadata.py": "4e8c6320d3a64a7f266c479745254d32274426c3d46071181679cde0c6aabc7d",
+    "packaging/requirements.py": "c2cc06e265c74a013dc38363367952be02c6a3ac98bdf1d51059d686e1265f18",
+    "packaging/specifiers.py": "64ea6a2ffc3f2a3e9917f396765890533844c879436e2ebdf3d92bfac179187b",
+    "packaging/tags.py": "a641ba810dbc465852d3d573ca65615691ab585e5da075df2b55711bd71d8686",
+    "packaging/utils.py": "5e07663f7cb1f7ec101058ceecebcc8fd46311fe49951e4714547af6fed243d1",
+    "packaging/version.py": "5e34412cd2b5ed430380b78ff141e7ab0898dd37528b4df1150511b5e736d750"
+  },
+  "masked_sha256": {
+    "packaging/__init__.py": "04348c991d12ddb5d9d144917e90727501d9a4a56589575ed91ca048a6d02245",
+    "packaging/_elffile.py": "7003ad26401f83f2d07add5df2cf777f1259d8b3842d5a8f059465e4c98720fb",
+    "packaging/_manylinux.py": "9c60d83bbe9c2864716301dcebbaca16a8c7f2e7212414d3a41d4823d0502105",
+    "packaging/_musllinux.py": "1165e2723b5d1399d3ea4eec50f232c733923b205c5b798876413871e83f9b25",
+    "packaging/_parser.py": "fb5471ea7cb49fdf0d2039abf289e562ec1ca7e336274809dae078e3d809dfc2",
+    "packaging/_structures.py": "ab30194d54887327791374447eab060689665b8227e910f4482fbd5f4e82d20e",
+    "packaging/_tokenizer.py": "6717450a4cdcc5c18b50c6f386a64a1a1cb72756d0f3926942c825ae42971f0a",
+    "packaging/markers.py": "2e69269cd30afb84657f4eaa6b0e51707ce444fcef06ee6815b154e1f62cca6f",
+    "packaging/metadata.py": "13d339ade1e943d58055d4acd0f4f05f53f1d298fb65623ad525511c18aee28a",
+    "packaging/requirements.py": "6332eb00783b6527652d4cbe4df6c78c3874767b08981d3c574cee59e3629479",
+    "packaging/specifiers.py": "45bfa55043d712282f0d780cbc16b34c350d1d761adce320240a9940dad18560",
+    "packaging/tags.py": "bad22c97b192b3903c0c41a71ca228aadc5a2d57d1f691acee8d6da44a3d0d15",
+    "packaging/utils.py": "fd5bfc6eb805ba3a55ad05f6287116ee8293eb71469d83e091fed0add0fe2d89",
+    "packaging/version.py": "86010ff17e7727d5c218c2a53de7200a3d80a734b27d7904ea9b250bc2043380"
+  },
+  "total_native_slots_including_returns": 418,
+  "scored_parameters": 186,
+  "native_no_prediction": 76,
+  "native_exact": 47,
+  "failed_modules": [],
+  "exclusions": {
+    "trivial_annotation": 19,
+    "unresolved_annotation": 1
+  },
+  "duplicate_scopes": [
+    {
+      "scope": [
+        "packaging.specifiers",
+        "BaseSpecifier",
+        "prereleases"
+      ],
+      "file": "packaging/specifiers.py",
+      "line": 77,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "packaging.specifiers",
+        "BaseSpecifier",
+        "prereleases"
+      ],
+      "file": "packaging/specifiers.py",
+      "line": 85,
+      "annotated_parameters": [
+        "value"
+      ]
+    },
+    {
+      "scope": [
+        "packaging.specifiers",
+        "Specifier",
+        "prereleases"
+      ],
+      "file": "packaging/specifiers.py",
+      "line": 257,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "packaging.specifiers",
+        "Specifier",
+        "prereleases"
+      ],
+      "file": "packaging/specifiers.py",
+      "line": 281,
+      "annotated_parameters": [
+        "value"
+      ]
+    },
+    {
+      "scope": [
+        "packaging.specifiers",
+        "SpecifierSet",
+        "prereleases"
+      ],
+      "file": "packaging/specifiers.py",
+      "line": 724,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "packaging.specifiers",
+        "SpecifierSet",
+        "prereleases"
+      ],
+      "file": "packaging/specifiers.py",
+      "line": 741,
+      "annotated_parameters": [
+        "value"
+      ]
+    }
+  ],
+  "files": {
+    "native.json": "3c90321051419dc897879b69152a4ceca422970664c6a8f4d58a82e7464a55ca",
+    "inputs.json": "b9d0707531a8d6b4bc77fa7f16c348ae17e4ddf28bb1438b55976a6fbae8166b",
+    "score-reference.json": "b0709d6ac1f3e081f65d62ed6520dd993651577d227b86ae95490fb7080710e4"
+  }
+}

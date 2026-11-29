@@ -1,0 +1,495 @@
+{
+  "schema": 1,
+  "reference": "Frozen full-annotation normalizer with pinned module bindings; every old candidate rank verified.",
+  "scope": "All scored slots. A single generated type is promoted to first, or the frozen hybrid is kept.",
+  "total": {
+    "scored": 12379,
+    "native_no_prediction": 6037,
+    "old_exact_available": 2482,
+    "old_exact_absent": 9897,
+    "proposals": 41,
+    "proposed_on_old_exact_absent": 41,
+    "proposed_on_no_prediction": 0,
+    "confirmed_full_matches": 1,
+    "semantically_new_proposals": 41,
+    "newly_reachable": 1,
+    "newly_reachable_without_native_prediction": 0,
+    "forced_repairs": 1,
+    "forced_regressions": 0,
+    "hybrid_exact": 2455,
+    "hybrid_prediction_coverage": 6342,
+    "original_candidate_ranks_validated": 22846,
+    "broad_sites": 264,
+    "net_forced_top1": 1,
+    "forced_top1_exact": 2456,
+    "expanded_candidate_ceiling": 2483,
+    "expanded_prediction_coverage": 6342,
+    "proposal_exact_fraction": 0.02439
+  },
+  "projects": {
+    "click": {
+      "scored": 709,
+      "native_no_prediction": 358,
+      "old_exact_available": 197,
+      "old_exact_absent": 512,
+      "proposals": 3,
+      "proposed_on_old_exact_absent": 3,
+      "proposed_on_no_prediction": 0,
+      "confirmed_full_matches": 0,
+      "semantically_new_proposals": 3,
+      "newly_reachable": 0,
+      "newly_reachable_without_native_prediction": 0,
+      "forced_repairs": 0,
+      "forced_regressions": 0,
+      "hybrid_exact": 194,
+      "hybrid_prediction_coverage": 351,
+      "original_candidate_ranks_validated": 966,
+      "broad_sites": 19,
+      "net_forced_top1": 0,
+      "forced_top1_exact": 194,
+      "expanded_candidate_ceiling": 197,
+      "expanded_prediction_coverage": 351,
+      "proposal_exact_fraction": 0.0
+    },
+    "flake8": {
+      "scored": 197,
+      "native_no_prediction": 106,
+      "old_exact_available": 43,
+      "old_exact_absent": 154,
+      "proposals": 0,
+      "proposed_on_old_exact_absent": 0,
+      "proposed_on_no_prediction": 0,
+      "confirmed_full_matches": 0,
+      "semantically_new_proposals": 0,
+      "newly_reachable": 0,
+      "newly_reachable_without_native_prediction": 0,
+      "forced_repairs": 0,
+      "forced_regressions": 0,
+      "hybrid_exact": 42,
+      "hybrid_prediction_coverage": 91,
+      "original_candidate_ranks_validated": 332,
+      "broad_sites": 3,
+      "net_forced_top1": 0,
+      "forced_top1_exact": 42,
+      "expanded_candidate_ceiling": 43,
+      "expanded_prediction_coverage": 91,
+      "proposal_exact_fraction": null
+    },
+    "flask": {
+      "scored": 337,
+      "native_no_prediction": 206,
+      "old_exact_available": 72,
+      "old_exact_absent": 265,
+      "proposals": 0,
+      "proposed_on_old_exact_absent": 0,
+      "proposed_on_no_prediction": 0,
+      "confirmed_full_matches": 0,
+      "semantically_new_proposals": 0,
+      "newly_reachable": 0,
+      "newly_reachable_without_native_prediction": 0,
+      "forced_repairs": 0,
+      "forced_regressions": 0,
+      "hybrid_exact": 71,
+      "hybrid_prediction_coverage": 131,
+      "original_candidate_ranks_validated": 334,
+      "broad_sites": 4,
+      "net_forced_top1": 0,
+      "forced_top1_exact": 71,
+      "expanded_candidate_ceiling": 72,
+      "expanded_prediction_coverage": 131,
+      "proposal_exact_fraction": null
+    },
+    "ipython": {
+      "scored": 298,
+      "native_no_prediction": 84,
+      "old_exact_available": 98,
+      "old_exact_absent": 200,
+      "proposals": 1,
+      "proposed_on_old_exact_absent": 1,
+      "proposed_on_no_prediction": 0,
+      "confirmed_full_matches": 0,
+      "semantically_new_proposals": 1,
+      "newly_reachable": 0,
+      "newly_reachable_without_native_prediction": 0,
+      "forced_repairs": 0,
+      "forced_regressions": 0,
+      "hybrid_exact": 97,
+      "hybrid_prediction_coverage": 214,
+      "original_candidate_ranks_validated": 647,
+      "broad_sites": 9,
+      "net_forced_top1": 0,
+      "forced_top1_exact": 97,
+      "expanded_candidate_ceiling": 98,
+      "expanded_prediction_coverage": 214,
+      "proposal_exact_fraction": 0.0
+    },
+    "jinja2": {
+      "scored": 978,
+      "native_no_prediction": 456,
+      "old_exact_available": 229,
+      "old_exact_absent": 749,
+      "proposals": 2,
+      "proposed_on_old_exact_absent": 2,
+      "proposed_on_no_prediction": 0,
+      "confirmed_full_matches": 0,
+      "semantically_new_proposals": 2,
+      "newly_reachable": 0,
+      "newly_reachable_without_native_prediction": 0,
+      "forced_repairs": 0,
+      "forced_regressions": 0,
+      "hybrid_exact": 226,
+      "hybrid_prediction_coverage": 522,
+      "original_candidate_ranks_validated": 1653,
+      "broad_sites": 21,
+      "net_forced_top1": 0,
+      "forced_top1_exact": 226,
+      "expanded_candidate_ceiling": 229,
+      "expanded_prediction_coverage": 522,
+      "proposal_exact_fraction": 0.0
+    },
+    "pre_commit": {
+      "scored": 531,
+      "native_no_prediction": 262,
+      "old_exact_available": 138,
+      "old_exact_absent": 393,
+      "proposals": 0,
+      "proposed_on_old_exact_absent": 0,
+      "proposed_on_no_prediction": 0,
+      "confirmed_full_matches": 0,
+      "semantically_new_proposals": 0,
+      "newly_reachable": 0,
+      "newly_reachable_without_native_prediction": 0,
+      "forced_repairs": 0,
+      "forced_regressions": 0,
+      "hybrid_exact": 134,
+      "hybrid_prediction_coverage": 269,
+      "original_candidate_ranks_validated": 903,
+      "broad_sites": 9,
+      "net_forced_top1": 0,
+      "forced_top1_exact": 134,
+      "expanded_candidate_ceiling": 138,
+      "expanded_prediction_coverage": 269,
+      "proposal_exact_fraction": null
+    },
+    "pylint": {
+      "scored": 2546,
+      "native_no_prediction": 913,
+      "old_exact_available": 366,
+      "old_exact_absent": 2180,
+      "proposals": 25,
+      "proposed_on_old_exact_absent": 25,
+      "proposed_on_no_prediction": 0,
+      "confirmed_full_matches": 1,
+      "semantically_new_proposals": 25,
+      "newly_reachable": 1,
+      "newly_reachable_without_native_prediction": 0,
+      "forced_repairs": 1,
+      "forced_regressions": 0,
+      "hybrid_exact": 361,
+      "hybrid_prediction_coverage": 1633,
+      "original_candidate_ranks_validated": 6687,
+      "broad_sites": 73,
+      "net_forced_top1": 1,
+      "forced_top1_exact": 362,
+      "expanded_candidate_ceiling": 367,
+      "expanded_prediction_coverage": 1633,
+      "proposal_exact_fraction": 0.04
+    },
+    "sphinx": {
+      "scored": 5256,
+      "native_no_prediction": 2960,
+      "old_exact_available": 968,
+      "old_exact_absent": 4288,
+      "proposals": 1,
+      "proposed_on_old_exact_absent": 1,
+      "proposed_on_no_prediction": 0,
+      "confirmed_full_matches": 0,
+      "semantically_new_proposals": 1,
+      "newly_reachable": 0,
+      "newly_reachable_without_native_prediction": 0,
+      "forced_repairs": 0,
+      "forced_regressions": 0,
+      "hybrid_exact": 960,
+      "hybrid_prediction_coverage": 2296,
+      "original_candidate_ranks_validated": 8813,
+      "broad_sites": 35,
+      "net_forced_top1": 0,
+      "forced_top1_exact": 960,
+      "expanded_candidate_ceiling": 968,
+      "expanded_prediction_coverage": 2296,
+      "proposal_exact_fraction": 0.0
+    },
+    "urllib3": {
+      "scored": 534,
+      "native_no_prediction": 266,
+      "old_exact_available": 119,
+      "old_exact_absent": 415,
+      "proposals": 3,
+      "proposed_on_old_exact_absent": 3,
+      "proposed_on_no_prediction": 0,
+      "confirmed_full_matches": 0,
+      "semantically_new_proposals": 3,
+      "newly_reachable": 0,
+      "newly_reachable_without_native_prediction": 0,
+      "forced_repairs": 0,
+      "forced_regressions": 0,
+      "hybrid_exact": 119,
+      "hybrid_prediction_coverage": 268,
+      "original_candidate_ranks_validated": 780,
+      "broad_sites": 28,
+      "net_forced_top1": 0,
+      "forced_top1_exact": 119,
+      "expanded_candidate_ceiling": 119,
+      "expanded_prediction_coverage": 268,
+      "proposal_exact_fraction": 0.0
+    },
+    "werkzeug": {
+      "scored": 993,
+      "native_no_prediction": 426,
+      "old_exact_available": 252,
+      "old_exact_absent": 741,
+      "proposals": 6,
+      "proposed_on_old_exact_absent": 6,
+      "proposed_on_no_prediction": 0,
+      "confirmed_full_matches": 0,
+      "semantically_new_proposals": 6,
+      "newly_reachable": 0,
+      "newly_reachable_without_native_prediction": 0,
+      "forced_repairs": 0,
+      "forced_regressions": 0,
+      "hybrid_exact": 251,
+      "hybrid_prediction_coverage": 567,
+      "original_candidate_ranks_validated": 1731,
+      "broad_sites": 63,
+      "net_forced_top1": 0,
+      "forced_top1_exact": 251,
+      "expanded_candidate_ceiling": 252,
+      "expanded_prediction_coverage": 567,
+      "proposal_exact_fraction": 0.0
+    }
+  },
+  "proposal_labels": {
+    "click": {
+      "click.core/Group/__init__/commands": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "click.termui/global/_interpret_color/color": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "click.testing/global/make_input_stream/input": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      }
+    },
+    "flake8": {},
+    "flask": {},
+    "ipython": {
+      "IPython.terminal.shortcuts.filters/global/eval_node/node": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      }
+    },
+    "jinja2": {
+      "jinja2.environment/Environment/get_or_select_template/template_name_or_list": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "jinja2.filters/global/_prepare_attribute_parts/attr": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      }
+    },
+    "pre_commit": {},
+    "pylint": {
+      "pylint.checkers.classes.special_methods_checker/SpecialMethodsChecker/_is_iterator/node": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.exceptions/global/_annotated_unpack_infer/stmt": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.refactoring.refactoring_checker/ConsiderUsingWithStack/get_stack_for_frame/frame": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.refactoring.refactoring_checker/RefactoringChecker/_get_start_value/node": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.stdlib/StdlibChecker/_check_invalid_envvar_value/call_arg": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.typecheck/global/_determine_callable/callable_obj": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.typecheck/global/_emit_no_member/owner": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.utils/global/find_assigned_names_recursive/target": {
+        "exact": true,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.utils/global/find_inferred_fn_from_register/node": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.utils/global/get_all_elements/node": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.utils/global/has_starred_node_recursive/node": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.utils/global/is_typing_member/node": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.utils/global/not_condition_as_string/test_node": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.variables/NamesConsumer/_defines_name_raises_or_returns/node": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.variables/NamesConsumer/_exhaustively_define_name_raise_or_return/node": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.variables/VariablesChecker/_check_is_unused/stmt": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.variables/VariablesChecker/_maybe_used_and_assigned_at_once/defstmt": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.checkers.variables/VariablesChecker/_store_type_annotation_node/type_annotation": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.config.callback_actions/_ExtendAction/__call__/values": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.config.callback_actions/_MessageHelpAction/__call__/values": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.config.callback_actions/_OutputFormatAction/__call__/values": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.config.callback_actions/_XableAction/_call/values": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.extensions.private_import/PrivateImportChecker/_populate_type_annotations_annotation/node": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.pyreverse.diagrams/ClassDiagram/assign_association_relationship/value": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "pylint.utils.utils/global/_check_csv/value": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      }
+    },
+    "sphinx": {
+      "sphinx.config/ENUM/match/value": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      }
+    },
+    "urllib3": {
+      "urllib3.util.request/global/body_to_chunks/body": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "urllib3.util.ssl_/global/resolve_cert_reqs/candidate": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "urllib3.util.ssl_/global/resolve_ssl_version/candidate": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      }
+    },
+    "werkzeug": {
+      "werkzeug._internal/global/_to_bytes/x": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "werkzeug.http/global/parse_cookie/header": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "werkzeug.local/LocalManager/__init__/locals": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "werkzeug.local/LocalProxy/__init__/local": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "werkzeug.sansio.response/Response/_clean_status/value": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      },
+      "werkzeug.wrappers.response/Response/__init__/response": {
+        "exact": false,
+        "hybrid_exact": false,
+        "previous_exact_ranks": []
+      }
+    }
+  }
+}

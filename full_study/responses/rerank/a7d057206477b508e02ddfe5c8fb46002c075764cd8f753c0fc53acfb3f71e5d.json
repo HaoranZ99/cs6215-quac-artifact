@@ -1,0 +1,44 @@
+{
+  "error": null,
+  "content": "{\"decisions\":[{\"slot_id\":\"pre_commit.output/global/write_line/s\",\"ranking\":[\"c2\",\"c3\",\"c1\",\"c4\",\"c5\"]},{\"slot_id\":\"pre_commit.parse_shebang/global/find_executable/exe\",\"ranking\":[\"c2\",\"c3\",\"c5\",\"c1\",\"c4\"]},{\"slot_id\":\"pre_commit.parse_shebang/global/normalize_cmd/cmd\",\"ranking\":[\"c1\",\"c4\",\"c2\",\"c3\",\"c5\"]},{\"slot_id\":\"pre_commit.xargs/global/xargs/cmd\",\"ranking\":[\"c1\",\"c4\",\"c2\",\"c3\",\"c5\"]}]}",
+  "model": "deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 1429,
+    "completion_tokens": 151,
+    "total_tokens": 1580,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reasoning_observed": false,
+  "status": "ok",
+  "attempts": [
+    {
+      "error": null,
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "prompt_tokens": 1429,
+        "completion_tokens": 151,
+        "total_tokens": 1580,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "http_status": 200,
+      "finish_reason": "stop",
+      "reasoning_observed": false,
+      "number": 1,
+      "elapsed_seconds": 4.152
+    }
+  ],
+  "request_sha256": "a7d057206477b508e02ddfe5c8fb46002c075764cd8f753c0fc53acfb3f71e5d",
+  "elapsed_seconds": 4.155
+}

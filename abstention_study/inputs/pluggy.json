@@ -1,0 +1,668 @@
+[
+  {
+    "slot": [
+      "pluggy._callers",
+      "global",
+      "_multicall",
+      "firstresult"
+    ],
+    "slot_id": "pluggy._callers/global/_multicall/firstresult",
+    "local_code": "def _multicall(hook_name, hook_impls, caller_kwargs, firstresult):\n    pass\n    __tracebackhide__ = True\n    results = []\n    exception = None\n    only_new_style_wrappers = True\n    try:\n        teardowns = []\n        try:\n            for hook_impl in reversed(hook_impls):\n                try:\n                    args = [caller_kwargs[argname] for argname in hook_impl.argnames]\n                except KeyError:\n                    for argname in hook_impl.argnames:\n                        if argname not in caller_kwargs:\n                            raise HookCallError(f'hook call must provide argument {argname!r}')\n                if hook_impl.hookwrapper:\n                    only_new_style_wrappers = False\n                    try:\n                        res = hook_impl.function(*args)\n                        wrapper_gen = res\n                        next(wrapper_gen)\n                        teardowns.append((wrapper_gen,))\n                    except StopIteration:\n                        _raise_wrapfail(wrapper_gen, 'did not yield')\n                elif hook_impl.wrapper:\n                    try:\n                        res = hook_impl.function(*args)\n                        function_gen = res\n...\n                else:\n...\n                        results.append(res)\n                        if firstresult:\n                            break\n...\n        if only_new_style_wrappers:\n            if firstresult:\n                result = results[0] if results else None\n...\n        else:\n            if firstresult:\n                outcome = Result(results[0] if results else None, exception)\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._callers",
+      "global",
+      "_multicall",
+      "hook_impls"
+    ],
+    "slot_id": "pluggy._callers/global/_multicall/hook_impls",
+    "local_code": "def _multicall(hook_name, hook_impls, caller_kwargs, firstresult):\n    pass\n    __tracebackhide__ = True\n    results = []\n    exception = None\n    only_new_style_wrappers = True\n    try:\n        teardowns = []\n        try:\n            for hook_impl in reversed(hook_impls):\n                try:\n                    args = [caller_kwargs[argname] for argname in hook_impl.argnames]\n                except KeyError:\n                    for argname in hook_impl.argnames:\n                        if argname not in caller_kwargs:\n                            raise HookCallError(f'hook call must provide argument {argname!r}')\n                if hook_impl.hookwrapper:\n                    only_new_style_wrappers = False\n                    try:\n                        res = hook_impl.function(*args)\n                        wrapper_gen = res\n                        next(wrapper_gen)\n                        teardowns.append((wrapper_gen,))\n                    except StopIteration:\n                        _raise_wrapfail(wrapper_gen, 'did not yield')\n                elif hook_impl.wrapper:\n                    try:\n                        res = hook_impl.function(*args)\n                        function_gen = res\n                        next(function_gen)\n                        teardowns.append(function_gen)\n                    except StopIteration:\n                        _raise_wrapfail(function_gen, 'did not yield')\n                else:\n                    res = hook_impl.function(*args)\n                    if res is not None:\n                        results.append(res)\n...\n    finally:\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._callers",
+      "global",
+      "_multicall",
+      "hook_name"
+    ],
+    "slot_id": "pluggy._callers/global/_multicall/hook_name",
+    "local_code": "def _multicall(hook_name, hook_impls, caller_kwargs, firstresult):\n    pass\n    __tracebackhide__ = True\n    results = []\n    exception = None\n    only_new_style_wrappers = True\n    try:\n        teardowns = []\n        try:\n            for hook_impl in reversed(hook_impls):\n                try:\n                    args = [caller_kwargs[argname] for argname in hook_impl.argnames]\n                except KeyError:\n                    for argname in hook_impl.argnames:\n                        if argname not in caller_kwargs:\n                            raise HookCallError(f'hook call must provide argument {argname!r}')\n                if hook_impl.hookwrapper:\n                    only_new_style_wrappers = False\n                    try:\n                        res = hook_impl.function(*args)\n                        wrapper_gen = res\n                        next(wrapper_gen)\n                        teardowns.append((wrapper_gen,))\n                    except StopIteration:\n                        _raise_wrapfail(wrapper_gen, 'did not yield')\n                elif hook_impl.wrapper:\n                    try:\n                        res = hook_impl.function(*args)\n                        function_gen = res\n                        next(function_gen)\n                        teardowns.append(function_gen)\n                    except StopIteration:\n                        _raise_wrapfail(function_gen, 'did not yield')\n                else:\n                    res = hook_impl.function(*args)\n                    if res is not None:\n                        results.append(res)\n...\n    finally:\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "HookCaller",
+      "__init__",
+      "hook_execute"
+    ],
+    "slot_id": "pluggy._hooks/HookCaller/__init__/hook_execute",
+    "local_code": "def __init__(self, name, hook_execute, specmodule_or_class=None, spec_opts=None):\n    pass\n    self.name = name\n    self._hookexec = hook_execute\n    self._hookimpls = []\n    self._call_history = None\n    self.spec = None\n    if specmodule_or_class is not None:\n        assert spec_opts is not None\n        self.set_specification(specmodule_or_class, spec_opts)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "HookCaller",
+      "__init__",
+      "name"
+    ],
+    "slot_id": "pluggy._hooks/HookCaller/__init__/name",
+    "local_code": "def __init__(self, name, hook_execute, specmodule_or_class=None, spec_opts=None):\n    pass\n    self.name = name\n    self._hookexec = hook_execute\n    self._hookimpls = []\n    self._call_history = None\n    self.spec = None\n    if specmodule_or_class is not None:\n        assert spec_opts is not None\n        self.set_specification(specmodule_or_class, spec_opts)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "HookCaller",
+      "__init__",
+      "specmodule_or_class"
+    ],
+    "slot_id": "pluggy._hooks/HookCaller/__init__/specmodule_or_class",
+    "local_code": "def __init__(self, name, hook_execute, specmodule_or_class=None, spec_opts=None):\n    pass\n    self.name = name\n    self._hookexec = hook_execute\n    self._hookimpls = []\n    self._call_history = None\n    self.spec = None\n    if specmodule_or_class is not None:\n        assert spec_opts is not None\n        self.set_specification(specmodule_or_class, spec_opts)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "HookCaller",
+      "_maybe_apply_history",
+      "method"
+    ],
+    "slot_id": "pluggy._hooks/HookCaller/_maybe_apply_history/method",
+    "local_code": "def _maybe_apply_history(self, method):\n    pass\n    if self.is_historic():\n        assert self._call_history is not None\n        for kwargs, result_callback in self._call_history:\n            res = self._hookexec(self.name, [method], kwargs, False)\n            if res and result_callback is not None:\n                assert isinstance(res, list)\n                result_callback(res[0])",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "HookCaller",
+      "set_specification",
+      "specmodule_or_class"
+    ],
+    "slot_id": "pluggy._hooks/HookCaller/set_specification/specmodule_or_class",
+    "local_code": "def set_specification(self, specmodule_or_class, spec_opts):\n    if self.spec is not None:\n        raise ValueError(f'Hook {self.spec.name!r} is already registered within namespace {self.spec.namespace}')\n    self.spec = HookSpec(specmodule_or_class, self.name, spec_opts)\n    if spec_opts.get('historic'):\n        self._call_history = []",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "HookImpl",
+      "__init__",
+      "function"
+    ],
+    "slot_id": "pluggy._hooks/HookImpl/__init__/function",
+    "local_code": "def __init__(self, plugin, plugin_name, function, hook_impl_opts):\n    pass\n    self.function = function\n    argnames, kwargnames = varnames(self.function)\n    self.argnames = argnames\n    self.kwargnames = kwargnames\n    self.plugin = plugin\n    self.opts = hook_impl_opts\n    self.plugin_name = plugin_name\n    self.wrapper = hook_impl_opts['wrapper']\n    self.hookwrapper = hook_impl_opts['hookwrapper']\n    self.optionalhook = hook_impl_opts['optionalhook']\n    self.tryfirst = hook_impl_opts['tryfirst']\n    self.trylast = hook_impl_opts['trylast']",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "HookImpl",
+      "__init__",
+      "plugin_name"
+    ],
+    "slot_id": "pluggy._hooks/HookImpl/__init__/plugin_name",
+    "local_code": "def __init__(self, plugin, plugin_name, function, hook_impl_opts):\n    pass\n    self.function = function\n    argnames, kwargnames = varnames(self.function)\n    self.argnames = argnames\n    self.kwargnames = kwargnames\n    self.plugin = plugin\n    self.opts = hook_impl_opts\n    self.plugin_name = plugin_name\n    self.wrapper = hook_impl_opts['wrapper']\n    self.hookwrapper = hook_impl_opts['hookwrapper']\n    self.optionalhook = hook_impl_opts['optionalhook']\n    self.tryfirst = hook_impl_opts['tryfirst']\n    self.trylast = hook_impl_opts['trylast']",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "HookSpec",
+      "__init__",
+      "name"
+    ],
+    "slot_id": "pluggy._hooks/HookSpec/__init__/name",
+    "local_code": "def __init__(self, namespace, name, opts):\n    self.namespace = namespace\n    self.function = getattr(namespace, name)\n    self.name = name\n    self.argnames, self.kwargnames = varnames(self.function)\n    self.opts = opts\n    self.warn_on_impl = opts.get('warn_on_impl')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "HookSpec",
+      "__init__",
+      "namespace"
+    ],
+    "slot_id": "pluggy._hooks/HookSpec/__init__/namespace",
+    "local_code": "def __init__(self, namespace, name, opts):\n    self.namespace = namespace\n    self.function = getattr(namespace, name)\n    self.name = name\n    self.argnames, self.kwargnames = varnames(self.function)\n    self.opts = opts\n    self.warn_on_impl = opts.get('warn_on_impl')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "HookimplMarker",
+      "__init__",
+      "project_name"
+    ],
+    "slot_id": "pluggy._hooks/HookimplMarker/__init__/project_name",
+    "local_code": "def __init__(self, project_name):\n    self.project_name = project_name",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "HookspecMarker",
+      "__init__",
+      "project_name"
+    ],
+    "slot_id": "pluggy._hooks/HookspecMarker/__init__/project_name",
+    "local_code": "def __init__(self, project_name):\n    self.project_name = project_name",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._hooks",
+      "_SubsetHookCaller",
+      "__init__",
+      "remove_plugins"
+    ],
+    "slot_id": "pluggy._hooks/_SubsetHookCaller/__init__/remove_plugins",
+    "local_code": "def __init__(self, orig, remove_plugins):\n    self._orig = orig\n    self._remove_plugins = remove_plugins\n    self.name = orig.name\n    self._hookexec = orig._hookexec",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "DistFacade",
+      "__getattr__",
+      "attr"
+    ],
+    "slot_id": "pluggy._manager/DistFacade/__getattr__/attr",
+    "local_code": "def __getattr__(self, attr, default=None):\n    return getattr(self._dist, attr, default)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "DistFacade",
+      "__init__",
+      "dist"
+    ],
+    "slot_id": "pluggy._manager/DistFacade/__init__/dist",
+    "local_code": "def __init__(self, dist):\n    self._dist = dist",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "__init__",
+      "project_name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/__init__/project_name",
+    "local_code": "def __init__(self, project_name):\n    self.project_name = project_name\n    self._name2plugin = {}\n    self._plugin_distinfo = []\n    self.hook = HookRelay()\n    self.trace = _tracing.TagTracer().get('pluginmanage')\n    self._inner_hookexec = _multicall",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "_hookexec",
+      "firstresult"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/_hookexec/firstresult",
+    "local_code": "def _hookexec(self, hook_name, methods, kwargs, firstresult):\n    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "_hookexec",
+      "hook_name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/_hookexec/hook_name",
+    "local_code": "def _hookexec(self, hook_name, methods, kwargs, firstresult):\n    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "_hookexec",
+      "kwargs"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/_hookexec/kwargs",
+    "local_code": "def _hookexec(self, hook_name, methods, kwargs, firstresult):\n    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "_hookexec",
+      "methods"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/_hookexec/methods",
+    "local_code": "def _hookexec(self, hook_name, methods, kwargs, firstresult):\n    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "get_plugin",
+      "name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/get_plugin/name",
+    "local_code": "def get_plugin(self, name):\n    pass\n    return self._name2plugin.get(name)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "has_plugin",
+      "name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/has_plugin/name",
+    "local_code": "def has_plugin(self, name):\n    pass\n    return self.get_plugin(name) is not None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "is_blocked",
+      "name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/is_blocked/name",
+    "local_code": "def is_blocked(self, name):\n    pass\n    return name in self._name2plugin and self._name2plugin[name] is None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "load_setuptools_entrypoints",
+      "group"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/load_setuptools_entrypoints/group",
+    "local_code": "def load_setuptools_entrypoints(self, group, name=None):\n    pass\n    count = 0\n    for dist in list(importlib.metadata.distributions()):\n        for ep in dist.entry_points:\n            if ep.group != group or (name is not None and ep.name != name) or self.get_plugin(ep.name) or self.is_blocked(ep.name):\n                continue\n            plugin = ep.load()\n            self.register(plugin, name=ep.name)\n            self._plugin_distinfo.append((plugin, DistFacade(dist)))\n            count += 1\n    return count",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "load_setuptools_entrypoints",
+      "name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/load_setuptools_entrypoints/name",
+    "local_code": "def load_setuptools_entrypoints(self, group, name=None):\n    pass\n    count = 0\n    for dist in list(importlib.metadata.distributions()):\n        for ep in dist.entry_points:\n            if ep.group != group or (name is not None and ep.name != name) or self.get_plugin(ep.name) or self.is_blocked(ep.name):\n                continue\n            plugin = ep.load()\n            self.register(plugin, name=ep.name)\n            self._plugin_distinfo.append((plugin, DistFacade(dist)))\n            count += 1\n    return count",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "parse_hookimpl_opts",
+      "name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/parse_hookimpl_opts/name",
+    "local_code": "def parse_hookimpl_opts(self, plugin, name):\n    pass\n    method = getattr(plugin, name)\n    if not inspect.isroutine(method):\n        return None\n    try:\n        res = getattr(method, self.project_name + '_impl', None)\n    except Exception:\n        res = {}\n    if res is not None and (not isinstance(res, dict)):\n        res = None\n    return res",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "parse_hookspec_opts",
+      "module_or_class"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/parse_hookspec_opts/module_or_class",
+    "local_code": "def parse_hookspec_opts(self, module_or_class, name):\n    pass\n    method = getattr(module_or_class, name)\n    opts = getattr(method, self.project_name + '_spec', None)\n    return opts",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "parse_hookspec_opts",
+      "name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/parse_hookspec_opts/name",
+    "local_code": "def parse_hookspec_opts(self, module_or_class, name):\n    pass\n    method = getattr(module_or_class, name)\n    opts = getattr(method, self.project_name + '_spec', None)\n    return opts",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "register",
+      "name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/register/name",
+    "local_code": "def register(self, plugin, name=None):\n    pass\n    plugin_name = name or self.get_canonical_name(plugin)\n    if plugin_name in self._name2plugin:\n        if self._name2plugin.get(plugin_name, -1) is None:\n            return None\n        raise ValueError('Plugin name already registered: %s=%s\\n%s' % (plugin_name, plugin, self._name2plugin))\n    if plugin in self._name2plugin.values():\n        raise ValueError('Plugin already registered under a different name: %s=%s\\n%s' % (plugin_name, plugin, self._name2plugin))\n    self._name2plugin[plugin_name] = plugin\n    for name in dir(plugin):\n        hookimpl_opts = self.parse_hookimpl_opts(plugin, name)\n        if hookimpl_opts is not None:\n            normalize_hookimpl_opts(hookimpl_opts)\n            method = getattr(plugin, name)\n            hookimpl = HookImpl(plugin, plugin_name, method, hookimpl_opts)\n            name = hookimpl_opts.get('specname') or name\n            hook = getattr(self.hook, name, None)\n            if hook is None:\n                hook = HookCaller(name, self._hookexec)\n                setattr(self.hook, name, hook)\n            elif hook.has_spec():\n                self._verify_hook(hook, hookimpl)\n                hook._maybe_apply_history(hookimpl)\n            hook._add_hookimpl(hookimpl)\n    return plugin_name",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "set_blocked",
+      "name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/set_blocked/name",
+    "local_code": "def set_blocked(self, name):\n    pass\n    self.unregister(name=name)\n    self._name2plugin[name] = None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "subset_hook_caller",
+      "name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/subset_hook_caller/name",
+    "local_code": "def subset_hook_caller(self, name, remove_plugins):\n    pass\n    orig = getattr(self.hook, name)\n    plugins_to_remove = {plug for plug in remove_plugins if hasattr(plug, name)}\n    if plugins_to_remove:\n        return _SubsetHookCaller(orig, plugins_to_remove)\n    return orig",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "unregister",
+      "name"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/unregister/name",
+    "local_code": "def unregister(self, plugin=None, name=None):\n    pass\n    if name is None:\n        assert plugin is not None, 'one of name or plugin needs to be specified'\n        name = self.get_name(plugin)\n        assert name is not None, 'plugin is not registered'\n    if plugin is None:\n        plugin = self.get_plugin(name)\n        if plugin is None:\n            return None\n    hookcallers = self.get_hookcallers(plugin)\n    if hookcallers:\n        for hookcaller in hookcallers:\n            hookcaller._remove_plugin(plugin)\n    if self._name2plugin.get(name):\n        assert name is not None\n        del self._name2plugin[name]\n    return plugin",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginManager",
+      "unregister",
+      "plugin"
+    ],
+    "slot_id": "pluggy._manager/PluginManager/unregister/plugin",
+    "local_code": "def unregister(self, plugin=None, name=None):\n    pass\n    if name is None:\n        assert plugin is not None, 'one of name or plugin needs to be specified'\n        name = self.get_name(plugin)\n        assert name is not None, 'plugin is not registered'\n    if plugin is None:\n        plugin = self.get_plugin(name)\n        if plugin is None:\n            return None\n    hookcallers = self.get_hookcallers(plugin)\n    if hookcallers:\n        for hookcaller in hookcallers:\n            hookcaller._remove_plugin(plugin)\n    if self._name2plugin.get(name):\n        assert name is not None\n        del self._name2plugin[name]\n    return plugin",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "PluginValidationError",
+      "__init__",
+      "message"
+    ],
+    "slot_id": "pluggy._manager/PluginValidationError/__init__/message",
+    "local_code": "def __init__(self, plugin, message):\n    super().__init__(message)\n    self.plugin = plugin",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "global",
+      "_warn_for_function",
+      "function"
+    ],
+    "slot_id": "pluggy._manager/global/_warn_for_function/function",
+    "local_code": "def _warn_for_function(warning, function):\n    func = function\n    warnings.warn_explicit(warning, type(warning), lineno=func.__code__.co_firstlineno, filename=func.__code__.co_filename)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._manager",
+      "global",
+      "_warn_for_function",
+      "warning"
+    ],
+    "slot_id": "pluggy._manager/global/_warn_for_function/warning",
+    "local_code": "def _warn_for_function(warning, function):\n    func = function\n    warnings.warn_explicit(warning, type(warning), lineno=func.__code__.co_firstlineno, filename=func.__code__.co_filename)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._result",
+      "Result",
+      "__init__",
+      "exception"
+    ],
+    "slot_id": "pluggy._result/Result/__init__/exception",
+    "local_code": "def __init__(self, result, exception):\n    pass\n    self._result = result\n    self._exception = exception",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._result",
+      "Result",
+      "__init__",
+      "result"
+    ],
+    "slot_id": "pluggy._result/Result/__init__/result",
+    "local_code": "def __init__(self, result, exception):\n    pass\n    self._result = result\n    self._exception = exception",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._result",
+      "Result",
+      "force_exception",
+      "exception"
+    ],
+    "slot_id": "pluggy._result/Result/force_exception/exception",
+    "local_code": "def force_exception(self, exception):\n    pass\n    self._result = None\n    self._exception = exception",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._result",
+      "Result",
+      "force_result",
+      "result"
+    ],
+    "slot_id": "pluggy._result/Result/force_result/result",
+    "local_code": "def force_result(self, result):\n    pass\n    self._result = result\n    self._exception = None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._result",
+      "global",
+      "_raise_wrapfail",
+      "msg"
+    ],
+    "slot_id": "pluggy._result/global/_raise_wrapfail/msg",
+    "local_code": "def _raise_wrapfail(wrap_controller, msg):\n    co = wrap_controller.gi_code\n    raise RuntimeError('wrap_controller at %r %s:%d %s' % (co.co_name, co.co_filename, co.co_firstlineno, msg))",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 5,
+        "sources": {
+          "literal": 5
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "pluggy._result",
+      "global",
+      "_raise_wrapfail",
+      "wrap_controller"
+    ],
+    "slot_id": "pluggy._result/global/_raise_wrapfail/wrap_controller",
+    "local_code": "def _raise_wrapfail(wrap_controller, msg):\n    co = wrap_controller.gi_code\n    raise RuntimeError('wrap_controller at %r %s:%d %s' % (co.co_name, co.co_filename, co.co_firstlineno, msg))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._tracing",
+      "TagTracer",
+      "get",
+      "name"
+    ],
+    "slot_id": "pluggy._tracing/TagTracer/get/name",
+    "local_code": "def get(self, name):\n    return TagTracerSub(self, (name,))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._tracing",
+      "TagTracer",
+      "setprocessor",
+      "processor"
+    ],
+    "slot_id": "pluggy._tracing/TagTracer/setprocessor/processor",
+    "local_code": "def setprocessor(self, tags, processor):\n    if isinstance(tags, str):\n        tags = tuple(tags.split(':'))\n    else:\n        assert isinstance(tags, tuple)\n    self._tags2proc[tags] = processor",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._tracing",
+      "TagTracer",
+      "setwriter",
+      "writer"
+    ],
+    "slot_id": "pluggy._tracing/TagTracer/setwriter/writer",
+    "local_code": "def setwriter(self, writer):\n    self._writer = writer",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._tracing",
+      "TagTracerSub",
+      "__init__",
+      "root"
+    ],
+    "slot_id": "pluggy._tracing/TagTracerSub/__init__/root",
+    "local_code": "def __init__(self, root, tags):\n    self.root = root\n    self.tags = tags",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "pluggy._tracing",
+      "TagTracerSub",
+      "__init__",
+      "tags"
+    ],
+    "slot_id": "pluggy._tracing/TagTracerSub/__init__/tags",
+    "local_code": "def __init__(self, root, tags):\n    self.root = root\n    self.tags = tags",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.tuple",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      }
+    ],
+    "strict_static": "builtins.tuple",
+    "known_only_static": "builtins.tuple"
+  },
+  {
+    "slot": [
+      "pluggy._tracing",
+      "TagTracerSub",
+      "get",
+      "name"
+    ],
+    "slot_id": "pluggy._tracing/TagTracerSub/get/name",
+    "local_code": "def get(self, name):\n    return self.__class__(self.root, self.tags + (name,))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  }
+]

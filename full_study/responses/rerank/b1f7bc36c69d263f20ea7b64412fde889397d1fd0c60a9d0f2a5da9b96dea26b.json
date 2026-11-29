@@ -1,0 +1,44 @@
+{
+  "error": null,
+  "content": "{\"decisions\":[{\"slot_id\":\"werkzeug.local/LocalManager/__init__/locals\",\"ranking\":[\"c1\",\"c2\",\"c3\",\"c4\",\"c5\"]},{\"slot_id\":\"werkzeug.local/LocalProxy/__init__/local\",\"ranking\":[\"c2\",\"c1\",\"c3\",\"c4\",\"c5\"]},{\"slot_id\":\"werkzeug.middleware.lint/LintMiddleware/check_start_response/exc_info\",\"ranking\":[\"c1\",\"c2\",\"c3\",\"c4\",\"c5\"]},{\"slot_id\":\"werkzeug.sansio.multipart/MultipartEncoder/send_event/event\",\"abstain\":true}]}",
+  "model": "deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 1952,
+    "completion_tokens": 143,
+    "total_tokens": 2095,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reasoning_observed": false,
+  "status": "ok",
+  "attempts": [
+    {
+      "error": null,
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "prompt_tokens": 1952,
+        "completion_tokens": 143,
+        "total_tokens": 2095,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "http_status": 200,
+      "finish_reason": "stop",
+      "reasoning_observed": false,
+      "number": 1,
+      "elapsed_seconds": 5.408
+    }
+  ],
+  "request_sha256": "b1f7bc36c69d263f20ea7b64412fde889397d1fd0c60a9d0f2a5da9b96dea26b",
+  "elapsed_seconds": 5.409
+}

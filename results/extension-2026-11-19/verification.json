@@ -1,0 +1,440 @@
+{
+  "ipython": {
+    "requests": {
+      "slots": 117,
+      "batches": 30,
+      "attempts": 30,
+      "model_versions": {
+        "deepseek-v4.1-flash-1017": 30
+      },
+      "status_counts": {
+        "ranked": 101,
+        "abstained": 16
+      },
+      "usage_available_batches": 30,
+      "usage": {
+        "prompt_tokens": 44187,
+        "completion_tokens": 4659,
+        "total_tokens": 48846
+      },
+      "sum_request_seconds": 66.663,
+      "protocol_sha256": "3be21009bb80493b370991027241b6d86b04309b51fd887e42a322e4caa00df1",
+      "inputs_sha256": "ff19141cd193325f08422902ebed6666d6dc6150e020f41891d99664bb919921"
+    },
+    "request_errors": {},
+    "score": {
+      "scored": 298,
+      "eligible": 117,
+      "recoverable": 8,
+      "at_risk": 39,
+      "eligible_without_exact_candidate": 70,
+      "arms": {
+        "baseline": {
+          "exact": 90,
+          "with_prediction": 214,
+          "eligible_exact": 39
+        },
+        "static": {
+          "exact": 90,
+          "with_prediction": 214,
+          "eligible_exact": 39
+        },
+        "hybrid": {
+          "exact": 97,
+          "with_prediction": 214,
+          "eligible_exact": 46
+        }
+      },
+      "eligible_status_counts": {
+        "abstained": 16,
+        "ranked": 101
+      },
+      "static_vs_baseline": {
+        "repairs": 0,
+        "regressions": 0,
+        "net": 0
+      },
+      "hybrid_vs_static": {
+        "repairs": 8,
+        "regressions": 1,
+        "net": 7
+      },
+      "hybrid_vs_baseline": {
+        "repairs": 8,
+        "regressions": 1,
+        "net": 7
+      }
+    },
+    "byte_identical_files": [
+      "predictions.json",
+      "requests-summary.json",
+      "score-summary.json",
+      "score-parameters.json"
+    ]
+  },
+  "jinja2": {
+    "requests": {
+      "slots": 320,
+      "batches": 80,
+      "attempts": 80,
+      "model_versions": {
+        "deepseek-v4.1-flash-1017": 80
+      },
+      "status_counts": {
+        "ranked": 268,
+        "abstained": 52
+      },
+      "usage_available_batches": 80,
+      "usage": {
+        "prompt_tokens": 103170,
+        "completion_tokens": 11209,
+        "total_tokens": 114379
+      },
+      "sum_request_seconds": 156.832,
+      "protocol_sha256": "3be21009bb80493b370991027241b6d86b04309b51fd887e42a322e4caa00df1",
+      "inputs_sha256": "0e5b36ba90a3f74650bbc5b4da58a3613e5f57bdbe7a914934ea2d55056f1ca2"
+    },
+    "request_errors": {},
+    "score": {
+      "scored": 978,
+      "eligible": 320,
+      "recoverable": 35,
+      "at_risk": 81,
+      "eligible_without_exact_candidate": 204,
+      "arms": {
+        "baseline": {
+          "exact": 194,
+          "with_prediction": 522,
+          "eligible_exact": 81
+        },
+        "static": {
+          "exact": 194,
+          "with_prediction": 522,
+          "eligible_exact": 81
+        },
+        "hybrid": {
+          "exact": 226,
+          "with_prediction": 522,
+          "eligible_exact": 113
+        }
+      },
+      "eligible_status_counts": {
+        "abstained": 52,
+        "ranked": 268
+      },
+      "static_vs_baseline": {
+        "repairs": 0,
+        "regressions": 0,
+        "net": 0
+      },
+      "hybrid_vs_static": {
+        "repairs": 32,
+        "regressions": 0,
+        "net": 32
+      },
+      "hybrid_vs_baseline": {
+        "repairs": 32,
+        "regressions": 0,
+        "net": 32
+      }
+    },
+    "byte_identical_files": [
+      "predictions.json",
+      "requests-summary.json",
+      "score-summary.json",
+      "score-parameters.json"
+    ]
+  },
+  "pre_commit": {
+    "requests": {
+      "slots": 173,
+      "batches": 44,
+      "attempts": 44,
+      "model_versions": {
+        "deepseek-v4.1-flash-1017": 44
+      },
+      "status_counts": {
+        "ranked": 168,
+        "abstained": 5
+      },
+      "usage_available_batches": 44,
+      "usage": {
+        "prompt_tokens": 61760,
+        "completion_tokens": 6566,
+        "total_tokens": 68326
+      },
+      "sum_request_seconds": 92.321,
+      "protocol_sha256": "3be21009bb80493b370991027241b6d86b04309b51fd887e42a322e4caa00df1",
+      "inputs_sha256": "725967fac2fe046923fadd57bf3720f1c47c0344bb30ee27c60f36dab40d5a0e"
+    },
+    "request_errors": {},
+    "score": {
+      "scored": 531,
+      "eligible": 173,
+      "recoverable": 31,
+      "at_risk": 43,
+      "eligible_without_exact_candidate": 99,
+      "arms": {
+        "baseline": {
+          "exact": 105,
+          "with_prediction": 269,
+          "eligible_exact": 43
+        },
+        "static": {
+          "exact": 107,
+          "with_prediction": 269,
+          "eligible_exact": 43
+        },
+        "hybrid": {
+          "exact": 134,
+          "with_prediction": 269,
+          "eligible_exact": 70
+        }
+      },
+      "eligible_status_counts": {
+        "abstained": 5,
+        "ranked": 168
+      },
+      "static_vs_baseline": {
+        "repairs": 2,
+        "regressions": 0,
+        "net": 2
+      },
+      "hybrid_vs_static": {
+        "repairs": 27,
+        "regressions": 0,
+        "net": 27
+      },
+      "hybrid_vs_baseline": {
+        "repairs": 29,
+        "regressions": 0,
+        "net": 29
+      }
+    },
+    "byte_identical_files": [
+      "predictions.json",
+      "requests-summary.json",
+      "score-summary.json",
+      "score-parameters.json"
+    ]
+  },
+  "pylint": {
+    "requests": {
+      "slots": 1365,
+      "batches": 342,
+      "attempts": 342,
+      "model_versions": {
+        "deepseek-v4.1-flash-1017": 342
+      },
+      "status_counts": {
+        "ranked": 1232,
+        "abstained": 133
+      },
+      "usage_available_batches": 342,
+      "usage": {
+        "prompt_tokens": 494487,
+        "completion_tokens": 56524,
+        "total_tokens": 551011
+      },
+      "sum_request_seconds": 766.461,
+      "protocol_sha256": "3be21009bb80493b370991027241b6d86b04309b51fd887e42a322e4caa00df1",
+      "inputs_sha256": "6e731ad6c1ed04cab6ddddbba75c1c173555c8ee0a1f0025a6973d672d1489d3"
+    },
+    "request_errors": {},
+    "score": {
+      "scored": 2546,
+      "eligible": 1365,
+      "recoverable": 54,
+      "at_risk": 177,
+      "eligible_without_exact_candidate": 1134,
+      "arms": {
+        "baseline": {
+          "exact": 312,
+          "with_prediction": 1633,
+          "eligible_exact": 177
+        },
+        "static": {
+          "exact": 312,
+          "with_prediction": 1633,
+          "eligible_exact": 177
+        },
+        "hybrid": {
+          "exact": 361,
+          "with_prediction": 1633,
+          "eligible_exact": 226
+        }
+      },
+      "eligible_status_counts": {
+        "abstained": 133,
+        "ranked": 1232
+      },
+      "static_vs_baseline": {
+        "repairs": 0,
+        "regressions": 0,
+        "net": 0
+      },
+      "hybrid_vs_static": {
+        "repairs": 49,
+        "regressions": 0,
+        "net": 49
+      },
+      "hybrid_vs_baseline": {
+        "repairs": 49,
+        "regressions": 0,
+        "net": 49
+      }
+    },
+    "byte_identical_files": [
+      "predictions.json",
+      "requests-summary.json",
+      "score-summary.json",
+      "score-parameters.json"
+    ]
+  },
+  "sphinx": {
+    "requests": {
+      "slots": 1694,
+      "batches": 424,
+      "attempts": 424,
+      "model_versions": {
+        "deepseek-v4.1-flash-1017": 424
+      },
+      "status_counts": {
+        "ranked": 1468,
+        "abstained": 226
+      },
+      "usage_available_batches": 424,
+      "usage": {
+        "prompt_tokens": 623687,
+        "completion_tokens": 64911,
+        "total_tokens": 688598
+      },
+      "sum_request_seconds": 2278.217,
+      "protocol_sha256": "3be21009bb80493b370991027241b6d86b04309b51fd887e42a322e4caa00df1",
+      "inputs_sha256": "3a08d3ea78d886bd7f048df6b45e01f120730fedca919e04e1f7ad24ee00e60b"
+    },
+    "request_errors": {},
+    "score": {
+      "scored": 5256,
+      "eligible": 1694,
+      "recoverable": 195,
+      "at_risk": 381,
+      "eligible_without_exact_candidate": 1118,
+      "arms": {
+        "baseline": {
+          "exact": 773,
+          "with_prediction": 2296,
+          "eligible_exact": 381
+        },
+        "static": {
+          "exact": 773,
+          "with_prediction": 2296,
+          "eligible_exact": 381
+        },
+        "hybrid": {
+          "exact": 960,
+          "with_prediction": 2296,
+          "eligible_exact": 568
+        }
+      },
+      "eligible_status_counts": {
+        "abstained": 226,
+        "ranked": 1468
+      },
+      "static_vs_baseline": {
+        "repairs": 0,
+        "regressions": 0,
+        "net": 0
+      },
+      "hybrid_vs_static": {
+        "repairs": 188,
+        "regressions": 1,
+        "net": 187
+      },
+      "hybrid_vs_baseline": {
+        "repairs": 188,
+        "regressions": 1,
+        "net": 187
+      }
+    },
+    "byte_identical_files": [
+      "predictions.json",
+      "requests-summary.json",
+      "score-summary.json",
+      "score-parameters.json"
+    ]
+  },
+  "werkzeug": {
+    "requests": {
+      "slots": 308,
+      "batches": 77,
+      "attempts": 77,
+      "model_versions": {
+        "deepseek-v4.1-flash-1017": 77
+      },
+      "status_counts": {
+        "ranked": 286,
+        "abstained": 22
+      },
+      "usage_available_batches": 77,
+      "usage": {
+        "prompt_tokens": 122140,
+        "completion_tokens": 11260,
+        "total_tokens": 133400
+      },
+      "sum_request_seconds": 194.542,
+      "protocol_sha256": "3be21009bb80493b370991027241b6d86b04309b51fd887e42a322e4caa00df1",
+      "inputs_sha256": "9119d8f472d0acc3a69c35e120a295985693dc4dec33de740a4db8bb8e014321"
+    },
+    "request_errors": {},
+    "score": {
+      "scored": 993,
+      "eligible": 308,
+      "recoverable": 14,
+      "at_risk": 61,
+      "eligible_without_exact_candidate": 233,
+      "arms": {
+        "baseline": {
+          "exact": 238,
+          "with_prediction": 567,
+          "eligible_exact": 61
+        },
+        "static": {
+          "exact": 238,
+          "with_prediction": 567,
+          "eligible_exact": 61
+        },
+        "hybrid": {
+          "exact": 251,
+          "with_prediction": 567,
+          "eligible_exact": 74
+        }
+      },
+      "eligible_status_counts": {
+        "abstained": 22,
+        "ranked": 286
+      },
+      "static_vs_baseline": {
+        "repairs": 0,
+        "regressions": 0,
+        "net": 0
+      },
+      "hybrid_vs_static": {
+        "repairs": 13,
+        "regressions": 0,
+        "net": 13
+      },
+      "hybrid_vs_baseline": {
+        "repairs": 13,
+        "regressions": 0,
+        "net": 13
+      }
+    },
+    "byte_identical_files": [
+      "predictions.json",
+      "requests-summary.json",
+      "score-summary.json",
+      "score-parameters.json"
+    ]
+  }
+}

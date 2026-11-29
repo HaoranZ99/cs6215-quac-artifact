@@ -1,0 +1,55 @@
+{
+  "dataset": "pylint",
+  "module": "pylint",
+  "version": "2.17.4",
+  "verification": "local_abstention_replay",
+  "api_requests": 0,
+  "collection_sha256": {
+    "manifest.json": "051e8c234ba88b4ed45ade61a075fa8676ddcc1b42d4858c9c2dcec050dec3c3",
+    "native.json": "73a9f4e2300b71f7aea03baa1600d7e5e9ac9a1fb5bc6e44672df8b37de81edc",
+    "instrumented.json": "2fc15f918aa2e7b8312870caa2ae204b61668498991420d61d2a561fa2aa4a11",
+    "candidates.json": "aca0f1891fa92ac112a296215d5b9751a696624d73264d559694cbd8a68be5bc"
+  },
+  "scores": {
+    "scored": 2546,
+    "eligible": 1365,
+    "recoverable": 54,
+    "at_risk": 177,
+    "eligible_without_exact_candidate": 1134,
+    "arms": {
+      "baseline": {
+        "exact": 312,
+        "with_prediction": 1633,
+        "eligible_exact": 177
+      },
+      "static": {
+        "exact": 312,
+        "with_prediction": 1633,
+        "eligible_exact": 177
+      },
+      "hybrid": {
+        "exact": 312,
+        "with_prediction": 1633,
+        "eligible_exact": 177
+      }
+    },
+    "eligible_status_counts": {
+      "abstained": 1365
+    },
+    "static_vs_baseline": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "hybrid_vs_static": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "hybrid_vs_baseline": {
+      "repairs": 0,
+      "regressions": 0,
+      "net": 0
+    }
+  }
+}

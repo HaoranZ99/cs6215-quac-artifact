@@ -1,0 +1,2234 @@
+[
+  {
+    "slot": [
+      "packaging._elffile",
+      "ELFFile",
+      "__init__",
+      "f"
+    ],
+    "slot_id": "packaging._elffile/ELFFile/__init__/f",
+    "baseline_type": null,
+    "gold_annotation": "IO[bytes]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._elffile",
+      "ELFFile",
+      "_read",
+      "fmt"
+    ],
+    "slot_id": "packaging._elffile/ELFFile/_read/fmt",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_have_compatible_abi",
+      "archs"
+    ],
+    "slot_id": "packaging._manylinux/global/_have_compatible_abi/archs",
+    "baseline_type": "enum.Enum",
+    "gold_annotation": "Sequence[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_have_compatible_abi",
+      "executable"
+    ],
+    "slot_id": "packaging._manylinux/global/_have_compatible_abi/executable",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_is_compatible",
+      "arch"
+    ],
+    "slot_id": "packaging._manylinux/global/_is_compatible/arch",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_is_compatible",
+      "version"
+    ],
+    "slot_id": "packaging._manylinux/global/_is_compatible/version",
+    "baseline_type": "packaging._manylinux._GLibCVersion",
+    "gold_annotation": "_GLibCVersion",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_is_linux_armhf",
+      "executable"
+    ],
+    "slot_id": "packaging._manylinux/global/_is_linux_armhf/executable",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_is_linux_i686",
+      "executable"
+    ],
+    "slot_id": "packaging._manylinux/global/_is_linux_i686/executable",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_parse_elf",
+      "path"
+    ],
+    "slot_id": "packaging._manylinux/global/_parse_elf/path",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "_parse_glibc_version",
+      "version_str"
+    ],
+    "slot_id": "packaging._manylinux/global/_parse_glibc_version/version_str",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._manylinux",
+      "global",
+      "platform_tags",
+      "archs"
+    ],
+    "slot_id": "packaging._manylinux/global/platform_tags/archs",
+    "baseline_type": "typing.Collection[builtins.str]",
+    "gold_annotation": "Sequence[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._musllinux",
+      "global",
+      "_get_musl_version",
+      "executable"
+    ],
+    "slot_id": "packaging._musllinux/global/_get_musl_version/executable",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._musllinux",
+      "global",
+      "_parse_musl_version",
+      "output"
+    ],
+    "slot_id": "packaging._musllinux/global/_parse_musl_version/output",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._musllinux",
+      "global",
+      "platform_tags",
+      "archs"
+    ],
+    "slot_id": "packaging._musllinux/global/platform_tags/archs",
+    "baseline_type": "itertools.filterfalse[typing.Any]",
+    "gold_annotation": "Sequence[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "Node",
+      "__init__",
+      "value"
+    ],
+    "slot_id": "packaging._parser/Node/__init__/value",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_extras",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_extras/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_extras_list",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_extras_list/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_full_marker",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_full_marker/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_marker",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_marker/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_marker_atom",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_marker_atom/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_marker_item",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_marker_item/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_marker_op",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_marker_op/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_marker_var",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_marker_var/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_requirement",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_requirement/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_requirement_details",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_requirement_details/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_requirement_marker",
+      "after"
+    ],
+    "slot_id": "packaging._parser/global/_parse_requirement_marker/after",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_requirement_marker",
+      "span_start"
+    ],
+    "slot_id": "packaging._parser/global/_parse_requirement_marker/span_start",
+    "baseline_type": null,
+    "gold_annotation": "int",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_requirement_marker",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_requirement_marker/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_specifier",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_specifier/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "_parse_version_many",
+      "tokenizer"
+    ],
+    "slot_id": "packaging._parser/global/_parse_version_many/tokenizer",
+    "baseline_type": "packaging._tokenizer.Tokenizer",
+    "gold_annotation": "Tokenizer",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "parse_marker",
+      "source"
+    ],
+    "slot_id": "packaging._parser/global/parse_marker/source",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "parse_requirement",
+      "source"
+    ],
+    "slot_id": "packaging._parser/global/parse_requirement/source",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "process_env_var",
+      "env_var"
+    ],
+    "slot_id": "packaging._parser/global/process_env_var/env_var",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._parser",
+      "global",
+      "process_python_str",
+      "python_str"
+    ],
+    "slot_id": "packaging._parser/global/process_python_str/python_str",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "ParserSyntaxError",
+      "__init__",
+      "message"
+    ],
+    "slot_id": "packaging._tokenizer/ParserSyntaxError/__init__/message",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "ParserSyntaxError",
+      "__init__",
+      "source"
+    ],
+    "slot_id": "packaging._tokenizer/ParserSyntaxError/__init__/source",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "ParserSyntaxError",
+      "__init__",
+      "span"
+    ],
+    "slot_id": "packaging._tokenizer/ParserSyntaxError/__init__/span",
+    "baseline_type": null,
+    "gold_annotation": "Tuple[int, int]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "__init__",
+      "rules"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/__init__/rules",
+    "baseline_type": "typing.Mapping[typing.Any, typing.Any]",
+    "gold_annotation": "'Dict[str, Union[str, re.Pattern[str]]]'",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "__init__",
+      "source"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/__init__/source",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "check",
+      "name"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/check/name",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "check",
+      "peek"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/check/peek",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "bool",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "consume",
+      "name"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/consume/name",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "enclosing_tokens",
+      "around"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/enclosing_tokens/around",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "enclosing_tokens",
+      "close_token"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/enclosing_tokens/close_token",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "enclosing_tokens",
+      "open_token"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/enclosing_tokens/open_token",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "expect",
+      "expected"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/expect/expected",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "expect",
+      "name"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/expect/name",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "raise_syntax_error",
+      "message"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/raise_syntax_error/message",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "raise_syntax_error",
+      "span_end"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/raise_syntax_error/span_end",
+    "baseline_type": null,
+    "gold_annotation": "Optional[int]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging._tokenizer",
+      "Tokenizer",
+      "raise_syntax_error",
+      "span_start"
+    ],
+    "slot_id": "packaging._tokenizer/Tokenizer/raise_syntax_error/span_start",
+    "baseline_type": null,
+    "gold_annotation": "Optional[int]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "Marker",
+      "__init__",
+      "marker"
+    ],
+    "slot_id": "packaging.markers/Marker/__init__/marker",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "Marker",
+      "evaluate",
+      "environment"
+    ],
+    "slot_id": "packaging.markers/Marker/evaluate/environment",
+    "baseline_type": null,
+    "gold_annotation": "Optional[Dict[str, str]]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "_eval_op",
+      "lhs"
+    ],
+    "slot_id": "packaging.markers/global/_eval_op/lhs",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "_eval_op",
+      "op"
+    ],
+    "slot_id": "packaging.markers/global/_eval_op/op",
+    "baseline_type": "packaging._parser.Node",
+    "gold_annotation": "Op",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "_eval_op",
+      "rhs"
+    ],
+    "slot_id": "packaging.markers/global/_eval_op/rhs",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "_evaluate_markers",
+      "environment"
+    ],
+    "slot_id": "packaging.markers/global/_evaluate_markers/environment",
+    "baseline_type": "_typeshed.SupportsGetItem[builtins.str, packaging.version.Version]",
+    "gold_annotation": "Dict[str, str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "_evaluate_markers",
+      "markers"
+    ],
+    "slot_id": "packaging.markers/global/_evaluate_markers/markers",
+    "baseline_type": "itertools.filterfalse[builtins.str]",
+    "gold_annotation": "MarkerList",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "_format_marker",
+      "first"
+    ],
+    "slot_id": "packaging.markers/global/_format_marker/first",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "Optional[bool]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "_format_marker",
+      "marker"
+    ],
+    "slot_id": "packaging.markers/global/_format_marker/marker",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "Union[List[str], MarkerAtom, str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "_normalize",
+      "key"
+    ],
+    "slot_id": "packaging.markers/global/_normalize/key",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "_normalize",
+      "values"
+    ],
+    "slot_id": "packaging.markers/global/_normalize/values",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.markers",
+      "global",
+      "format_full_version",
+      "info"
+    ],
+    "slot_id": "packaging.markers/global/format_full_version/info",
+    "baseline_type": null,
+    "gold_annotation": "'sys._version_info'",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "InvalidMetadata",
+      "__init__",
+      "field"
+    ],
+    "slot_id": "packaging.metadata/InvalidMetadata/__init__/field",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "InvalidMetadata",
+      "__init__",
+      "message"
+    ],
+    "slot_id": "packaging.metadata/InvalidMetadata/__init__/message",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "Metadata",
+      "from_email",
+      "data"
+    ],
+    "slot_id": "packaging.metadata/Metadata/from_email/data",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "Union[bytes, str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "Metadata",
+      "from_email",
+      "validate"
+    ],
+    "slot_id": "packaging.metadata/Metadata/from_email/validate",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "bool",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "Metadata",
+      "from_raw",
+      "data"
+    ],
+    "slot_id": "packaging.metadata/Metadata/from_raw/data",
+    "baseline_type": "builtins.frozenset[typing.Any]",
+    "gold_annotation": "RawMetadata",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "Metadata",
+      "from_raw",
+      "validate"
+    ],
+    "slot_id": "packaging.metadata/Metadata/from_raw/validate",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "bool",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "__get__",
+      "_owner"
+    ],
+    "slot_id": "packaging.metadata/_Validator/__get__/_owner",
+    "baseline_type": null,
+    "gold_annotation": "Type['Metadata']",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "__get__",
+      "instance"
+    ],
+    "slot_id": "packaging.metadata/_Validator/__get__/instance",
+    "baseline_type": null,
+    "gold_annotation": "'Metadata'",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "__set_name__",
+      "_owner"
+    ],
+    "slot_id": "packaging.metadata/_Validator/__set_name__/_owner",
+    "baseline_type": null,
+    "gold_annotation": "'Metadata'",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "__set_name__",
+      "name"
+    ],
+    "slot_id": "packaging.metadata/_Validator/__set_name__/name",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_invalid_metadata",
+      "cause"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_invalid_metadata/cause",
+    "baseline_type": null,
+    "gold_annotation": "Optional[Exception]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_invalid_metadata",
+      "msg"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_invalid_metadata/msg",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_description_content_type",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_description_content_type/value",
+    "baseline_type": "ast.Slice",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_dynamic",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_dynamic/value",
+    "baseline_type": null,
+    "gold_annotation": "List[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_metadata_version",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_metadata_version/value",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_name",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_name/value",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_provides_extra",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_provides_extra/value",
+    "baseline_type": "itertools.filterfalse[typing.Any]",
+    "gold_annotation": "List[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_requires_dist",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_requires_dist/value",
+    "baseline_type": "itertools.filterfalse[typing.Any]",
+    "gold_annotation": "List[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_requires_python",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_requires_python/value",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_summary",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_summary/value",
+    "baseline_type": "enum.Enum",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "_Validator",
+      "_process_version",
+      "value"
+    ],
+    "slot_id": "packaging.metadata/_Validator/_process_version/value",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "global",
+      "_get_payload",
+      "msg"
+    ],
+    "slot_id": "packaging.metadata/global/_get_payload/msg",
+    "baseline_type": "email.message.Message",
+    "gold_annotation": "email.message.Message",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "global",
+      "_get_payload",
+      "source"
+    ],
+    "slot_id": "packaging.metadata/global/_get_payload/source",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "Union[bytes, str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "global",
+      "_parse_keywords",
+      "data"
+    ],
+    "slot_id": "packaging.metadata/global/_parse_keywords/data",
+    "baseline_type": "re.Pattern",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "global",
+      "_parse_project_urls",
+      "data"
+    ],
+    "slot_id": "packaging.metadata/global/_parse_project_urls/data",
+    "baseline_type": "itertools.filterfalse[re.Pattern]",
+    "gold_annotation": "List[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.metadata",
+      "global",
+      "parse_email",
+      "data"
+    ],
+    "slot_id": "packaging.metadata/global/parse_email/data",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "Union[bytes, str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.requirements",
+      "Requirement",
+      "__init__",
+      "requirement_string"
+    ],
+    "slot_id": "packaging.requirements/Requirement/__init__/requirement_string",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.requirements",
+      "Requirement",
+      "_iter_parts",
+      "name"
+    ],
+    "slot_id": "packaging.requirements/Requirement/_iter_parts/name",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "BaseSpecifier",
+      "contains",
+      "item"
+    ],
+    "slot_id": "packaging.specifiers/BaseSpecifier/contains/item",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "BaseSpecifier",
+      "contains",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/BaseSpecifier/contains/prereleases",
+    "baseline_type": null,
+    "gold_annotation": "Optional[bool]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "BaseSpecifier",
+      "filter",
+      "iterable"
+    ],
+    "slot_id": "packaging.specifiers/BaseSpecifier/filter/iterable",
+    "baseline_type": null,
+    "gold_annotation": "Iterable[UnparsedVersionVar]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "BaseSpecifier",
+      "filter",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/BaseSpecifier/filter/prereleases",
+    "baseline_type": null,
+    "gold_annotation": "Optional[bool]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "__contains__",
+      "item"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/__contains__/item",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "Union[str, Version]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "__init__",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/__init__/prereleases",
+    "baseline_type": null,
+    "gold_annotation": "Optional[bool]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "__init__",
+      "spec"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/__init__/spec",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_arbitrary",
+      "prospective"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_arbitrary/prospective",
+    "baseline_type": null,
+    "gold_annotation": "Version",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_arbitrary",
+      "spec"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_arbitrary/spec",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_compatible",
+      "prospective"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_compatible/prospective",
+    "baseline_type": null,
+    "gold_annotation": "Version",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_compatible",
+      "spec"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_compatible/spec",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_equal",
+      "prospective"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_equal/prospective",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "Version",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_equal",
+      "spec"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_equal/spec",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_greater_than",
+      "prospective"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_greater_than/prospective",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "Version",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_greater_than",
+      "spec_str"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_greater_than/spec_str",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_greater_than_equal",
+      "prospective"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_greater_than_equal/prospective",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "Version",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_greater_than_equal",
+      "spec"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_greater_than_equal/spec",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_less_than",
+      "prospective"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_less_than/prospective",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "Version",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_less_than",
+      "spec_str"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_less_than/spec_str",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_less_than_equal",
+      "prospective"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_less_than_equal/prospective",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "Version",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_less_than_equal",
+      "spec"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_less_than_equal/spec",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_not_equal",
+      "prospective"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_not_equal/prospective",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "Version",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_compare_not_equal",
+      "spec"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_compare_not_equal/spec",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "_get_operator",
+      "op"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/_get_operator/op",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "contains",
+      "item"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/contains/item",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "UnparsedVersion",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "contains",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/contains/prereleases",
+    "baseline_type": null,
+    "gold_annotation": "Optional[bool]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "filter",
+      "iterable"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/filter/iterable",
+    "baseline_type": "itertools.filterfalse[packaging.version.Version]",
+    "gold_annotation": "Iterable[UnparsedVersionVar]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "Specifier",
+      "filter",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/Specifier/filter/prereleases",
+    "baseline_type": null,
+    "gold_annotation": "Optional[bool]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "__and__",
+      "other"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/__and__/other",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "Union['SpecifierSet', str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "__contains__",
+      "item"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/__contains__/item",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "UnparsedVersion",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "__init__",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/__init__/prereleases",
+    "baseline_type": null,
+    "gold_annotation": "Optional[bool]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "__init__",
+      "specifiers"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/__init__/specifiers",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "contains",
+      "installed"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/contains/installed",
+    "baseline_type": null,
+    "gold_annotation": "Optional[bool]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "contains",
+      "item"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/contains/item",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "UnparsedVersion",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "contains",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/contains/prereleases",
+    "baseline_type": null,
+    "gold_annotation": "Optional[bool]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "filter",
+      "iterable"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/filter/iterable",
+    "baseline_type": "itertools.filterfalse[packaging.version.Version]",
+    "gold_annotation": "Iterable[UnparsedVersionVar]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "SpecifierSet",
+      "filter",
+      "prereleases"
+    ],
+    "slot_id": "packaging.specifiers/SpecifierSet/filter/prereleases",
+    "baseline_type": "builtins.object",
+    "gold_annotation": "Optional[bool]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "global",
+      "_coerce_version",
+      "version"
+    ],
+    "slot_id": "packaging.specifiers/global/_coerce_version/version",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "UnparsedVersion",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "global",
+      "_is_not_suffix",
+      "segment"
+    ],
+    "slot_id": "packaging.specifiers/global/_is_not_suffix/segment",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "global",
+      "_pad_version",
+      "left"
+    ],
+    "slot_id": "packaging.specifiers/global/_pad_version/left",
+    "baseline_type": "typing.Sequence[typing.Any]",
+    "gold_annotation": "List[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "global",
+      "_pad_version",
+      "right"
+    ],
+    "slot_id": "packaging.specifiers/global/_pad_version/right",
+    "baseline_type": "typing.Sequence[typing.Any]",
+    "gold_annotation": "List[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.specifiers",
+      "global",
+      "_version_split",
+      "version"
+    ],
+    "slot_id": "packaging.specifiers/global/_version_split/version",
+    "baseline_type": "re.Pattern",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "Tag",
+      "__init__",
+      "abi"
+    ],
+    "slot_id": "packaging.tags/Tag/__init__/abi",
+    "baseline_type": "ast.Slice",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "Tag",
+      "__init__",
+      "interpreter"
+    ],
+    "slot_id": "packaging.tags/Tag/__init__/interpreter",
+    "baseline_type": "ast.Slice",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "Tag",
+      "__init__",
+      "platform"
+    ],
+    "slot_id": "packaging.tags/Tag/__init__/platform",
+    "baseline_type": "ast.Slice",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_abi3_applies",
+      "python_version"
+    ],
+    "slot_id": "packaging.tags/global/_abi3_applies/python_version",
+    "baseline_type": "typing.Collection[typing.Any]",
+    "gold_annotation": "PythonVersion",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_cpython_abis",
+      "py_version"
+    ],
+    "slot_id": "packaging.tags/global/_cpython_abis/py_version",
+    "baseline_type": "builtins.tuple[builtins.int, builtins.int]",
+    "gold_annotation": "PythonVersion",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_cpython_abis",
+      "warn"
+    ],
+    "slot_id": "packaging.tags/global/_cpython_abis/warn",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "bool",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_get_config_var",
+      "name"
+    ],
+    "slot_id": "packaging.tags/global/_get_config_var/name",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_get_config_var",
+      "warn"
+    ],
+    "slot_id": "packaging.tags/global/_get_config_var/warn",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "bool",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_linux_platforms",
+      "is_32bit"
+    ],
+    "slot_id": "packaging.tags/global/_linux_platforms/is_32bit",
+    "baseline_type": null,
+    "gold_annotation": "bool",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_mac_arch",
+      "arch"
+    ],
+    "slot_id": "packaging.tags/global/_mac_arch/arch",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_mac_arch",
+      "is_32bit"
+    ],
+    "slot_id": "packaging.tags/global/_mac_arch/is_32bit",
+    "baseline_type": null,
+    "gold_annotation": "bool",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_mac_binary_formats",
+      "cpu_arch"
+    ],
+    "slot_id": "packaging.tags/global/_mac_binary_formats/cpu_arch",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "str",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_mac_binary_formats",
+      "version"
+    ],
+    "slot_id": "packaging.tags/global/_mac_binary_formats/version",
+    "baseline_type": "builtins.tuple[builtins.int, builtins.int]",
+    "gold_annotation": "MacVersion",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_normalize_string",
+      "string"
+    ],
+    "slot_id": "packaging.tags/global/_normalize_string/string",
+    "baseline_type": "types.CodeType",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_py_interpreter_range",
+      "py_version"
+    ],
+    "slot_id": "packaging.tags/global/_py_interpreter_range/py_version",
+    "baseline_type": "typing.Sequence[builtins.int]",
+    "gold_annotation": "PythonVersion",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "_version_nodot",
+      "version"
+    ],
+    "slot_id": "packaging.tags/global/_version_nodot/version",
+    "baseline_type": null,
+    "gold_annotation": "PythonVersion",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "compatible_tags",
+      "interpreter"
+    ],
+    "slot_id": "packaging.tags/global/compatible_tags/interpreter",
+    "baseline_type": "ast.Slice",
+    "gold_annotation": "Optional[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "compatible_tags",
+      "platforms"
+    ],
+    "slot_id": "packaging.tags/global/compatible_tags/platforms",
+    "baseline_type": "builtins.list[ast.Slice]",
+    "gold_annotation": "Optional[Iterable[str]]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "compatible_tags",
+      "python_version"
+    ],
+    "slot_id": "packaging.tags/global/compatible_tags/python_version",
+    "baseline_type": "typing.Sequence[builtins.int]",
+    "gold_annotation": "Optional[PythonVersion]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "cpython_tags",
+      "abis"
+    ],
+    "slot_id": "packaging.tags/global/cpython_tags/abis",
+    "baseline_type": "builtins.list[ast.Slice]",
+    "gold_annotation": "Optional[Iterable[str]]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "cpython_tags",
+      "platforms"
+    ],
+    "slot_id": "packaging.tags/global/cpython_tags/platforms",
+    "baseline_type": "builtins.list[ast.Slice]",
+    "gold_annotation": "Optional[Iterable[str]]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "cpython_tags",
+      "python_version"
+    ],
+    "slot_id": "packaging.tags/global/cpython_tags/python_version",
+    "baseline_type": "builtins.tuple[builtins.int, builtins.int]",
+    "gold_annotation": "Optional[PythonVersion]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "cpython_tags",
+      "warn"
+    ],
+    "slot_id": "packaging.tags/global/cpython_tags/warn",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "bool",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "generic_tags",
+      "abis"
+    ],
+    "slot_id": "packaging.tags/global/generic_tags/abis",
+    "baseline_type": "builtins.list[builtins.str]",
+    "gold_annotation": "Optional[Iterable[str]]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "generic_tags",
+      "interpreter"
+    ],
+    "slot_id": "packaging.tags/global/generic_tags/interpreter",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "Optional[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "generic_tags",
+      "platforms"
+    ],
+    "slot_id": "packaging.tags/global/generic_tags/platforms",
+    "baseline_type": "builtins.list[ast.Slice]",
+    "gold_annotation": "Optional[Iterable[str]]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "generic_tags",
+      "warn"
+    ],
+    "slot_id": "packaging.tags/global/generic_tags/warn",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "bool",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "interpreter_version",
+      "warn"
+    ],
+    "slot_id": "packaging.tags/global/interpreter_version/warn",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "bool",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "mac_platforms",
+      "arch"
+    ],
+    "slot_id": "packaging.tags/global/mac_platforms/arch",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "Optional[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "mac_platforms",
+      "version"
+    ],
+    "slot_id": "packaging.tags/global/mac_platforms/version",
+    "baseline_type": "builtins.tuple[builtins.int, builtins.int]",
+    "gold_annotation": "Optional[MacVersion]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "parse_tag",
+      "tag"
+    ],
+    "slot_id": "packaging.tags/global/parse_tag/tag",
+    "baseline_type": "re.Pattern",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.tags",
+      "global",
+      "sys_tags",
+      "warn"
+    ],
+    "slot_id": "packaging.tags/global/sys_tags/warn",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "bool",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.utils",
+      "global",
+      "canonicalize_name",
+      "name"
+    ],
+    "slot_id": "packaging.utils/global/canonicalize_name/name",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.utils",
+      "global",
+      "canonicalize_name",
+      "validate"
+    ],
+    "slot_id": "packaging.utils/global/canonicalize_name/validate",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "bool",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.utils",
+      "global",
+      "canonicalize_version",
+      "strip_trailing_zero"
+    ],
+    "slot_id": "packaging.utils/global/canonicalize_version/strip_trailing_zero",
+    "baseline_type": "builtins.bool",
+    "gold_annotation": "bool",
+    "baseline_exact": true
+  },
+  {
+    "slot": [
+      "packaging.utils",
+      "global",
+      "canonicalize_version",
+      "version"
+    ],
+    "slot_id": "packaging.utils/global/canonicalize_version/version",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "Union[Version, str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.utils",
+      "global",
+      "is_normalized_name",
+      "name"
+    ],
+    "slot_id": "packaging.utils/global/is_normalized_name/name",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.utils",
+      "global",
+      "parse_sdist_filename",
+      "filename"
+    ],
+    "slot_id": "packaging.utils/global/parse_sdist_filename/filename",
+    "baseline_type": "typing.Sequence[typing.Any]",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.utils",
+      "global",
+      "parse_wheel_filename",
+      "filename"
+    ],
+    "slot_id": "packaging.utils/global/parse_wheel_filename/filename",
+    "baseline_type": "typing.Sequence[typing.Any]",
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "Version",
+      "__init__",
+      "version"
+    ],
+    "slot_id": "packaging.version/Version/__init__/version",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "_BaseVersion",
+      "__ge__",
+      "other"
+    ],
+    "slot_id": "packaging.version/_BaseVersion/__ge__/other",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "'_BaseVersion'",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "_BaseVersion",
+      "__gt__",
+      "other"
+    ],
+    "slot_id": "packaging.version/_BaseVersion/__gt__/other",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "'_BaseVersion'",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "_BaseVersion",
+      "__le__",
+      "other"
+    ],
+    "slot_id": "packaging.version/_BaseVersion/__le__/other",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "'_BaseVersion'",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "_BaseVersion",
+      "__lt__",
+      "other"
+    ],
+    "slot_id": "packaging.version/_BaseVersion/__lt__/other",
+    "baseline_type": "packaging.version.Version",
+    "gold_annotation": "'_BaseVersion'",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_cmpkey",
+      "dev"
+    ],
+    "slot_id": "packaging.version/global/_cmpkey/dev",
+    "baseline_type": "builtins.tuple",
+    "gold_annotation": "Optional[Tuple[str, int]]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_cmpkey",
+      "epoch"
+    ],
+    "slot_id": "packaging.version/global/_cmpkey/epoch",
+    "baseline_type": null,
+    "gold_annotation": "int",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_cmpkey",
+      "local"
+    ],
+    "slot_id": "packaging.version/global/_cmpkey/local",
+    "baseline_type": "itertools.filterfalse[builtins.int]",
+    "gold_annotation": "Optional[LocalType]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_cmpkey",
+      "post"
+    ],
+    "slot_id": "packaging.version/global/_cmpkey/post",
+    "baseline_type": "builtins.tuple",
+    "gold_annotation": "Optional[Tuple[str, int]]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_cmpkey",
+      "pre"
+    ],
+    "slot_id": "packaging.version/global/_cmpkey/pre",
+    "baseline_type": "builtins.tuple",
+    "gold_annotation": "Optional[Tuple[str, int]]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_cmpkey",
+      "release"
+    ],
+    "slot_id": "packaging.version/global/_cmpkey/release",
+    "baseline_type": null,
+    "gold_annotation": "Tuple[int, ...]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_parse_letter_version",
+      "letter"
+    ],
+    "slot_id": "packaging.version/global/_parse_letter_version/letter",
+    "baseline_type": "builtins.str",
+    "gold_annotation": "Optional[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_parse_letter_version",
+      "number"
+    ],
+    "slot_id": "packaging.version/global/_parse_letter_version/number",
+    "baseline_type": "builtins.int",
+    "gold_annotation": "Union[str, bytes, SupportsInt, None]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "_parse_local_version",
+      "local"
+    ],
+    "slot_id": "packaging.version/global/_parse_local_version/local",
+    "baseline_type": null,
+    "gold_annotation": "Optional[str]",
+    "baseline_exact": false
+  },
+  {
+    "slot": [
+      "packaging.version",
+      "global",
+      "parse",
+      "version"
+    ],
+    "slot_id": "packaging.version/global/parse/version",
+    "baseline_type": null,
+    "gold_annotation": "str",
+    "baseline_exact": false
+  }
+]

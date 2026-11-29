@@ -1,0 +1,5018 @@
+[
+  {
+    "slot_id": "jinja2.bccache/Bucket/__init__/checksum",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.bccache/Bucket/__init__/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.bccache/Bucket/__init__/key",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.bccache/Bucket/bytecode_from_string/string",
+    "local": {
+      "type": "bytes",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bytes",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.bccache/BytecodeCache/dump_bytecode/bucket",
+    "local": {
+      "type": "Bucket",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Bucket",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.bccache/BytecodeCache/get_bucket/environment",
+    "local": {
+      "type": "Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.bccache/BytecodeCache/get_bucket/filename",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.bccache/BytecodeCache/get_cache_key/filename",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.bccache/BytecodeCache/load_bytecode/bucket",
+    "local": {
+      "type": "Bucket",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Bucket",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.bccache/BytecodeCache/set_bucket/bucket",
+    "local": {
+      "type": "Bucket",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Bucket",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.bccache/MemcachedBytecodeCache/__init__/client",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.bccache/MemcachedBytecodeCache/__init__/timeout",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/__init__/environment",
+    "local": {
+      "type": "jinja2.environment.Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.environment.Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/__init__/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/__init__/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/_filter_test_common/is_filter",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/_import_common/node",
+    "local": {
+      "type": "jinja2.nodes.Import",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.nodes.Import",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/_output_child_post/finalize",
+    "local": {
+      "type": "jinja2.nodes.Output",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.nodes.Output",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/_output_child_post/frame",
+    "local": {
+      "type": "jinja2.compiler.Frame",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.compiler.Frame",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/_output_child_post/node",
+    "local": {
+      "type": "jinja2.nodes.Node",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.nodes.Node",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/_output_child_pre/finalize",
+    "local": {
+      "type": "jinja2.nodes.Output",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.nodes.Output",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/_output_child_pre/node",
+    "local": {
+      "type": "jinja2.nodes.Node",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.nodes.Node",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/_output_child_to_const/finalize",
+    "local": {
+      "type": "jinja2.nodes.Output",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.nodes.Output",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/blockvisit/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/fail/lineno",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/fail/msg",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/func/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/macro_def/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/mark_parameter_stored/target",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/parameter_is_undeclared/target",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/push_context_reference/target",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/signature/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/simple_write/s",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Break/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Compare/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Compare/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Concat/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_ContextReference/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_ContextReference/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Continue/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_DerivedContextReference/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Dict/frame",
+    "local": {
+      "type": "Frame",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Frame",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_EnvironmentAttribute/frame",
+    "local": {
+      "type": "Frame",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Frame",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_EvalContextModifier/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_ExprStmt/frame",
+    "local": {
+      "type": "Frame",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Frame",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_ExtensionAttribute/frame",
+    "local": {
+      "type": "Frame",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Frame",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Getattr/frame",
+    "local": {
+      "type": "Frame",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Frame",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Getitem/frame",
+    "local": {
+      "type": "Frame",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Frame",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Getitem/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_ImportedName/frame",
+    "local": {
+      "type": "Frame",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Frame",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_ImportedName/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_InternalName/frame",
+    "local": {
+      "type": "Frame",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Frame",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Keyword/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_List/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_MarkSafe/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_MarkSafe/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_MarkSafeIfAutoescape/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_MarkSafeIfAutoescape/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Operand/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Operand/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Output/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Scope/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_ScopedEvalContextModifier/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Slice/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/visit_Tuple/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/write/x",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/CodeGenerator/writeline/x",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/DependencyFinderVisitor/visit_Block/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/Frame/__init__/eval_ctx",
+    "local": {
+      "type": "EvalContext",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "EvalContext",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/MacroRef/__init__/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/UndeclaredNameVisitor/visit_Block/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/global/_make_binop/op",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/global/find_undeclared/names",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/global/generate/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/global/generate/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.compiler/global/generate/stream",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.debug/global/fake_traceback/exc_value",
+    "local": {
+      "type": "BaseException",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "BaseException",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.debug/global/fake_traceback/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.debug/global/rewrite_traceback_stack/source",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/block_end_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/block_start_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/bytecode_cache",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/comment_end_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/comment_start_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/finalize",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/keep_trailing_newline",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/line_comment_prefix",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/line_statement_prefix",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/loader",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/lstrip_blocks",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/newline_sequence",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/trim_blocks",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/undefined",
+    "local": {
+      "type": "typing.Type[jinja2.runtime.Undefined]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Type[jinja2.runtime.Undefined]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/variable_end_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/__init__/variable_start_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_compile/filename",
+    "local": {
+      "type": "typing.Optional[str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Optional[str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_compile/source",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_filter_test_common/is_filter",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_generate/filename",
+    "local": {
+      "type": "typing.Optional[str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Optional[str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_generate/name",
+    "local": {
+      "type": "typing.Optional[str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Optional[str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_load_template/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_parse/filename",
+    "local": {
+      "type": "typing.Optional[str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Optional[str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_parse/name",
+    "local": {
+      "type": "typing.Optional[str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Optional[str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_parse/source",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_tokenize/filename",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_tokenize/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_tokenize/source",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/_tokenize/state",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/add_extension/extension",
+    "local": {
+      "type": "str | type",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | type",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/compile_expression/source",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/compile_templates/target",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/from_string/template_class",
+    "local": {
+      "type": "type",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "type",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/get_or_select_template/parent",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/get_template/name",
+    "local": {
+      "type": "str | Template",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | Template",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/get_template/parent",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/handle_exception/source",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/join_path/parent",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/join_path/template",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/lex/filename",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/lex/name",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/auto_reload",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/autoescape",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/block_end_string",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/block_start_string",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/bytecode_cache",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/comment_end_string",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/comment_start_string",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/finalize",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/keep_trailing_newline",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/line_comment_prefix",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/line_statement_prefix",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/loader",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/lstrip_blocks",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/newline_sequence",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/optimized",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/trim_blocks",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/undefined",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/variable_end_string",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/overlay/variable_start_string",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/parse/filename",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/parse/name",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/parse/source",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/preprocess/filename",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/preprocess/name",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/preprocess/source",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Environment/select_template/parent",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/block_end_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/block_start_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/comment_end_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/comment_start_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/finalize",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/keep_trailing_newline",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/line_comment_prefix",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/line_statement_prefix",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/lstrip_blocks",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/newline_sequence",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/source",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/trim_blocks",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/undefined",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/variable_end_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/__new__/variable_start_string",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/_from_namespace/environment",
+    "local": {
+      "type": "Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/_from_namespace/globals",
+    "local": {
+      "type": "dict",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "dict",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/from_code/environment",
+    "local": {
+      "type": "Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/from_code/globals",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/from_code/uptodate",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/from_module_dict/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/from_module_dict/globals",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/from_module_dict/module_dict",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/get_corresponding_lineno/lineno",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/make_module/locals",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/make_module/vars",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/make_module_async/locals",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/make_module_async/vars",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/new_context/locals",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/Template/new_context/vars",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/TemplateExpression/__init__/template",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/TemplateExpression/__init__/undefined_to_none",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/TemplateStream/__init__/gen",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/global/copy_cache/cache",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.environment/global/load_extensions/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.exceptions/TemplateError/__init__/message",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.exceptions/TemplateSyntaxError/__init__/filename",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.exceptions/TemplateSyntaxError/__init__/lineno",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.exceptions/TemplateSyntaxError/__init__/message",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.exceptions/TemplateSyntaxError/__init__/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/__init__/environment",
+    "local": {
+      "type": "Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/attr/lineno",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/attr/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/bind/environment",
+    "local": {
+      "type": "jinja2.environment.Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.environment.Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/call_method/dyn_args",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/call_method/dyn_kwargs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/call_method/lineno",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/call_method/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/filter_stream/stream",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/parse/parser",
+    "local": {
+      "type": "jinja2.parser.Parser",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.parser.Parser",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/preprocess/filename",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/preprocess/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/Extension/preprocess/source",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/InternationalizationExtension/_install/newstyle",
+    "local": {
+      "type": "bool | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/InternationalizationExtension/_install_callables/newstyle",
+    "local": {
+      "type": "bool | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/InternationalizationExtension/_install_null/newstyle",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/InternationalizationExtension/_make_node/context",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/InternationalizationExtension/_make_node/num_called_num",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/InternationalizationExtension/_make_node/plural_expr",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/InternationalizationExtension/_make_node/vars_referenced",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/InternationalizationExtension/_parse_block/allow_pluralize",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/InternationalizationExtension/_uninstall/translations",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/_CommentFinder/__init__/comment_tags",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/_CommentFinder/__init__/tokens",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/_CommentFinder/find_comments/lineno",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/global/_make_new_gettext/func",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/global/_make_new_ngettext/func",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/global/_make_new_npgettext/func",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/global/_make_new_pgettext/func",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.ext/global/babel_extract/comment_tags",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/_min_or_max/attribute",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/_min_or_max/case_sensitive",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/_min_or_max/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/async_select_or_reject/kwargs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/async_select_or_reject/lookup_attr",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_batch/fill_with",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_capitalize/s",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_center/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_filesizeformat/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_first/environment",
+    "local": {
+      "type": "jinja2.environment.Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.environment.Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_format/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_groupby/attribute",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_join/attribute",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_last/environment",
+    "local": {
+      "type": "jinja2.environment.Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.environment.Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_last/seq",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_lower/s",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_mark_safe/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_mark_unsafe/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_max/attribute",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_max/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_min/attribute",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_min/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_random/seq",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_reject/context",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_reject/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_rejectattr/context",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_rejectattr/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_select/context",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_select/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_selectattr/context",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_selectattr/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_slice/fill_with",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_sum/attribute",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_title/s",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_tojson/indent",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_trim/chars",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_trim/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_unique/attribute",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_upper/s",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_urlize/rel",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_urlize/target",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_urlize/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/do_wordcount/s",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/make_attrgetter/attribute",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/prepare_select_or_reject/kwargs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/prepare_select_or_reject/lookup_attr",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/select_or_reject/kwargs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/select_or_reject/lookup_attr",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": "builtins.bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_first/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_first/seq",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_groupby/attribute",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_join/attribute",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_reject/context",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_reject/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_rejectattr/context",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_rejectattr/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_select/context",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_select/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_selectattr/context",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_selectattr/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_slice/fill_with",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.filters/global/sync_do_sum/attribute",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/FrameSymbolVisitor/__init__/symbols",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": "jinja2.idtracking.Symbols",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/FrameSymbolVisitor/visit_Assign/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/FrameSymbolVisitor/visit_AssignBlock/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/FrameSymbolVisitor/visit_Block/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/FrameSymbolVisitor/visit_For/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/FrameSymbolVisitor/visit_OverlayScope/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/FrameSymbolVisitor/visit_Scope/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/RootVisitor/__init__/symbols",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/RootVisitor/generic_visit/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/RootVisitor/visit_AssignBlock/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/RootVisitor/visit_OverlayScope/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/RootVisitor/visit_With/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/Symbols/_define_ref/load",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": "builtins.tuple",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/Symbols/_define_ref/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/Symbols/analyze_node/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/Symbols/declare_parameter/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/Symbols/find_load/target",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/Symbols/find_ref/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/Symbols/load/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/Symbols/ref/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/Symbols/store/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/global/find_symbols/parent_symbols",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/global/symbols_for_node/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.idtracking/global/symbols_for_node/parent_symbols",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/Failure/__call__/filename",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/Failure/__call__/lineno",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/Failure/__init__/message",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "builtins.str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/Lexer/_normalize_newlines/value",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/Lexer/tokeniter/filename",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/Lexer/tokeniter/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/Lexer/tokenize/filename",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/Lexer/tokenize/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/Lexer/wrap/filename",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/Lexer/wrap/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/Token/test_any/iterable",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/TokenStream/__init__/filename",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/TokenStream/__init__/generator",
+    "local": {
+      "type": "collections.abc.Iterator[tuple[int, str, str]]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "collections.abc.Iterator[tuple[int, str, str]]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/TokenStream/__init__/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/TokenStream/next_if/expr",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/TokenStream/push/token",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/TokenStream/skip_if/expr",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/TokenStreamIterator/__init__/stream",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/global/_describe_token_type/token_type",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/global/compile_rules/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.lexer/global/count_newlines/value",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/BaseLoader/get_source/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/ChoiceLoader/__init__/loaders",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/ChoiceLoader/get_source/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/ChoiceLoader/load/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/ChoiceLoader/load/globals",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/DictLoader/__init__/mapping",
+    "local": {
+      "type": "dict[str, str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "dict[str, str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/DictLoader/get_source/environment",
+    "local": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/FileSystemLoader/get_source/environment",
+    "local": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/FunctionLoader/__init__/load_func",
+    "local": {
+      "type": "typing.Callable[[str], typing.Optional[typing.Union[str, typing.Tuple[str, typing.Optional[str], typing.Optional[typing.Callable[[], bool]]]]]]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable[[str], typing.Optional[typing.Union[str, typing.Tuple[str, typing.Optional[str], typing.Optional[typing.Callable[[], bool]]]]]]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/FunctionLoader/get_source/environment",
+    "local": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/PackageLoader/get_source/environment",
+    "local": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/PrefixLoader/__init__/mapping",
+    "local": {
+      "type": "dict[str, jinja2.loaders.BaseLoader]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "dict[str, jinja2.loaders.BaseLoader]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/PrefixLoader/get_source/environment",
+    "local": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/PrefixLoader/load/environment",
+    "local": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.loaders/PrefixLoader/load/globals",
+    "local": {
+      "type": "typing.Optional[typing.MutableMapping[str, typing.Any]]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Optional[typing.MutableMapping[str, typing.Any]]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.meta/TrackingCodeGenerator/__init__/environment",
+    "local": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.meta/TrackingCodeGenerator/write/x",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.nativetypes/NativeCodeGenerator/_output_child_post/finalize",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nativetypes/NativeCodeGenerator/_output_child_post/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nativetypes/NativeCodeGenerator/_output_child_post/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nativetypes/NativeCodeGenerator/_output_child_pre/finalize",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nativetypes/NativeCodeGenerator/_output_child_pre/frame",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nativetypes/NativeCodeGenerator/_output_child_pre/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nativetypes/NativeCodeGenerator/_output_child_to_const/finalize",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/Const/as_const/eval_ctx",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/Const/from_untrusted/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/Const/from_untrusted/lineno",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/EvalContext/__init__/template_name",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/EvalContext/revert/old",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/Expr/as_const/eval_ctx",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/Filter/as_const/eval_ctx",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/Node/find/node_type",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/Node/find_all/node_type",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/Node/set_ctx/ctx",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/Node/set_environment/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/Node/set_lineno/lineno",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/global/args_as_const/eval_ctx",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.nodes/global/get_eval_context/ctx",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.optimizer/Optimizer/__init__/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.optimizer/global/optimize/environment",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.optimizer/global/optimize/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/__init__/filename",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/__init__/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/__init__/source",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/__init__/state",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/_fail_ut_eof/lineno",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/_fail_ut_eof/name",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/fail/lineno",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/fail/msg",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "builtins.str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/fail_eof/end_tokens",
+    "local": {
+      "type": "list[str] | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "list[str] | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/fail_eof/lineno",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/fail_unknown_tag/lineno",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/fail_unknown_tag/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/free_identifier/lineno",
+    "local": {
+      "type": "int | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/is_tuple_end/extra_end_rules",
+    "local": {
+      "type": "list[str] | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "list[str] | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/parse_call/node",
+    "local": {
+      "type": "nodes.Expr",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "nodes.Expr",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/parse_import_context/default",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "builtins.bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/parse_import_context/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/parse_subscript/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.parser/Parser/parse_tuple/extra_end_rules",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/BlockReference/__init__/context",
+    "local": {
+      "type": "Context",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Context",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/BlockReference/__init__/depth",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "builtins.int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/BlockReference/__init__/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/BlockReference/__init__/stack",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/ChainableUndefined/__getattr__/_",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Context/__contains__/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Context/__getitem__/key",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Context/__init__/environment",
+    "local": {
+      "type": "Environment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "Environment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Context/__init__/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Context/__init__/parent",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Context/get/key",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Context/resolve/key",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Context/resolve_or_missing/key",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Context/super/current",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Context/super/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/LoopContext/__call__/iterable",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/LoopContext/__init__/iterable",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/LoopContext/__init__/recurse",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/LoopContext/__init__/undefined",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/LoopContext/_to_iterator/iterable",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/LoopContext/cycle/args",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Macro/__init__/caller",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Macro/__init__/catch_kwargs",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Macro/__init__/catch_varargs",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Macro/__init__/default_autoescape",
+    "local": {
+      "type": "bool | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Macro/__init__/func",
+    "local": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Macro/__init__/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Macro/_async_invoke/autoescape",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Macro/_invoke/autoescape",
+    "local": {
+      "type": "bool",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "bool",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/TemplateReference/__getitem__/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/TemplateReference/__init__/context",
+    "local": {
+      "type": "jinja2.runtime.Context",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "jinja2.runtime.Context",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Undefined/__init__/exc",
+    "local": {
+      "type": "type[UndefinedError]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "type[UndefinedError]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Undefined/__init__/hint",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/Undefined/__init__/name",
+    "local": {
+      "type": "str | None",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str | None",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/global/identity/x",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/global/markup_join/seq",
+    "local": {
+      "type": "collections.abc.Iterable[str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "collections.abc.Iterable[str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/global/new_context/blocks",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": "builtins.dict",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/global/new_context/globals",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/global/new_context/template_name",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.runtime/global/str_join/seq",
+    "local": {
+      "type": "collections.abc.Iterable[str]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "collections.abc.Iterable[str]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/ImmutableSandboxedEnvironment/is_safe_attribute/attr",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/SandboxedEnvironment/call_binop/context",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/SandboxedEnvironment/call_binop/operator",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/SandboxedEnvironment/call_unop/context",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/SandboxedEnvironment/call_unop/operator",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/SandboxedEnvironment/format_string/format_func",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/SandboxedEnvironment/format_string/kwargs",
+    "local": {
+      "type": "dict[str, typing.Any]",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "dict[str, typing.Any]",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/SandboxedEnvironment/unsafe_undefined/attribute",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/SandboxedFormatter/__init__/env",
+    "local": {
+      "type": "SandboxedEnvironment",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "SandboxedEnvironment",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/SandboxedFormatter/get_field/args",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/SandboxedFormatter/get_field/field_name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/SandboxedFormatter/get_field/kwargs",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/global/modifies_known_mutable/attr",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/global/safe_range/args",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.sandbox/global/unsafe/f",
+    "local": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.tests/global/test_divisibleby/num",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.tests/global/test_filter/value",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.tests/global/test_lower/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.tests/global/test_test/value",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.tests/global/test_upper/value",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/LRUCache/__init__/capacity",
+    "local": {
+      "type": "int",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "int",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/LRUCache/__setstate__/d",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/Namespace/__setitem__/name",
+    "local": {
+      "type": "str",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "str",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/_PassArg/from_obj/obj",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/global/internalcode/f",
+    "local": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/global/open_if_exists/filename",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/global/pass_context/f",
+    "local": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/global/pass_environment/f",
+    "local": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/global/pass_eval_context/f",
+    "local": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    },
+    "caller": {
+      "type": "typing.Callable",
+      "status": "predicted"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/global/urlize/rel",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/global/urlize/target",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.utils/global/urlize/text",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  },
+  {
+    "slot_id": "jinja2.visitor/NodeVisitor/get_visitor/node",
+    "local": {
+      "type": null,
+      "status": "abstained"
+    },
+    "caller": {
+      "type": null,
+      "status": "abstained"
+    }
+  }
+]

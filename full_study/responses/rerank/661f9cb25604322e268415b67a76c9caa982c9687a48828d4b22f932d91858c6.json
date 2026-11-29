@@ -1,0 +1,44 @@
+{
+  "error": null,
+  "content": "{\"decisions\":[{\"slot_id\":\"pylint.checkers.utils/global/not_condition_as_string/test_node\",\"ranking\":[\"c1\",\"c2\",\"c5\",\"c3\",\"c4\"]},{\"slot_id\":\"pylint.checkers.variables/NamesConsumer/_defines_name_raises_or_returns/node\",\"ranking\":[\"c1\",\"c3\",\"c2\",\"c4\",\"c5\"]},{\"slot_id\":\"pylint.checkers.variables/NamesConsumer/_exhaustively_define_name_raise_or_return/node\",\"ranking\":[\"c1\",\"c4\",\"c3\",\"c2\",\"c5\"]},{\"slot_id\":\"pylint.checkers.variables/VariablesChecker/_check_is_unused/stmt\",\"ranking\":[\"c1\",\"c4\",\"c2\",\"c5\",\"c3\"]}]}",
+  "model": "deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 2011,
+    "completion_tokens": 175,
+    "total_tokens": 2186,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reasoning_observed": false,
+  "status": "ok",
+  "attempts": [
+    {
+      "error": null,
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "prompt_tokens": 2011,
+        "completion_tokens": 175,
+        "total_tokens": 2186,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "http_status": 200,
+      "finish_reason": "stop",
+      "reasoning_observed": false,
+      "number": 1,
+      "elapsed_seconds": 2.412
+    }
+  ],
+  "request_sha256": "661f9cb25604322e268415b67a76c9caa982c9687a48828d4b22f932d91858c6",
+  "elapsed_seconds": 2.414
+}

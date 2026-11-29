@@ -1,0 +1,173 @@
+{
+  "projects": {
+    "ipython": {
+      "version": "8.14.0",
+      "quac_slots": 5988,
+      "scored": 298,
+      "routed": 117,
+      "baseline_exact": 90,
+      "static_exact": 90,
+      "recoverable": 8,
+      "at_risk": 39,
+      "without_exact_candidate": 70,
+      "routed_with_public_constructor_fact": 0,
+      "source_exclusions": [
+        "IPython/core/tests/test_inputsplitter.py",
+        "IPython/terminal/console.py",
+        "IPython/testing/plugin/setup.py"
+      ],
+      "failed_module_imports": [
+        "IPython.external.qt_for_kernel",
+        "IPython.terminal.pt_inputhooks.glut",
+        "IPython.terminal.pt_inputhooks.gtk",
+        "IPython.terminal.pt_inputhooks.gtk3",
+        "IPython.terminal.pt_inputhooks.gtk4",
+        "IPython.terminal.pt_inputhooks.pyglet",
+        "IPython.terminal.pt_inputhooks.qt",
+        "IPython.terminal.pt_inputhooks.wx",
+        "IPython.utils._process_cli",
+        "IPython.utils._process_win32_controller",
+        "IPython.utils.daemonize",
+        "IPython.utils.eventful"
+      ],
+      "reference_exclusions": {
+        "trivial_annotation": 5,
+        "failed_module_import": 0,
+        "nonunique_parameter_identities": 0
+      },
+      "compatibility": {
+        "target": "sys.excepthook Callable Subscription assertion in Client.look_up_name",
+        "handling": "Use QuAC's existing missing-stub fallback for this unsupported declaration",
+        "launcher_sha256": {
+          "quac_ipython_compat.py": "bdaca3c0d7a7452151a13bbddcdf10399649eb17028934beb59067d7d61ecd62"
+        },
+        "quac_files_sha256": {
+          "quac/typeshed_client_ex/client.py": "d40f08745638798779060f4f67631a77234ee1fbf840e4ac27f3330ea46779d6",
+          "quac/typeshed_client_ex/stdlib/sys.pyi": "5b738ecdbbe7e5ff81590c93a855a52b6cd4d6e0e43fcc14d2a92d45c4f7321a"
+        }
+      },
+      "api_requests": 0
+    },
+    "jinja2": {
+      "version": "3.1.2",
+      "quac_slots": 1859,
+      "scored": 978,
+      "routed": 320,
+      "baseline_exact": 194,
+      "static_exact": 194,
+      "recoverable": 35,
+      "at_risk": 81,
+      "without_exact_candidate": 204,
+      "routed_with_public_constructor_fact": 0,
+      "source_exclusions": [],
+      "failed_module_imports": [],
+      "reference_exclusions": {
+        "trivial_annotation": 157,
+        "failed_module_import": 0,
+        "nonunique_parameter_identities": 24
+      },
+      "compatibility": null,
+      "api_requests": 0
+    },
+    "pre_commit": {
+      "version": "3.3.3",
+      "quac_slots": 833,
+      "scored": 531,
+      "routed": 173,
+      "baseline_exact": 105,
+      "static_exact": 107,
+      "recoverable": 31,
+      "at_risk": 43,
+      "without_exact_candidate": 99,
+      "routed_with_public_constructor_fact": 0,
+      "source_exclusions": [],
+      "failed_module_imports": [
+        "pre_commit.resources.empty_template_setup"
+      ],
+      "reference_exclusions": {
+        "trivial_annotation": 8,
+        "failed_module_import": 0,
+        "nonunique_parameter_identities": 0
+      },
+      "compatibility": null,
+      "api_requests": 0
+    },
+    "pylint": {
+      "version": "2.17.4",
+      "quac_slots": 4552,
+      "scored": 2546,
+      "routed": 1365,
+      "baseline_exact": 312,
+      "static_exact": 312,
+      "recoverable": 54,
+      "at_risk": 177,
+      "without_exact_candidate": 1134,
+      "routed_with_public_constructor_fact": 1,
+      "source_exclusions": [],
+      "failed_module_imports": [],
+      "reference_exclusions": {
+        "unresolved_annotation": 8,
+        "trivial_annotation": 103,
+        "failed_module_import": 0,
+        "nonunique_parameter_identities": 19
+      },
+      "compatibility": null,
+      "api_requests": 0
+    },
+    "sphinx": {
+      "version": "7.1.0",
+      "quac_slots": 9644,
+      "scored": 5256,
+      "routed": 1694,
+      "baseline_exact": 773,
+      "static_exact": 773,
+      "recoverable": 195,
+      "at_risk": 381,
+      "without_exact_candidate": 1118,
+      "routed_with_public_constructor_fact": 0,
+      "source_exclusions": [],
+      "failed_module_imports": [],
+      "reference_exclusions": {
+        "trivial_annotation": 366,
+        "failed_module_import": 0,
+        "nonunique_parameter_identities": 13
+      },
+      "compatibility": {
+        "target": "dataclasses enum.auto() assertion in Typeshed class definition parsing",
+        "handling": "Use QuAC's existing missing-stub fallback for unknown generic arity",
+        "launcher_sha256": {
+          "quac_sphinx_compat.py": "17d996e21e3218cf98ca33e272d8c79aa9b152c9f794d5d70254b7bfebe27098"
+        },
+        "quac_files_sha256": {
+          "quac/typeshed_client_ex/client.py": "d40f08745638798779060f4f67631a77234ee1fbf840e4ac27f3330ea46779d6",
+          "quac/typeshed_client_ex/stdlib/dataclasses.pyi": "6a043c17fd04f1751e2fd5e49189791c0d5d9a42ae313b32028e7579bcb9efed",
+          "quac/get_number_of_type_variables.py": "55750018df14c3ecb75183e8e12365a0186479ef0c34230ddf89960b8a334bee"
+        }
+      },
+      "api_requests": 0
+    },
+    "werkzeug": {
+      "version": "2.3.6",
+      "quac_slots": 2432,
+      "scored": 993,
+      "routed": 308,
+      "baseline_exact": 238,
+      "static_exact": 238,
+      "recoverable": 14,
+      "at_risk": 61,
+      "without_exact_candidate": 233,
+      "routed_with_public_constructor_fact": 0,
+      "source_exclusions": [],
+      "failed_module_imports": [],
+      "reference_exclusions": {
+        "trivial_annotation": 92,
+        "failed_module_import": 0,
+        "nonunique_parameter_identities": 58
+      },
+      "compatibility": null,
+      "api_requests": 0
+    }
+  },
+  "api_requests": 0,
+  "audited_label_free_inputs": 3977
+}

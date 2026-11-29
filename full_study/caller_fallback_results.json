@@ -1,0 +1,5765 @@
+{
+  "schema": 1,
+  "model_requests": 0,
+  "cohort": "Empty native candidate state in the frozen label-free routing table.",
+  "strict": "Emit a class when one nominal class was observed and every resolved call yielded a known argument.",
+  "known_only": "Emit a class when all classified arguments share one nominal class; other resolved calls may be unknown.",
+  "unseen_calls": "Both policies only describe syntactically resolved calls inside the pinned project. External and dynamically dispatched calls can be absent. A named concrete runtime class does not establish the complete declared interface, union or generic parameters.",
+  "provenance": {
+    "file": "caller_provenance.json",
+    "sha256": "12d5c60cddc9cef3e42a7fd1c41786dda4f7ad60a1a10e596962a175eb18d966",
+    "lookup": "projects[project][slot_id].witnesses contains source file, caller and line numbers."
+  },
+  "comparison": {
+    "file": "arm_predictions.json",
+    "sha256": "785dddaa4b6b25ea206b6b49c44c35fb577e3703e50cd4757482fb40d209c8eb",
+    "arm": "cg",
+    "scope": "All existing predictions are retained. The two fallbacks are separate alternatives."
+  },
+  "total": {
+    "scored": 12379,
+    "native_empty": 6037,
+    "with_caller_observations": 311,
+    "multiple_observed_classes": 6,
+    "combined_control": {
+      "predicted": 6342,
+      "exact": 2464,
+      "coverage": 0.5123192503433234,
+      "exact_fraction_of_all": 0.1990467727603199,
+      "exact_fraction_of_predictions": 0.38852097130242824
+    },
+    "policies": {
+      "strict": {
+        "added_predictions": 152,
+        "added_exact": 117,
+        "added_mismatches": 35,
+        "exact_fraction_of_added": 0.7697368421052632,
+        "remaining_empty": 5885,
+        "combined_predictions": 6494,
+        "combined_exact": 2581,
+        "combined_coverage": 0.5245981097019146,
+        "combined_exact_fraction_of_all": 0.20849826318765652,
+        "combined_exact_fraction_of_predictions": 0.39744379427163534
+      },
+      "known_only": {
+        "added_predictions": 305,
+        "added_exact": 198,
+        "added_mismatches": 107,
+        "exact_fraction_of_added": 0.6491803278688525,
+        "remaining_empty": 5732,
+        "combined_predictions": 6647,
+        "combined_exact": 2662,
+        "combined_coverage": 0.5369577510299701,
+        "combined_exact_fraction_of_all": 0.21504160271427417,
+        "combined_exact_fraction_of_predictions": 0.4004814201895592
+      }
+    }
+  },
+  "projects": {
+    "click": {
+      "scored": 709,
+      "native_empty": 358,
+      "with_caller_observations": 5,
+      "multiple_observed_classes": 0,
+      "combined_control": {
+        "predicted": 351,
+        "exact": 194,
+        "coverage": 0.49506346967559944,
+        "exact_fraction_of_all": 0.2736248236953456,
+        "exact_fraction_of_predictions": 0.5527065527065527
+      },
+      "policies": {
+        "strict": {
+          "added_predictions": 2,
+          "added_exact": 1,
+          "added_mismatches": 1,
+          "exact_fraction_of_added": 0.5,
+          "remaining_empty": 356,
+          "combined_predictions": 353,
+          "combined_exact": 195,
+          "combined_coverage": 0.4978843441466855,
+          "combined_exact_fraction_of_all": 0.2750352609308886,
+          "combined_exact_fraction_of_predictions": 0.5524079320113314
+        },
+        "known_only": {
+          "added_predictions": 5,
+          "added_exact": 4,
+          "added_mismatches": 1,
+          "exact_fraction_of_added": 0.8,
+          "remaining_empty": 353,
+          "combined_predictions": 356,
+          "combined_exact": 198,
+          "combined_coverage": 0.5021156558533145,
+          "combined_exact_fraction_of_all": 0.27926657263751764,
+          "combined_exact_fraction_of_predictions": 0.5561797752808989
+        }
+      }
+    },
+    "flake8": {
+      "scored": 197,
+      "native_empty": 106,
+      "with_caller_observations": 6,
+      "multiple_observed_classes": 1,
+      "combined_control": {
+        "predicted": 91,
+        "exact": 42,
+        "coverage": 0.4619289340101523,
+        "exact_fraction_of_all": 0.2131979695431472,
+        "exact_fraction_of_predictions": 0.46153846153846156
+      },
+      "policies": {
+        "strict": {
+          "added_predictions": 3,
+          "added_exact": 3,
+          "added_mismatches": 0,
+          "exact_fraction_of_added": 1.0,
+          "remaining_empty": 103,
+          "combined_predictions": 94,
+          "combined_exact": 45,
+          "combined_coverage": 0.47715736040609136,
+          "combined_exact_fraction_of_all": 0.22842639593908629,
+          "combined_exact_fraction_of_predictions": 0.4787234042553192
+        },
+        "known_only": {
+          "added_predictions": 5,
+          "added_exact": 5,
+          "added_mismatches": 0,
+          "exact_fraction_of_added": 1.0,
+          "remaining_empty": 101,
+          "combined_predictions": 96,
+          "combined_exact": 47,
+          "combined_coverage": 0.4873096446700508,
+          "combined_exact_fraction_of_all": 0.23857868020304568,
+          "combined_exact_fraction_of_predictions": 0.4895833333333333
+        }
+      }
+    },
+    "flask": {
+      "scored": 337,
+      "native_empty": 206,
+      "with_caller_observations": 2,
+      "multiple_observed_classes": 0,
+      "combined_control": {
+        "predicted": 131,
+        "exact": 71,
+        "coverage": 0.3887240356083086,
+        "exact_fraction_of_all": 0.21068249258160238,
+        "exact_fraction_of_predictions": 0.5419847328244275
+      },
+      "policies": {
+        "strict": {
+          "added_predictions": 2,
+          "added_exact": 1,
+          "added_mismatches": 1,
+          "exact_fraction_of_added": 0.5,
+          "remaining_empty": 204,
+          "combined_predictions": 133,
+          "combined_exact": 72,
+          "combined_coverage": 0.39465875370919884,
+          "combined_exact_fraction_of_all": 0.21364985163204747,
+          "combined_exact_fraction_of_predictions": 0.5413533834586466
+        },
+        "known_only": {
+          "added_predictions": 2,
+          "added_exact": 1,
+          "added_mismatches": 1,
+          "exact_fraction_of_added": 0.5,
+          "remaining_empty": 204,
+          "combined_predictions": 133,
+          "combined_exact": 72,
+          "combined_coverage": 0.39465875370919884,
+          "combined_exact_fraction_of_all": 0.21364985163204747,
+          "combined_exact_fraction_of_predictions": 0.5413533834586466
+        }
+      }
+    },
+    "ipython": {
+      "scored": 298,
+      "native_empty": 84,
+      "with_caller_observations": 13,
+      "multiple_observed_classes": 0,
+      "combined_control": {
+        "predicted": 214,
+        "exact": 99,
+        "coverage": 0.7181208053691275,
+        "exact_fraction_of_all": 0.33221476510067116,
+        "exact_fraction_of_predictions": 0.46261682242990654
+      },
+      "policies": {
+        "strict": {
+          "added_predictions": 5,
+          "added_exact": 2,
+          "added_mismatches": 3,
+          "exact_fraction_of_added": 0.4,
+          "remaining_empty": 79,
+          "combined_predictions": 219,
+          "combined_exact": 101,
+          "combined_coverage": 0.7348993288590604,
+          "combined_exact_fraction_of_all": 0.3389261744966443,
+          "combined_exact_fraction_of_predictions": 0.4611872146118721
+        },
+        "known_only": {
+          "added_predictions": 13,
+          "added_exact": 9,
+          "added_mismatches": 4,
+          "exact_fraction_of_added": 0.6923076923076923,
+          "remaining_empty": 71,
+          "combined_predictions": 227,
+          "combined_exact": 108,
+          "combined_coverage": 0.761744966442953,
+          "combined_exact_fraction_of_all": 0.3624161073825503,
+          "combined_exact_fraction_of_predictions": 0.47577092511013214
+        }
+      }
+    },
+    "jinja2": {
+      "scored": 978,
+      "native_empty": 456,
+      "with_caller_observations": 24,
+      "multiple_observed_classes": 0,
+      "combined_control": {
+        "predicted": 522,
+        "exact": 226,
+        "coverage": 0.5337423312883436,
+        "exact_fraction_of_all": 0.2310838445807771,
+        "exact_fraction_of_predictions": 0.4329501915708812
+      },
+      "policies": {
+        "strict": {
+          "added_predictions": 11,
+          "added_exact": 9,
+          "added_mismatches": 2,
+          "exact_fraction_of_added": 0.8181818181818182,
+          "remaining_empty": 445,
+          "combined_predictions": 533,
+          "combined_exact": 235,
+          "combined_coverage": 0.5449897750511248,
+          "combined_exact_fraction_of_all": 0.24028629856850717,
+          "combined_exact_fraction_of_predictions": 0.44090056285178236
+        },
+        "known_only": {
+          "added_predictions": 24,
+          "added_exact": 16,
+          "added_mismatches": 8,
+          "exact_fraction_of_added": 0.6666666666666666,
+          "remaining_empty": 432,
+          "combined_predictions": 546,
+          "combined_exact": 242,
+          "combined_coverage": 0.558282208588957,
+          "combined_exact_fraction_of_all": 0.2474437627811861,
+          "combined_exact_fraction_of_predictions": 0.4432234432234432
+        }
+      }
+    },
+    "pre_commit": {
+      "scored": 531,
+      "native_empty": 262,
+      "with_caller_observations": 15,
+      "multiple_observed_classes": 0,
+      "combined_control": {
+        "predicted": 269,
+        "exact": 134,
+        "coverage": 0.5065913370998116,
+        "exact_fraction_of_all": 0.2523540489642185,
+        "exact_fraction_of_predictions": 0.49814126394052044
+      },
+      "policies": {
+        "strict": {
+          "added_predictions": 10,
+          "added_exact": 10,
+          "added_mismatches": 0,
+          "exact_fraction_of_added": 1.0,
+          "remaining_empty": 252,
+          "combined_predictions": 279,
+          "combined_exact": 144,
+          "combined_coverage": 0.5254237288135594,
+          "combined_exact_fraction_of_all": 0.2711864406779661,
+          "combined_exact_fraction_of_predictions": 0.5161290322580645
+        },
+        "known_only": {
+          "added_predictions": 15,
+          "added_exact": 15,
+          "added_mismatches": 0,
+          "exact_fraction_of_added": 1.0,
+          "remaining_empty": 247,
+          "combined_predictions": 284,
+          "combined_exact": 149,
+          "combined_coverage": 0.5348399246704332,
+          "combined_exact_fraction_of_all": 0.2806026365348399,
+          "combined_exact_fraction_of_predictions": 0.5246478873239436
+        }
+      }
+    },
+    "pylint": {
+      "scored": 2546,
+      "native_empty": 913,
+      "with_caller_observations": 45,
+      "multiple_observed_classes": 0,
+      "combined_control": {
+        "predicted": 1633,
+        "exact": 367,
+        "coverage": 0.6413982717989002,
+        "exact_fraction_of_all": 0.1441476826394344,
+        "exact_fraction_of_predictions": 0.224739742804654
+      },
+      "policies": {
+        "strict": {
+          "added_predictions": 28,
+          "added_exact": 23,
+          "added_mismatches": 5,
+          "exact_fraction_of_added": 0.8214285714285714,
+          "remaining_empty": 885,
+          "combined_predictions": 1661,
+          "combined_exact": 390,
+          "combined_coverage": 0.6523959151610369,
+          "combined_exact_fraction_of_all": 0.15318146111547526,
+          "combined_exact_fraction_of_predictions": 0.23479831426851294
+        },
+        "known_only": {
+          "added_predictions": 45,
+          "added_exact": 28,
+          "added_mismatches": 17,
+          "exact_fraction_of_added": 0.6222222222222222,
+          "remaining_empty": 868,
+          "combined_predictions": 1678,
+          "combined_exact": 395,
+          "combined_coverage": 0.6590730557737627,
+          "combined_exact_fraction_of_all": 0.1551453260015711,
+          "combined_exact_fraction_of_predictions": 0.23539928486293207
+        }
+      }
+    },
+    "sphinx": {
+      "scored": 5256,
+      "native_empty": 2960,
+      "with_caller_observations": 170,
+      "multiple_observed_classes": 5,
+      "combined_control": {
+        "predicted": 2296,
+        "exact": 960,
+        "coverage": 0.4368340943683409,
+        "exact_fraction_of_all": 0.182648401826484,
+        "exact_fraction_of_predictions": 0.4181184668989547
+      },
+      "policies": {
+        "strict": {
+          "added_predictions": 75,
+          "added_exact": 55,
+          "added_mismatches": 20,
+          "exact_fraction_of_added": 0.7333333333333333,
+          "remaining_empty": 2885,
+          "combined_predictions": 2371,
+          "combined_exact": 1015,
+          "combined_coverage": 0.451103500761035,
+          "combined_exact_fraction_of_all": 0.19311263318112634,
+          "combined_exact_fraction_of_predictions": 0.4280894137494728
+        },
+        "known_only": {
+          "added_predictions": 165,
+          "added_exact": 100,
+          "added_mismatches": 65,
+          "exact_fraction_of_added": 0.6060606060606061,
+          "remaining_empty": 2795,
+          "combined_predictions": 2461,
+          "combined_exact": 1060,
+          "combined_coverage": 0.4682267884322679,
+          "combined_exact_fraction_of_all": 0.20167427701674276,
+          "combined_exact_fraction_of_predictions": 0.43071921982933764
+        }
+      }
+    },
+    "urllib3": {
+      "scored": 534,
+      "native_empty": 266,
+      "with_caller_observations": 7,
+      "multiple_observed_classes": 0,
+      "combined_control": {
+        "predicted": 268,
+        "exact": 121,
+        "coverage": 0.50187265917603,
+        "exact_fraction_of_all": 0.22659176029962547,
+        "exact_fraction_of_predictions": 0.45149253731343286
+      },
+      "policies": {
+        "strict": {
+          "added_predictions": 3,
+          "added_exact": 2,
+          "added_mismatches": 1,
+          "exact_fraction_of_added": 0.6666666666666666,
+          "remaining_empty": 263,
+          "combined_predictions": 271,
+          "combined_exact": 123,
+          "combined_coverage": 0.5074906367041199,
+          "combined_exact_fraction_of_all": 0.2303370786516854,
+          "combined_exact_fraction_of_predictions": 0.45387453874538747
+        },
+        "known_only": {
+          "added_predictions": 7,
+          "added_exact": 2,
+          "added_mismatches": 5,
+          "exact_fraction_of_added": 0.2857142857142857,
+          "remaining_empty": 259,
+          "combined_predictions": 275,
+          "combined_exact": 123,
+          "combined_coverage": 0.5149812734082397,
+          "combined_exact_fraction_of_all": 0.2303370786516854,
+          "combined_exact_fraction_of_predictions": 0.44727272727272727
+        }
+      }
+    },
+    "werkzeug": {
+      "scored": 993,
+      "native_empty": 426,
+      "with_caller_observations": 24,
+      "multiple_observed_classes": 0,
+      "combined_control": {
+        "predicted": 567,
+        "exact": 250,
+        "coverage": 0.5709969788519638,
+        "exact_fraction_of_all": 0.25176233635448136,
+        "exact_fraction_of_predictions": 0.4409171075837742
+      },
+      "policies": {
+        "strict": {
+          "added_predictions": 13,
+          "added_exact": 11,
+          "added_mismatches": 2,
+          "exact_fraction_of_added": 0.8461538461538461,
+          "remaining_empty": 413,
+          "combined_predictions": 580,
+          "combined_exact": 261,
+          "combined_coverage": 0.5840886203423967,
+          "combined_exact_fraction_of_all": 0.2628398791540785,
+          "combined_exact_fraction_of_predictions": 0.45
+        },
+        "known_only": {
+          "added_predictions": 24,
+          "added_exact": 18,
+          "added_mismatches": 6,
+          "exact_fraction_of_added": 0.75,
+          "remaining_empty": 402,
+          "combined_predictions": 591,
+          "combined_exact": 268,
+          "combined_coverage": 0.595166163141994,
+          "combined_exact_fraction_of_all": 0.26988922457200404,
+          "combined_exact_fraction_of_predictions": 0.45346869712351945
+        }
+      }
+    }
+  },
+  "observed_empty_slots": {
+    "click": {
+      "click._compat/global/_is_compat_stream_attr/attr": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "click._compat/global/term_len/x": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 8,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "click._termui_impl/global/_tempfilepager/cmd": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "click.formatting/HelpFormatter/write/string": {
+        "observed_classes": {
+          "builtins.str": 12
+        },
+        "unknown_at_resolved_calls": 5,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "click.testing/EchoingStdin/__init__/output": {
+        "observed_classes": {
+          "io.BytesIO": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "t.BinaryIO",
+        "decisions": {
+          "strict": {
+            "choice": "io.BytesIO",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "io.BytesIO",
+            "exact": false
+          }
+        }
+      }
+    },
+    "flake8": {
+      "flake8.checker/FileChecker/report/column": {
+        "observed_classes": {
+          "builtins.int": 1
+        },
+        "unknown_at_resolved_calls": 4,
+        "developer_annotation": "int",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.int",
+            "exact": true
+          }
+        }
+      },
+      "flake8.checker/FileChecker/report/error_code": {
+        "observed_classes": {
+          "builtins.NoneType": 3,
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "Optional[str]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": null,
+            "exact": null
+          }
+        }
+      },
+      "flake8.checker/FileChecker/report/line_number": {
+        "observed_classes": {
+          "builtins.int": 1
+        },
+        "unknown_at_resolved_calls": 4,
+        "developer_annotation": "int",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.int",
+            "exact": true
+          }
+        }
+      },
+      "flake8.main.application/Application/parse_configuration_and_cli/config_finder": {
+        "observed_classes": {
+          "flake8.options.config.ConfigFileFinder": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "config.ConfigFileFinder",
+        "decisions": {
+          "strict": {
+            "choice": "flake8.options.config.ConfigFileFinder",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "flake8.options.config.ConfigFileFinder",
+            "exact": true
+          }
+        }
+      },
+      "flake8.options.manager/OptionManager/__init__/prog": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "flake8.utils/global/matches_filename/log_message": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      }
+    },
+    "flask": {
+      "flask.app/Flask/create_url_adapter/request": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Request | None",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "flask.globals/_FakeStack/__init__/name": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      }
+    },
+    "ipython": {
+      "IPython.core.async_helpers/global/_should_be_async/cell": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "IPython.core.completer/Completion/__init__/end": {
+        "observed_classes": {
+          "builtins.int": 5
+        },
+        "unknown_at_resolved_calls": 5,
+        "developer_annotation": "int",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.int",
+            "exact": true
+          }
+        }
+      },
+      "IPython.core.completer/Completion/__init__/start": {
+        "observed_classes": {
+          "builtins.int": 5
+        },
+        "unknown_at_resolved_calls": 5,
+        "developer_annotation": "int",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.int",
+            "exact": true
+          }
+        }
+      },
+      "IPython.core.completer/Completion/__init__/text": {
+        "observed_classes": {
+          "builtins.str": 6
+        },
+        "unknown_at_resolved_calls": 4,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "IPython.core.completer/Completion/__init__/type": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 9,
+        "developer_annotation": "Optional[str]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "IPython.core.completer/IPCompleter/_arrange_and_extract/abort_if_offset_changes": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "IPython.core.completer/global/_convert_matcher_v1_result_to_v2/type": {
+        "observed_classes": {
+          "builtins.str": 11
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "IPython.core.interactiveshell/InteractiveShell/run_line_magic/magic_name": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "IPython.core.ultratb/FrameInfo/__init__/description": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Optional[str]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "IPython.core.ultratb/FrameInfo/__init__/lineno": {
+        "observed_classes": {
+          "builtins.tuple": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Tuple[int]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.tuple",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.tuple",
+            "exact": false
+          }
+        }
+      },
+      "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/_find_match/previous": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "IPython.terminal.shortcuts.filters/global/filter_from_string/code": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "IPython.testing.plugin.pytest_ipdoctest/global/_get_runner/verbose": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Optional[bool]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": false
+          }
+        }
+      }
+    },
+    "jinja2": {
+      "jinja2.compiler/CodeGenerator/blockvisit/frame": {
+        "observed_classes": {
+          "jinja2.compiler.Frame": 1
+        },
+        "unknown_at_resolved_calls": 12,
+        "developer_annotation": "Frame",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "jinja2.compiler.Frame",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.compiler/CodeGenerator/fail/msg": {
+        "observed_classes": {
+          "builtins.str": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.compiler/CodeGenerator/func/name": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.compiler/CodeGenerator/simple_write/s": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.compiler/CodeGenerator/writeline/x": {
+        "observed_classes": {
+          "builtins.str": 108
+        },
+        "unknown_at_resolved_calls": 6,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.compiler/Frame/__init__/eval_ctx": {
+        "observed_classes": {
+          "jinja2.nodes.EvalContext": 2
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "EvalContext",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "jinja2.nodes.EvalContext",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.compiler/global/find_undeclared/names": {
+        "observed_classes": {
+          "builtins.tuple": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "t.Iterable[str]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.tuple",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.tuple",
+            "exact": false
+          }
+        }
+      },
+      "jinja2.environment/Environment/_filter_test_common/is_filter": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.environment/Template/new_context/vars": {
+        "observed_classes": {
+          "builtins.dict": 4
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "t.Optional[t.Dict[str, t.Any]]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": false
+          }
+        }
+      },
+      "jinja2.ext/InternationalizationExtension/_make_node/vars_referenced": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.ext/InternationalizationExtension/_parse_block/allow_pluralize": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.filters/global/async_select_or_reject/lookup_attr": {
+        "observed_classes": {
+          "builtins.bool": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.filters/global/select_or_reject/lookup_attr": {
+        "observed_classes": {
+          "builtins.bool": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.idtracking/FrameSymbolVisitor/__init__/symbols": {
+        "observed_classes": {
+          "jinja2.idtracking.Symbols": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "'Symbols'",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "jinja2.idtracking.Symbols",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.idtracking/Symbols/_define_ref/load": {
+        "observed_classes": {
+          "builtins.tuple": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "t.Optional[t.Tuple[str, t.Optional[str]]]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.tuple",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.tuple",
+            "exact": false
+          }
+        }
+      },
+      "jinja2.lexer/Failure/__init__/message": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.parser/Parser/__init__/state": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "t.Optional[str]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "jinja2.parser/Parser/_fail_ut_eof/name": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "t.Optional[str]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "jinja2.parser/Parser/fail/msg": {
+        "observed_classes": {
+          "builtins.str": 12
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.parser/Parser/parse_import_context/default": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.parser/Parser/parse_tuple/extra_end_rules": {
+        "observed_classes": {
+          "builtins.tuple": 1
+        },
+        "unknown_at_resolved_calls": 5,
+        "developer_annotation": "t.Optional[t.Tuple[str, ...]]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.tuple",
+            "exact": false
+          }
+        }
+      },
+      "jinja2.runtime/BlockReference/__init__/depth": {
+        "observed_classes": {
+          "builtins.int": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "int",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.int",
+            "exact": true
+          }
+        }
+      },
+      "jinja2.runtime/global/new_context/blocks": {
+        "observed_classes": {
+          "builtins.dict": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "t.Dict[str, t.Callable[['Context'], t.Iterator[str]]]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": false
+          }
+        }
+      },
+      "jinja2.runtime/global/new_context/globals": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "t.Optional[t.MutableMapping[str, t.Any]]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      }
+    },
+    "pre_commit": {
+      "pre_commit.clientlib/global/_entry/modname": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.color/global/format_color/text": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.commands.hook_impl/global/_ns/hook_type": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 10,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.commands.init_templatedir/global/init_templatedir/store": {
+        "observed_classes": {
+          "pre_commit.store.Store": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Store",
+        "decisions": {
+          "strict": {
+            "choice": "pre_commit.store.Store",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "pre_commit.store.Store",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.commands.install_uninstall/global/install/store": {
+        "observed_classes": {
+          "pre_commit.store.Store": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "Store",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "pre_commit.store.Store",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.commands.run/global/_subtle_line/s": {
+        "observed_classes": {
+          "builtins.str": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.git/global/git_path/name": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.lang_base/global/assert_no_additional_deps/lang": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.lang_base/global/assert_version_default/binary": {
+        "observed_classes": {
+          "builtins.str": 9
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.languages.docker/global/build_docker_image/pull": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.languages.ruby/global/_extract_resource/filename": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.meta_hooks.check_useless_excludes/global/exclude_matches_any/include": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.store/Store/_new_repo/repo": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.util/global/resource_text/filename": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pre_commit.util/global/win_exe/s": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      }
+    },
+    "pylint": {
+      "pylint.checkers.base.name_checker.checker/NameChecker/_raise_name_warning/prevalent_group": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "pylint.checkers.classes.class_checker/ClassChecker/_check_first_arg_config/message": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.checkers.classes.special_methods_checker/SpecialMethodsChecker/_is_wrapped_type/type_": {
+        "observed_classes": {
+          "builtins.str": 6
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.checkers.format/global/_last_token_on_line_is/token": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.checkers.imports/global/_make_graph/gtype": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.checkers.refactoring.recommendation_checker/RecommendationChecker/_is_builtin/function": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.checkers.refactoring.refactoring_checker/RefactoringChecker/_check_superfluous_else/msg_id": {
+        "observed_classes": {
+          "builtins.str": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.checkers.stdlib/StdlibChecker/_check_invalid_envvar_value/allow_none": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "pylint.checkers.stdlib/StdlibChecker/_check_invalid_envvar_value/message": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.checkers.strings/StringConstantChecker/check_for_concatenated_strings/iterable_type": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.checkers.typecheck/TypeChecker/_recursive_search_for_classdef_type/operation": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Literal['__or__', '__ror__']",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "pylint.checkers.unicode/global/_map_positions_to_result/new_line": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "_StrLike",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "pylint.checkers.utils/global/_except_handlers_ignores_exceptions/exceptions": {
+        "observed_classes": {
+          "builtins.tuple": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "tuple[type[ImportError], type[ModuleNotFoundError]]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.tuple",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.tuple",
+            "exact": false
+          }
+        }
+      },
+      "pylint.checkers.utils/global/get_argument_from_call/keyword": {
+        "observed_classes": {
+          "builtins.str": 10
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "pylint.checkers.utils/global/get_argument_from_call/position": {
+        "observed_classes": {
+          "builtins.int": 12
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "int | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.int",
+            "exact": false
+          }
+        }
+      },
+      "pylint.checkers.utils/global/get_node_first_ancestor_of_type/ancestor_type": {
+        "observed_classes": {
+          "builtins.tuple": 2
+        },
+        "unknown_at_resolved_calls": 14,
+        "developer_annotation": "type[_NodeT] | tuple[type[_NodeT], ...]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.tuple",
+            "exact": false
+          }
+        }
+      },
+      "pylint.checkers.utils/global/is_assign_name_annotated_with/typing_name": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.checkers.utils/global/is_call_of_name/name": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.checkers.variables/NamesConsumer/__init__/scope_type": {
+        "observed_classes": {
+          "builtins.str": 8
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.config._pylint_config.help_message/global/get_subparser_help/command": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.config.argument/_StoreOldNamesArgument/__init__/kwargs": {
+        "observed_classes": {
+          "builtins.dict": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "dict[str, Any]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": false
+          }
+        }
+      },
+      "pylint.config.arguments_manager/_ArgumentsManager/__init__/prog": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.config.config_initialization/global/_config_initialization/reporter": {
+        "observed_classes": {
+          "pylint.testutils.reporter_for_tests.FunctionalTestReporter": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "reporters.BaseReporter | reporters.MultiReporter | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "pylint.testutils.reporter_for_tests.FunctionalTestReporter",
+            "exact": false
+          }
+        }
+      },
+      "pylint.extensions.docparams/DocstringParameterChecker/_compare_different_args/message_id": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.extensions.docparams/DocstringParameterChecker/_compare_ignored_args/message_id": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.extensions.docparams/DocstringParameterChecker/_compare_missing_args/message_id": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.extensions.docstyle/DocStringStyleChecker/_check_docstring/node_type": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.graph/DotBackend/__init__/rankdir": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "pylint.graph/DotBackend/emit/line": {
+        "observed_classes": {
+          "builtins.str": 8
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.interfaces/global/implements/interface": {
+        "observed_classes": {
+          "builtins.tuple": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "type[Interface] | tuple[type[Interface], ...]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.tuple",
+            "exact": false
+          }
+        }
+      },
+      "pylint.lint.caching/global/_get_pdata_path/recurs": {
+        "observed_classes": {
+          "builtins.int": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "int",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.int",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.int",
+            "exact": true
+          }
+        }
+      },
+      "pylint.lint.message_state_handler/_MessageStateHandler/_set_msg_status/enable": {
+        "observed_classes": {
+          "builtins.bool": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "pylint.lint.parallel/global/check_parallel/extra_packages_paths": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Sequence[str] | None",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "pylint.lint.run/Run/__init__/reporter": {
+        "observed_classes": {
+          "pylint.reporters.json_reporter.JSONReporter": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "BaseReporter | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "pylint.reporters.json_reporter.JSONReporter",
+            "exact": false
+          }
+        }
+      },
+      "pylint.pyreverse.diagrams/ClassDiagram/__init__/title": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.pyreverse.diagrams/ClassDiagram/add_relationship/relation_type": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.pyreverse.diagrams/ClassDiagram/assign_association_relationship/type_relationship": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.reporters.multi_reporter/MultiReporter/__init__/sub_reporters": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[BaseReporter]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "pylint.reporters.ureports.nodes/Section/__init__/description": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "pylint.reporters.ureports.nodes/Section/__init__/title": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "pylint.reporters.ureports.nodes/Text/__init__/data": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 4,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.testutils.configuration_test/global/get_expected_or_default/default": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.testutils.configuration_test/global/get_expected_or_default/suffix": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.testutils.configuration_test/global/get_related_files/suffix_filter": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "pylint.utils.file_state/FileState/__init__/modname": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      }
+    },
+    "sphinx": {
+      "sphinx.builders.linkcheck/CheckExternalLinksBuilder/write_entry/what": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.builders.linkcheck/CheckExternalLinksBuilder/write_linkstat/data": {
+        "observed_classes": {
+          "builtins.dict": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "dict",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.dict",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.cmd.make_mode/Make/run_generic_build/builder": {
+        "observed_classes": {
+          "builtins.str": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.cmd.quickstart/global/do_prompt/default": {
+        "observed_classes": {
+          "builtins.str": 11
+        },
+        "unknown_at_resolved_calls": 4,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.config/global/check_confval_types/app": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Sphinx | None",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.deprecation/global/_deprecation_warning/attribute": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 4,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.deprecation/global/_deprecation_warning/canonical_name": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 4,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/ASTBooleanLiteral/__init__/value": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/ASTDeclSpecsSimple/__init__/attrs": {
+        "observed_classes": {
+          "sphinx.util.cfamily.ASTAttributeList": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ASTAttributeList",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "sphinx.util.cfamily.ASTAttributeList",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/ASTDeclaration/__init__/directiveType": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/ASTDeclaration/__init__/objectType": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/ASTDeclaratorNameParam/__init__/arrayOps": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTArray]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/ASTDeclaratorPtr/__init__/attrs": {
+        "observed_classes": {
+          "sphinx.util.cfamily.ASTAttributeList": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "ASTAttributeList",
+        "decisions": {
+          "strict": {
+            "choice": "sphinx.util.cfamily.ASTAttributeList",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "sphinx.util.cfamily.ASTAttributeList",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/ASTFunctionParameter/__init__/arg": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ASTTypeWithInit | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/ASTMacro/__init__/args": {
+        "observed_classes": {
+          "builtins.NoneType": 1,
+          "builtins.list": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTMacroParameter] | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": null,
+            "exact": null
+          }
+        }
+      },
+      "sphinx.domains.c/ASTMacroParameter/__init__/arg": {
+        "observed_classes": {
+          "builtins.NoneType": 1,
+          "sphinx.domains.c.ASTNestedName": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "ASTNestedName | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": null,
+            "exact": null
+          }
+        }
+      },
+      "sphinx.domains.c/ASTNestedName/__init__/rooted": {
+        "observed_classes": {
+          "builtins.bool": 4
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/ASTParameters/__init__/args": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTFunctionParameter]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/ASTPostfixExpr/__init__/postFixes": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTPostfixOp]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/AliasTransform/_render_symbol/renderOptions": {
+        "observed_classes": {
+          "builtins.dict": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "dict",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/AliasTransform/_render_symbol/skipThis": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/CDomain/_resolve_xref_inner/typ": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/CObject/describe_signature/options": {
+        "observed_classes": {
+          "builtins.dict": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "dict",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.dict",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/DefinitionParser/_parse_initializer_list/name": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/LookupKey/__init__/data": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[tuple[ASTIdentifier, str]]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/__init__/declaration": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "ASTDeclaration | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/__init__/docname": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/__init__/ident": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "ASTIdentifier",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/__init__/line": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "int | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/__init__/parent": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "Symbol",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/_add_symbols/docname": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/_add_symbols/line": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "int | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/_find_first_named_symbol/matchSelf": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/_find_first_named_symbol/recurseInAnon": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/_find_named_symbols/searchInSiblings": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/_symbol_lookup/ancestorLookupType": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/_symbol_lookup/recurseInAnon": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.c/Symbol/_symbol_lookup/searchInSiblings": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.citation/CitationDomain/resolve_xref/typ": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTArray/__init__/size": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ASTExpression",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTBooleanLiteral/__init__/value": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTClass/__init__/bases": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTBaseClass]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTDeclSpecsSimple/__init__/attrs": {
+        "observed_classes": {
+          "sphinx.util.cfamily.ASTAttributeList": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ASTAttributeList",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "sphinx.util.cfamily.ASTAttributeList",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTDeclaration/__init__/objectType": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTDeclaratorNameParamQual/__init__/arrayOps": {
+        "observed_classes": {
+          "builtins.list": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTArray]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTDeclaratorNameParamQual/__init__/declId": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ASTNestedName",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTDeclaratorNameParamQual/__init__/paramQual": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ASTParametersQualifiers",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTDeclaratorPtr/__init__/attrs": {
+        "observed_classes": {
+          "sphinx.util.cfamily.ASTAttributeList": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "ASTAttributeList",
+        "decisions": {
+          "strict": {
+            "choice": "sphinx.util.cfamily.ASTAttributeList",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "sphinx.util.cfamily.ASTAttributeList",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTEnum/__init__/scoped": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTFoldExpr/__init__/leftExpr": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "ASTExpression",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTFoldExpr/__init__/rightExpr": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "ASTExpression",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTFunctionParameter/__init__/arg": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ASTTypeWithInit | ASTTemplateParamConstrainedTypeWithInit",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTNamespace/__init__/templatePrefix": {
+        "observed_classes": {
+          "builtins.NoneType": 2
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "ASTTemplateDeclarationPrefix",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTNestedName/__init__/rooted": {
+        "observed_classes": {
+          "builtins.bool": 8
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTNestedName/__init__/templates": {
+        "observed_classes": {
+          "builtins.list": 9
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[bool]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTNestedNameElement/__init__/identOrOp": {
+        "observed_classes": {
+          "sphinx.domains.cpp.ASTIdentifier": 2
+        },
+        "unknown_at_resolved_calls": 8,
+        "developer_annotation": "ASTIdentifier | ASTOperator",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "sphinx.domains.cpp.ASTIdentifier",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTNestedNameElement/__init__/templateArgs": {
+        "observed_classes": {
+          "builtins.NoneType": 7
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "ASTTemplateArgs",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTNewExpr/__init__/isNewTypeId": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTNewExpr/__init__/typ": {
+        "observed_classes": {
+          "sphinx.domains.cpp.ASTType": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "ASTType",
+        "decisions": {
+          "strict": {
+            "choice": "sphinx.domains.cpp.ASTType",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "sphinx.domains.cpp.ASTType",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTNoexceptSpec/__init__/expr": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ASTExpression | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTOperatorLiteral/__init__/identifier": {
+        "observed_classes": {
+          "sphinx.domains.cpp.ASTIdentifier": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "ASTIdentifier",
+        "decisions": {
+          "strict": {
+            "choice": "sphinx.domains.cpp.ASTIdentifier",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "sphinx.domains.cpp.ASTIdentifier",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTParametersQualifiers/__init__/args": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTFunctionParameter]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTPostfixExpr/__init__/postFixes": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTPostfixOp]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTRequiresClause/__init__/expr": {
+        "observed_classes": {
+          "sphinx.domains.cpp.ASTBinOpExpr": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ASTExpression",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "sphinx.domains.cpp.ASTBinOpExpr",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTSizeofParamPack/__init__/identifier": {
+        "observed_classes": {
+          "sphinx.domains.cpp.ASTIdentifier": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "ASTIdentifier",
+        "decisions": {
+          "strict": {
+            "choice": "sphinx.domains.cpp.ASTIdentifier",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "sphinx.domains.cpp.ASTIdentifier",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTTemplateArgs/__init__/args": {
+        "observed_classes": {
+          "builtins.list": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTType | ASTTemplateArgConstant]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTTemplateArgs/__init__/packExpansion": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTTemplateDeclarationPrefix/__init__/templates": {
+        "observed_classes": {
+          "builtins.NoneType": 1,
+          "builtins.list": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTTemplateParams | ASTTemplateIntroduction]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": null,
+            "exact": null
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTTemplateIntroductionParameter/__init__/identifier": {
+        "observed_classes": {
+          "sphinx.domains.cpp.ASTIdentifier": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "ASTIdentifier",
+        "decisions": {
+          "strict": {
+            "choice": "sphinx.domains.cpp.ASTIdentifier",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "sphinx.domains.cpp.ASTIdentifier",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTTemplateParamTemplateType/__init__/data": {
+        "observed_classes": {
+          "sphinx.domains.cpp.ASTTemplateKeyParamPackIdDefault": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "ASTTemplateKeyParamPackIdDefault",
+        "decisions": {
+          "strict": {
+            "choice": "sphinx.domains.cpp.ASTTemplateKeyParamPackIdDefault",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "sphinx.domains.cpp.ASTTemplateKeyParamPackIdDefault",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTTemplateParamType/__init__/data": {
+        "observed_classes": {
+          "sphinx.domains.cpp.ASTTemplateKeyParamPackIdDefault": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "ASTTemplateKeyParamPackIdDefault",
+        "decisions": {
+          "strict": {
+            "choice": "sphinx.domains.cpp.ASTTemplateKeyParamPackIdDefault",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "sphinx.domains.cpp.ASTTemplateKeyParamPackIdDefault",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTTemplateParams/__init__/params": {
+        "observed_classes": {
+          "builtins.list": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTTemplateParam]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTTemplateParams/__init__/requiresClause": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ASTRequiresClause | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTTypeId/__init__/isType": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTTypeUsing/__init__/type": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ASTType",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/ASTTypeWithInit/__init__/init": {
+        "observed_classes": {
+          "builtins.NoneType": 2
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "ASTInitializer",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/AliasTransform/_render_symbol/renderOptions": {
+        "observed_classes": {
+          "builtins.dict": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "dict",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/AliasTransform/_render_symbol/skipThis": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/CPPObject/describe_signature/options": {
+        "observed_classes": {
+          "builtins.dict": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "dict",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.dict",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/DefinitionParser/_check_template_consistency/fullSpecShorthand": {
+        "observed_classes": {
+          "builtins.bool": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/DefinitionParser/_parse_assignment_expression/inTemplate": {
+        "observed_classes": {
+          "builtins.bool": 3
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/DefinitionParser/_parse_constant_expression/inTemplate": {
+        "observed_classes": {
+          "builtins.bool": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/DefinitionParser/_parse_initializer_list/name": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/DefinitionParser/parse_declaration/directiveType": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/LookupKey/__init__/data": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[tuple[ASTNestedNameElement, ASTTemplateParams | ASTTemplateIntroduction, str]]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/__init__/declaration": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "ASTDeclaration | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/__init__/docname": {
+        "observed_classes": {
+          "builtins.NoneType": 1,
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": null,
+            "exact": null
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/__init__/identOrOp": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "ASTIdentifier | ASTOperator | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/__init__/line": {
+        "observed_classes": {
+          "builtins.NoneType": 1,
+          "builtins.int": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "int | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": null,
+            "exact": null
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/__init__/parent": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "Symbol | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_add_symbols/docname": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_add_symbols/line": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "int",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_find_named_symbols/correctPrimaryTemplateArgs": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_find_named_symbols/matchSelf": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_find_named_symbols/recurseInAnon": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_find_named_symbols/searchInSiblings": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_find_named_symbols/templateShorthand": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_symbol_lookup/correctPrimaryTemplateArgs": {
+        "observed_classes": {
+          "builtins.bool": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_symbol_lookup/recurseInAnon": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_symbol_lookup/searchInSiblings": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_symbol_lookup/strictTemplateParamArgLists": {
+        "observed_classes": {
+          "builtins.bool": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.cpp/Symbol/_symbol_lookup/templateShorthand": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.javascript/JavaScriptDomain/find_obj/typ": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.domains.math/MathDomain/resolve_xref/typ": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.domains.std/StandardDomain/note_object/objtype": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.environment.adapters.indexentries/global/_add_entry/link": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 6,
+        "developer_annotation": "str | Literal[False]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.environment.adapters.indexentries/global/_add_entry/main": {
+        "observed_classes": {
+          "builtins.NoneType": 2
+        },
+        "unknown_at_resolved_calls": 6,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.environment.adapters.toctree/TocTree/_toctree_copy/collapse": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.apidoc/global/create_module_file/package": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.ext.apidoc/global/is_packagedir/dirname": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.ext.autodoc/Documenter/get_attr/name": {
+        "observed_classes": {
+          "builtins.str": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.autodoc.typehints/global/augment_descriptions_with_types/force_rtype": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.autosummary.generate/global/generate_autosummary_content/context": {
+        "observed_classes": {
+          "builtins.dict": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "dict",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.dict",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.coverage/CoverageBuilder/ignore_pyobj/full_name": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.coverage/global/compile_regex_list/name": {
+        "observed_classes": {
+          "builtins.str": 5
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.doctest/TestCode/__init__/filename": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.doctest/TestCode/__init__/lineno": {
+        "observed_classes": {
+          "builtins.int": 2
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "int",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.int",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.doctest/TestCode/__init__/type": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.imgmath/global/convert_dvi_to_image/name": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.intersphinx/IntersphinxRole/is_existent_role/domain_name": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.intersphinx/global/_resolve_reference/honor_disabled_refs": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.intersphinx/global/resolve_reference_any_inventory/honor_disabled_refs": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.napoleon.docstring/GoogleDocstring/_format_field/_name": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.napoleon.docstring/GoogleDocstring/_parse_admonition/admonition": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.ext.napoleon.docstring/GoogleDocstring/_parse_generic_section/use_admonition": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.project/Project/__init__/source_suffix": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "dict[str, str]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.project/Project/__init__/srcdir": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.pycode.parser/DefinitionFinder/parse_definition/typ": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.pycode.parser/Token/__init__/end": {
+        "observed_classes": {
+          "builtins.tuple": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "tuple[int, int]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.tuple",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.pycode.parser/Token/__init__/source": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.pycode.parser/Token/__init__/start": {
+        "observed_classes": {
+          "builtins.tuple": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "tuple[int, int]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.tuple",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.registry/SphinxComponentRegistry/add_directive_to_domain/domain": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.registry/SphinxComponentRegistry/add_role_to_domain/domain": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.registry/SphinxComponentRegistry/add_role_to_domain/role": {
+        "observed_classes": {
+          "sphinx.roles.XRefRole": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "RoleFunction | XRefRole",
+        "decisions": {
+          "strict": {
+            "choice": "sphinx.roles.XRefRole",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "sphinx.roles.XRefRole",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.transforms.i18n/_NodeUpdater/__init__/noqa": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util/global/import_object/source": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.util/global/split_into/type": {
+        "observed_classes": {
+          "builtins.str": 12
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.cfamily/ASTAttributeList/__init__/attrs": {
+        "observed_classes": {
+          "builtins.list": 5
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "list[ASTAttribute]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.util.cfamily/ASTGnuAttributeList/__init__/attrs": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[ASTGnuAttribute]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.util.cfamily/BaseParser/fail/msg": {
+        "observed_classes": {
+          "builtins.str": 10
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.cfamily/BaseParser/skip_word_and_ws/word": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.console/global/colorize/name": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.docfields/Field/__init__/name": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.docfields/GroupedField/__init__/name": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.docfields/TypedField/__init__/name": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.docutils/global/new_document/source_path": {
+        "observed_classes": {
+          "builtins.str": 6
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.docutils/global/register_role/name": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.docutils/global/unregister_role/name": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.docutils/sphinx_domains/lookup_domain_element/type": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.fileutil/global/copy_asset_file/context": {
+        "observed_classes": {
+          "builtins.dict": 3
+        },
+        "unknown_at_resolved_calls": 14,
+        "developer_annotation": "dict | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.util.i18n/global/format_date/format": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 5,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.i18n/global/format_date/language": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 5,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.inspect/global/getdoc/name": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 7,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.util.inspect/global/safe_getattr/name": {
+        "observed_classes": {
+          "builtins.str": 39
+        },
+        "unknown_at_resolved_calls": 9,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.math/global/wrap_displaymath/label": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.util.nodes/global/find_pending_xref_condition/condition": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.osutil/global/mtimes_of_files/suffix": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.util.template/ReSTRenderer/__init__/template_path": {
+        "observed_classes": {
+          "builtins.list": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "None | str | list[str]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.writers.html5/HTML5Translator/_visit_sig_parameter_list/sig_close_paren": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.writers.html5/HTML5Translator/_visit_sig_parameter_list/sig_open_paren": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.writers.latex/LaTeXTranslator/_visit_sig_parameter/parameter_macro": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.writers.latex/LaTeXTranslator/babel_renewcommand/command": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.writers.latex/LaTeXTranslator/pushbody/newbody": {
+        "observed_classes": {
+          "builtins.list": 2
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "list[str]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.writers.latex/LaTeXTranslator/render/template_name": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.writers.latex/LaTeXTranslator/render/variables": {
+        "observed_classes": {
+          "builtins.dict": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "dict[str, Any]",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.writers.texinfo/TexinfoTranslator/depart_literal_block/node": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Element | None",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.writers.texinfo/TexinfoTranslator/visit_literal_block/node": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Element | None",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "sphinx.writers.text/TextTranslator/_visit_sig_parameter_list/sig_close_paren": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.writers.text/TextTranslator/_visit_sig_parameter_list/sig_open_paren": {
+        "observed_classes": {
+          "builtins.str": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "sphinx.writers.text/TextTranslator/add_text/text": {
+        "observed_classes": {
+          "builtins.str": 37
+        },
+        "unknown_at_resolved_calls": 26,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      }
+    },
+    "urllib3": {
+      "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/cert_file": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/key_file": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "urllib3.connection/global/_ssl_wrap_socket_and_match_hostname/key_password": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "urllib3.response/HTTPResponse/stream/decode_content": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool | None",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": false
+          }
+        }
+      },
+      "urllib3.util.connection/global/_has_ipv6/host": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "urllib3.util.timeout/Timeout/_validate_timeout/name": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "urllib3.util.util/global/to_str/encoding": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 4,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      }
+    },
+    "werkzeug": {
+      "werkzeug._internal/global/_log/type": {
+        "observed_classes": {
+          "builtins.str": 9
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.datastructures.auth/Authorization/__init__/auth_type": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.debug/DebuggedApplication/display_console/request": {
+        "observed_classes": {
+          "werkzeug.wrappers.request.Request": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Request",
+        "decisions": {
+          "strict": {
+            "choice": "werkzeug.wrappers.request.Request",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "werkzeug.wrappers.request.Request",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.debug/DebuggedApplication/execute_command/request": {
+        "observed_classes": {
+          "werkzeug.wrappers.request.Request": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Request",
+        "decisions": {
+          "strict": {
+            "choice": "werkzeug.wrappers.request.Request",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "werkzeug.wrappers.request.Request",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.debug/DebuggedApplication/get_resource/request": {
+        "observed_classes": {
+          "werkzeug.wrappers.request.Request": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "Request",
+        "decisions": {
+          "strict": {
+            "choice": "werkzeug.wrappers.request.Request",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "werkzeug.wrappers.request.Request",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.debug.repr/DebugReprGenerator/render_object_dump/title": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.debug.repr/global/_add_subclass_info/inner": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.debug.tbtools/global/render_console_html/evalex_trusted": {
+        "observed_classes": {
+          "builtins.bool": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.http/global/is_resource_modified/data": {
+        "observed_classes": {
+          "builtins.NoneType": 2
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "bytes | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "werkzeug.middleware.lint/GuardedIterator/__init__/chunks": {
+        "observed_classes": {
+          "builtins.list": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "list[int]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.list",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.list",
+            "exact": false
+          }
+        }
+      },
+      "werkzeug.middleware.lint/global/check_type/context": {
+        "observed_classes": {
+          "builtins.str": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.routing.map/MapAdapter/__init__/server_name": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.routing.rules/RuleTemplateFactory/__init__/context": {
+        "observed_classes": {
+          "builtins.dict": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "dict[str, t.Any]",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.dict",
+            "exact": false
+          },
+          "known_only": {
+            "choice": "builtins.dict",
+            "exact": false
+          }
+        }
+      },
+      "werkzeug.routing.rules/global/_prefix_names/src": {
+        "observed_classes": {
+          "builtins.str": 3
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.sansio.multipart/MultipartDecoder/_parse_data/start": {
+        "observed_classes": {
+          "builtins.bool": 2
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "bool",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.bool",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.bool",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.serving/WSGIRequestHandler/log/message": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.serving/WSGIRequestHandler/log/type": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.serving/WSGIRequestHandler/log_error/format": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.serving/global/get_sockaddr/port": {
+        "observed_classes": {
+          "builtins.int": 1
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "int",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.int",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.int",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.urls/global/_make_unquote_part/name": {
+        "observed_classes": {
+          "builtins.str": 4
+        },
+        "unknown_at_resolved_calls": 0,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": "builtins.str",
+            "exact": true
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.utils/global/get_content_type/charset": {
+        "observed_classes": {
+          "builtins.str": 1
+        },
+        "unknown_at_resolved_calls": 3,
+        "developer_annotation": "str",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": true
+          }
+        }
+      },
+      "werkzeug.wrappers.request/Request/on_json_loading_failed/e": {
+        "observed_classes": {
+          "builtins.NoneType": 1
+        },
+        "unknown_at_resolved_calls": 1,
+        "developer_annotation": "ValueError | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.NoneType",
+            "exact": false
+          }
+        }
+      },
+      "werkzeug.wrappers.response/Response/__init__/mimetype": {
+        "observed_classes": {
+          "builtins.str": 5
+        },
+        "unknown_at_resolved_calls": 2,
+        "developer_annotation": "str | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.str",
+            "exact": false
+          }
+        }
+      },
+      "werkzeug.wrappers.response/Response/__init__/status": {
+        "observed_classes": {
+          "builtins.int": 1
+        },
+        "unknown_at_resolved_calls": 6,
+        "developer_annotation": "int | str | HTTPStatus | None",
+        "decisions": {
+          "strict": {
+            "choice": null,
+            "exact": null
+          },
+          "known_only": {
+            "choice": "builtins.int",
+            "exact": false
+          }
+        }
+      }
+    }
+  }
+}

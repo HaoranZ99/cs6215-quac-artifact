@@ -1,0 +1,44 @@
+{
+  "error": null,
+  "content": "{\"decisions\": [{\"id\": 1, \"type\": \"str\"}, {\"id\": 2, \"type\": \"str\"}, {\"id\": 3, \"type\": \"str\"}, {\"id\": 4, \"type\": \"str\"}, {\"id\": 5, \"type\": \"tuple[int, ...]\"}]}",
+  "model": "deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 655,
+    "completion_tokens": 71,
+    "total_tokens": 726,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reasoning_observed": false,
+  "status": "ok",
+  "attempts": [
+    {
+      "error": null,
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "prompt_tokens": 655,
+        "completion_tokens": 71,
+        "total_tokens": 726,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "http_status": 200,
+      "finish_reason": "stop",
+      "reasoning_observed": false,
+      "number": 1,
+      "elapsed_seconds": 4.21
+    }
+  ],
+  "request_sha256": "3f921ad5d0509374f164f6c93eae849e55d308e0c402c7385e692ec148beb371",
+  "elapsed_seconds": 4.212
+}

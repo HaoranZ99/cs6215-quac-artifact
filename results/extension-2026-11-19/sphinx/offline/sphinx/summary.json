@@ -1,0 +1,732 @@
+{
+  "project": "sphinx",
+  "version": "7.1.0",
+  "python": "3.13.5",
+  "source_checksums": {
+    "sphinx/__init__.py": "8affc0a2ecb3e3d695e947848ad26fc9a949d04178cb6563a87f8a8f80d4e58d",
+    "sphinx/addnodes.py": "be8e3fe923d5ee74795abda901a5f8449c7085fa9354fd0389721899a35abe11",
+    "sphinx/application.py": "73c3f37bccc90576b8191f03722c4ceab32c7ddde9583ee24017126e59d4e33a",
+    "sphinx/builders/__init__.py": "0c1791ac6a38f40f4b2e1d35e31b02fce94808cd3c08c7076783d0dc1b3bbc60",
+    "sphinx/builders/_epub_base.py": "5835ab11e19cc32aed59bf1f79188f34ed0be3a6fdc3dffad7e3db36e58107d5",
+    "sphinx/builders/changes.py": "5261a05d58b0e439773eae11647e5c04aee4ddc78b14fe13b5586ac312a31d85",
+    "sphinx/builders/dirhtml.py": "690dbfb43a7904799a429b6f347aa907a256ce6fa740df4be52c95cec0411126",
+    "sphinx/builders/dummy.py": "0796335efc180546d430c768275b92e22c5a607de160a25344f59023d39d2798",
+    "sphinx/builders/epub3.py": "f48ec723b416e2e7c07c04a0c94d7b19d1618cc233979528d6f6c27b103c1062",
+    "sphinx/builders/gettext.py": "233ee0fbd3df60adf106eef0cb543464b18c8c2fe869657c3f3913e62fe961c7",
+    "sphinx/builders/html/__init__.py": "5d2bbad9fae1d360ee28dd441cdbab17e1fb17aeab644a340208fc8908c12465",
+    "sphinx/builders/html/transforms.py": "1d80c301cdd7cb38032197ef66a9bc68a7f0a1a626a2740f3ede0d66441fac4a",
+    "sphinx/builders/latex/__init__.py": "76b342fd246105d53f194dc6c5f983ade16fd8c5a9b4e368e93adcec1f8c714d",
+    "sphinx/builders/latex/constants.py": "1bc770cc4f6e2e2c5324a98b6a31787151bf298f2c8e1b73a0be8d07e763471f",
+    "sphinx/builders/latex/nodes.py": "90cf8e3178d37eae838e8849e6a9e2ccb84e2e8c7846e582d212da6b194fcc25",
+    "sphinx/builders/latex/theming.py": "2630aaf98b629f367b9b503995b052b602a7123cc8b8b4c50d45137a3e5278d0",
+    "sphinx/builders/latex/transforms.py": "a9c24c2afaff07173b986aa3d5f4b880d6397829abbd99ab187db8122864071e",
+    "sphinx/builders/latex/util.py": "e160d9976f07fdd6f424432abd4c232316201fd9f69ca51b786d464381df07d5",
+    "sphinx/builders/linkcheck.py": "569a29c428cd28ef63cd26a7e4eb7b4d915516815b03cac8ab6e024e63313bdf",
+    "sphinx/builders/manpage.py": "ce35b0366085cb314d4f501251ad34b2ae9ca7aae14e1734532b78607f2cd287",
+    "sphinx/builders/singlehtml.py": "82af560b8f8acee8e26d44b3e7430f51dcb4557be2652b536f4cf51dd4988ed9",
+    "sphinx/builders/texinfo.py": "d96e3a29a3680cb6f25cdfa39a33d524c1f439ce06b48d0a83f1b1660bf34e03",
+    "sphinx/builders/text.py": "cae4d56a864a9fa3c1e8502d56ef88b7e605d7d217a9326e4f6b864841f612df",
+    "sphinx/builders/xml.py": "8f6fbeea3358890c2a17c4d4970706561a6de737dd09c3f5be41166df685ddd8",
+    "sphinx/cmd/__init__.py": "5f95c8d25935f9531e04ce9f8c22d873e6bfd3de3077d2b23922888e95f081ee",
+    "sphinx/cmd/build.py": "09af2e265c247d6ea47f5ed22c586763c12b56fde1a247c496a5622970be0a0d",
+    "sphinx/cmd/make_mode.py": "bda80457be07726e93675697b87fd65486f3da0cf0286f80e6540ae586e0a892",
+    "sphinx/cmd/quickstart.py": "9455dbb5d0411516cc11ac47f507047411867119a9ef4460df7fd30d30b7c843",
+    "sphinx/config.py": "2d8b25a15cc8b7ab80254f14977781e55860bbc9c34a3dad6f63d066ed036574",
+    "sphinx/deprecation.py": "f1cfa9fcb5a8af7040c354385a0988466a49b3659edc4d66074b5a42a2f12f7a",
+    "sphinx/directives/__init__.py": "a4eebeeac36df8fc871c2772080b77495ea5bc2b523e24b6392e8a1e54a55089",
+    "sphinx/directives/code.py": "c1c0794a7a9aa940973ff4f885dc739f7ef9142c2efc2e31dad548491cae73b3",
+    "sphinx/directives/other.py": "727de90ca0a2716c9659080bfd649afd8a024c14f01293bdbbf6b3226f88d864",
+    "sphinx/directives/patches.py": "c9c257dcd42d14e4c69385841c2d5ce4c76e206395a6a0192b87fa30a8b09450",
+    "sphinx/domains/__init__.py": "c15c53d119990dabc9d39a3fd04aa24fc4480b148c99f20a120ff9cac1e06f01",
+    "sphinx/domains/c.py": "3ab3cf752d4d3994a04c05cee93fc42c5bee6b67b383b8151a79f374347ddd80",
+    "sphinx/domains/changeset.py": "0cc704efcfde52c2ba6c1c23e653857f6ccad337d1ebce1528e9e54ab2c8d8ce",
+    "sphinx/domains/citation.py": "977bb8cd90ba7bf9ab84abaeef7f8a1132c95816508822a9f6f60b21378b128e",
+    "sphinx/domains/cpp.py": "ae4ec8dcb82ef594704580e29eabac116ba31b9c0a74bf57efcdd323d3078e21",
+    "sphinx/domains/index.py": "9056a221dc9c6e4095956a74f3bbc63912a995f6b8a113d3e2cfb1389d60c9bc",
+    "sphinx/domains/javascript.py": "e7aa026fa116c511956330343babc51d6e82c575f64dbf61c6d9f1b2b5a4c9fb",
+    "sphinx/domains/math.py": "970862a900ae418e601aa55545c26e131037732ab06ef4b0ebc0e72e3fdf169b",
+    "sphinx/domains/python.py": "5ee3a8b7e53caea3b19acda8cbff397e888329ffa39449f4621887a04e682f69",
+    "sphinx/domains/rst.py": "dd6a95873fa31f213ec08de3e7846f48c1bfa0222fe35f5ec67a1720c71436ca",
+    "sphinx/domains/std.py": "abd4fd9213b48dd58241c31bd0139692e4263bee63817e4e3ba231070d6a6cf3",
+    "sphinx/environment/__init__.py": "f885669bb9b130e9097a2ad62e3375cea8ad11737a5f677e180cfe6560c2b564",
+    "sphinx/environment/adapters/__init__.py": "5670e8b56d946f18d67952139b3ee24ec56bcea41cbe62c7af77ae2aaa8a1f0a",
+    "sphinx/environment/adapters/asset.py": "86e18758c45e33cd1c0fd6fcf2d8507aabc9646dc6e810a71bf0d8dae219b744",
+    "sphinx/environment/adapters/indexentries.py": "a675e661e0d53a356d195ae6624f6a031648b76a54bf857481e579899e5fa094",
+    "sphinx/environment/adapters/toctree.py": "bc62c6509d4c5f68f4723feacfb980e2164d4b1dc9bfa515c39101c62b4d3d06",
+    "sphinx/environment/collectors/__init__.py": "7905bc3bbc8a326115505054ce84d217664529cffc32f9603f387aecac1a5e19",
+    "sphinx/environment/collectors/asset.py": "b552d5c586e5aff29037b76298b0a22be985791cc17b126842dc38413b4c48fb",
+    "sphinx/environment/collectors/dependencies.py": "ab0714900a505e2b4b3e36f538da4b8eaca86d4de630bf9e8eb8ba0528cd086c",
+    "sphinx/environment/collectors/metadata.py": "b8490457359cc99ca58ebb53f0383dabba405a0001fae40f698c72420ada78b4",
+    "sphinx/environment/collectors/title.py": "1db7a793bdc8592836eae1b40ef59127f3b56c93b3507bea44ea438990b05045",
+    "sphinx/environment/collectors/toctree.py": "1727ef66309e42c1fbd66cfded9d05b555db1f5efaf80ee203fc5020ec6d1643",
+    "sphinx/errors.py": "ce614882689a0746bab697c617a7005eead27c9f977f9a84a46195f2575d4c3d",
+    "sphinx/events.py": "ff49545f661052fa30f5c3a640440fd0f410c63c061066acfc15c8f25e8c77a4",
+    "sphinx/ext/__init__.py": "79383329ac93741b60bce73af93b60ca1b081222a2c688c83671386dffddc996",
+    "sphinx/ext/apidoc.py": "c0f8a04bf656e166d216ddaeeef9522cc519b8ef579ecf274d33773ae06c824f",
+    "sphinx/ext/autodoc/__init__.py": "ec0bcfb11bea620bee32420e6b8e37bf1666bf30f0d6aeb4a0ac40a48e713bcd",
+    "sphinx/ext/autodoc/directive.py": "b8a946eaa1ab698e81f55657849f6124ce745c1f8277294f80899a5aa49e0759",
+    "sphinx/ext/autodoc/importer.py": "9b5627aea946badc3729d317c8fbe12874731caddcaeb34b17e7151e361a33da",
+    "sphinx/ext/autodoc/mock.py": "598440d1ef9f12b15cf9b641936eac4036217b03879dd7398875c0c0c2f0dcca",
+    "sphinx/ext/autodoc/preserve_defaults.py": "b09f59daba9d6edb68dd594873a5de1a04a161b1becce457d0ea4558996d8675",
+    "sphinx/ext/autodoc/type_comment.py": "6e09f5d3769a659b735343e97cae16fa57d94a10b87b708dba71c3f68e928f3a",
+    "sphinx/ext/autodoc/typehints.py": "59fadc38e5ee1783e011128877f0a709a150628bc760b3842bb7d32db77d75a2",
+    "sphinx/ext/autosectionlabel.py": "5a49182d31aa28f4b49bd254bf188c092d97193b026640cfdc1855f4eb254303",
+    "sphinx/ext/autosummary/__init__.py": "a13d09f9a812408fe6ad7b032a2cee371e8e49df83fd7e7ee96705c2cae5afff",
+    "sphinx/ext/autosummary/generate.py": "2015da708b6abf28b1a6fef992737ae0aabd14ec57cae2990e398cfcf47821b9",
+    "sphinx/ext/coverage.py": "69ec65c0d7e577e08613a6ff7d206ea1f36f2050682c051958965bb31a6682c4",
+    "sphinx/ext/doctest.py": "373b904da7409da3ae14c65aacf1e2f912a6aa7c45d9c683adeb7d96540fbb14",
+    "sphinx/ext/duration.py": "d7b893a7e569064dee8b488b540cc712e2788b00cae00f53afdbfd1f98c776e1",
+    "sphinx/ext/extlinks.py": "5d63e00c91fc8c2dc0334db1a5179a0334bfc6dd892c518e4b4ff819b3df7e06",
+    "sphinx/ext/githubpages.py": "3da9328212a18b7f54a4db6fcd31f4af397cca11d4e3f23ca1ac2f40d5f895dd",
+    "sphinx/ext/graphviz.py": "c061652dc644c5aa3e9af9aad9eb55e85062d1dfbd0b0051b86186b8e71647e6",
+    "sphinx/ext/ifconfig.py": "a6368527dd1e482d484ed2301cfb7b2fca0a3f4215c3b9cb73e41ac6c0a2a631",
+    "sphinx/ext/imgconverter.py": "bfe976e4cd8bbf45ed99be58c27dacbdb7405e637fb70d91c4ccc7e02554f648",
+    "sphinx/ext/imgmath.py": "b6c3530d397db51d7c58881eab640ee6cc382c3fe1fca05a291603acb8c351f9",
+    "sphinx/ext/inheritance_diagram.py": "8a19f1d128a7b6846d9227dba3ac6fa87e0733ebb63f4bb7479aa081ce10a1de",
+    "sphinx/ext/intersphinx.py": "dc8ec2cc3aa3f2a023a98119c2641f4010f220e2c837b0ee833aeff4bf8847bb",
+    "sphinx/ext/linkcode.py": "ef5a27e235fe5101951a7445e050ab0f43578f4c04aa8a8a8b16eaaec192a614",
+    "sphinx/ext/mathjax.py": "c7b198fd00d146d9e664a542789ad17ccd17ad8fdc7c36b3f4153b434d2428c0",
+    "sphinx/ext/napoleon/__init__.py": "1c1c2a2a7842186fb08730d1f0959d76986913727f733a73049fd52359d0dfe9",
+    "sphinx/ext/napoleon/docstring.py": "dfe9bca5ff99e26b2eaee1a2172bb7093102a3ed8e9b965eaa729c8052781538",
+    "sphinx/ext/todo.py": "0a4fe1f9d4639ebdbdc5fe97d9f85949f84cac471d0c025d277a3f1325c8b0ff",
+    "sphinx/ext/viewcode.py": "b01b1867c685016d4406e1d6296cc78f8fc071dd1329bc0108052a6ad4dbcd8d",
+    "sphinx/extension.py": "34955e0d497345f3ee1be9184ea1563b45b6bac1cda726dd8eb59f06f67372a9",
+    "sphinx/highlighting.py": "357999db62af47dda77046b3a6d8a3ccddce83d5a14c33bc907cddf894eaf4ce",
+    "sphinx/io.py": "b11b3af4bc1ce586b92b851937399a2410e626270f4b60e39ce81577cf7d3421",
+    "sphinx/jinja2glue.py": "4f8eb463d6b347def766345e5fe83360c94c3d8eafc7117a59db8502d0d86a2a",
+    "sphinx/locale/__init__.py": "5a52127f88d6d2d4e7db867656e8b862ec119d646f315651f354aa15699e38ab",
+    "sphinx/parsers.py": "22e96f61edd7b2367a36231f266ebb4f2cc93883978688b6b9003477359579b5",
+    "sphinx/project.py": "c763cae958bde4bf00c3061b8df71e8dcaae85ee64380b6b3acdae923956971b",
+    "sphinx/pycode/__init__.py": "2db160b30a8687912fe5021f395f36e3b69e2d71aa226bb0bb730ae44c3eb03b",
+    "sphinx/pycode/ast.py": "c8b60d1e5f7980ee2cb2dafa4838dd08025f929a5070f4b074a484ada926d012",
+    "sphinx/pycode/parser.py": "19c5dfdd71dd76e6498f821f444946812c1880f1fc4e91ec289edc9f33085523",
+    "sphinx/pygments_styles.py": "d11267e960bbacf9d0bbb043aaba9bd2090971bdde9517e2cc65415bd6dc9911",
+    "sphinx/registry.py": "032e43d5dbc6716e7285af83e55c71da40da0745d161d907420b546e55f2a946",
+    "sphinx/roles.py": "3f9b97903a523ced826affc277cc5c520e798606956efdb190a437d6e2d8b1bf",
+    "sphinx/search/__init__.py": "eb3f06ba162dcea2ad50e7fb24a980c19d5b293cd853d2bb56ea6e4569427825",
+    "sphinx/search/da.py": "7a1abf01a6d2dea16246112421d9dbbc6c49af6979fd3e4c4ad5189a82d5f4b5",
+    "sphinx/search/de.py": "3455967616d800fc7dce7fbc83d101fed9a3ba27dbaf596562292c385bcde68e",
+    "sphinx/search/en.py": "90b198bd593b21b936f39fedee6d2226325fc2c7406ccb5117fc3da20fedf1dd",
+    "sphinx/search/es.py": "1de40dd95fb9b017276313157fed1e687487d7908494edf51eff491635fd59b6",
+    "sphinx/search/fi.py": "6b41b94a6f5dbcfa394671d6077935565484353d11162a59650bf03b621b2080",
+    "sphinx/search/fr.py": "579d49dfe525bd846b6f5083fd0cc93e26a5531ae322222c7a4beb858c74ff12",
+    "sphinx/search/hu.py": "0d025a0e7c75eb4802c26f90587252f1ba70afa5b73c421e5908e89cdfcc57b2",
+    "sphinx/search/it.py": "d725550f193b86fb289b3fcbec65a40e78c45211f22759d6a7958f39b116b531",
+    "sphinx/search/ja.py": "60b1861987fbd2a62195c179e861b06326af293c364851ce5d5267fe5e5e1cf8",
+    "sphinx/search/nl.py": "e6ad3356040f1e77ac33c6669d6f9e37897abfbec95c3d5d7d3c477e978e6caf",
+    "sphinx/search/no.py": "8ad67d991378eb4dd3c878c94fc9517a4bcd689938d954c143fa58f1134f2041",
+    "sphinx/search/pt.py": "22884aeadd452a6f952f1cc84c779d94cd3ff25af2eee768b470d86aec0319b3",
+    "sphinx/search/ro.py": "f84ed274d18ef2a478ee6ac9138153a642994721184cee40cf72d8adb0e76804",
+    "sphinx/search/ru.py": "69051fff0d01cbfdfb92f7bb5b4ebbb4c70e236cb25e0638d6730aa55007f1d7",
+    "sphinx/search/sv.py": "bdaa9dc85c560c7e030daf070671dee731b1fa61776038f5f4949c925c02a45c",
+    "sphinx/search/tr.py": "0c977d74d05e2b4acfa67d63726255fc19ea2ca13dbcb632f0f2643c26443631",
+    "sphinx/search/zh.py": "f58fbc5af2f71d6cc68e7cb273bdf289f626f282dfc5afc640c6561b7b7d4f76",
+    "sphinx/testing/__init__.py": "79491581a40f4d025b22526d55af6adc02821b5e18fd3ac0b9f6cab72cba609b",
+    "sphinx/testing/comparer.py": "3727d88602870ea5bb8507194424a9a79417f0f2cf92be44826fd000b6857d9c",
+    "sphinx/testing/fixtures.py": "5579993f94c205076fc6043d2dfca71030b8ee32d463ad8a092863aded2ac81b",
+    "sphinx/testing/path.py": "171d724875ad13e1737e4369d6feddc9cd3266e14abcd4a0bd03de3c077fa1bf",
+    "sphinx/testing/restructuredtext.py": "b5dc4c91a653a046cb9c45988ce2b78cfed99ce4e15b3f823d81ddb68f33f466",
+    "sphinx/testing/util.py": "850a52f7c63a1487da6c375104a9a27205df57eeb340b32803527feea376d450",
+    "sphinx/theming.py": "f8e1a6f2224d1140aa0e98a6e990125f3c438112daa9a1d2ddfb2070a82579b7",
+    "sphinx/transforms/__init__.py": "c25cd3183edc70ae401bf7f6e63565b676df312b142a8c7c4ce843d16c75158a",
+    "sphinx/transforms/compact_bullet_list.py": "7adbb1425368cc3283efcc7ebcbf0b461ecc6fe9976d8f83c10a005c1a032b47",
+    "sphinx/transforms/i18n.py": "84c0dbbd10aa72c1b68e04b84c081f80280f02218415cf07a23fd804b93dc19c",
+    "sphinx/transforms/post_transforms/__init__.py": "584254ea950ca442e88ba9fe5b4207d4ddc587e3cd632a98eadec0b4f1e37054",
+    "sphinx/transforms/post_transforms/code.py": "07f7daa2dd8078b918471fbfa079a1622f700cec1e52a7d208352fabc151f590",
+    "sphinx/transforms/post_transforms/images.py": "0d110ec81023ae6606d7c3f57d05181e27a2906777cc828d758c6eb349fb8d6f",
+    "sphinx/transforms/references.py": "b75f08bca21b54a79ef0bcd0b783725b990949026f6465518353b9d4ac6965cb",
+    "sphinx/util/__init__.py": "b7a4a6eb7f0e491b6c79a2b01e6c8f17dadb4ea0875cb0d54f6761be50416387",
+    "sphinx/util/build_phase.py": "7c3d2394235e734c3974c3eaf285ac16ebf9b9957b5edcaacce9e956fc17186d",
+    "sphinx/util/cfamily.py": "a792f33bcec9dd7da2d3c39274ea30df324a50c50e79c38ff22e98d90457bd63",
+    "sphinx/util/console.py": "5ae38a3835408c20f8fd4796ad6e37f473f0e61de3f45ae0f06393daba7fd980",
+    "sphinx/util/display.py": "9e2851debd8b86c5ec05e5866fd69a48d6315d1ab842f43f7214a26caae68a1f",
+    "sphinx/util/docfields.py": "83f7f80508f45c1c8e81020bdd6733e6333ffb94c57b3cf36f7f045c44db8bb7",
+    "sphinx/util/docstrings.py": "fb118da5e7093a1263609c695f30172261476040c992b66915ac50da63d3e543",
+    "sphinx/util/docutils.py": "62023746dbfc622c858007c559d61514ea5b655e6e8f5945f3778f37f2aea31c",
+    "sphinx/util/exceptions.py": "1b6449da3a1ce711e2299d2ab922bba09f7aac103c45670d6b540224ef3ddcd4",
+    "sphinx/util/fileutil.py": "07e7ab4d80a4c918e8cb437b408f3f3d4a4b9a71ea6390f64c3f50919834f0f3",
+    "sphinx/util/http_date.py": "26548df942e502b5437d16b2d064b1e3bde643b332f532286c24dd3df3a68613",
+    "sphinx/util/i18n.py": "2153f2035b5230dd0c9b1fb6ae3cf49b51af933218ce0c5e2f615ee12168b513",
+    "sphinx/util/images.py": "74cb222bc1507069037afd5b2e0f0a5b8a6c3dfbc18f815fe26e1b4947b899ae",
+    "sphinx/util/inspect.py": "8bae72623c488994c3eaf6dd08572a9d06ca526ab5f7c4038f881d4c537d78af",
+    "sphinx/util/inventory.py": "527946c100bdcd5a0188d76298a7bae7865c0f75ea52a5639890be02648d5e13",
+    "sphinx/util/logging.py": "3bc6827b6a48787a94815aadd655ed71b1f2801b59099380b3cc8bb0203efb86",
+    "sphinx/util/matching.py": "76c8b47587576466563293c06196313dfa7f8a502962cd57854d1e743c68b456",
+    "sphinx/util/math.py": "c57866a0b76b157b4e93182864d32f55b0513d5e00bc4ac9523ecd51df1654ae",
+    "sphinx/util/nodes.py": "bc2ad2d79ff2ef14fc8799fdcce125b0bc91ac721bc653dd01ad010e028cd6f7",
+    "sphinx/util/osutil.py": "ae3acf5d8edd2a562bed9cc5d1d58df383ed6ef7d99bc6f68dfd7d15b274a7ab",
+    "sphinx/util/parallel.py": "6228e908bafa8eef61f47489186e58d3e6ac6b56be52acd8bc07ec2a1ff91806",
+    "sphinx/util/png.py": "efc4a92b212e41395a1d72299c7677903693419aa1362bc6716eca5dbac6ecdb",
+    "sphinx/util/requests.py": "e62694b90ac41bf55ed77286173107107513d95c5d16d849ae6f674cff7a9845",
+    "sphinx/util/rst.py": "ee43bf8060a2fdd532a42845815a9da7fe8c2c9c91b99af5f564d4b0903350f0",
+    "sphinx/util/tags.py": "3b2ceb732e779a56e90bb97f0d5833528515630f73f4417a9abd0e3454da4a3b",
+    "sphinx/util/template.py": "4914078d1a15ab7e494e2379f95566585f4a06031703dd0399b42693b23ef6e3",
+    "sphinx/util/texescape.py": "7861c4fc65fbdf64957921dc9a9ad76ce6b67aec0d877ee4444c163d363586f6",
+    "sphinx/util/typing.py": "0c077154783af0432609c258e2f67a74b5b64ad54e45b7629009f0f448be514e",
+    "sphinx/versioning.py": "e0d089b82b18124e4f90a0b6af767c385c355f551668ac467c6d45787625852f",
+    "sphinx/writers/__init__.py": "79f19d9f1e0c5a53c40f35c009fe10d7c3a2dc64f263939bd7823f8f75d7b577",
+    "sphinx/writers/html.py": "e7173102e8c7167977355afd746d6ca8bb16e1475aa801a82bcab68855aa69f4",
+    "sphinx/writers/html5.py": "fefe4e049d33a14eac8fee684ca5a7d7317356629ba7fbc7346f12eb194ea098",
+    "sphinx/writers/latex.py": "b808354f6c0c3ea646b8bc22df6eb7269623a0f9758b3f71d1147aa2d71860cc",
+    "sphinx/writers/manpage.py": "78719e2eb7af0e941c3e67123699ccf6ba9a571a8fe7c4f260e573bd1b01a9d8",
+    "sphinx/writers/texinfo.py": "928577bf90ff53bb77808ccd8b3d1f0da0753814dc6069889c2ac71e81a84bd5",
+    "sphinx/writers/text.py": "785eb84ce7a4dd2e58e2c632136827df13da1926bde3de482daa0019d744b02a",
+    "sphinx/writers/xml.py": "27bd54923af11bb877a78c191843e19427b65abd8e23a0614ac232b7ffd633e2"
+  },
+  "masked_checksums": {
+    "sphinx/__init__.py": "a87c4e9fa369000e347c3ac3a219996a5399265edbfafd1c23ab58332d809e13",
+    "sphinx/addnodes.py": "53442e6b75d81e67760da67f9be891664c1c19904893d7ad2cb32e94ff42b46b",
+    "sphinx/application.py": "06d6358fed8b770035a2d500f88af9fb2d6a2901f2c0f80e42728a9f113bdfdf",
+    "sphinx/builders/__init__.py": "761800107bfa57b4c8788623b31dfb0fcfa4efa5b2857dce7ca1126673128abd",
+    "sphinx/builders/_epub_base.py": "62b57cd1a74bf71855cb28f64df1c7418ab11edbd3ac20c85e43aab65adf9dbc",
+    "sphinx/builders/changes.py": "606a39940b5c97c3fd1628d87fc11a14f4cebabb1e61c112022097513f56db78",
+    "sphinx/builders/dirhtml.py": "6bd78d4ed056a6aa006974919ef34146254c1a3bc620ac402fbdb27517b697c1",
+    "sphinx/builders/dummy.py": "cda504676f9713baad8c7c96e7aaf03d02670799fd5f148ea4d24f501550195d",
+    "sphinx/builders/epub3.py": "025ec4e50e0b54df2270d2318a9583717ad990bc19bb78470443382318a5f3bb",
+    "sphinx/builders/gettext.py": "641d0ec68f64a0e05d3af7d136e217d0b178c32ddb25f609b834db481b8ccdfc",
+    "sphinx/builders/html/__init__.py": "9b6b7ee9a7e58e12502a682bbdc83f1ff7154713e925751258233489b63f772f",
+    "sphinx/builders/html/transforms.py": "ed1b3301507d35820794e1f74fe17feec282ae5f6071f581bc17b3b805525f68",
+    "sphinx/builders/latex/__init__.py": "6230cb171a624dbbd7a26a6edfd0b8ad206f341a9a9625ff76b9fdfccf5bed07",
+    "sphinx/builders/latex/constants.py": "b6b0d66187ae9412c08ba81e44ac9aa1a5e3578abf4c5f820c494c87cc457010",
+    "sphinx/builders/latex/nodes.py": "f6ab4979ae29d4d509abef155dec390eb95eb1dd006a76edda7c40ef2850178f",
+    "sphinx/builders/latex/theming.py": "741b91b2af3357a56ecc314a3ff3557a7ce07aa0efdd452ca4db40be995cee08",
+    "sphinx/builders/latex/transforms.py": "2b84a1f33875dc7f8dea8b5080616c76c6ebc45dcafd523b755a4c6a2e987dc8",
+    "sphinx/builders/latex/util.py": "d816168f0382012cb6b0d01952a322fb9230a4374f2f4f5043b176052b892ee8",
+    "sphinx/builders/linkcheck.py": "6faac0741759111af9320a4bd128d7d003adea60a354ca75f2ead888a98240d0",
+    "sphinx/builders/manpage.py": "69c180df2b81f55fc097bbb648f7290080a02f5a34ac93128a8abfb0279f0718",
+    "sphinx/builders/singlehtml.py": "c03aec70c6eda73d12588007b69d7ada989417a93beda9ad79b0d40dcd725d40",
+    "sphinx/builders/texinfo.py": "9f7dc268c8e50321b4c0785f7d39719f29317dfefbd6f48f8bd7fb483f42c367",
+    "sphinx/builders/text.py": "fc429820333cf8b09f2b931eaf75e7d38a1813319fd033c3d83ca55f1408bd9f",
+    "sphinx/builders/xml.py": "4218c9d278a9631706144d1aa08bd6b175fdc069bf975dbd04fe0e33603cac2f",
+    "sphinx/cmd/__init__.py": "5f95c8d25935f9531e04ce9f8c22d873e6bfd3de3077d2b23922888e95f081ee",
+    "sphinx/cmd/build.py": "ef02254613ef71e760023fc3057f3ff9e0839608a6ae069fcda80c05072444b3",
+    "sphinx/cmd/make_mode.py": "3286f99b740c5f5187d2806d4b10da117152eba54b46542f5184215301769748",
+    "sphinx/cmd/quickstart.py": "e6c0ef857385b8fe29193cc738b7529b12f0a355d214f1db2464b8fc8a2de251",
+    "sphinx/config.py": "a73af614118a835a83f8c0ff5e49a0248e7b4588af96f4f6e772fe0d7680e535",
+    "sphinx/deprecation.py": "c32e5f72bb35e1ce578bc8eca1a02b11c31a41690e254da3f2d61206706f4686",
+    "sphinx/directives/__init__.py": "06ace299fc1dc07ddb4eca1936ef4fbb12985256237a1e26ae265f0b1839ea76",
+    "sphinx/directives/code.py": "f4fd31f57295ff165e37a441ee48ee39d756d9159f3026346b64a2fddf1d7ab8",
+    "sphinx/directives/other.py": "4f137061eea37f061e8af42a843e1cfc8bf1215c0f4b9e06e7a41c656a4869b3",
+    "sphinx/directives/patches.py": "9a3c9cb88cf114ec317390aaea99f3f3f6bbd418c8c757ae581d34e0091aabea",
+    "sphinx/domains/__init__.py": "2f96c0a53762a0be5697452facedd3b4bacaa585140c9c94ce79a4320eed6019",
+    "sphinx/domains/c.py": "9e62e3f926eeacac10ccf41f1e9fec15559a3dc5846a955fbed8bb41f42944cd",
+    "sphinx/domains/changeset.py": "9d6a9eb64d5f914b8b5f9e08f5f5bf5a1ab509027a0376749ee832f276924b89",
+    "sphinx/domains/citation.py": "14de946bbc1284dbc34d510fce98a036b1da98e0b31afa9dcea6ddcb2aeaadc9",
+    "sphinx/domains/cpp.py": "da4b993d4388dfcd9ee9079f4ed3849ac5ee1a07dee775d13da1659623542ab1",
+    "sphinx/domains/index.py": "8ca6398b9ca3ef925fbb2c12506516fae422ebcaf8296d162b89984fc6f2265e",
+    "sphinx/domains/javascript.py": "cc0205029694d8653c7b4103f34941299ddc66579c4ae6b38fdb9b7a5bb087b1",
+    "sphinx/domains/math.py": "9df9d9db38e643d7981a9774ec84d5e3a99bb16f66b2dc7398b579ebd1eda1d5",
+    "sphinx/domains/python.py": "1b9366c630bcdb8df4de808fbaf8c3bcd33d911112a6634258311563c9a5096a",
+    "sphinx/domains/rst.py": "d1fe80bed63d6a35f8433966141c3726b3eed26fd2bbbd36e8419f7f0c086664",
+    "sphinx/domains/std.py": "4aa9acb01d78396c03bd6cd36565f7fc294bb4ec9507d654872dba87934cd627",
+    "sphinx/environment/__init__.py": "05faccc73b577aa9e0bffff2199d078352ac611a0ebf6bc4a48643e2bf47b58b",
+    "sphinx/environment/adapters/__init__.py": "5670e8b56d946f18d67952139b3ee24ec56bcea41cbe62c7af77ae2aaa8a1f0a",
+    "sphinx/environment/adapters/asset.py": "673e73658963455869decd5aa948b7b76bba8cd2c2e6da3a044eeb45a0a3fb92",
+    "sphinx/environment/adapters/indexentries.py": "9ae0749bde25907f6344161a6828d87422bf5cbfa4ef28113184d5fe603cbb50",
+    "sphinx/environment/adapters/toctree.py": "15612a0df9940785e4acca4f174feea76ffe135998b2e44c1cd9f7c06dd89ccd",
+    "sphinx/environment/collectors/__init__.py": "0353211548468edd4ef238fd10e53ce1abb0abf7b49722585e3eeb731ed81b14",
+    "sphinx/environment/collectors/asset.py": "fcdcd84df3a3990aaa52da8529cbabee0525d9f2f51051030e5903f2f6b355ee",
+    "sphinx/environment/collectors/dependencies.py": "53acef7818792445314bcef256d709f651c59aec61f82d39882bd2f71cc2fc11",
+    "sphinx/environment/collectors/metadata.py": "e7d684fb8f34833bc8ad1f7429b7a03f4a4e22075fac700661274b97f3f610cd",
+    "sphinx/environment/collectors/title.py": "396fdd5a683e726c48dd52a6527ab148d6307376d5e4af7978a63c384b5aebcd",
+    "sphinx/environment/collectors/toctree.py": "44290e19e6e1734ed501af624391fd08aecc36bed326e19ecd3c3ea6e8833372",
+    "sphinx/errors.py": "0346740c924bd69a4b80e3a36cb428de54cdea3b8a13ceb020fabd94784294ec",
+    "sphinx/events.py": "3b2c827f95ac28be9ef6e3abe0512420c72d6f6e4b7cfbe991e97954dbe74f7a",
+    "sphinx/ext/__init__.py": "79383329ac93741b60bce73af93b60ca1b081222a2c688c83671386dffddc996",
+    "sphinx/ext/apidoc.py": "8af6be5b3c35ab663aa77a12ab29bee73093bac9a06a6ad038e84d4bb93a36b5",
+    "sphinx/ext/autodoc/__init__.py": "433b35670b4495d9d4794a23383058337c5656c51dc06300cdb8962018962be7",
+    "sphinx/ext/autodoc/directive.py": "c25be9e01a919351263d749bfd3a212235fd6a03922df812368285226faa5a7c",
+    "sphinx/ext/autodoc/importer.py": "c781bd6f5626be1189b7a7d3d2d5fa36093809fcdf33cb81f26d4a5702b56cd5",
+    "sphinx/ext/autodoc/mock.py": "cb907ac24bc3a0efe2465f1b57cc549d6de9f781730124004abd0a3c48caa370",
+    "sphinx/ext/autodoc/preserve_defaults.py": "088ce30a1262abca3a7b8f878306bbf39952d8b4d177ab79c4ad13262aa0589b",
+    "sphinx/ext/autodoc/type_comment.py": "05d928139dcc39e46b40dd9be2141b831f8fd9cf533d2335f5aa3d1a19436d54",
+    "sphinx/ext/autodoc/typehints.py": "a2223932d5d79ff3d72f5f422bae2ecd916bea16423a8290c17e3cb390187831",
+    "sphinx/ext/autosectionlabel.py": "a26753ce01a4ce62a44be961a35f2c539193f8c2be6c0f7f0dac32349b8150b0",
+    "sphinx/ext/autosummary/__init__.py": "b40915ed38c2591f17bc85d67901c755ad5f22fd79c2355edc970b59cb66fdf4",
+    "sphinx/ext/autosummary/generate.py": "e7153120f7fedf8a2efe5dffe4ec6db6c51f1f861bd611ae558d90e15791a498",
+    "sphinx/ext/coverage.py": "9a3bdcb771b7958c48546fbd1abf5070a299b67f3d1001c9d912d44c4a059300",
+    "sphinx/ext/doctest.py": "c4f7ad1ca14249f9264efe5ffbfcf05fcef3e0fe2e031fc52e2418085469a9c3",
+    "sphinx/ext/duration.py": "c8150eb1c093a922fba8ed3b6576a8c201352c981e94b65c10306b98b7bf30f4",
+    "sphinx/ext/extlinks.py": "247da40e961a4544425cf116450b76ad4649c9e1285fbd29caa78e44b69ebb89",
+    "sphinx/ext/githubpages.py": "c4f022520ce0fac717b4401269cbb63ee3d93a580f1dbdcb19c0c31b1398391e",
+    "sphinx/ext/graphviz.py": "c76d457414a5a57b8b65f7e8308f8eb805fe7617867b5d61b654d6627fbcbb5d",
+    "sphinx/ext/ifconfig.py": "2ef1ab65bd82f31becaba95927db361fe1c756d98b029f9f795eae964250a635",
+    "sphinx/ext/imgconverter.py": "81c152eb0313ab19b611fedc5c8c65fe12252e3eb00604a876f2b9d9cbc29f17",
+    "sphinx/ext/imgmath.py": "f11783c53c9c7c959efa23a1311f04dc6ac1fb512d85e3633b5725f0d25e6c8b",
+    "sphinx/ext/inheritance_diagram.py": "b96e9fe0c0fa7bd54c96dfae8ac3f9f0683867ddef2967d3ad09f3ddad0d0a04",
+    "sphinx/ext/intersphinx.py": "a7793db1341e6aa40f9951c58a40c22a87a14f23f8e83270e08348fc00e8c5e9",
+    "sphinx/ext/linkcode.py": "45120e6d0e99b53a9e1f385db145413b1779017b49120b88898ff173a505a24d",
+    "sphinx/ext/mathjax.py": "d2202465a8c8731e8ecd9320688fcbc1b2f2477f3b0d2bef6f1447d79c4fbf12",
+    "sphinx/ext/napoleon/__init__.py": "d4a6fc70acb38ffaed2f3bb60ea77461f2dccfdd8c4f9356114ee994a8a5ed67",
+    "sphinx/ext/napoleon/docstring.py": "332b82b9eef5f04ec5bbd85806b0c46880a198d503ad1a00949538bdf9e5cd1d",
+    "sphinx/ext/todo.py": "d2641f48f685346ba67ab3b6ddc6ebaec2438fa8d3669b1b8defa8d4b2f77895",
+    "sphinx/ext/viewcode.py": "72d707d6aaf515e1d919257b88477a9898c1ba4f912600e89fee9d60fe919238",
+    "sphinx/extension.py": "622fcaa39a444014f597416731a5df08a0b4ab38f801a90df21d368f8e7918e3",
+    "sphinx/highlighting.py": "698f0db32a040f48530d21c4465f84eb0c6839efb57fabbc53aa2d13a69dbb8a",
+    "sphinx/io.py": "2b8a0b73ee266c1e79ff4248004cc64d5a953bf38ca854a2aa734cb14af3ee0f",
+    "sphinx/jinja2glue.py": "6ea6dfb5249064b818c7b0619181a715930711d53e96832614afdcff495a3e15",
+    "sphinx/locale/__init__.py": "2a0c1e77d5eb5485cf65f78c2b45475da483a8c9e936ce5877aa5f191701cf84",
+    "sphinx/parsers.py": "775cb6c6535d385812483022b0d030403cf28b25614d75e0a9233f579a9b8cac",
+    "sphinx/project.py": "86ceb4ff825606788086e84809b81340726979545509d958f2ea3276768776ef",
+    "sphinx/pycode/__init__.py": "f1b93117bc35347e37c8f151f794f953d0b8c8bdafa1a6fdba60ad2de7c1c3b0",
+    "sphinx/pycode/ast.py": "237bba7b2312877b455b273b9d57413b9e52c54ffba588f01d79833d3b461b8b",
+    "sphinx/pycode/parser.py": "070e9eb895e3d997a05cec056be5e7a148cb9836f93c73ca2b2ce68f17497770",
+    "sphinx/pygments_styles.py": "9c0447ce1552a86fde46170868e0bde3e2f7c8d6f83dcf5ec6f451e3b75e7335",
+    "sphinx/registry.py": "c92172aae2c5f3cb8d5e943d020b19382249b8605b3c4a1bff65077a8896011a",
+    "sphinx/roles.py": "0c57f72f3b4de6756f70c272a1f526f0a4ec19c8293c4af837789efa5f549117",
+    "sphinx/search/__init__.py": "1accfe446878fbf5415201aa69ffd5c11d24aa8c9ba988b21763d4ef98f5ed1b",
+    "sphinx/search/da.py": "5f007fa6234586ce7c9137378622533017d5e1c6608f007a56f5055cdb9ea043",
+    "sphinx/search/de.py": "a100b55a256fd84325bcf23e0d6adbe4fc1691921738f2829f96a033b823b9f4",
+    "sphinx/search/en.py": "26e9b2e9f72301be30ffa9b5e1b8b1e9189ae4cb2ffcca0d0249df377ac28b99",
+    "sphinx/search/es.py": "73c27bbaf56dedbd4ee7d081bfccba54f64a12d703a9aafd4ff0183a7f9a6213",
+    "sphinx/search/fi.py": "54eb6000912d8e834cb7848b234357e020e5fc02df5d05ff0d05f1721ac2b496",
+    "sphinx/search/fr.py": "d2389682f317a5b0d7e37a6602756a05c5123ad288f4e88c236378734663574a",
+    "sphinx/search/hu.py": "0711c7b10fd853376123804f5e92c89b51b953fca46f9872b1141b59f68ec632",
+    "sphinx/search/it.py": "2940ded93eab2374654b13c455aee441540f756ba9139f80d9c3d0ffa15b9892",
+    "sphinx/search/ja.py": "1a295c0f783e6020cf35b17d6284935ac62d6693a8562be60eb13a9f258cba33",
+    "sphinx/search/nl.py": "3a3fb7d6a166dc04fb0b0aa29bb82590cc53906af10ac81815fc5e1d63a0ddcf",
+    "sphinx/search/no.py": "ccf97f16a55fd9dca80ec7620f770fdc288927cf13e9179b8349455e9ab994c0",
+    "sphinx/search/pt.py": "d4b314b764680d44b145396a417dcbf8c0d4a945574fff96ebdb41efb435f433",
+    "sphinx/search/ro.py": "57d4299405352beb08ce0e318a8d14f8cafc800678733aafdb093c8cfaac4b38",
+    "sphinx/search/ru.py": "91e73f7db61097a7b0747e44d3d6e926b57f0a02c0904464904f8f44c917dfb0",
+    "sphinx/search/sv.py": "7b217a8bd35793a999aa97335f39a18cf277028658d7fe7a107a8f48e58ddb9b",
+    "sphinx/search/tr.py": "d0f95f331b21adb4fe7fb6a730b6becdddb4d857c830c192945790581f63543b",
+    "sphinx/search/zh.py": "dd39f2bec855c309cf88aa1c9fe4ead1dc063bca78d36eb80dc2888008ab3057",
+    "sphinx/testing/__init__.py": "79491581a40f4d025b22526d55af6adc02821b5e18fd3ac0b9f6cab72cba609b",
+    "sphinx/testing/comparer.py": "2bdec78c857a4419b08cd5135d63f927870af9208cc1f516cac30750a38bf6d2",
+    "sphinx/testing/fixtures.py": "ac4b12ea0caddce36fc3d5bf06e2bc8fa23e758f5fec2c312d48a08790ed30f3",
+    "sphinx/testing/path.py": "86dc4451735b59980dcfd65439eaa5bf63d791120ff10137adf238349cb41ef3",
+    "sphinx/testing/restructuredtext.py": "e2dd839ae79a315014ecfd3a285ae981111c3cbc80762f1455f211ef137be2fc",
+    "sphinx/testing/util.py": "174734529095fcf0af10d0519f2ff90a9bb049bba2923eac83319da0b04a6522",
+    "sphinx/theming.py": "d9488a162a300cf12776a5a5567471f32f0052080b7a3cf39cee65287adf330c",
+    "sphinx/transforms/__init__.py": "e851e823f9f5d9f291cd1be45739228a04f06c810ed67f2aab24500250ea8e77",
+    "sphinx/transforms/compact_bullet_list.py": "5aa55be200adf36cf151aaf1e905d594938abb7c977f321a3f8b88c8bcb36b15",
+    "sphinx/transforms/i18n.py": "b98c2cd68bf29e6926bdba5d8c49827bc9e5b3918ccf9fd27af0599d695bfe56",
+    "sphinx/transforms/post_transforms/__init__.py": "c85c57a9581447b2d3174b10321c55726be9e9e83ee94d0c41a9de2cb4d1be3a",
+    "sphinx/transforms/post_transforms/code.py": "bd5aa16d1492cd460c33cef5ba0c37721b279bdb6e646de261b116eb69c286e4",
+    "sphinx/transforms/post_transforms/images.py": "30adca4f0eeba311ce82eca37084749961f09d48eba5319a703a21f34c28f321",
+    "sphinx/transforms/references.py": "dd203c0178afa109b2d41a2ada6279177a4290d3dbeb2b11892097026cd979cf",
+    "sphinx/util/__init__.py": "feb0bdf6cbec06012cf3c837e3dd3cc578f5a43171a6f8183e3dbb80e3f8cb67",
+    "sphinx/util/build_phase.py": "d670a7599ecc8e55ea1a276e3f4a0da06fc6f4a5816f8985594416a3fa73163c",
+    "sphinx/util/cfamily.py": "be85b9e8585c4d78626a762d47c8b7840b2ba5fdf5556efd445256d2730e7a30",
+    "sphinx/util/console.py": "4082713aa25a1e2fbd57d08fec2a7b076cb7a18c6f138f69c0ff164780698e64",
+    "sphinx/util/display.py": "af0e4025db5f897bf81fc6e71fc8d14189e7a7e8750592e7536bcdfa844f5c27",
+    "sphinx/util/docfields.py": "8523040abbb50226c747d44c128b4a4d6b6cedd02884637c4b4d98e038210f81",
+    "sphinx/util/docstrings.py": "2d879657a5ebf28a919a73bbf107c96cedf68da5e008cda7d457ebc04624323e",
+    "sphinx/util/docutils.py": "f678a9ebbceeacabbac4f5759dd4343577e8c3351b74629a57551ef77a5d1da4",
+    "sphinx/util/exceptions.py": "c4f6f87f5b38873c4d561991453bd106d6e579ba076ac1c538c45b80c7731852",
+    "sphinx/util/fileutil.py": "d69039963d9c7d0aafc3c660c515c4104ed5170cab0d73bbdda5b9dc707639d5",
+    "sphinx/util/http_date.py": "b56bf6ee10f97945ebe20c6bd3b4604113cf3b69dd4d72a98c318ffbd21bbd2a",
+    "sphinx/util/i18n.py": "9d696b272dda394381e61e58b98666a800b6b6c33a35b6573ceb8d22b986042b",
+    "sphinx/util/images.py": "ec6c586d7245171c28ce6679978f232676b259f469772d834ef801963bcb2cf6",
+    "sphinx/util/inspect.py": "3c955744459df710014a001e2100d3a190383150d606ed647d2ad30a957e4368",
+    "sphinx/util/inventory.py": "2aca94512a846ddfcc27c2b4be3bc2ea70cc59195264bc00bd80c503b686bb2c",
+    "sphinx/util/logging.py": "30a650436f107bee99ebb20cc58cad933f0897837224a1847c8a9d1cec7dfd70",
+    "sphinx/util/matching.py": "681f94477b908899b1635856b6eb791f51897b7fe1146cad712a87672906ca5f",
+    "sphinx/util/math.py": "01e256c5eec35a9187927a95a782d102c3fd9f589e1091c53b40d0432f0ba11c",
+    "sphinx/util/nodes.py": "9050095c6ae4b5c250b66a5b4f75c7868094430d65e2d5c9874ec46080986cf3",
+    "sphinx/util/osutil.py": "5b03d2dcf1f4c279833011224a2168ee395767fe1d9b4fa3264c33f85ea664bb",
+    "sphinx/util/parallel.py": "9ad6ae1563b9840eb4fd488c2db38a4211163c1d03d7dbffb2245a3da10f5260",
+    "sphinx/util/png.py": "d6e5178d5e212dff4120412f99d381806cbf95aa83d62d394f399e5bf531b651",
+    "sphinx/util/requests.py": "401f53592128ccc62db081035ff243f3e7eb974a7cc13746a64f8d1156c18f5b",
+    "sphinx/util/rst.py": "b7b2679aacaf53fe631e168a8bb78cdc4c5bea74f231dc0cc3ec60b83c73aa8c",
+    "sphinx/util/tags.py": "007c750efa09f920451debaa94e6bfe4482302ee7179d3a0db3d7bee95b5cddf",
+    "sphinx/util/template.py": "7feab318e62dbfc9d8bc0f9a8a7d3cb33662b763cdcab2b1c7cc6d371d7a12bc",
+    "sphinx/util/texescape.py": "392e21333e7cd82dbd6af503fe7d954a04b9116f47239f503596b2ff7f1607ec",
+    "sphinx/util/typing.py": "97333ef08936bc81d140cb26a68a2a1f884d6a78ede0f585bf324553e90b4371",
+    "sphinx/versioning.py": "862b7f590b15e156d8c2c7269443a883a0c6027141786705dcaeac5b0e9a79dd",
+    "sphinx/writers/__init__.py": "79f19d9f1e0c5a53c40f35c009fe10d7c3a2dc64f263939bd7823f8f75d7b577",
+    "sphinx/writers/html.py": "faa3e784c101d8690358919a48053ffa3f6d3b1a07a712e19cc525db4e18b14b",
+    "sphinx/writers/html5.py": "2a1cc8f397c961d0137dea8bde8d3b092bba0c0395a6c26f6075c635abf6d9ea",
+    "sphinx/writers/latex.py": "2c4aba2e6e9623dda9a53aa0bf2f6ac12c82652497fdea7fde34a849b7562814",
+    "sphinx/writers/manpage.py": "5f5d31c9e292a52c53127d61a8a7a48083c0c983aefcff344cb13b540e9d63b6",
+    "sphinx/writers/texinfo.py": "5be85bada9d373a2d0d206dafb0677c42f3cfa6b783f68c29aa22e588478a292",
+    "sphinx/writers/text.py": "0c5e34bd2ce2890385dc86285bcce8c8421a25b0d97308cdd2f4e029591fd815",
+    "sphinx/writers/xml.py": "88a6f0a511efb7a5a5adf713d74ca49318ab1e845e6e6df59b5eb436f8a199b7"
+  },
+  "quac_checksums": {
+    "quac/main.py": "5ffabb5979cbe11fcc73400e88683f167609c96730c6c58e650ffc08c03b9b97",
+    "quac/type_inference.py": "da5abd79d8d7a8467b4f94dd16f98f2327803eaf0d8caab6556557662dd5346d"
+  },
+  "platform_exclusions": [],
+  "duplicate_scopes": [
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclarator",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2439,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclarator",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2443,
+      "annotated_parameters": [
+        "name"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorNameParamQual",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2490,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorNameParamQual",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2494,
+      "annotated_parameters": [
+        "name"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorNameBitField",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2575,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorNameBitField",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2579,
+      "annotated_parameters": [
+        "name"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorPtr",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2625,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorPtr",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2629,
+      "annotated_parameters": [
+        "name"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorRef",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2730,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorRef",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2734,
+      "annotated_parameters": [
+        "name"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorParamPack",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2796,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorParamPack",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2800,
+      "annotated_parameters": [
+        "name"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorMemPtr",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2864,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorMemPtr",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2868,
+      "annotated_parameters": [
+        "name"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorParen",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2962,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTDeclaratorParen",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 2966,
+      "annotated_parameters": [
+        "name"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTType",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 3100,
+      "annotated_parameters": []
+    },
+    {
+      "scope": [
+        "sphinx.domains.cpp",
+        "ASTType",
+        "name"
+      ],
+      "file": "sphinx/domains/cpp.py",
+      "line": 3104,
+      "annotated_parameters": [
+        "name"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.pycode.ast",
+        "global",
+        "unparse"
+      ],
+      "file": "sphinx/pycode/ast.py",
+      "line": 32,
+      "annotated_parameters": [
+        "node",
+        "code"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.pycode.ast",
+        "global",
+        "unparse"
+      ],
+      "file": "sphinx/pycode/ast.py",
+      "line": 37,
+      "annotated_parameters": [
+        "node",
+        "code"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.pycode.ast",
+        "global",
+        "unparse"
+      ],
+      "file": "sphinx/pycode/ast.py",
+      "line": 41,
+      "annotated_parameters": [
+        "node",
+        "code"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.util.images",
+        "global",
+        "guess_mimetype"
+      ],
+      "file": "sphinx/util/images.py",
+      "line": 55,
+      "annotated_parameters": [
+        "filename",
+        "default"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.util.images",
+        "global",
+        "guess_mimetype"
+      ],
+      "file": "sphinx/util/images.py",
+      "line": 60,
+      "annotated_parameters": [
+        "filename",
+        "default"
+      ]
+    },
+    {
+      "scope": [
+        "sphinx.util.images",
+        "global",
+        "guess_mimetype"
+      ],
+      "file": "sphinx/util/images.py",
+      "line": 64,
+      "annotated_parameters": [
+        "filename",
+        "default"
+      ]
+    }
+  ],
+  "failed_module_imports": [],
+  "compatibility": {
+    "target": "dataclasses enum.auto() assertion in Typeshed class definition parsing",
+    "handling": "Use QuAC's existing missing-stub fallback for unknown generic arity",
+    "launcher_sha256": {
+      "quac_sphinx_compat.py": "17d996e21e3218cf98ca33e272d8c79aa9b152c9f794d5d70254b7bfebe27098"
+    },
+    "quac_files_sha256": {
+      "quac/typeshed_client_ex/client.py": "d40f08745638798779060f4f67631a77234ee1fbf840e4ac27f3330ea46779d6",
+      "quac/typeshed_client_ex/stdlib/dataclasses.pyi": "6a043c17fd04f1751e2fd5e49189791c0d5d9a42ae313b32028e7579bcb9efed",
+      "quac/get_number_of_type_variables.py": "55750018df14c3ecb75183e8e12365a0186479ef0c34230ddf89960b8a334bee"
+    }
+  },
+  "reused_native_sha256": {
+    "native.json": "7fddd185dc3d5ed26a35674c5284f6a85e957d6a2b96f3f9de804ddd1dfb51ca",
+    "native.stderr": "3a78a2d72434ef7f94fddca2da74055bcb577dfcea73c05a740307849296eef3"
+  },
+  "source_dependency_exports": {},
+  "quac_total_slots": 9644,
+  "native_and_instrumented_differences": 280,
+  "native_exact_top1": 777,
+  "reconstructed_rank1_disagreements": [],
+  "reference_exclusions": {
+    "trivial_annotation": 366,
+    "failed_module_import": 0,
+    "nonunique_parameter_identities": 13
+  },
+  "all_parameters": {
+    "scored_parameters": 5256,
+    "parameters_with_candidates": 2335,
+    "parameters_with_multiple_candidates": 1694,
+    "full_types": {
+      "denominator": 5256,
+      "top1": 773,
+      "top5": 968,
+      "wrong_top1_correct_at_ranks_2_to_5": 195,
+      "rescued_by_rank": {
+        "2": 92,
+        "3": 38,
+        "4": 52,
+        "5": 13
+      }
+    },
+    "outer_classes": {
+      "denominator": 4891,
+      "top1": 833,
+      "top5": 1159,
+      "wrong_top1_correct_at_ranks_2_to_5": 326,
+      "rescued_by_rank": {
+        "2": 97,
+        "3": 49,
+        "4": 159,
+        "5": 21
+      }
+    }
+  },
+  "multiple_candidate_parameters": {
+    "scored_parameters": 1694,
+    "parameters_with_candidates": 1694,
+    "parameters_with_multiple_candidates": 1694,
+    "full_types": {
+      "denominator": 1694,
+      "top1": 381,
+      "top5": 576,
+      "wrong_top1_correct_at_ranks_2_to_5": 195,
+      "rescued_by_rank": {
+        "2": 92,
+        "3": 38,
+        "4": 52,
+        "5": 13
+      }
+    },
+    "outer_classes": {
+      "denominator": 1605,
+      "top1": 391,
+      "top5": 717,
+      "wrong_top1_correct_at_ranks_2_to_5": 326,
+      "rescued_by_rank": {
+        "2": 97,
+        "3": 49,
+        "4": 159,
+        "5": 21
+      }
+    }
+  },
+  "static_rules": {
+    "baseline_exact": 773,
+    "static_exact": 773,
+    "gate_positions": 1694,
+    "rules_changed_rank": 0,
+    "repairs": 0,
+    "regressions": 0,
+    "top5_opportunities": 195,
+    "remaining_top5_opportunities": 195,
+    "model_eligible_after_rules": 1694,
+    "model_opportunities_after_rules": 195,
+    "constructor_evidence": 0,
+    "usage_rejected_a_candidate": 2,
+    "usage_known_for_a_candidate": 3,
+    "decisions_unresolved": 1694
+  },
+  "api_requests": 0
+}

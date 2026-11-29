@@ -1,0 +1,44 @@
+{
+  "error": null,
+  "content": "{\"decisions\":[{\"slot_id\":\"pylint.checkers.utils/global/_supports_protocol/value\",\"ranking\":[\"c1\",\"c2\",\"c3\",\"c4\",\"c5\"]},{\"slot_id\":\"pylint.checkers.utils/global/defnode_in_scope/scope\",\"ranking\":[\"c1\",\"c3\",\"c4\",\"c5\",\"c2\"]},{\"slot_id\":\"pylint.checkers.utils/global/find_assigned_names_recursive/target\",\"ranking\":[\"c3\",\"c1\",\"c2\",\"c4\",\"c5\"]},{\"slot_id\":\"pylint.checkers.utils/global/find_inferred_fn_from_register/node\",\"ranking\":[\"c1\",\"c2\",\"c5\",\"c3\",\"c4\"]}]}",
+  "model": "deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 1637,
+    "completion_tokens": 164,
+    "total_tokens": 1801,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reasoning_observed": false,
+  "status": "ok",
+  "attempts": [
+    {
+      "error": null,
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "prompt_tokens": 1637,
+        "completion_tokens": 164,
+        "total_tokens": 1801,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "http_status": 200,
+      "finish_reason": "stop",
+      "reasoning_observed": false,
+      "number": 1,
+      "elapsed_seconds": 1.527
+    }
+  ],
+  "request_sha256": "7c7af9a757954d3151b517db93ca25ac3692499cdb9e9678d83efa149c74a985",
+  "elapsed_seconds": 1.529
+}

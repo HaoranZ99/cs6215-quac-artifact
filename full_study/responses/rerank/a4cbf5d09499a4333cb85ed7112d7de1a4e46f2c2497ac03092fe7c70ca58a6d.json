@@ -1,0 +1,44 @@
+{
+  "error": null,
+  "content": "{\"decisions\": [{\"slot_id\": \"pre_commit.commands.gc/global/_mark_used_repos/unused_repos\", \"ranking\": [\"c1\", \"c2\"]}, {\"slot_id\": \"pre_commit.envcontext/global/format_env/env\", \"ranking\": [\"c3\", \"c4\", \"c5\", \"c1\", \"c2\"]}, {\"slot_id\": \"pre_commit.lang_base/global/exe_exists/exe\", \"ranking\": [\"c2\", \"c3\", \"c5\", \"c1\", \"c4\"]}, {\"slot_id\": \"pre_commit.lang_base/global/run_xargs/cmd\", \"ranking\": [\"c4\", \"c1\", \"c2\", \"c3\", \"c5\"]}]}",
+  "model": "deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 1268,
+    "completion_tokens": 170,
+    "total_tokens": 1438,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "http_status": 200,
+  "finish_reason": "stop",
+  "reasoning_observed": false,
+  "status": "ok",
+  "attempts": [
+    {
+      "error": null,
+      "model": "deepseek-v4.1-flash-1017",
+      "usage": {
+        "prompt_tokens": 1268,
+        "completion_tokens": 170,
+        "total_tokens": 1438,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "http_status": 200,
+      "finish_reason": "stop",
+      "reasoning_observed": false,
+      "number": 1,
+      "elapsed_seconds": 3.08
+    }
+  ],
+  "request_sha256": "a4cbf5d09499a4333cb85ed7112d7de1a4e46f2c2497ac03092fe7c70ca58a6d",
+  "elapsed_seconds": 3.081
+}

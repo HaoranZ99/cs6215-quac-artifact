@@ -1,0 +1,2696 @@
+[
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "__call__",
+      "start_response"
+    ],
+    "slot_id": "flask.app/Flask/__call__/start_response",
+    "local_code": "def __call__(self, environ, start_response):\n    pass\n    return self.wsgi_app(environ, start_response)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "__init__",
+      "import_name"
+    ],
+    "slot_id": "flask.app/Flask/__init__/import_name",
+    "local_code": "def __init__(self, import_name, static_url_path=None, static_folder='static', static_host=None, host_matching=False, subdomain_matching=False, template_folder='templates', instance_path=None, instance_relative_config=False, root_path=None):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if instance_path is None:\n        instance_path = self.auto_find_instance_path()\n    elif not os.path.isabs(instance_path):\n        raise ValueError('If an instance path is provided it must be absolute. A relative path was given instead.')\n    self.instance_path = instance_path\n    self.config = self.make_config(instance_relative_config)\n    self.aborter = self.make_aborter()\n    self.json = self.json_provider_class(self)\n    pass\n    self.url_build_error_handlers = []\n    self.teardown_appcontext_funcs = []\n    self.shell_context_processors = []\n    self.blueprints = {}\n    self.extensions = {}\n    self.url_map = self.url_map_class()\n    self.url_map.host_matching = host_matching\n    self.subdomain_matching = subdomain_matching\n    self._got_first_request = False\n    if self.has_static_folder:\n        assert bool(static_host) == host_matching, 'Invalid static_host/host_matching combination'\n        self_ref = weakref.ref(self)\n        self.add_url_rule(f'{self.static_url_path}/<path:filename>', endpoint='static', host=static_host, view_func=lambda **kw: self_ref().send_static_file(**kw))\n    self.cli.name = self.name",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "__init__",
+      "instance_path"
+    ],
+    "slot_id": "flask.app/Flask/__init__/instance_path",
+    "local_code": "def __init__(self, import_name, static_url_path=None, static_folder='static', static_host=None, host_matching=False, subdomain_matching=False, template_folder='templates', instance_path=None, instance_relative_config=False, root_path=None):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if instance_path is None:\n        instance_path = self.auto_find_instance_path()\n    elif not os.path.isabs(instance_path):\n        raise ValueError('If an instance path is provided it must be absolute. A relative path was given instead.')\n    self.instance_path = instance_path\n    self.config = self.make_config(instance_relative_config)\n    self.aborter = self.make_aborter()\n    self.json = self.json_provider_class(self)\n    pass\n    self.url_build_error_handlers = []\n    self.teardown_appcontext_funcs = []\n    self.shell_context_processors = []\n    self.blueprints = {}\n    self.extensions = {}\n    self.url_map = self.url_map_class()\n    self.url_map.host_matching = host_matching\n    self.subdomain_matching = subdomain_matching\n    self._got_first_request = False\n    if self.has_static_folder:\n        assert bool(static_host) == host_matching, 'Invalid static_host/host_matching combination'\n        self_ref = weakref.ref(self)\n        self.add_url_rule(f'{self.static_url_path}/<path:filename>', endpoint='static', host=static_host, view_func=lambda **kw: self_ref().send_static_file(**kw))\n    self.cli.name = self.name",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "__init__",
+      "root_path"
+    ],
+    "slot_id": "flask.app/Flask/__init__/root_path",
+    "local_code": "def __init__(self, import_name, static_url_path=None, static_folder='static', static_host=None, host_matching=False, subdomain_matching=False, template_folder='templates', instance_path=None, instance_relative_config=False, root_path=None):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if instance_path is None:\n        instance_path = self.auto_find_instance_path()\n    elif not os.path.isabs(instance_path):\n        raise ValueError('If an instance path is provided it must be absolute. A relative path was given instead.')\n    self.instance_path = instance_path\n    self.config = self.make_config(instance_relative_config)\n    self.aborter = self.make_aborter()\n    self.json = self.json_provider_class(self)\n    pass\n    self.url_build_error_handlers = []\n    self.teardown_appcontext_funcs = []\n    self.shell_context_processors = []\n    self.blueprints = {}\n    self.extensions = {}\n    self.url_map = self.url_map_class()\n    self.url_map.host_matching = host_matching\n    self.subdomain_matching = subdomain_matching\n    self._got_first_request = False\n    if self.has_static_folder:\n        assert bool(static_host) == host_matching, 'Invalid static_host/host_matching combination'\n        self_ref = weakref.ref(self)\n        self.add_url_rule(f'{self.static_url_path}/<path:filename>', endpoint='static', host=static_host, view_func=lambda **kw: self_ref().send_static_file(**kw))\n    self.cli.name = self.name",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "__init__",
+      "static_url_path"
+    ],
+    "slot_id": "flask.app/Flask/__init__/static_url_path",
+    "local_code": "def __init__(self, import_name, static_url_path=None, static_folder='static', static_host=None, host_matching=False, subdomain_matching=False, template_folder='templates', instance_path=None, instance_relative_config=False, root_path=None):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if instance_path is None:\n        instance_path = self.auto_find_instance_path()\n    elif not os.path.isabs(instance_path):\n        raise ValueError('If an instance path is provided it must be absolute. A relative path was given instead.')\n    self.instance_path = instance_path\n    self.config = self.make_config(instance_relative_config)\n    self.aborter = self.make_aborter()\n    self.json = self.json_provider_class(self)\n    pass\n    self.url_build_error_handlers = []\n    self.teardown_appcontext_funcs = []\n    self.shell_context_processors = []\n    self.blueprints = {}\n    self.extensions = {}\n    self.url_map = self.url_map_class()\n    self.url_map.host_matching = host_matching\n    self.subdomain_matching = subdomain_matching\n    self._got_first_request = False\n    if self.has_static_folder:\n        assert bool(static_host) == host_matching, 'Invalid static_host/host_matching combination'\n        self_ref = weakref.ref(self)\n        self.add_url_rule(f'{self.static_url_path}/<path:filename>', endpoint='static', host=static_host, view_func=lambda **kw: self_ref().send_static_file(**kw))\n    self.cli.name = self.name",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "_check_setup_finished",
+      "f_name"
+    ],
+    "slot_id": "flask.app/Flask/_check_setup_finished/f_name",
+    "local_code": "def _check_setup_finished(self, f_name):\n    if self._got_first_request:\n        raise AssertionError(f\"The setup method '{f_name}' can no longer be called on the application. It has already handled its first request, any changes will not be applied consistently.\\nMake sure all imports, decorators, functions, etc. needed to set up the application a...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "_find_error_handler",
+      "e"
+    ],
+    "slot_id": "flask.app/Flask/_find_error_handler/e",
+    "local_code": "def _find_error_handler(self, e):\n    pass\n    exc_class, code = self._get_exc_class_and_code(type(e))\n    names = (*request.blueprints, None)\n    for c in (code, None) if code is not None else (None,):\n        for name in names:\n            handler_map = self.error_handler_spec[name][c]\n            if not handler_map:\n                continue\n            for cls in exc_class.__mro__:\n                handler = handler_map.get(cls)\n                if handler is not None:\n                    return handler\n    return None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "add_template_filter",
+      "f"
+    ],
+    "slot_id": "flask.app/Flask/add_template_filter/f",
+    "local_code": "def add_template_filter(self, f, name=None):\n    pass\n    self.jinja_env.filters[name or f.__name__] = f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "add_template_filter",
+      "name"
+    ],
+    "slot_id": "flask.app/Flask/add_template_filter/name",
+    "local_code": "def add_template_filter(self, f, name=None):\n    pass\n    self.jinja_env.filters[name or f.__name__] = f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "add_template_global",
+      "f"
+    ],
+    "slot_id": "flask.app/Flask/add_template_global/f",
+    "local_code": "def add_template_global(self, f, name=None):\n    pass\n    self.jinja_env.globals[name or f.__name__] = f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "add_template_global",
+      "name"
+    ],
+    "slot_id": "flask.app/Flask/add_template_global/name",
+    "local_code": "def add_template_global(self, f, name=None):\n    pass\n    self.jinja_env.globals[name or f.__name__] = f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "add_template_test",
+      "f"
+    ],
+    "slot_id": "flask.app/Flask/add_template_test/f",
+    "local_code": "def add_template_test(self, f, name=None):\n    pass\n    self.jinja_env.tests[name or f.__name__] = f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "add_template_test",
+      "name"
+    ],
+    "slot_id": "flask.app/Flask/add_template_test/name",
+    "local_code": "def add_template_test(self, f, name=None):\n    pass\n    self.jinja_env.tests[name or f.__name__] = f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "add_url_rule",
+      "endpoint"
+    ],
+    "slot_id": "flask.app/Flask/add_url_rule/endpoint",
+    "local_code": "def add_url_rule(self, rule, endpoint=None, view_func=None, provide_automatic_options=None, **options):\n    if endpoint is None:\n        endpoint = _endpoint_from_view_func(view_func)\n    options['endpoint'] = endpoint\n    methods = options.pop('methods', None)\n    if methods is None:\n        methods = getattr(view_func, 'methods', None) or ('GET',)\n    if isinstance(methods, str):\n        raise TypeError('Allowed methods must be a list of strings, for example: @app.route(..., methods=[\"POST\"])')\n    methods = {item.upper() for item in methods}\n    required_methods = set(getattr(view_func, 'required_methods', ()))\n    if provide_automatic_options is None:\n        provide_automatic_options = getattr(view_func, 'provide_automatic_options', None)\n    if provide_automatic_options is None:\n        if 'OPTIONS' not in methods:\n            provide_automatic_options = True\n            required_methods.add('OPTIONS')\n        else:\n            provide_automatic_options = False\n    methods |= required_methods\n    rule = self.url_rule_class(rule, methods=methods, **options)\n    rule.provide_automatic_options = provide_automatic_options\n    self.url_map.add(rule)\n    if view_func is not None:\n        old_func = self.view_functions.get(endpoint)\n        if old_func is not None and old_func != view_func:\n            raise AssertionError(f'View function mapping is overwriting an existing endpoint function: {endpoint}')\n        self.view_functions[endpoint] = view_func",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "async_to_sync",
+      "func"
+    ],
+    "slot_id": "flask.app/Flask/async_to_sync/func",
+    "local_code": "def async_to_sync(self, func):\n    pass\n    try:\n        from asgiref.sync import async_to_sync as asgiref_async_to_sync\n    except ImportError:\n        raise RuntimeError(\"Install Flask with the 'async' extra in order to use async views.\") from None\n    return asgiref_async_to_sync(func)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "create_url_adapter",
+      "request"
+    ],
+    "slot_id": "flask.app/Flask/create_url_adapter/request",
+    "local_code": "def create_url_adapter(self, request):\n    pass\n    if request is not None:\n        if not self.subdomain_matching:\n            subdomain = self.url_map.default_subdomain or None\n        else:\n            subdomain = None\n        return self.url_map.bind_to_environ(request.environ, server_name=self.config['SERVER_NAME'], subdomain=subdomain)\n    if self.config['SERVER_NAME'] is not None:\n        return self.url_map.bind(self.config['SERVER_NAME'], script_name=self.config['APPLICATION_ROOT'], url_scheme=self.config['PREFERRED_URL_SCHEME'])\n    return None",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.NoneType",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      }
+    ],
+    "strict_static": "builtins.NoneType",
+    "known_only_static": "builtins.NoneType"
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "do_teardown_appcontext",
+      "exc"
+    ],
+    "slot_id": "flask.app/Flask/do_teardown_appcontext/exc",
+    "local_code": "def do_teardown_appcontext(self, exc=_sentinel):\n    pass\n    if exc is _sentinel:\n        exc = sys.exc_info()[1]\n    for func in reversed(self.teardown_appcontext_funcs):\n        self.ensure_sync(func)(exc)\n    appcontext_tearing_down.send(self, _async_wrapper=self.ensure_sync, exc=exc)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "do_teardown_request",
+      "exc"
+    ],
+    "slot_id": "flask.app/Flask/do_teardown_request/exc",
+    "local_code": "def do_teardown_request(self, exc=_sentinel):\n    pass\n    if exc is _sentinel:\n        exc = sys.exc_info()[1]\n    for name in chain(request.blueprints, (None,)):\n        if name in self.teardown_request_funcs:\n            for func in reversed(self.teardown_request_funcs[name]):\n                self.ensure_sync(func)(exc)\n    request_tearing_down.send(self, _async_wrapper=self.ensure_sync, exc=exc)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "ensure_sync",
+      "func"
+    ],
+    "slot_id": "flask.app/Flask/ensure_sync/func",
+    "local_code": "def ensure_sync(self, func):\n    pass\n    if iscoroutinefunction(func):\n        return self.async_to_sync(func)\n    return func",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "handle_exception",
+      "e"
+    ],
+    "slot_id": "flask.app/Flask/handle_exception/e",
+    "local_code": "def handle_exception(self, e):\n    pass\n    exc_info = sys.exc_info()\n    got_request_exception.send(self, _async_wrapper=self.ensure_sync, exception=e)\n    propagate = self.config['PROPAGATE_EXCEPTIONS']\n    if propagate is None:\n        propagate = self.testing or self.debug\n    if propagate:\n        if exc_info[1] is e:\n            raise\n        raise e\n    self.log_exception(exc_info)\n    pass\n    server_error = InternalServerError(original_exception=e)\n    handler = self._find_error_handler(server_error)\n    if handler is not None:\n        server_error = self.ensure_sync(handler)(server_error)\n    return self.finalize_request(server_error, from_error_handler=True)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "handle_url_build_error",
+      "endpoint"
+    ],
+    "slot_id": "flask.app/Flask/handle_url_build_error/endpoint",
+    "local_code": "def handle_url_build_error(self, error, endpoint, values):\n    pass\n    for handler in self.url_build_error_handlers:\n        try:\n            rv = handler(error, endpoint, values)\n        except BuildError as e:\n            error = e\n        else:\n            if rv is not None:\n                return rv\n    if error is sys.exc_info()[1]:\n        raise\n    raise error",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "handle_url_build_error",
+      "error"
+    ],
+    "slot_id": "flask.app/Flask/handle_url_build_error/error",
+    "local_code": "def handle_url_build_error(self, error, endpoint, values):\n    pass\n    for handler in self.url_build_error_handlers:\n        try:\n            rv = handler(error, endpoint, values)\n        except BuildError as e:\n            error = e\n        else:\n            if rv is not None:\n                return rv\n    if error is sys.exc_info()[1]:\n        raise\n    raise error",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "handle_url_build_error",
+      "values"
+    ],
+    "slot_id": "flask.app/Flask/handle_url_build_error/values",
+    "local_code": "def handle_url_build_error(self, error, endpoint, values):\n    pass\n    for handler in self.url_build_error_handlers:\n        try:\n            rv = handler(error, endpoint, values)\n        except BuildError as e:\n            error = e\n        else:\n            if rv is not None:\n                return rv\n    if error is sys.exc_info()[1]:\n        raise\n    raise error",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "inject_url_defaults",
+      "values"
+    ],
+    "slot_id": "flask.app/Flask/inject_url_defaults/values",
+    "local_code": "def inject_url_defaults(self, endpoint, values):\n    pass\n    names = (None,)\n    if '.' in endpoint:\n        names = chain(names, reversed(_split_blueprint_path(endpoint.rpartition('.')[0])))\n    for name in names:\n        if name in self.url_default_functions:\n            for func in self.url_default_functions[name]:\n                func(endpoint, values)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "log_exception",
+      "exc_info"
+    ],
+    "slot_id": "flask.app/Flask/log_exception/exc_info",
+    "local_code": "def log_exception(self, exc_info):\n    pass\n    self.logger.error(f'Exception on {request.path} [{request.method}]', exc_info=exc_info)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "open_instance_resource",
+      "resource"
+    ],
+    "slot_id": "flask.app/Flask/open_instance_resource/resource",
+    "local_code": "def open_instance_resource(self, resource, mode='rb'):\n    pass\n    return open(os.path.join(self.instance_path, resource), mode)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "process_response",
+      "response"
+    ],
+    "slot_id": "flask.app/Flask/process_response/response",
+    "local_code": "def process_response(self, response):\n    pass\n    ctx = request_ctx._get_current_object()\n    for func in ctx._after_request_functions:\n        response = self.ensure_sync(func)(response)\n    for name in chain(request.blueprints, (None,)):\n        if name in self.after_request_funcs:\n            for func in reversed(self.after_request_funcs[name]):\n                response = self.ensure_sync(func)(response)\n    if not self.session_interface.is_null_session(ctx.session):\n        self.session_interface.save_session(self, ctx.session, response)\n    return response",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "redirect",
+      "location"
+    ],
+    "slot_id": "flask.app/Flask/redirect/location",
+    "local_code": "def redirect(self, location, code=302):\n    pass\n    return _wz_redirect(location, code=code, Response=self.response_class)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "request_context",
+      "environ"
+    ],
+    "slot_id": "flask.app/Flask/request_context/environ",
+    "local_code": "def request_context(self, environ):\n    pass\n    return RequestContext(self, environ)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "shell_context_processor",
+      "f"
+    ],
+    "slot_id": "flask.app/Flask/shell_context_processor/f",
+    "local_code": "def shell_context_processor(self, f):\n    pass\n    self.shell_context_processors.append(f)\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "should_ignore_error",
+      "error"
+    ],
+    "slot_id": "flask.app/Flask/should_ignore_error/error",
+    "local_code": "def should_ignore_error(self, error):\n    pass\n    return False",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "teardown_appcontext",
+      "f"
+    ],
+    "slot_id": "flask.app/Flask/teardown_appcontext/f",
+    "local_code": "def teardown_appcontext(self, f):\n    pass\n    self.teardown_appcontext_funcs.append(f)\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "template_filter",
+      "name"
+    ],
+    "slot_id": "flask.app/Flask/template_filter/name",
+    "local_code": "def template_filter(self, name=None):\n    pass\n\n    def decorator(f):\n        self.add_template_filter(f, name=name)\n        return f\n    return decorator",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "template_global",
+      "name"
+    ],
+    "slot_id": "flask.app/Flask/template_global/name",
+    "local_code": "def template_global(self, name=None):\n    pass\n\n    def decorator(f):\n        self.add_template_global(f, name=name)\n        return f\n    return decorator",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "template_test",
+      "name"
+    ],
+    "slot_id": "flask.app/Flask/template_test/name",
+    "local_code": "def template_test(self, name=None):\n    pass\n\n    def decorator(f):\n        self.add_template_test(f, name=name)\n        return f\n    return decorator",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "url_for",
+      "_method"
+    ],
+    "slot_id": "flask.app/Flask/url_for/_method",
+    "local_code": "def url_for(self, endpoint, *, _anchor=None, _method=None, _scheme=None, _external=None, **values):\n    pass\n    req_ctx = _cv_request.get(None)\n    if req_ctx is not None:\n        url_adapter = req_ctx.url_adapter\n        blueprint_name = req_ctx.request.blueprint\n        if endpoint[:1] == '.':\n            if blueprint_name is not None:\n                endpoint = f'{blueprint_name}{endpoint}'\n            else:\n                endpoint = endpoint[1:]\n        if _external is None:\n            _external = _scheme is not None\n    else:\n        app_ctx = _cv_app.get(None)\n        if app_ctx is not None:\n            url_adapter = app_ctx.url_adapter\n        else:\n            url_adapter = self.create_url_adapter(None)\n        if url_adapter is None:\n            raise RuntimeError(\"Unable to build URLs outside an active request without 'SERVER_NAME' configured. Also configure 'APPLICATION_ROOT' and 'PREFERRED_URL_SCHEME' as needed.\")\n        if _external is None:\n            _external = True\n    if _scheme is not None and (not _external):\n        raise ValueError(\"When specifying '_scheme', '_external' must be True.\")\n    self.inject_url_defaults(endpoint, values)\n    try:\n        rv = url_adapter.build(endpoint, values, method=_method, url_scheme=_scheme, force_external=_external)\n    except BuildError as error:\n        values.update(_anchor=_anchor, _method=_method, _scheme=_scheme, _external=_external)\n        return self.handle_url_build_error(error, endpoint, values)\n    if _anchor is not None:\n        _anchor = _url_quote(_anchor, safe=\"%!#$&'()*+,/:;=?@\")\n        rv = f'{rv}#{_anchor}'\n    return rv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "url_for",
+      "_scheme"
+    ],
+    "slot_id": "flask.app/Flask/url_for/_scheme",
+    "local_code": "def url_for(self, endpoint, *, _anchor=None, _method=None, _scheme=None, _external=None, **values):\n    pass\n    req_ctx = _cv_request.get(None)\n    if req_ctx is not None:\n        url_adapter = req_ctx.url_adapter\n        blueprint_name = req_ctx.request.blueprint\n        if endpoint[:1] == '.':\n            if blueprint_name is not None:\n                endpoint = f'{blueprint_name}{endpoint}'\n            else:\n                endpoint = endpoint[1:]\n        if _external is None:\n            _external = _scheme is not None\n    else:\n        app_ctx = _cv_app.get(None)\n        if app_ctx is not None:\n            url_adapter = app_ctx.url_adapter\n        else:\n            url_adapter = self.create_url_adapter(None)\n        if url_adapter is None:\n            raise RuntimeError(\"Unable to build URLs outside an active request without 'SERVER_NAME' configured. Also configure 'APPLICATION_ROOT' and 'PREFERRED_URL_SCHEME' as needed.\")\n        if _external is None:\n            _external = True\n    if _scheme is not None and (not _external):\n        raise ValueError(\"When specifying '_scheme', '_external' must be True.\")\n    self.inject_url_defaults(endpoint, values)\n    try:\n        rv = url_adapter.build(endpoint, values, method=_method, url_scheme=_scheme, force_external=_external)\n    except BuildError as error:\n        values.update(_anchor=_anchor, _method=_method, _scheme=_scheme, _external=_external)\n        return self.handle_url_build_error(error, endpoint, values)\n    if _anchor is not None:\n        _anchor = _url_quote(_anchor, safe=\"%!#$&'()*+,/:;=?@\")\n        rv = f'{rv}#{_anchor}'\n    return rv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.app",
+      "Flask",
+      "wsgi_app",
+      "start_response"
+    ],
+    "slot_id": "flask.app/Flask/wsgi_app/start_response",
+    "local_code": "def wsgi_app(self, environ, start_response):\n    pass\n    ctx = self.request_context(environ)\n    error = None\n    try:\n        try:\n            ctx.push()\n            response = self.full_dispatch_request()\n        except Exception as e:\n            error = e\n            response = self.handle_exception(e)\n        except:\n            error = sys.exc_info()[1]\n            raise\n        return response(environ, start_response)\n    finally:\n        if 'werkzeug.debug.preserve_context' in environ:\n            environ['werkzeug.debug.preserve_context'](_cv_app.get())\n            environ['werkzeug.debug.preserve_context'](_cv_request.get())\n        if error is not None and self.should_ignore_error(error):\n            error = None\n        ctx.pop(error)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "__init__",
+      "cli_group"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/__init__/cli_group",
+    "local_code": "def __init__(self, name, import_name, static_folder=None, static_url_path=None, template_folder=None, url_prefix=None, subdomain=None, url_defaults=None, root_path=None, cli_group=_sentinel):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if not name:\n        raise ValueError(\"'name' may not be empty.\")\n    if '.' in name:\n        raise ValueError(\"'name' may not contain a dot '.' character.\")\n    self.name = name\n    self.url_prefix = url_prefix\n    self.subdomain = subdomain\n    self.deferred_functions = []\n    if url_defaults is None:\n        url_defaults = {}\n    self.url_values_defaults = url_defaults\n    self.cli_group = cli_group\n    self._blueprints = []",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "__init__",
+      "import_name"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/__init__/import_name",
+    "local_code": "def __init__(self, name, import_name, static_folder=None, static_url_path=None, template_folder=None, url_prefix=None, subdomain=None, url_defaults=None, root_path=None, cli_group=_sentinel):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if not name:\n        raise ValueError(\"'name' may not be empty.\")\n    if '.' in name:\n        raise ValueError(\"'name' may not contain a dot '.' character.\")\n    self.name = name\n    self.url_prefix = url_prefix\n    self.subdomain = subdomain\n    self.deferred_functions = []\n    if url_defaults is None:\n        url_defaults = {}\n    self.url_values_defaults = url_defaults\n    self.cli_group = cli_group\n    self._blueprints = []",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "__init__",
+      "root_path"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/__init__/root_path",
+    "local_code": "def __init__(self, name, import_name, static_folder=None, static_url_path=None, template_folder=None, url_prefix=None, subdomain=None, url_defaults=None, root_path=None, cli_group=_sentinel):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if not name:\n        raise ValueError(\"'name' may not be empty.\")\n    if '.' in name:\n        raise ValueError(\"'name' may not contain a dot '.' character.\")\n    self.name = name\n    self.url_prefix = url_prefix\n    self.subdomain = subdomain\n    self.deferred_functions = []\n    if url_defaults is None:\n        url_defaults = {}\n    self.url_values_defaults = url_defaults\n    self.cli_group = cli_group\n    self._blueprints = []",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "__init__",
+      "static_folder"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/__init__/static_folder",
+    "local_code": "def __init__(self, name, import_name, static_folder=None, static_url_path=None, template_folder=None, url_prefix=None, subdomain=None, url_defaults=None, root_path=None, cli_group=_sentinel):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if not name:\n        raise ValueError(\"'name' may not be empty.\")\n    if '.' in name:\n        raise ValueError(\"'name' may not contain a dot '.' character.\")\n    self.name = name\n    self.url_prefix = url_prefix\n    self.subdomain = subdomain\n    self.deferred_functions = []\n    if url_defaults is None:\n        url_defaults = {}\n    self.url_values_defaults = url_defaults\n    self.cli_group = cli_group\n    self._blueprints = []",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "__init__",
+      "static_url_path"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/__init__/static_url_path",
+    "local_code": "def __init__(self, name, import_name, static_folder=None, static_url_path=None, template_folder=None, url_prefix=None, subdomain=None, url_defaults=None, root_path=None, cli_group=_sentinel):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if not name:\n        raise ValueError(\"'name' may not be empty.\")\n    if '.' in name:\n        raise ValueError(\"'name' may not contain a dot '.' character.\")\n    self.name = name\n    self.url_prefix = url_prefix\n    self.subdomain = subdomain\n    self.deferred_functions = []\n    if url_defaults is None:\n        url_defaults = {}\n    self.url_values_defaults = url_defaults\n    self.cli_group = cli_group\n    self._blueprints = []",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "__init__",
+      "subdomain"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/__init__/subdomain",
+    "local_code": "def __init__(self, name, import_name, static_folder=None, static_url_path=None, template_folder=None, url_prefix=None, subdomain=None, url_defaults=None, root_path=None, cli_group=_sentinel):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if not name:\n        raise ValueError(\"'name' may not be empty.\")\n    if '.' in name:\n        raise ValueError(\"'name' may not contain a dot '.' character.\")\n    self.name = name\n    self.url_prefix = url_prefix\n    self.subdomain = subdomain\n    self.deferred_functions = []\n    if url_defaults is None:\n        url_defaults = {}\n    self.url_values_defaults = url_defaults\n    self.cli_group = cli_group\n    self._blueprints = []",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "__init__",
+      "template_folder"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/__init__/template_folder",
+    "local_code": "def __init__(self, name, import_name, static_folder=None, static_url_path=None, template_folder=None, url_prefix=None, subdomain=None, url_defaults=None, root_path=None, cli_group=_sentinel):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if not name:\n        raise ValueError(\"'name' may not be empty.\")\n    if '.' in name:\n        raise ValueError(\"'name' may not contain a dot '.' character.\")\n    self.name = name\n    self.url_prefix = url_prefix\n    self.subdomain = subdomain\n    self.deferred_functions = []\n    if url_defaults is None:\n        url_defaults = {}\n    self.url_values_defaults = url_defaults\n    self.cli_group = cli_group\n    self._blueprints = []",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "__init__",
+      "url_prefix"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/__init__/url_prefix",
+    "local_code": "def __init__(self, name, import_name, static_folder=None, static_url_path=None, template_folder=None, url_prefix=None, subdomain=None, url_defaults=None, root_path=None, cli_group=_sentinel):\n    super().__init__(import_name=import_name, static_folder=static_folder, static_url_path=static_url_path, template_folder=template_folder, root_path=root_path)\n    if not name:\n        raise ValueError(\"'name' may not be empty.\")\n    if '.' in name:\n        raise ValueError(\"'name' may not contain a dot '.' character.\")\n    self.name = name\n    self.url_prefix = url_prefix\n    self.subdomain = subdomain\n    self.deferred_functions = []\n    if url_defaults is None:\n        url_defaults = {}\n    self.url_values_defaults = url_defaults\n    self.cli_group = cli_group\n    self._blueprints = []",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "_check_setup_finished",
+      "f_name"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/_check_setup_finished/f_name",
+    "local_code": "def _check_setup_finished(self, f_name):\n    if self._got_registered_once:\n        raise AssertionError(f\"The setup method '{f_name}' can no longer be called on the blueprint '{self.name}'. It has already been registered at least once, any changes will not be applied consistently.\\nMake sure all imports, decorators, functions, etc. needed to set up t...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "add_app_template_filter",
+      "f"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/add_app_template_filter/f",
+    "local_code": "def add_app_template_filter(self, f, name=None):\n    pass\n\n    def register_template(state):\n        state.app.jinja_env.filters[name or f.__name__] = f\n    self.record_once(register_template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "add_app_template_filter",
+      "name"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/add_app_template_filter/name",
+    "local_code": "def add_app_template_filter(self, f, name=None):\n    pass\n\n    def register_template(state):\n        state.app.jinja_env.filters[name or f.__name__] = f\n    self.record_once(register_template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "add_app_template_global",
+      "f"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/add_app_template_global/f",
+    "local_code": "def add_app_template_global(self, f, name=None):\n    pass\n\n    def register_template(state):\n        state.app.jinja_env.globals[name or f.__name__] = f\n    self.record_once(register_template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "add_app_template_global",
+      "name"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/add_app_template_global/name",
+    "local_code": "def add_app_template_global(self, f, name=None):\n    pass\n\n    def register_template(state):\n        state.app.jinja_env.globals[name or f.__name__] = f\n    self.record_once(register_template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "add_app_template_test",
+      "f"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/add_app_template_test/f",
+    "local_code": "def add_app_template_test(self, f, name=None):\n    pass\n\n    def register_template(state):\n        state.app.jinja_env.tests[name or f.__name__] = f\n    self.record_once(register_template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "add_app_template_test",
+      "name"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/add_app_template_test/name",
+    "local_code": "def add_app_template_test(self, f, name=None):\n    pass\n\n    def register_template(state):\n        state.app.jinja_env.tests[name or f.__name__] = f\n    self.record_once(register_template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "add_url_rule",
+      "provide_automatic_options"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/add_url_rule/provide_automatic_options",
+    "local_code": "def add_url_rule(self, rule, endpoint=None, view_func=None, provide_automatic_options=None, **options):\n    pass\n    if endpoint and '.' in endpoint:\n        raise ValueError(\"'endpoint' may not contain a dot '.' character.\")\n    if view_func and hasattr(view_func, '__name__') and ('.' in view_func.__name__):\n        raise ValueError(\"'view_func' name may not contain a dot '.' character.\")\n    self.record(lambda s: s.add_url_rule(rule, endpoint, view_func, provide_automatic_options=provide_automatic_options, **options))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "add_url_rule",
+      "rule"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/add_url_rule/rule",
+    "local_code": "def add_url_rule(self, rule, endpoint=None, view_func=None, provide_automatic_options=None, **options):\n    pass\n    if endpoint and '.' in endpoint:\n        raise ValueError(\"'endpoint' may not contain a dot '.' character.\")\n    if view_func and hasattr(view_func, '__name__') and ('.' in view_func.__name__):\n        raise ValueError(\"'view_func' name may not contain a dot '.' character.\")\n    self.record(lambda s: s.add_url_rule(rule, endpoint, view_func, provide_automatic_options=provide_automatic_options, **options))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "add_url_rule",
+      "view_func"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/add_url_rule/view_func",
+    "local_code": "def add_url_rule(self, rule, endpoint=None, view_func=None, provide_automatic_options=None, **options):\n    pass\n    if endpoint and '.' in endpoint:\n        raise ValueError(\"'endpoint' may not contain a dot '.' character.\")\n    if view_func and hasattr(view_func, '__name__') and ('.' in view_func.__name__):\n        raise ValueError(\"'view_func' name may not contain a dot '.' character.\")\n    self.record(lambda s: s.add_url_rule(rule, endpoint, view_func, provide_automatic_options=provide_automatic_options, **options))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "after_app_request",
+      "f"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/after_app_request/f",
+    "local_code": "def after_app_request(self, f):\n    pass\n    self.record_once(lambda s: s.app.after_request_funcs.setdefault(None, []).append(f))\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "app_context_processor",
+      "f"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/app_context_processor/f",
+    "local_code": "def app_context_processor(self, f):\n    pass\n    self.record_once(lambda s: s.app.template_context_processors.setdefault(None, []).append(f))\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "app_errorhandler",
+      "code"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/app_errorhandler/code",
+    "local_code": "def app_errorhandler(self, code):\n    pass\n\n    def decorator(f):\n        self.record_once(lambda s: s.app.errorhandler(code)(f))\n        return f\n    return decorator",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "app_template_filter",
+      "name"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/app_template_filter/name",
+    "local_code": "def app_template_filter(self, name=None):\n    pass\n\n    def decorator(f):\n        self.add_app_template_filter(f, name=name)\n        return f\n    return decorator",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "app_template_global",
+      "name"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/app_template_global/name",
+    "local_code": "def app_template_global(self, name=None):\n    pass\n\n    def decorator(f):\n        self.add_app_template_global(f, name=name)\n        return f\n    return decorator",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "app_template_test",
+      "name"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/app_template_test/name",
+    "local_code": "def app_template_test(self, name=None):\n    pass\n\n    def decorator(f):\n        self.add_app_template_test(f, name=name)\n        return f\n    return decorator",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "app_url_defaults",
+      "f"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/app_url_defaults/f",
+    "local_code": "def app_url_defaults(self, f):\n    pass\n    self.record_once(lambda s: s.app.url_default_functions.setdefault(None, []).append(f))\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "app_url_value_preprocessor",
+      "f"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/app_url_value_preprocessor/f",
+    "local_code": "def app_url_value_preprocessor(self, f):\n    pass\n    self.record_once(lambda s: s.app.url_value_preprocessors.setdefault(None, []).append(f))\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "before_app_request",
+      "f"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/before_app_request/f",
+    "local_code": "def before_app_request(self, f):\n    pass\n    self.record_once(lambda s: s.app.before_request_funcs.setdefault(None, []).append(f))\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "make_setup_state",
+      "app"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/make_setup_state/app",
+    "local_code": "def make_setup_state(self, app, options, first_registration=False):\n    pass\n    return BlueprintSetupState(self, app, options, first_registration)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "make_setup_state",
+      "options"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/make_setup_state/options",
+    "local_code": "def make_setup_state(self, app, options, first_registration=False):\n    pass\n    return BlueprintSetupState(self, app, options, first_registration)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "record",
+      "func"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/record/func",
+    "local_code": "def record(self, func):\n    pass\n    self.deferred_functions.append(func)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "register_blueprint",
+      "blueprint"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/register_blueprint/blueprint",
+    "local_code": "def register_blueprint(self, blueprint, **options):\n    pass\n    if blueprint is self:\n        raise ValueError('Cannot register a blueprint on itself')\n    self._blueprints.append((blueprint, options))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "Blueprint",
+      "teardown_app_request",
+      "f"
+    ],
+    "slot_id": "flask.blueprints/Blueprint/teardown_app_request/f",
+    "local_code": "def teardown_app_request(self, f):\n    pass\n    self.record_once(lambda s: s.app.teardown_request_funcs.setdefault(None, []).append(f))\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "BlueprintSetupState",
+      "__init__",
+      "app"
+    ],
+    "slot_id": "flask.blueprints/BlueprintSetupState/__init__/app",
+    "local_code": "def __init__(self, blueprint, app, options, first_registration):\n    self.app = app\n    self.blueprint = blueprint\n    self.options = options\n    self.first_registration = first_registration\n    subdomain = self.options.get('subdomain')\n    if subdomain is None:\n        subdomain = self.blueprint.subdomain\n    self.subdomain = subdomain\n    url_prefix = self.options.get('url_prefix')\n    if url_prefix is None:\n        url_prefix = self.blueprint.url_prefix\n    self.url_prefix = url_prefix\n    self.name = self.options.get('name', blueprint.name)\n    self.name_prefix = self.options.get('name_prefix', '')\n    self.url_defaults = dict(self.blueprint.url_values_defaults)\n    self.url_defaults.update(self.options.get('url_defaults', ()))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "BlueprintSetupState",
+      "__init__",
+      "first_registration"
+    ],
+    "slot_id": "flask.blueprints/BlueprintSetupState/__init__/first_registration",
+    "local_code": "def __init__(self, blueprint, app, options, first_registration):\n    self.app = app\n    self.blueprint = blueprint\n    self.options = options\n    self.first_registration = first_registration\n    subdomain = self.options.get('subdomain')\n    if subdomain is None:\n        subdomain = self.blueprint.subdomain\n    self.subdomain = subdomain\n    url_prefix = self.options.get('url_prefix')\n    if url_prefix is None:\n        url_prefix = self.blueprint.url_prefix\n    self.url_prefix = url_prefix\n    self.name = self.options.get('name', blueprint.name)\n    self.name_prefix = self.options.get('name_prefix', '')\n    self.url_defaults = dict(self.blueprint.url_values_defaults)\n    self.url_defaults.update(self.options.get('url_defaults', ()))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "BlueprintSetupState",
+      "add_url_rule",
+      "endpoint"
+    ],
+    "slot_id": "flask.blueprints/BlueprintSetupState/add_url_rule/endpoint",
+    "local_code": "def add_url_rule(self, rule, endpoint=None, view_func=None, **options):\n    pass\n    if self.url_prefix is not None:\n        if rule:\n            rule = '/'.join((self.url_prefix.rstrip('/'), rule.lstrip('/')))\n        else:\n            rule = self.url_prefix\n    options.setdefault('subdomain', self.subdomain)\n    if endpoint is None:\n        endpoint = _endpoint_from_view_func(view_func)\n    defaults = self.url_defaults\n    if 'defaults' in options:\n        defaults = dict(defaults, **options.pop('defaults'))\n    self.app.add_url_rule(rule, f'{self.name_prefix}.{self.name}.{endpoint}'.lstrip('.'), view_func, defaults=defaults, **options)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.blueprints",
+      "BlueprintSetupState",
+      "add_url_rule",
+      "view_func"
+    ],
+    "slot_id": "flask.blueprints/BlueprintSetupState/add_url_rule/view_func",
+    "local_code": "def add_url_rule(self, rule, endpoint=None, view_func=None, **options):\n    pass\n    if self.url_prefix is not None:\n        if rule:\n            rule = '/'.join((self.url_prefix.rstrip('/'), rule.lstrip('/')))\n        else:\n            rule = self.url_prefix\n    options.setdefault('subdomain', self.subdomain)\n    if endpoint is None:\n        endpoint = _endpoint_from_view_func(view_func)\n    defaults = self.url_defaults\n    if 'defaults' in options:\n        defaults = dict(defaults, **options.pop('defaults'))\n    self.app.add_url_rule(rule, f'{self.name_prefix}.{self.name}.{endpoint}'.lstrip('.'), view_func, defaults=defaults, **options)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "FlaskGroup",
+      "__init__",
+      "create_app"
+    ],
+    "slot_id": "flask.cli/FlaskGroup/__init__/create_app",
+    "local_code": "def __init__(self, add_default_commands=True, create_app=None, add_version_option=True, load_dotenv=True, set_debug_flag=True, **extra):\n    params = list(extra.pop('params', None) or ())\n    params.extend((_env_file_option, _app_option, _debug_option))\n    if add_version_option:\n        params.append(version_option)\n    if 'context_settings' not in extra:\n        extra['context_settings'] = {}\n    extra['context_settings'].setdefault('auto_envvar_prefix', 'FLASK')\n    super().__init__(params=params, **extra)\n    self.create_app = create_app\n    self.load_dotenv = load_dotenv\n    self.set_debug_flag = set_debug_flag\n    if add_default_commands:\n        self.add_command(run_command)\n        self.add_command(shell_command)\n        self.add_command(routes_command)\n    self._loaded_plugin_commands = False",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "FlaskGroup",
+      "make_context",
+      "args"
+    ],
+    "slot_id": "flask.cli/FlaskGroup/make_context/args",
+    "local_code": "def make_context(self, info_name, args, parent=None, **extra):\n    os.environ['FLASK_RUN_FROM_CLI'] = 'true'\n    if get_load_dotenv(self.load_dotenv):\n        load_dotenv()\n    if 'obj' not in extra and 'obj' not in self.context_settings:\n        extra['obj'] = ScriptInfo(create_app=self.create_app, set_debug_flag=self.set_debug_flag)\n    return super().make_context(info_name, args, parent=parent, **extra)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "FlaskGroup",
+      "make_context",
+      "info_name"
+    ],
+    "slot_id": "flask.cli/FlaskGroup/make_context/info_name",
+    "local_code": "def make_context(self, info_name, args, parent=None, **extra):\n    os.environ['FLASK_RUN_FROM_CLI'] = 'true'\n    if get_load_dotenv(self.load_dotenv):\n        load_dotenv()\n    if 'obj' not in extra and 'obj' not in self.context_settings:\n        extra['obj'] = ScriptInfo(create_app=self.create_app, set_debug_flag=self.set_debug_flag)\n    return super().make_context(info_name, args, parent=parent, **extra)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "FlaskGroup",
+      "make_context",
+      "parent"
+    ],
+    "slot_id": "flask.cli/FlaskGroup/make_context/parent",
+    "local_code": "def make_context(self, info_name, args, parent=None, **extra):\n    os.environ['FLASK_RUN_FROM_CLI'] = 'true'\n    if get_load_dotenv(self.load_dotenv):\n        load_dotenv()\n    if 'obj' not in extra and 'obj' not in self.context_settings:\n        extra['obj'] = ScriptInfo(create_app=self.create_app, set_debug_flag=self.set_debug_flag)\n    return super().make_context(info_name, args, parent=parent, **extra)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "FlaskGroup",
+      "parse_args",
+      "args"
+    ],
+    "slot_id": "flask.cli/FlaskGroup/parse_args/args",
+    "local_code": "def parse_args(self, ctx, args):\n    if not args and self.no_args_is_help:\n        _env_file_option.handle_parse_result(ctx, {}, [])\n        _app_option.handle_parse_result(ctx, {}, [])\n    return super().parse_args(ctx, args)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "FlaskGroup",
+      "parse_args",
+      "ctx"
+    ],
+    "slot_id": "flask.cli/FlaskGroup/parse_args/ctx",
+    "local_code": "def parse_args(self, ctx, args):\n    if not args and self.no_args_is_help:\n        _env_file_option.handle_parse_result(ctx, {}, [])\n        _app_option.handle_parse_result(ctx, {}, [])\n    return super().parse_args(ctx, args)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "ScriptInfo",
+      "__init__",
+      "app_import_path"
+    ],
+    "slot_id": "flask.cli/ScriptInfo/__init__/app_import_path",
+    "local_code": "def __init__(self, app_import_path=None, create_app=None, set_debug_flag=True):\n    self.app_import_path = app_import_path\n    self.create_app = create_app\n    self.data = {}\n    self.set_debug_flag = set_debug_flag\n    self._loaded_app = None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "ScriptInfo",
+      "__init__",
+      "create_app"
+    ],
+    "slot_id": "flask.cli/ScriptInfo/__init__/create_app",
+    "local_code": "def __init__(self, app_import_path=None, create_app=None, set_debug_flag=True):\n    self.app_import_path = app_import_path\n    self.create_app = create_app\n    self.data = {}\n    self.set_debug_flag = set_debug_flag\n    self._loaded_app = None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "global",
+      "_env_file_callback",
+      "ctx"
+    ],
+    "slot_id": "flask.cli/global/_env_file_callback/ctx",
+    "local_code": "def _env_file_callback(ctx, param, value):\n    if value is None:\n        return None\n    import importlib\n    try:\n        importlib.import_module('dotenv')\n    except ImportError:\n        raise click.BadParameter('python-dotenv must be installed to load an env file.', ctx=ctx, param=param) from None\n    load_dotenv(value)\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "global",
+      "_env_file_callback",
+      "param"
+    ],
+    "slot_id": "flask.cli/global/_env_file_callback/param",
+    "local_code": "def _env_file_callback(ctx, param, value):\n    if value is None:\n        return None\n    import importlib\n    try:\n        importlib.import_module('dotenv')\n    except ImportError:\n        raise click.BadParameter('python-dotenv must be installed to load an env file.', ctx=ctx, param=param) from None\n    load_dotenv(value)\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "global",
+      "_env_file_callback",
+      "value"
+    ],
+    "slot_id": "flask.cli/global/_env_file_callback/value",
+    "local_code": "def _env_file_callback(ctx, param, value):\n    if value is None:\n        return None\n    import importlib\n    try:\n        importlib.import_module('dotenv')\n    except ImportError:\n        raise click.BadParameter('python-dotenv must be installed to load an env file.', ctx=ctx, param=param) from None\n    load_dotenv(value)\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "global",
+      "_set_app",
+      "param"
+    ],
+    "slot_id": "flask.cli/global/_set_app/param",
+    "local_code": "def _set_app(ctx, param, value):\n    if value is None:\n        return None\n    info = ctx.ensure_object(ScriptInfo)\n    info.app_import_path = value\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "global",
+      "_set_app",
+      "value"
+    ],
+    "slot_id": "flask.cli/global/_set_app/value",
+    "local_code": "def _set_app(ctx, param, value):\n    if value is None:\n        return None\n    info = ctx.ensure_object(ScriptInfo)\n    info.app_import_path = value\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "global",
+      "_set_debug",
+      "value"
+    ],
+    "slot_id": "flask.cli/global/_set_debug/value",
+    "local_code": "def _set_debug(ctx, param, value):\n    source = ctx.get_parameter_source(param.name)\n    if source is not None and source in (ParameterSource.DEFAULT, ParameterSource.DEFAULT_MAP):\n        return None\n    os.environ['FLASK_DEBUG'] = '1' if value else '0'\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "global",
+      "load_dotenv",
+      "path"
+    ],
+    "slot_id": "flask.cli/global/load_dotenv/path",
+    "local_code": "def load_dotenv(path=None):\n    pass\n    try:\n        import dotenv\n    except ImportError:\n        if path or os.path.isfile('.env') or os.path.isfile('.flaskenv'):\n            click.secho(' * Tip: There are .env or .flaskenv files present. Do \"pip install python-dotenv\" to use them.', fg='yellow', err=True)\n        return False\n    if path is not None:\n        if os.path.isfile(path):\n            return dotenv.load_dotenv(path, encoding='utf-8')\n        return False\n    loaded = False\n    for name in ('.env', '.flaskenv'):\n        path = dotenv.find_dotenv(name, usecwd=True)\n        if not path:\n            continue\n        dotenv.load_dotenv(path, encoding='utf-8')\n        loaded = True\n    return loaded",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "global",
+      "routes_command",
+      "all_methods"
+    ],
+    "slot_id": "flask.cli/global/routes_command/all_methods",
+    "local_code": "def routes_command(sort, all_methods):\n    pass\n    rules = list(current_app.url_map.iter_rules())\n    if not rules:\n        click.echo('No routes were registered.')\n        return\n    ignored_methods = set() if all_methods else {'HEAD', 'OPTIONS'}\n    host_matching = current_app.url_map.host_matching\n    has_domain = any((rule.host if host_matching else rule.subdomain for rule in rules))\n    rows = []\n    for rule in rules:\n        row = [rule.endpoint, ', '.join(sorted((rule.methods or set()) - ignored_methods))]\n        if has_domain:\n            row.append((rule.host if host_matching else rule.subdomain) or '')\n        row.append(rule.rule)\n        rows.append(row)\n    headers = ['Endpoint', 'Methods']\n    sorts = ['endpoint', 'methods']\n    if has_domain:\n        headers.append('Host' if host_matching else 'Subdomain')\n        sorts.append('domain')\n    headers.append('Rule')\n    sorts.append('rule')\n    try:\n        rows.sort(key=itemgetter(sorts.index(sort)))\n    except ValueError:\n        pass\n    rows.insert(0, headers)\n    widths = [max((len(row[i]) for row in rows)) for i in range(len(headers))]\n    rows.insert(1, ['-' * w for w in widths])\n    template = '  '.join((f'{{{i}:<{w}}}' for i, w in enumerate(widths)))\n    for row in rows:\n        click.echo(template.format(*row))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.cli",
+      "global",
+      "routes_command",
+      "sort"
+    ],
+    "slot_id": "flask.cli/global/routes_command/sort",
+    "local_code": "def routes_command(sort, all_methods):\n    pass\n    rules = list(current_app.url_map.iter_rules())\n    if not rules:\n        click.echo('No routes were registered.')\n        return\n    ignored_methods = set() if all_methods else {'HEAD', 'OPTIONS'}\n    host_matching = current_app.url_map.host_matching\n    has_domain = any((rule.host if host_matching else rule.subdomain for rule in rules))\n    rows = []\n    for rule in rules:\n        row = [rule.endpoint, ', '.join(sorted((rule.methods or set()) - ignored_methods))]\n        if has_domain:\n            row.append((rule.host if host_matching else rule.subdomain) or '')\n        row.append(rule.rule)\n        rows.append(row)\n    headers = ['Endpoint', 'Methods']\n    sorts = ['endpoint', 'methods']\n    if has_domain:\n        headers.append('Host' if host_matching else 'Subdomain')\n        sorts.append('domain')\n    headers.append('Rule')\n    sorts.append('rule')\n    try:\n        rows.sort(key=itemgetter(sorts.index(sort)))\n    except ValueError:\n        pass\n    rows.insert(0, headers)\n    widths = [max((len(row[i]) for row in rows)) for i in range(len(headers))]\n    rows.insert(1, ['-' * w for w in widths])\n    template = '  '.join((f'{{{i}:<{w}}}' for i, w in enumerate(widths)))\n    for row in rows:\n        click.echo(template.format(*row))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.config",
+      "Config",
+      "__init__",
+      "defaults"
+    ],
+    "slot_id": "flask.config/Config/__init__/defaults",
+    "local_code": "def __init__(self, root_path, defaults=None):\n    super().__init__(defaults or {})\n    self.root_path = root_path",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.config",
+      "Config",
+      "__init__",
+      "root_path"
+    ],
+    "slot_id": "flask.config/Config/__init__/root_path",
+    "local_code": "def __init__(self, root_path, defaults=None):\n    super().__init__(defaults or {})\n    self.root_path = root_path",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.config",
+      "Config",
+      "from_envvar",
+      "variable_name"
+    ],
+    "slot_id": "flask.config/Config/from_envvar/variable_name",
+    "local_code": "def from_envvar(self, variable_name, silent=False):\n    pass\n    rv = os.environ.get(variable_name)\n    if not rv:\n        if silent:\n            return False\n        raise RuntimeError(f'The environment variable {variable_name!r} is not set and as such configuration could not be loaded. Set this variable and make it point to a configuration file')\n    return self.from_pyfile(rv, silent=silent)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.config",
+      "Config",
+      "from_file",
+      "filename"
+    ],
+    "slot_id": "flask.config/Config/from_file/filename",
+    "local_code": "def from_file(self, filename, load, silent=False, text=True):\n    pass\n    filename = os.path.join(self.root_path, filename)\n    try:\n        with open(filename, 'r' if text else 'rb') as f:\n            obj = load(f)\n    except OSError as e:\n        if silent and e.errno in (errno.ENOENT, errno.EISDIR):\n            return False\n        e.strerror = f'Unable to load configuration file ({e.strerror})'\n        raise\n    return self.from_mapping(obj)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.config",
+      "Config",
+      "from_mapping",
+      "mapping"
+    ],
+    "slot_id": "flask.config/Config/from_mapping/mapping",
+    "local_code": "def from_mapping(self, mapping=None, **kwargs):\n    pass\n    mappings = {}\n    if mapping is not None:\n        mappings.update(mapping)\n    mappings.update(kwargs)\n    for key, value in mappings.items():\n        if key.isupper():\n            self[key] = value\n    return True",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.config",
+      "Config",
+      "from_pyfile",
+      "filename"
+    ],
+    "slot_id": "flask.config/Config/from_pyfile/filename",
+    "local_code": "def from_pyfile(self, filename, silent=False):\n    pass\n    filename = os.path.join(self.root_path, filename)\n    d = types.ModuleType('config')\n    d.__file__ = filename\n    try:\n        with open(filename, mode='rb') as config_file:\n            exec(compile(config_file.read(), filename, 'exec'), d.__dict__)\n    except OSError as e:\n        if silent and e.errno in (errno.ENOENT, errno.EISDIR, errno.ENOTDIR):\n            return False\n        e.strerror = f'Unable to load configuration file ({e.strerror})'\n        raise\n    self.from_object(d)\n    return True",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.config",
+      "ConfigAttribute",
+      "__init__",
+      "get_converter"
+    ],
+    "slot_id": "flask.config/ConfigAttribute/__init__/get_converter",
+    "local_code": "def __init__(self, name, get_converter=None):\n    self.__name__ = name\n    self.get_converter = get_converter",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.config",
+      "ConfigAttribute",
+      "__init__",
+      "name"
+    ],
+    "slot_id": "flask.config/ConfigAttribute/__init__/name",
+    "local_code": "def __init__(self, name, get_converter=None):\n    self.__name__ = name\n    self.get_converter = get_converter",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "AppContext",
+      "__exit__",
+      "exc_type"
+    ],
+    "slot_id": "flask.ctx/AppContext/__exit__/exc_type",
+    "local_code": "def __exit__(self, exc_type, exc_value, tb):\n    self.pop(exc_value)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "AppContext",
+      "__exit__",
+      "tb"
+    ],
+    "slot_id": "flask.ctx/AppContext/__exit__/tb",
+    "local_code": "def __exit__(self, exc_type, exc_value, tb):\n    self.pop(exc_value)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "RequestContext",
+      "__exit__",
+      "exc_type"
+    ],
+    "slot_id": "flask.ctx/RequestContext/__exit__/exc_type",
+    "local_code": "def __exit__(self, exc_type, exc_value, tb):\n    self.pop(exc_value)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "RequestContext",
+      "__exit__",
+      "tb"
+    ],
+    "slot_id": "flask.ctx/RequestContext/__exit__/tb",
+    "local_code": "def __exit__(self, exc_type, exc_value, tb):\n    self.pop(exc_value)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "RequestContext",
+      "__init__",
+      "environ"
+    ],
+    "slot_id": "flask.ctx/RequestContext/__init__/environ",
+    "local_code": "def __init__(self, app, environ, request=None, session=None):\n    self.app = app\n    if request is None:\n        request = app.request_class(environ)\n        request.json_module = app.json\n    self.request = request\n    self.url_adapter = None\n    try:\n        self.url_adapter = app.create_url_adapter(self.request)\n    except HTTPException as e:\n        self.request.routing_exception = e\n    self.flashes = None\n    self.session = session\n    self._after_request_functions = []\n    self._cv_tokens = []",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "RequestContext",
+      "__init__",
+      "session"
+    ],
+    "slot_id": "flask.ctx/RequestContext/__init__/session",
+    "local_code": "def __init__(self, app, environ, request=None, session=None):\n    self.app = app\n    if request is None:\n        request = app.request_class(environ)\n        request.json_module = app.json\n    self.request = request\n    self.url_adapter = None\n    try:\n        self.url_adapter = app.create_url_adapter(self.request)\n    except HTTPException as e:\n        self.request.routing_exception = e\n    self.flashes = None\n    self.session = session\n    self._after_request_functions = []\n    self._cv_tokens = []",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "_AppCtxGlobals",
+      "__contains__",
+      "item"
+    ],
+    "slot_id": "flask.ctx/_AppCtxGlobals/__contains__/item",
+    "local_code": "def __contains__(self, item):\n    return item in self.__dict__",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "_AppCtxGlobals",
+      "__delattr__",
+      "name"
+    ],
+    "slot_id": "flask.ctx/_AppCtxGlobals/__delattr__/name",
+    "local_code": "def __delattr__(self, name):\n    try:\n        del self.__dict__[name]\n    except KeyError:\n        raise AttributeError(name) from None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "_AppCtxGlobals",
+      "__getattr__",
+      "name"
+    ],
+    "slot_id": "flask.ctx/_AppCtxGlobals/__getattr__/name",
+    "local_code": "def __getattr__(self, name):\n    try:\n        return self.__dict__[name]\n    except KeyError:\n        raise AttributeError(name) from None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "_AppCtxGlobals",
+      "__setattr__",
+      "name"
+    ],
+    "slot_id": "flask.ctx/_AppCtxGlobals/__setattr__/name",
+    "local_code": "def __setattr__(self, name, value):\n    self.__dict__[name] = value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "_AppCtxGlobals",
+      "get",
+      "default"
+    ],
+    "slot_id": "flask.ctx/_AppCtxGlobals/get/default",
+    "local_code": "def get(self, name, default=None):\n    pass\n    return self.__dict__.get(name, default)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "_AppCtxGlobals",
+      "get",
+      "name"
+    ],
+    "slot_id": "flask.ctx/_AppCtxGlobals/get/name",
+    "local_code": "def get(self, name, default=None):\n    pass\n    return self.__dict__.get(name, default)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "_AppCtxGlobals",
+      "pop",
+      "name"
+    ],
+    "slot_id": "flask.ctx/_AppCtxGlobals/pop/name",
+    "local_code": "def pop(self, name, default=_sentinel):\n    pass\n    if default is _sentinel:\n        return self.__dict__.pop(name)\n    else:\n        return self.__dict__.pop(name, default)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "_AppCtxGlobals",
+      "setdefault",
+      "name"
+    ],
+    "slot_id": "flask.ctx/_AppCtxGlobals/setdefault/name",
+    "local_code": "def setdefault(self, name, default=None):\n    pass\n    return self.__dict__.setdefault(name, default)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.ctx",
+      "global",
+      "after_this_request",
+      "f"
+    ],
+    "slot_id": "flask.ctx/global/after_this_request/f",
+    "local_code": "def after_this_request(f):\n    pass\n    ctx = _cv_request.get(None)\n    if ctx is None:\n        raise RuntimeError(\"'after_this_request' can only be used when a request context is active, such as in a view function.\")\n    ctx._after_request_functions.append(f)\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.globals",
+      "_FakeStack",
+      "__init__",
+      "cv"
+    ],
+    "slot_id": "flask.globals/_FakeStack/__init__/cv",
+    "local_code": "def __init__(self, name, cv):\n    self.name = name\n    self.cv = cv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.globals",
+      "_FakeStack",
+      "__init__",
+      "name"
+    ],
+    "slot_id": "flask.globals/_FakeStack/__init__/name",
+    "local_code": "def __init__(self, name, cv):\n    self.name = name\n    self.cv = cv",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 2,
+        "sources": {
+          "literal": 2
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "abort",
+      "code"
+    ],
+    "slot_id": "flask.helpers/global/abort/code",
+    "local_code": "def abort(code, *args, **kwargs):\n    pass\n    if current_app:\n        current_app.aborter(code, *args, **kwargs)\n    _wz_abort(code, *args, **kwargs)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "flash",
+      "message"
+    ],
+    "slot_id": "flask.helpers/global/flash/message",
+    "local_code": "def flash(message, category='message'):\n    pass\n    flashes = session.get('_flashes', [])\n    flashes.append((category, message))\n    session['_flashes'] = flashes\n    app = current_app._get_current_object()\n    message_flashed.send(app, _async_wrapper=app.ensure_sync, message=message, category=category)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "get_template_attribute",
+      "attribute"
+    ],
+    "slot_id": "flask.helpers/global/get_template_attribute/attribute",
+    "local_code": "def get_template_attribute(template_name, attribute):\n    pass\n    return getattr(current_app.jinja_env.get_template(template_name).module, attribute)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "get_template_attribute",
+      "template_name"
+    ],
+    "slot_id": "flask.helpers/global/get_template_attribute/template_name",
+    "local_code": "def get_template_attribute(template_name, attribute):\n    pass\n    return getattr(current_app.jinja_env.get_template(template_name).module, attribute)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "redirect",
+      "Response"
+    ],
+    "slot_id": "flask.helpers/global/redirect/Response",
+    "local_code": "def redirect(location, code=302, Response=None):\n    pass\n    if current_app:\n        return current_app.redirect(location, code=code)\n    return _wz_redirect(location, code=code, Response=Response)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "redirect",
+      "location"
+    ],
+    "slot_id": "flask.helpers/global/redirect/location",
+    "local_code": "def redirect(location, code=302, Response=None):\n    pass\n    if current_app:\n        return current_app.redirect(location, code=code)\n    return _wz_redirect(location, code=code, Response=Response)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "send_file",
+      "download_name"
+    ],
+    "slot_id": "flask.helpers/global/send_file/download_name",
+    "local_code": "def send_file(path_or_file, mimetype=None, as_attachment=False, download_name=None, conditional=True, etag=True, last_modified=None, max_age=None):\n    pass\n    return werkzeug.utils.send_file(**_prepare_send_file_kwargs(path_or_file=path_or_file, environ=request.environ, mimetype=mimetype, as_attachment=as_attachment, download_name=download_name, conditional=conditional, etag=etag, last_modified=last_modified, max_age=max_age))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "send_file",
+      "last_modified"
+    ],
+    "slot_id": "flask.helpers/global/send_file/last_modified",
+    "local_code": "def send_file(path_or_file, mimetype=None, as_attachment=False, download_name=None, conditional=True, etag=True, last_modified=None, max_age=None):\n    pass\n    return werkzeug.utils.send_file(**_prepare_send_file_kwargs(path_or_file=path_or_file, environ=request.environ, mimetype=mimetype, as_attachment=as_attachment, download_name=download_name, conditional=conditional, etag=etag, last_modified=last_modified, max_age=max_age))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "send_file",
+      "max_age"
+    ],
+    "slot_id": "flask.helpers/global/send_file/max_age",
+    "local_code": "def send_file(path_or_file, mimetype=None, as_attachment=False, download_name=None, conditional=True, etag=True, last_modified=None, max_age=None):\n    pass\n    return werkzeug.utils.send_file(**_prepare_send_file_kwargs(path_or_file=path_or_file, environ=request.environ, mimetype=mimetype, as_attachment=as_attachment, download_name=download_name, conditional=conditional, etag=etag, last_modified=last_modified, max_age=max_age))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "send_file",
+      "mimetype"
+    ],
+    "slot_id": "flask.helpers/global/send_file/mimetype",
+    "local_code": "def send_file(path_or_file, mimetype=None, as_attachment=False, download_name=None, conditional=True, etag=True, last_modified=None, max_age=None):\n    pass\n    return werkzeug.utils.send_file(**_prepare_send_file_kwargs(path_or_file=path_or_file, environ=request.environ, mimetype=mimetype, as_attachment=as_attachment, download_name=download_name, conditional=conditional, etag=etag, last_modified=last_modified, max_age=max_age))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "send_file",
+      "path_or_file"
+    ],
+    "slot_id": "flask.helpers/global/send_file/path_or_file",
+    "local_code": "def send_file(path_or_file, mimetype=None, as_attachment=False, download_name=None, conditional=True, etag=True, last_modified=None, max_age=None):\n    pass\n    return werkzeug.utils.send_file(**_prepare_send_file_kwargs(path_or_file=path_or_file, environ=request.environ, mimetype=mimetype, as_attachment=as_attachment, download_name=download_name, conditional=conditional, etag=etag, last_modified=last_modified, max_age=max_age))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "send_from_directory",
+      "directory"
+    ],
+    "slot_id": "flask.helpers/global/send_from_directory/directory",
+    "local_code": "def send_from_directory(directory, path, **kwargs):\n    pass\n    return werkzeug.utils.send_from_directory(directory, path, **_prepare_send_file_kwargs(**kwargs))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "send_from_directory",
+      "path"
+    ],
+    "slot_id": "flask.helpers/global/send_from_directory/path",
+    "local_code": "def send_from_directory(directory, path, **kwargs):\n    pass\n    return werkzeug.utils.send_from_directory(directory, path, **_prepare_send_file_kwargs(**kwargs))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "url_for",
+      "_anchor"
+    ],
+    "slot_id": "flask.helpers/global/url_for/_anchor",
+    "local_code": "def url_for(endpoint, *, _anchor=None, _method=None, _scheme=None, _external=None, **values):\n    pass\n    return current_app.url_for(endpoint, _anchor=_anchor, _method=_method, _scheme=_scheme, _external=_external, **values)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "url_for",
+      "_external"
+    ],
+    "slot_id": "flask.helpers/global/url_for/_external",
+    "local_code": "def url_for(endpoint, *, _anchor=None, _method=None, _scheme=None, _external=None, **values):\n    pass\n    return current_app.url_for(endpoint, _anchor=_anchor, _method=_method, _scheme=_scheme, _external=_external, **values)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "url_for",
+      "_method"
+    ],
+    "slot_id": "flask.helpers/global/url_for/_method",
+    "local_code": "def url_for(endpoint, *, _anchor=None, _method=None, _scheme=None, _external=None, **values):\n    pass\n    return current_app.url_for(endpoint, _anchor=_anchor, _method=_method, _scheme=_scheme, _external=_external, **values)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "url_for",
+      "_scheme"
+    ],
+    "slot_id": "flask.helpers/global/url_for/_scheme",
+    "local_code": "def url_for(endpoint, *, _anchor=None, _method=None, _scheme=None, _external=None, **values):\n    pass\n    return current_app.url_for(endpoint, _anchor=_anchor, _method=_method, _scheme=_scheme, _external=_external, **values)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "global",
+      "url_for",
+      "endpoint"
+    ],
+    "slot_id": "flask.helpers/global/url_for/endpoint",
+    "local_code": "def url_for(endpoint, *, _anchor=None, _method=None, _scheme=None, _external=None, **values):\n    pass\n    return current_app.url_for(endpoint, _anchor=_anchor, _method=_method, _scheme=_scheme, _external=_external, **values)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "locked_cached_property",
+      "__get__",
+      "type"
+    ],
+    "slot_id": "flask.helpers/locked_cached_property/__get__/type",
+    "local_code": "def __get__(self, obj, type=None):\n    if obj is None:\n        return self\n    with self.lock:\n        return super().__get__(obj, type=type)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "locked_cached_property",
+      "__init__",
+      "doc"
+    ],
+    "slot_id": "flask.helpers/locked_cached_property/__init__/doc",
+    "local_code": "def __init__(self, fget, name=None, doc=None):\n    import warnings\n    warnings.warn(\"'locked_cached_property' is deprecated and will be removed in Flask 2.4. Use a lock inside the decorated function if locking is needed.\", DeprecationWarning, stacklevel=2)\n    super().__init__(fget, name=name, doc=doc)\n    self.lock = RLock()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "locked_cached_property",
+      "__init__",
+      "fget"
+    ],
+    "slot_id": "flask.helpers/locked_cached_property/__init__/fget",
+    "local_code": "def __init__(self, fget, name=None, doc=None):\n    import warnings\n    warnings.warn(\"'locked_cached_property' is deprecated and will be removed in Flask 2.4. Use a lock inside the decorated function if locking is needed.\", DeprecationWarning, stacklevel=2)\n    super().__init__(fget, name=name, doc=doc)\n    self.lock = RLock()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.helpers",
+      "locked_cached_property",
+      "__init__",
+      "name"
+    ],
+    "slot_id": "flask.helpers/locked_cached_property/__init__/name",
+    "local_code": "def __init__(self, fget, name=None, doc=None):\n    import warnings\n    warnings.warn(\"'locked_cached_property' is deprecated and will be removed in Flask 2.4. Use a lock inside the decorated function if locking is needed.\", DeprecationWarning, stacklevel=2)\n    super().__init__(fget, name=name, doc=doc)\n    self.lock = RLock()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.json",
+      "global",
+      "loads",
+      "s"
+    ],
+    "slot_id": "flask.json/global/loads/s",
+    "local_code": "def loads(s, **kwargs):\n    pass\n    if current_app:\n        return current_app.json.loads(s, **kwargs)\n    return _json.loads(s, **kwargs)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.json.provider",
+      "DefaultJSONProvider",
+      "loads",
+      "s"
+    ],
+    "slot_id": "flask.json.provider/DefaultJSONProvider/loads/s",
+    "local_code": "def loads(self, s, **kwargs):\n    pass\n    return json.loads(s, **kwargs)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.json.provider",
+      "JSONProvider",
+      "__init__",
+      "app"
+    ],
+    "slot_id": "flask.json.provider/JSONProvider/__init__/app",
+    "local_code": "def __init__(self, app):\n    self._app = weakref.proxy(app)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.json.provider",
+      "JSONProvider",
+      "_prepare_response_obj",
+      "kwargs"
+    ],
+    "slot_id": "flask.json.provider/JSONProvider/_prepare_response_obj/kwargs",
+    "local_code": "def _prepare_response_obj(self, args, kwargs):\n    if args and kwargs:\n        raise TypeError('app.json.response() takes either args or kwargs, not both')\n    if not args and (not kwargs):\n        return None\n    if len(args) == 1:\n        return args[0]\n    return args or kwargs",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.json.provider",
+      "JSONProvider",
+      "loads",
+      "s"
+    ],
+    "slot_id": "flask.json.provider/JSONProvider/loads/s",
+    "local_code": "def loads(self, s, **kwargs):\n    pass\n    raise NotImplementedError",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.json.tag",
+      "JSONTag",
+      "__init__",
+      "serializer"
+    ],
+    "slot_id": "flask.json.tag/JSONTag/__init__/serializer",
+    "local_code": "def __init__(self, serializer):\n    pass\n    self.serializer = serializer",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.json.tag",
+      "TaggedJSONSerializer",
+      "register",
+      "index"
+    ],
+    "slot_id": "flask.json.tag/TaggedJSONSerializer/register/index",
+    "local_code": "def register(self, tag_class, force=False, index=None):\n    pass\n    tag = tag_class(self)\n    key = tag.key\n    if key is not None:\n        if not force and key in self.tags:\n            raise KeyError(f\"Tag '{key}' is already registered.\")\n        self.tags[key] = tag\n    if index is None:\n        self.order.append(tag)\n    else:\n        self.order.insert(index, tag)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "__init__",
+      "import_name"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/__init__/import_name",
+    "local_code": "def __init__(self, import_name, static_folder=None, static_url_path=None, template_folder=None, root_path=None):\n    self.import_name = import_name\n    self.static_folder = static_folder\n    self.static_url_path = static_url_path\n    self.template_folder = template_folder\n    if root_path is None:\n        root_path = get_root_path(self.import_name)\n    self.root_path = root_path\n    self.cli = AppGroup()\n    self.view_functions = {}\n    self.error_handler_spec = defaultdict(lambda: defaultdict(dict))\n    self.before_request_funcs = defaultdict(list)\n    self.after_request_funcs = defaultdict(list)\n    self.teardown_request_funcs = defaultdict(list)\n    self.template_context_processors = defaultdict(list, {None: [_default_template_ctx_processor]})\n    self.url_value_preprocessors = defaultdict(list)\n    self.url_default_functions = defaultdict(list)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "__init__",
+      "static_folder"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/__init__/static_folder",
+    "local_code": "def __init__(self, import_name, static_folder=None, static_url_path=None, template_folder=None, root_path=None):\n    self.import_name = import_name\n    self.static_folder = static_folder\n    self.static_url_path = static_url_path\n    self.template_folder = template_folder\n    if root_path is None:\n        root_path = get_root_path(self.import_name)\n    self.root_path = root_path\n    self.cli = AppGroup()\n    self.view_functions = {}\n    self.error_handler_spec = defaultdict(lambda: defaultdict(dict))\n    self.before_request_funcs = defaultdict(list)\n    self.after_request_funcs = defaultdict(list)\n    self.teardown_request_funcs = defaultdict(list)\n    self.template_context_processors = defaultdict(list, {None: [_default_template_ctx_processor]})\n    self.url_value_preprocessors = defaultdict(list)\n    self.url_default_functions = defaultdict(list)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "__init__",
+      "static_url_path"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/__init__/static_url_path",
+    "local_code": "def __init__(self, import_name, static_folder=None, static_url_path=None, template_folder=None, root_path=None):\n    self.import_name = import_name\n    self.static_folder = static_folder\n    self.static_url_path = static_url_path\n    self.template_folder = template_folder\n    if root_path is None:\n        root_path = get_root_path(self.import_name)\n    self.root_path = root_path\n    self.cli = AppGroup()\n    self.view_functions = {}\n    self.error_handler_spec = defaultdict(lambda: defaultdict(dict))\n    self.before_request_funcs = defaultdict(list)\n    self.after_request_funcs = defaultdict(list)\n    self.teardown_request_funcs = defaultdict(list)\n    self.template_context_processors = defaultdict(list, {None: [_default_template_ctx_processor]})\n    self.url_value_preprocessors = defaultdict(list)\n    self.url_default_functions = defaultdict(list)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "__init__",
+      "template_folder"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/__init__/template_folder",
+    "local_code": "def __init__(self, import_name, static_folder=None, static_url_path=None, template_folder=None, root_path=None):\n    self.import_name = import_name\n    self.static_folder = static_folder\n    self.static_url_path = static_url_path\n    self.template_folder = template_folder\n    if root_path is None:\n        root_path = get_root_path(self.import_name)\n    self.root_path = root_path\n    self.cli = AppGroup()\n    self.view_functions = {}\n    self.error_handler_spec = defaultdict(lambda: defaultdict(dict))\n    self.before_request_funcs = defaultdict(list)\n    self.after_request_funcs = defaultdict(list)\n    self.teardown_request_funcs = defaultdict(list)\n    self.template_context_processors = defaultdict(list, {None: [_default_template_ctx_processor]})\n    self.url_value_preprocessors = defaultdict(list)\n    self.url_default_functions = defaultdict(list)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "_check_setup_finished",
+      "f_name"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/_check_setup_finished/f_name",
+    "local_code": "def _check_setup_finished(self, f_name):\n    raise NotImplementedError",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "_method_route",
+      "method"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/_method_route/method",
+    "local_code": "def _method_route(self, method, rule, options):\n    if 'methods' in options:\n        raise TypeError(\"Use the 'route' decorator to use the 'methods' argument.\")\n    return self.route(rule, methods=[method], **options)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "_method_route",
+      "rule"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/_method_route/rule",
+    "local_code": "def _method_route(self, method, rule, options):\n    if 'methods' in options:\n        raise TypeError(\"Use the 'route' decorator to use the 'methods' argument.\")\n    return self.route(rule, methods=[method], **options)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "add_url_rule",
+      "endpoint"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/add_url_rule/endpoint",
+    "local_code": "def add_url_rule(self, rule, endpoint=None, view_func=None, provide_automatic_options=None, **options):\n    pass\n    raise NotImplementedError",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "add_url_rule",
+      "provide_automatic_options"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/add_url_rule/provide_automatic_options",
+    "local_code": "def add_url_rule(self, rule, endpoint=None, view_func=None, provide_automatic_options=None, **options):\n    pass\n    raise NotImplementedError",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "add_url_rule",
+      "rule"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/add_url_rule/rule",
+    "local_code": "def add_url_rule(self, rule, endpoint=None, view_func=None, provide_automatic_options=None, **options):\n    pass\n    raise NotImplementedError",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "add_url_rule",
+      "view_func"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/add_url_rule/view_func",
+    "local_code": "def add_url_rule(self, rule, endpoint=None, view_func=None, provide_automatic_options=None, **options):\n    pass\n    raise NotImplementedError",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "after_request",
+      "f"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/after_request/f",
+    "local_code": "def after_request(self, f):\n    pass\n    self.after_request_funcs.setdefault(None, []).append(f)\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "before_request",
+      "f"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/before_request/f",
+    "local_code": "def before_request(self, f):\n    pass\n    self.before_request_funcs.setdefault(None, []).append(f)\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "context_processor",
+      "f"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/context_processor/f",
+    "local_code": "def context_processor(self, f):\n    pass\n    self.template_context_processors[None].append(f)\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "delete",
+      "rule"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/delete/rule",
+    "local_code": "def delete(self, rule, **options):\n    pass\n    return self._method_route('DELETE', rule, options)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "endpoint",
+      "endpoint"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/endpoint/endpoint",
+    "local_code": "def endpoint(self, endpoint):\n    pass\n\n    def decorator(f):\n        self.view_functions[endpoint] = f\n        return f\n    return decorator",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "get",
+      "rule"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/get/rule",
+    "local_code": "def get(self, rule, **options):\n    pass\n    return self._method_route('GET', rule, options)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "get_send_file_max_age",
+      "filename"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/get_send_file_max_age/filename",
+    "local_code": "def get_send_file_max_age(self, filename):\n    pass\n    value = current_app.config['SEND_FILE_MAX_AGE_DEFAULT']\n    if value is None:\n        return None\n    if isinstance(value, timedelta):\n        return int(value.total_seconds())\n    return value",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "open_resource",
+      "resource"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/open_resource/resource",
+    "local_code": "def open_resource(self, resource, mode='rb'):\n    pass\n    if mode not in {'r', 'rt', 'rb'}:\n        raise ValueError('Resources can only be opened for reading.')\n    return open(os.path.join(self.root_path, resource), mode)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "patch",
+      "rule"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/patch/rule",
+    "local_code": "def patch(self, rule, **options):\n    pass\n    return self._method_route('PATCH', rule, options)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "post",
+      "rule"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/post/rule",
+    "local_code": "def post(self, rule, **options):\n    pass\n    return self._method_route('POST', rule, options)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "put",
+      "rule"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/put/rule",
+    "local_code": "def put(self, rule, **options):\n    pass\n    return self._method_route('PUT', rule, options)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "register_error_handler",
+      "f"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/register_error_handler/f",
+    "local_code": "def register_error_handler(self, code_or_exception, f):\n    pass\n    exc_class, code = self._get_exc_class_and_code(code_or_exception)\n    self.error_handler_spec[None][code][exc_class] = f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "route",
+      "rule"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/route/rule",
+    "local_code": "def route(self, rule, **options):\n    pass\n\n    def decorator(f):\n        endpoint = options.pop('endpoint', None)\n        self.add_url_rule(rule, endpoint, f, **options)\n        return f\n    return decorator",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "send_static_file",
+      "filename"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/send_static_file/filename",
+    "local_code": "def send_static_file(self, filename):\n    pass\n    if not self.has_static_folder:\n        raise RuntimeError(\"'static_folder' must be set to serve static_files.\")\n    max_age = self.get_send_file_max_age(filename)\n    return send_from_directory(self.static_folder, filename, max_age=max_age)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "teardown_request",
+      "f"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/teardown_request/f",
+    "local_code": "def teardown_request(self, f):\n    pass\n    self.teardown_request_funcs.setdefault(None, []).append(f)\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "url_defaults",
+      "f"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/url_defaults/f",
+    "local_code": "def url_defaults(self, f):\n    pass\n    self.url_default_functions[None].append(f)\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "Scaffold",
+      "url_value_preprocessor",
+      "f"
+    ],
+    "slot_id": "flask.scaffold/Scaffold/url_value_preprocessor/f",
+    "local_code": "def url_value_preprocessor(self, f):\n    pass\n    self.url_value_preprocessors[None].append(f)\n    return f",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "global",
+      "_endpoint_from_view_func",
+      "view_func"
+    ],
+    "slot_id": "flask.scaffold/global/_endpoint_from_view_func/view_func",
+    "local_code": "def _endpoint_from_view_func(view_func):\n    pass\n    assert view_func is not None, 'expected view func if endpoint is not provided.'\n    return view_func.__name__",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.scaffold",
+      "global",
+      "_path_is_relative_to",
+      "base"
+    ],
+    "slot_id": "flask.scaffold/global/_path_is_relative_to/base",
+    "local_code": "def _path_is_relative_to(path, base):\n    try:\n        path.relative_to(base)\n        return True\n    except ValueError:\n        return False",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.sessions",
+      "SecureCookieSession",
+      "__getitem__",
+      "key"
+    ],
+    "slot_id": "flask.sessions/SecureCookieSession/__getitem__/key",
+    "local_code": "def __getitem__(self, key):\n    self.accessed = True\n    return super().__getitem__(key)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.sessions",
+      "SecureCookieSession",
+      "get",
+      "key"
+    ],
+    "slot_id": "flask.sessions/SecureCookieSession/get/key",
+    "local_code": "def get(self, key, default=None):\n    self.accessed = True\n    return super().get(key, default)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.sessions",
+      "SecureCookieSession",
+      "setdefault",
+      "key"
+    ],
+    "slot_id": "flask.sessions/SecureCookieSession/setdefault/key",
+    "local_code": "def setdefault(self, key, default=None):\n    self.accessed = True\n    return super().setdefault(key, default)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.sessions",
+      "SessionInterface",
+      "make_null_session",
+      "app"
+    ],
+    "slot_id": "flask.sessions/SessionInterface/make_null_session/app",
+    "local_code": "def make_null_session(self, app):\n    pass\n    return self.null_session_class()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.sessions",
+      "SessionInterface",
+      "open_session",
+      "app"
+    ],
+    "slot_id": "flask.sessions/SessionInterface/open_session/app",
+    "local_code": "def open_session(self, app, request):\n    pass\n    raise NotImplementedError()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.sessions",
+      "SessionInterface",
+      "open_session",
+      "request"
+    ],
+    "slot_id": "flask.sessions/SessionInterface/open_session/request",
+    "local_code": "def open_session(self, app, request):\n    pass\n    raise NotImplementedError()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.sessions",
+      "SessionInterface",
+      "save_session",
+      "app"
+    ],
+    "slot_id": "flask.sessions/SessionInterface/save_session/app",
+    "local_code": "def save_session(self, app, session, response):\n    pass\n    raise NotImplementedError()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.sessions",
+      "SessionInterface",
+      "save_session",
+      "response"
+    ],
+    "slot_id": "flask.sessions/SessionInterface/save_session/response",
+    "local_code": "def save_session(self, app, session, response):\n    pass\n    raise NotImplementedError()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.sessions",
+      "SessionInterface",
+      "save_session",
+      "session"
+    ],
+    "slot_id": "flask.sessions/SessionInterface/save_session/session",
+    "local_code": "def save_session(self, app, session, response):\n    pass\n    raise NotImplementedError()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "DispatchingJinjaLoader",
+      "__init__",
+      "app"
+    ],
+    "slot_id": "flask.templating/DispatchingJinjaLoader/__init__/app",
+    "local_code": "def __init__(self, app):\n    self.app = app",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "DispatchingJinjaLoader",
+      "_get_source_explained",
+      "environment"
+    ],
+    "slot_id": "flask.templating/DispatchingJinjaLoader/_get_source_explained/environment",
+    "local_code": "def _get_source_explained(self, environment, template):\n    attempts = []\n    pass\n    trv = None\n    for srcobj, loader in self._iter_loaders(template):\n        try:\n            rv = loader.get_source(environment, template)\n            if trv is None:\n                trv = rv\n        except TemplateNotFound:\n            rv = None\n        attempts.append((loader, srcobj, rv))\n    from .debughelpers import explain_template_loading_attempts\n    explain_template_loading_attempts(self.app, template, attempts)\n    if trv is not None:\n        return trv\n    raise TemplateNotFound(template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "DispatchingJinjaLoader",
+      "_get_source_explained",
+      "template"
+    ],
+    "slot_id": "flask.templating/DispatchingJinjaLoader/_get_source_explained/template",
+    "local_code": "def _get_source_explained(self, environment, template):\n    attempts = []\n    pass\n    trv = None\n    for srcobj, loader in self._iter_loaders(template):\n        try:\n            rv = loader.get_source(environment, template)\n            if trv is None:\n                trv = rv\n        except TemplateNotFound:\n            rv = None\n        attempts.append((loader, srcobj, rv))\n    from .debughelpers import explain_template_loading_attempts\n    explain_template_loading_attempts(self.app, template, attempts)\n    if trv is not None:\n        return trv\n    raise TemplateNotFound(template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "DispatchingJinjaLoader",
+      "_get_source_fast",
+      "environment"
+    ],
+    "slot_id": "flask.templating/DispatchingJinjaLoader/_get_source_fast/environment",
+    "local_code": "def _get_source_fast(self, environment, template):\n    for _srcobj, loader in self._iter_loaders(template):\n        try:\n            return loader.get_source(environment, template)\n        except TemplateNotFound:\n            continue\n    raise TemplateNotFound(template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "DispatchingJinjaLoader",
+      "_get_source_fast",
+      "template"
+    ],
+    "slot_id": "flask.templating/DispatchingJinjaLoader/_get_source_fast/template",
+    "local_code": "def _get_source_fast(self, environment, template):\n    for _srcobj, loader in self._iter_loaders(template):\n        try:\n            return loader.get_source(environment, template)\n        except TemplateNotFound:\n            continue\n    raise TemplateNotFound(template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "DispatchingJinjaLoader",
+      "_iter_loaders",
+      "template"
+    ],
+    "slot_id": "flask.templating/DispatchingJinjaLoader/_iter_loaders/template",
+    "local_code": "def _iter_loaders(self, template):\n    loader = self.app.jinja_loader\n    if loader is not None:\n        yield (self.app, loader)\n    for blueprint in self.app.iter_blueprints():\n        loader = blueprint.jinja_loader\n        if loader is not None:\n            yield (blueprint, loader)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "DispatchingJinjaLoader",
+      "get_source",
+      "environment"
+    ],
+    "slot_id": "flask.templating/DispatchingJinjaLoader/get_source/environment",
+    "local_code": "def get_source(self, environment, template):\n    if self.app.config['EXPLAIN_TEMPLATE_LOADING']:\n        return self._get_source_explained(environment, template)\n    return self._get_source_fast(environment, template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "DispatchingJinjaLoader",
+      "get_source",
+      "template"
+    ],
+    "slot_id": "flask.templating/DispatchingJinjaLoader/get_source/template",
+    "local_code": "def get_source(self, environment, template):\n    if self.app.config['EXPLAIN_TEMPLATE_LOADING']:\n        return self._get_source_explained(environment, template)\n    return self._get_source_fast(environment, template)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "global",
+      "_render",
+      "context"
+    ],
+    "slot_id": "flask.templating/global/_render/context",
+    "local_code": "def _render(app, template, context):\n    app.update_template_context(context)\n    before_render_template.send(app, _async_wrapper=app.ensure_sync, template=template, context=context)\n    rv = template.render(context)\n    template_rendered.send(app, _async_wrapper=app.ensure_sync, template=template, context=context)\n    return rv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "global",
+      "_stream",
+      "context"
+    ],
+    "slot_id": "flask.templating/global/_stream/context",
+    "local_code": "def _stream(app, template, context):\n    app.update_template_context(context)\n    before_render_template.send(app, _async_wrapper=app.ensure_sync, template=template, context=context)\n\n    def generate():\n        yield from template.generate(context)\n        template_rendered.send(app, _async_wrapper=app.ensure_sync, template=template, context=context)\n    rv = generate()\n    if request:\n        rv = stream_with_context(rv)\n    return rv",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "global",
+      "render_template",
+      "template_name_or_list"
+    ],
+    "slot_id": "flask.templating/global/render_template/template_name_or_list",
+    "local_code": "def render_template(template_name_or_list, **context):\n    pass\n    app = current_app._get_current_object()\n    template = app.jinja_env.get_or_select_template(template_name_or_list)\n    return _render(app, template, context)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "global",
+      "render_template_string",
+      "source"
+    ],
+    "slot_id": "flask.templating/global/render_template_string/source",
+    "local_code": "def render_template_string(source, **context):\n    pass\n    app = current_app._get_current_object()\n    template = app.jinja_env.from_string(source)\n    return _render(app, template, context)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "global",
+      "stream_template",
+      "template_name_or_list"
+    ],
+    "slot_id": "flask.templating/global/stream_template/template_name_or_list",
+    "local_code": "def stream_template(template_name_or_list, **context):\n    pass\n    app = current_app._get_current_object()\n    template = app.jinja_env.get_or_select_template(template_name_or_list)\n    return _stream(app, template, context)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.templating",
+      "global",
+      "stream_template_string",
+      "source"
+    ],
+    "slot_id": "flask.templating/global/stream_template_string/source",
+    "local_code": "def stream_template_string(source, **context):\n    pass\n    app = current_app._get_current_object()\n    template = app.jinja_env.from_string(source)\n    return _stream(app, template, context)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.testing",
+      "EnvironBuilder",
+      "__init__",
+      "subdomain"
+    ],
+    "slot_id": "flask.testing/EnvironBuilder/__init__/subdomain",
+    "local_code": "def __init__(self, app, path='/', base_url=None, subdomain=None, url_scheme=None, *args, **kwargs):\n    assert not (base_url or subdomain or url_scheme) or (base_url is not None) != bool(subdomain or url_scheme), 'Cannot pass \"subdomain\" or \"url_scheme\" with \"base_url\".'\n    if base_url is None:\n        http_host = app.config.get('SERVER_NAME') or 'localhost'\n        app_root = app.config['APPLICATION_ROOT']\n        if subdomain:\n            http_host = f'{subdomain}.{http_host}'\n        if url_scheme is None:\n            url_scheme = app.config['PREFERRED_URL_SCHEME']\n        url = urlsplit(path)\n        base_url = f\"{url.scheme or url_scheme}://{url.netloc or http_host}/{app_root.lstrip('/')}\"\n        path = url.path\n        if url.query:\n            sep = b'?' if isinstance(url.query, bytes) else '?'\n            path += sep + url.query\n    self.app = app\n    super().__init__(path, base_url, *args, **kwargs)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.testing",
+      "EnvironBuilder",
+      "__init__",
+      "url_scheme"
+    ],
+    "slot_id": "flask.testing/EnvironBuilder/__init__/url_scheme",
+    "local_code": "def __init__(self, app, path='/', base_url=None, subdomain=None, url_scheme=None, *args, **kwargs):\n    assert not (base_url or subdomain or url_scheme) or (base_url is not None) != bool(subdomain or url_scheme), 'Cannot pass \"subdomain\" or \"url_scheme\" with \"base_url\".'\n    if base_url is None:\n        http_host = app.config.get('SERVER_NAME') or 'localhost'\n        app_root = app.config['APPLICATION_ROOT']\n        if subdomain:\n            http_host = f'{subdomain}.{http_host}'\n        if url_scheme is None:\n            url_scheme = app.config['PREFERRED_URL_SCHEME']\n        url = urlsplit(path)\n        base_url = f\"{url.scheme or url_scheme}://{url.netloc or http_host}/{app_root.lstrip('/')}\"\n        path = url.path\n        if url.query:\n            sep = b'?' if isinstance(url.query, bytes) else '?'\n            path += sep + url.query\n    self.app = app\n    super().__init__(path, base_url, *args, **kwargs)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.testing",
+      "FlaskCliRunner",
+      "__init__",
+      "app"
+    ],
+    "slot_id": "flask.testing/FlaskCliRunner/__init__/app",
+    "local_code": "def __init__(self, app, **kwargs):\n    self.app = app\n    super().__init__(**kwargs)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.testing",
+      "FlaskClient",
+      "__exit__",
+      "exc_type"
+    ],
+    "slot_id": "flask.testing/FlaskClient/__exit__/exc_type",
+    "local_code": "def __exit__(self, exc_type, exc_value, tb):\n    self.preserve_context = False\n    self._context_stack.close()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.testing",
+      "FlaskClient",
+      "__exit__",
+      "exc_value"
+    ],
+    "slot_id": "flask.testing/FlaskClient/__exit__/exc_value",
+    "local_code": "def __exit__(self, exc_type, exc_value, tb):\n    self.preserve_context = False\n    self._context_stack.close()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.testing",
+      "FlaskClient",
+      "__exit__",
+      "tb"
+    ],
+    "slot_id": "flask.testing/FlaskClient/__exit__/tb",
+    "local_code": "def __exit__(self, exc_type, exc_value, tb):\n    self.preserve_context = False\n    self._context_stack.close()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.views",
+      "View",
+      "as_view",
+      "name"
+    ],
+    "slot_id": "flask.views/View/as_view/name",
+    "local_code": "def as_view(cls, name, *class_args, **class_kwargs):\n    pass\n    if cls.init_every_request:\n\n        def view(**kwargs):\n            self = view.view_class(*class_args, **class_kwargs)\n            return current_app.ensure_sync(self.dispatch_request)(**kwargs)\n    else:\n        self = cls(*class_args, **class_kwargs)\n\n        def view(**kwargs):\n            return current_app.ensure_sync(self.dispatch_request)(**kwargs)\n    if cls.decorators:\n        view.__name__ = name\n        view.__module__ = cls.__module__\n        for decorator in cls.decorators:\n            view = decorator(view)\n    view.view_class = cls\n    view.__name__ = name\n    view.__doc__ = cls.__doc__\n    view.__module__ = cls.__module__\n    view.methods = cls.methods\n    view.provide_automatic_options = cls.provide_automatic_options\n    return view",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "flask.wrappers",
+      "Request",
+      "on_json_loading_failed",
+      "e"
+    ],
+    "slot_id": "flask.wrappers/Request/on_json_loading_failed/e",
+    "local_code": "def on_json_loading_failed(self, e):\n    try:\n        return super().on_json_loading_failed(e)\n    except BadRequest as e:\n        if current_app and current_app.debug:\n            raise\n        raise BadRequest() from e",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  }
+]

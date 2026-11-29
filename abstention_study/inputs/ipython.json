@@ -1,0 +1,1222 @@
+[
+  {
+    "slot": [
+      "IPython.core.async_helpers",
+      "global",
+      "_should_be_async",
+      "cell"
+    ],
+    "slot_id": "IPython.core.async_helpers/global/_should_be_async/cell",
+    "local_code": "def _should_be_async(cell):\n    pass\n    try:\n        code = compile(cell, '<>', 'exec', flags=getattr(ast, 'PyCF_ALLOW_TOP_LEVEL_AWAIT', 0))\n        return inspect.CO_COROUTINE & code.co_flags == inspect.CO_COROUTINE\n    except (SyntaxError, MemoryError):\n        return False",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 3,
+        "sources": {
+          "literal": 3
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 2
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "Completion",
+      "__init__",
+      "end"
+    ],
+    "slot_id": "IPython.core.completer/Completion/__init__/end",
+    "local_code": "def __init__(self, start, end, text, *, type=None, _origin='', signature=''):\n    warnings.warn('``Completion`` is a provisional API (as of IPython 6.0). It may change without warnings. Use in corresponding context manager.', category=ProvisionalCompleterWarning, stacklevel=2)\n    self.start = start\n    self.end = end\n    self.text = text\n    self.type = type\n    self.signature = signature\n    self._origin = _origin",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.int",
+        "observed_calls": 5,
+        "sources": {
+          "literal": 5
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 5
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.int"
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "Completion",
+      "__init__",
+      "start"
+    ],
+    "slot_id": "IPython.core.completer/Completion/__init__/start",
+    "local_code": "def __init__(self, start, end, text, *, type=None, _origin='', signature=''):\n    warnings.warn('``Completion`` is a provisional API (as of IPython 6.0). It may change without warnings. Use in corresponding context manager.', category=ProvisionalCompleterWarning, stacklevel=2)\n    self.start = start\n    self.end = end\n    self.text = text\n    self.type = type\n    self.signature = signature\n    self._origin = _origin",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.int",
+        "observed_calls": 5,
+        "sources": {
+          "literal": 5
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 5
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.int"
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "Completion",
+      "__init__",
+      "text"
+    ],
+    "slot_id": "IPython.core.completer/Completion/__init__/text",
+    "local_code": "def __init__(self, start, end, text, *, type=None, _origin='', signature=''):\n    warnings.warn('``Completion`` is a provisional API (as of IPython 6.0). It may change without warnings. Use in corresponding context manager.', category=ProvisionalCompleterWarning, stacklevel=2)\n    self.start = start\n    self.end = end\n    self.text = text\n    self.type = type\n    self.signature = signature\n    self._origin = _origin",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 6,
+        "sources": {
+          "literal": 6
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 4
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "Completion",
+      "__init__",
+      "type"
+    ],
+    "slot_id": "IPython.core.completer/Completion/__init__/type",
+    "local_code": "def __init__(self, start, end, text, *, type=None, _origin='', signature=''):\n    warnings.warn('``Completion`` is a provisional API (as of IPython 6.0). It may change without warnings. Use in corresponding context manager.', category=ProvisionalCompleterWarning, stacklevel=2)\n    self.start = start\n    self.end = end\n    self.text = text\n    self.type = type\n    self.signature = signature\n    self._origin = _origin",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 9
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "_arrange_and_extract",
+      "abort_if_offset_changes"
+    ],
+    "slot_id": "IPython.core.completer/IPCompleter/_arrange_and_extract/abort_if_offset_changes",
+    "local_code": "def _arrange_and_extract(self, results, skip_matchers, abort_if_offset_changes):\n    sortable = []\n    ordered = []\n    most_recent_fragment = None\n    for identifier, result in results.items():\n        if identifier in skip_matchers:\n            continue\n        if not result['completions']:\n            continue\n        if not most_recent_fragment:\n            most_recent_fragment = result['matched_fragment']\n        if abort_if_offset_changes and result['matched_fragment'] != most_recent_fragment:\n            break\n        if result.get('ordered', False):\n            ordered.extend(result['completions'])\n        else:\n            sortable.extend(result['completions'])\n    if not most_recent_fragment:\n        most_recent_fragment = ''\n    return (most_recent_fragment, [m.text for m in self._deduplicate(ordered + self._sort(sortable))])",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.bool",
+        "observed_calls": 2,
+        "sources": {
+          "literal": 2
+        }
+      }
+    ],
+    "strict_static": "builtins.bool",
+    "known_only_static": "builtins.bool"
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "_clean_glob",
+      "text"
+    ],
+    "slot_id": "IPython.core.completer/IPCompleter/_clean_glob/text",
+    "local_code": "def _clean_glob(self, text):\n    return self.glob('%s*' % text)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "IPCompleter",
+      "_clean_glob_win32",
+      "text"
+    ],
+    "slot_id": "IPython.core.completer/IPCompleter/_clean_glob_win32/text",
+    "local_code": "def _clean_glob_win32(self, text):\n    return [f.replace('\\\\', '/') for f in self.glob('%s*' % text)]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "MatcherAPIv2",
+      "__call__",
+      "context"
+    ],
+    "slot_id": "IPython.core.completer/MatcherAPIv2/__call__/context",
+    "local_code": "def __call__(self, context):\n    pass\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "SimpleCompletion",
+      "__init__",
+      "text"
+    ],
+    "slot_id": "IPython.core.completer/SimpleCompletion/__init__/text",
+    "local_code": "def __init__(self, text, *, type=None):\n    self.text = text\n    self.type = type",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "SimpleCompletion",
+      "__init__",
+      "type"
+    ],
+    "slot_id": "IPython.core.completer/SimpleCompletion/__init__/type",
+    "local_code": "def __init__(self, text, *, type=None):\n    self.text = text\n    self.type = type",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "_MatcherAPIv1Base",
+      "__call__",
+      "text"
+    ],
+    "slot_id": "IPython.core.completer/_MatcherAPIv1Base/__call__/text",
+    "local_code": "def __call__(self, text):\n    pass\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "_MatcherAPIv1Total",
+      "__call__",
+      "text"
+    ],
+    "slot_id": "IPython.core.completer/_MatcherAPIv1Total/__call__/text",
+    "local_code": "def __call__(self, text):\n    pass\n    ...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "_convert_matcher_v1_result_to_v2",
+      "fragment"
+    ],
+    "slot_id": "IPython.core.completer/global/_convert_matcher_v1_result_to_v2/fragment",
+    "local_code": "def _convert_matcher_v1_result_to_v2(matches, type, fragment=None, suppress_if_matches=False):\n    pass\n    result = {'completions': [SimpleCompletion(text=match, type=type) for match in matches], 'suppress': (True if matches else False) if suppress_if_matches else False}\n    if fragment is not None:\n        result['matched_fragment'] = fragment\n    return result",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "_convert_matcher_v1_result_to_v2",
+      "type"
+    ],
+    "slot_id": "IPython.core.completer/global/_convert_matcher_v1_result_to_v2/type",
+    "local_code": "def _convert_matcher_v1_result_to_v2(matches, type, fragment=None, suppress_if_matches=False):\n    pass\n    result = {'completions': [SimpleCompletion(text=match, type=type) for match in matches], 'suppress': (True if matches else False) if suppress_if_matches else False}\n    if fragment is not None:\n        result['matched_fragment'] = fragment\n    return result",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 11,
+        "sources": {
+          "literal": 11
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 2
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "_get_matcher_id",
+      "matcher"
+    ],
+    "slot_id": "IPython.core.completer/global/_get_matcher_id/matcher",
+    "local_code": "def _get_matcher_id(matcher):\n    return getattr(matcher, 'matcher_identifier', matcher.__qualname__)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "_get_matcher_priority",
+      "matcher"
+    ],
+    "slot_id": "IPython.core.completer/global/_get_matcher_priority/matcher",
+    "local_code": "def _get_matcher_priority(matcher):\n    return getattr(matcher, 'matcher_priority', 0)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "_is_matcher_v1",
+      "matcher"
+    ],
+    "slot_id": "IPython.core.completer/global/_is_matcher_v1/matcher",
+    "local_code": "def _is_matcher_v1(matcher):\n    api_version = _get_matcher_api_version(matcher)\n    return api_version == 1",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "_is_matcher_v2",
+      "matcher"
+    ],
+    "slot_id": "IPython.core.completer/global/_is_matcher_v2/matcher",
+    "local_code": "def _is_matcher_v2(matcher):\n    api_version = _get_matcher_api_version(matcher)\n    return api_version == 2",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "completion_matcher",
+      "identifier"
+    ],
+    "slot_id": "IPython.core.completer/global/completion_matcher/identifier",
+    "local_code": "def completion_matcher(*, priority=None, identifier=None, api_version=1):\n    pass\n\n    def wrapper(func):\n        func.matcher_priority = priority or 0\n        func.matcher_identifier = identifier or func.__qualname__\n        func.matcher_api_version = api_version\n        pass\n        return func\n    return wrapper",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "completion_matcher",
+      "priority"
+    ],
+    "slot_id": "IPython.core.completer/global/completion_matcher/priority",
+    "local_code": "def completion_matcher(*, priority=None, identifier=None, api_version=1):\n    pass\n\n    def wrapper(func):\n        func.matcher_priority = priority or 0\n        func.matcher_identifier = identifier or func.__qualname__\n        func.matcher_api_version = api_version\n        pass\n        return func\n    return wrapper",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "compress_user",
+      "tilde_expand"
+    ],
+    "slot_id": "IPython.core.completer/global/compress_user/tilde_expand",
+    "local_code": "def compress_user(path, tilde_expand, tilde_val):\n    pass\n    if tilde_expand:\n        return path.replace(tilde_val, '~')\n    else:\n        return path",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "compress_user",
+      "tilde_val"
+    ],
+    "slot_id": "IPython.core.completer/global/compress_user/tilde_val",
+    "local_code": "def compress_user(path, tilde_expand, tilde_val):\n    pass\n    if tilde_expand:\n        return path.replace(tilde_val, '~')\n    else:\n        return path",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.completer",
+      "global",
+      "match_dict_keys",
+      "extra_prefix"
+    ],
+    "slot_id": "IPython.core.completer/global/match_dict_keys/extra_prefix",
+    "local_code": "def match_dict_keys(keys, prefix, delims, extra_prefix=None):\n    pass\n    prefix_tuple = extra_prefix if extra_prefix else ()\n    prefix_tuple_size = sum([not isinstance(k, slice) for k in prefix_tuple])\n    text_serializable_types = (str, bytes, int, float, slice)\n\n    def filter_prefix_tuple(key):\n        if len(key) <= prefix_tuple_size:\n            return False\n        for k in key:\n            if not isinstance(k, text_serializable_types):\n                return False\n        for k, pt in zip(key, prefix_tuple):\n            if k != pt and (not isinstance(pt, slice)):\n                return False\n        return True\n    filtered_key_is_final = defaultdict(lambda: _DictKeyState.BASELINE)\n    for k in keys:\n        if isinstance(k, tuple):\n            if filter_prefix_tuple(k):\n                key_fragment = k[prefix_tuple_size]\n                filtered_key_is_final[key_fragment] |= _DictKeyState.END_OF_TUPLE if len(k) == prefix_tuple_size + 1 else _DictKeyState.IN_TUPLE\n        elif prefix_tuple_size > 0:\n            pass\n        elif isinstance(k, text_serializable_types):\n            filtered_key_is_final[k] |= _DictKeyState.END_OF_ITEM\n    filtered_keys = filtered_key_is_final.keys()\n    if not prefix:\n        return ('', 0, {repr(k): v for k, v in filtered_key_is_final.items()})\n    quote_match = re.search('(?:\"|\\')', prefix)\n    is_user_prefix_numeric = False\n    if quote_match:\n        quote = quote_match.group()\n        valid_prefix = prefix + quote\n        try:\n            prefix_str = literal_eval(valid_prefix)\n        except Exception:\n            return ('', 0, {})\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.crashhandler",
+      "CrashHandler",
+      "__init__",
+      "bug_tracker"
+    ],
+    "slot_id": "IPython.core.crashhandler/CrashHandler/__init__/bug_tracker",
+    "local_code": "def __init__(self, app, contact_name=None, contact_email=None, bug_tracker=None, show_crash_traceback=True, call_pdb=False):\n    pass\n    self.crash_report_fname = 'Crash_report_%s.txt' % app.name\n    self.app = app\n    self.call_pdb = call_pdb\n    self.show_crash_traceback = show_crash_traceback\n    self.info = dict(app_name=app.name, contact_name=contact_name, contact_email=contact_email, bug_tracker=bug_tracker, crash_report_fname=self.crash_report_fname)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.crashhandler",
+      "CrashHandler",
+      "__init__",
+      "contact_email"
+    ],
+    "slot_id": "IPython.core.crashhandler/CrashHandler/__init__/contact_email",
+    "local_code": "def __init__(self, app, contact_name=None, contact_email=None, bug_tracker=None, show_crash_traceback=True, call_pdb=False):\n    pass\n    self.crash_report_fname = 'Crash_report_%s.txt' % app.name\n    self.app = app\n    self.call_pdb = call_pdb\n    self.show_crash_traceback = show_crash_traceback\n    self.info = dict(app_name=app.name, contact_name=contact_name, contact_email=contact_email, bug_tracker=bug_tracker, crash_report_fname=self.crash_report_fname)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.crashhandler",
+      "CrashHandler",
+      "__init__",
+      "contact_name"
+    ],
+    "slot_id": "IPython.core.crashhandler/CrashHandler/__init__/contact_name",
+    "local_code": "def __init__(self, app, contact_name=None, contact_email=None, bug_tracker=None, show_crash_traceback=True, call_pdb=False):\n    pass\n    self.crash_report_fname = 'Crash_report_%s.txt' % app.name\n    self.app = app\n    self.call_pdb = call_pdb\n    self.show_crash_traceback = show_crash_traceback\n    self.info = dict(app_name=app.name, contact_name=contact_name, contact_email=contact_email, bug_tracker=bug_tracker, crash_report_fname=self.crash_report_fname)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.guarded_eval",
+      "EvaluationPolicy",
+      "can_operate",
+      "dunders"
+    ],
+    "slot_id": "IPython.core.guarded_eval/EvaluationPolicy/can_operate/dunders",
+    "local_code": "def can_operate(self, dunders, a, b=None):\n    if self.allow_all_operations:\n        return True",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.guarded_eval",
+      "SelectivePolicy",
+      "_operator_dunder_methods",
+      "dunder"
+    ],
+    "slot_id": "IPython.core.guarded_eval/SelectivePolicy/_operator_dunder_methods/dunder",
+    "local_code": "def _operator_dunder_methods(self, dunder):\n    if dunder not in self._operation_methods_cache:\n        self._operation_methods_cache[dunder] = self._safe_get_methods(self.allowed_operations, dunder)\n    return self._operation_methods_cache[dunder]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.guarded_eval",
+      "global",
+      "_get_external",
+      "module_name"
+    ],
+    "slot_id": "IPython.core.guarded_eval/global/_get_external/module_name",
+    "local_code": "def _get_external(module_name, access_path):\n    pass\n    member_type = sys.modules[module_name]\n    for attr in access_path:\n        member_type = getattr(member_type, attr)\n    return member_type",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.guarded_eval",
+      "global",
+      "_has_original_dunder_external",
+      "module_name"
+    ],
+    "slot_id": "IPython.core.guarded_eval/global/_has_original_dunder_external/module_name",
+    "local_code": "def _has_original_dunder_external(value, module_name, access_path, method_name):\n    if module_name not in sys.modules:\n        return False\n    try:\n        member_type = _get_external(module_name, access_path)\n        value_type = type(value)\n        if type(value) == member_type:\n            return True\n        if method_name == '__getattribute__':\n            return False\n        if isinstance(value, member_type):\n            method = getattr(value_type, method_name, None)\n            member_method = getattr(member_type, method_name, None)\n            if member_method == method:\n                return True\n    except (AttributeError, KeyError):\n        return False",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.guarded_eval",
+      "global",
+      "_unbind_method",
+      "func"
+    ],
+    "slot_id": "IPython.core.guarded_eval/global/_unbind_method/func",
+    "local_code": "def _unbind_method(func):\n    pass\n    owner = getattr(func, '__self__', None)\n    owner_class = type(owner)\n    name = getattr(func, '__name__', None)\n    instance_dict_overrides = getattr(owner, '__dict__', None)\n    if owner is not None and name and (not instance_dict_overrides or (instance_dict_overrides and name not in instance_dict_overrides)):\n        return getattr(owner_class, name)\n    return None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.inputtransformer2",
+      "TokenTransformBase",
+      "transform",
+      "lines"
+    ],
+    "slot_id": "IPython.core.inputtransformer2/TokenTransformBase/transform/lines",
+    "local_code": "def transform(self, lines):\n    pass\n    raise NotImplementedError",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.interactiveshell",
+      "InteractiveShell",
+      "_find_with_lazy_load",
+      "magic_name"
+    ],
+    "slot_id": "IPython.core.interactiveshell/InteractiveShell/_find_with_lazy_load/magic_name",
+    "local_code": "def _find_with_lazy_load(self, /, type_, magic_name):\n    pass\n    finder = {'line': self.find_line_magic, 'cell': self.find_cell_magic}[type_]\n    fn = finder(magic_name)\n    if fn is not None:\n        return fn\n    lazy = self.magics_manager.lazy_magics.get(magic_name)\n    if lazy is None:\n        return None\n    self.run_line_magic('load_ext', lazy)\n    res = finder(magic_name)\n    return res",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.interactiveshell",
+      "InteractiveShell",
+      "_run_cell",
+      "cell_id"
+    ],
+    "slot_id": "IPython.core.interactiveshell/InteractiveShell/_run_cell/cell_id",
+    "local_code": "def _run_cell(self, raw_cell, store_history, silent, shell_futures, cell_id):\n    pass\n    preprocessing_exc_tuple = None\n    try:\n        transformed_cell = self.transform_cell(raw_cell)\n    except Exception:\n        transformed_cell = raw_cell\n        preprocessing_exc_tuple = sys.exc_info()\n    assert transformed_cell is not None\n    coro = self.run_cell_async(raw_cell, store_history=store_history, silent=silent, shell_futures=shell_futures, transformed_cell=transformed_cell, preprocessing_exc_tuple=preprocessing_exc_tuple, cell_id=cell_id)\n    if self.trio_runner:\n        runner = self.trio_runner\n    elif self.should_run_async(raw_cell, transformed_cell=transformed_cell, preprocessing_exc_tuple=preprocessing_exc_tuple):\n        runner = self.loop_runner\n    else:\n        runner = _pseudo_sync_runner\n    try:\n        result = runner(coro)\n    except BaseException as e:\n        info = ExecutionInfo(raw_cell, store_history, silent, shell_futures, cell_id)\n        result = ExecutionResult(info)\n        result.error_in_exec = e\n        self.showtraceback(running_compiled_code=True)\n    finally:\n        return result",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.interactiveshell",
+      "InteractiveShell",
+      "_showtraceback",
+      "stb"
+    ],
+    "slot_id": "IPython.core.interactiveshell/InteractiveShell/_showtraceback/stb",
+    "local_code": "def _showtraceback(self, etype, evalue, stb):\n    pass\n    val = self.InteractiveTB.stb2text(stb)\n    try:\n        print(val)\n    except UnicodeEncodeError:\n        print(val.encode('utf-8', 'backslashreplace').decode())",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.interactiveshell",
+      "InteractiveShell",
+      "check_complete",
+      "code"
+    ],
+    "slot_id": "IPython.core.interactiveshell/InteractiveShell/check_complete/code",
+    "local_code": "def check_complete(self, code):\n    pass\n    status, nspaces = self.input_transformer_manager.check_complete(code)\n    return (status, ' ' * (nspaces or 0))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.interactiveshell",
+      "InteractiveShell",
+      "run_ast_nodes",
+      "cell_name"
+    ],
+    "slot_id": "IPython.core.interactiveshell/InteractiveShell/run_ast_nodes/cell_name",
+    "local_code": "async def run_ast_nodes(self, nodelist, cell_name, interactivity='last_expr', compiler=compile, result=None):\n    pass\n    if not nodelist:\n        return\n    if interactivity == 'last_expr_or_assign':\n        if isinstance(nodelist[-1], _assign_nodes):\n            asg = nodelist[-1]\n            if isinstance(asg, ast.Assign) and len(asg.targets) == 1:\n                target = asg.targets[0]\n            elif isinstance(asg, _single_targets_nodes):\n                target = asg.target\n            else:\n                target = None\n            if isinstance(target, ast.Name):\n                nnode = ast.Expr(ast.Name(target.id, ast.Load()))\n                ast.fix_missing_locations(nnode)\n                nodelist.append(nnode)\n        interactivity = 'last_expr'\n    _async = False\n    if interactivity == 'last_expr':\n        if isinstance(nodelist[-1], ast.Expr):\n            interactivity = 'last'\n        else:\n            interactivity = 'none'\n    if interactivity == 'none':\n        to_run_exec, to_run_interactive = (nodelist, [])\n    elif interactivity == 'last':\n        to_run_exec, to_run_interactive = (nodelist[:-1], nodelist[-1:])\n    elif interactivity == 'all':\n        to_run_exec, to_run_interactive = ([], nodelist)\n    else:\n        raise ValueError('Interactivity was %r' % interactivity)\n    try:\n\n        def compare(code):\n...\n            return is_async\n...\n            with compiler.extra_flags(getattr(ast, 'PyCF_ALLOW_TOP_LEVEL_AWAIT', 0) if self.autoawait else 0):\n                code = compiler(mod, cell_name, mode)\n                asy = compare(code)\n...\n    except:\n...",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.interactiveshell",
+      "InteractiveShell",
+      "run_line_magic",
+      "magic_name"
+    ],
+    "slot_id": "IPython.core.interactiveshell/InteractiveShell/run_line_magic/magic_name",
+    "local_code": "def run_line_magic(self, magic_name, line, _stack_depth=1):\n    pass\n    fn = self._find_with_lazy_load('line', magic_name)\n    if fn is None:\n        lazy = self.magics_manager.lazy_magics.get(magic_name)\n        if lazy:\n            self.run_line_magic('load_ext', lazy)\n            fn = self.find_line_magic(magic_name)\n    if fn is None:\n        cm = self.find_cell_magic(magic_name)\n        etpl = 'Line magic function `%%%s` not found%s.'\n        extra = '' if cm is None else ' (But cell magic `%%%%%s` exists, did you mean that instead?)' % magic_name\n        raise UsageError(etpl % (magic_name, extra))\n    else:\n        stack_depth = _stack_depth\n        if getattr(fn, magic.MAGIC_NO_VAR_EXPAND_ATTR, False):\n            magic_arg_s = line\n        else:\n            magic_arg_s = self.var_expand(line, stack_depth)\n        args = [magic_arg_s]\n        kwargs = {}\n        if getattr(fn, 'needs_local_scope', False):\n            kwargs['local_ns'] = self.get_local_scope(stack_depth)\n        with self.builtin_trap:\n            result = fn(*args, **kwargs)\n        if getattr(fn, magic.MAGIC_OUTPUT_CAN_BE_SILENCED, False):\n            if DisplayHook.semicolon_at_end_of_expression(magic_arg_s):\n                return None\n        return result",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 3,
+        "sources": {
+          "literal": 3
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 1
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "IPython.core.interactiveshell",
+      "InteractiveShell",
+      "should_run_async",
+      "raw_cell"
+    ],
+    "slot_id": "IPython.core.interactiveshell/InteractiveShell/should_run_async/raw_cell",
+    "local_code": "def should_run_async(self, raw_cell, *, transformed_cell=None, preprocessing_exc_tuple=None):\n    pass\n    if not self.autoawait:\n        return False\n    if preprocessing_exc_tuple is not None:\n        return False\n    assert preprocessing_exc_tuple is None\n    if transformed_cell is None:\n        warnings.warn('`should_run_async` will not call `transform_cell` automatically in the future. Please pass the result to `transformed_cell` argument and any exception that happen during thetransform in `preprocessing_exc_tuple` in IPython 7.17 and above.', DeprecationWa...\n        try:\n            cell = self.transform_cell(raw_cell)\n        except Exception:\n            return False\n    else:\n        cell = transformed_cell\n    return _should_be_async(cell)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.interactiveshell",
+      "global",
+      "is_integer_string",
+      "s"
+    ],
+    "slot_id": "IPython.core.interactiveshell/global/is_integer_string/s",
+    "local_code": "def is_integer_string(s):\n    pass\n    try:\n        int(s)\n        return True\n    except ValueError:\n        return False\n    raise ValueError('Unexpected error')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.magic",
+      "MagicsManager",
+      "register_lazy",
+      "fully_qualified_name"
+    ],
+    "slot_id": "IPython.core.magic/MagicsManager/register_lazy/fully_qualified_name",
+    "local_code": "def register_lazy(self, name, fully_qualified_name):\n    pass\n    self.lazy_magics[name] = fully_qualified_name",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.magic",
+      "MagicsManager",
+      "register_lazy",
+      "name"
+    ],
+    "slot_id": "IPython.core.magic/MagicsManager/register_lazy/name",
+    "local_code": "def register_lazy(self, name, fully_qualified_name):\n    pass\n    self.lazy_magics[name] = fully_qualified_name",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.oinspect",
+      "Inspector",
+      "_append_info_field",
+      "key"
+    ],
+    "slot_id": "IPython.core.oinspect/Inspector/_append_info_field/key",
+    "local_code": "def _append_info_field(self, bundle, title, key, info, omit_sections, formatter):\n    pass\n    if title in omit_sections or key in omit_sections:\n        return\n    field = info[key]\n    if field is not None:\n        formatted_field = self._mime_format(field, formatter)\n        bundle['text/plain'].append((title, formatted_field['text/plain']))\n        bundle['text/html'].append((title, formatted_field['text/html']))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.oinspect",
+      "Inspector",
+      "_append_info_field",
+      "title"
+    ],
+    "slot_id": "IPython.core.oinspect/Inspector/_append_info_field/title",
+    "local_code": "def _append_info_field(self, bundle, title, key, info, omit_sections, formatter):\n    pass\n    if title in omit_sections or key in omit_sections:\n        return\n    field = info[key]\n    if field is not None:\n        formatted_field = self._mime_format(field, formatter)\n        bundle['text/plain'].append((title, formatted_field['text/plain']))\n        bundle['text/html'].append((title, formatted_field['text/html']))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.oinspect",
+      "Inspector",
+      "_mime_format",
+      "text"
+    ],
+    "slot_id": "IPython.core.oinspect/Inspector/_mime_format/text",
+    "local_code": "def _mime_format(self, text, formatter=None):\n    pass\n    defaults = {'text/plain': text, 'text/html': f'<pre>{html.escape(text)}</pre>'}\n    if formatter is None:\n        return defaults\n    else:\n        formatted = formatter(text)\n        if not isinstance(formatted, dict):\n            return {'text/plain': formatted, 'text/html': f'<pre>{formatted}</pre>'}\n        else:\n            return dict(defaults, **formatted)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.tests.test_completer",
+      "global",
+      "evaluation_policy",
+      "evaluation"
+    ],
+    "slot_id": "IPython.core.tests.test_completer/global/evaluation_policy/evaluation",
+    "local_code": "def evaluation_policy(evaluation):\n    ip = get_ipython()\n    evaluation_original = ip.Completer.evaluation\n    try:\n        ip.Completer.evaluation = evaluation\n        yield\n    finally:\n        ip.Completer.evaluation = evaluation_original",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.tests.test_guarded_eval",
+      "global",
+      "create_context",
+      "evaluation"
+    ],
+    "slot_id": "IPython.core.tests.test_guarded_eval/global/create_context/evaluation",
+    "local_code": "def create_context(evaluation, **kwargs):\n    return EvaluationContext(locals=kwargs, globals={}, evaluation=evaluation)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.tests.test_guarded_eval",
+      "global",
+      "module_not_installed",
+      "module"
+    ],
+    "slot_id": "IPython.core.tests.test_guarded_eval/global/module_not_installed/module",
+    "local_code": "def module_not_installed(module):\n    import sys\n    try:\n        to_restore = sys.modules[module]\n        del sys.modules[module]\n    except KeyError:\n        to_restore = None\n    try:\n        yield\n    finally:\n        sys.modules[module] = to_restore",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.ultratb",
+      "FrameInfo",
+      "__init__",
+      "description"
+    ],
+    "slot_id": "IPython.core.ultratb/FrameInfo/__init__/description",
+    "local_code": "def __init__(self, description, filename, lineno, frame, code, *, sd=None, context=None):\n    self.description = description\n    self.filename = filename\n    self.lineno = lineno\n    self.frame = frame\n    self.code = code\n    self._sd = sd\n    self.context = context\n    if sd is None:\n        ix = inspect.getsourcelines(frame)\n        self.raw_lines = ix[0]",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      }
+    ],
+    "strict_static": "builtins.str",
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "IPython.core.ultratb",
+      "FrameInfo",
+      "__init__",
+      "filename"
+    ],
+    "slot_id": "IPython.core.ultratb/FrameInfo/__init__/filename",
+    "local_code": "def __init__(self, description, filename, lineno, frame, code, *, sd=None, context=None):\n    self.description = description\n    self.filename = filename\n    self.lineno = lineno\n    self.frame = frame\n    self.code = code\n    self._sd = sd\n    self.context = context\n    if sd is None:\n        ix = inspect.getsourcelines(frame)\n        self.raw_lines = ix[0]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.ultratb",
+      "FrameInfo",
+      "__init__",
+      "lineno"
+    ],
+    "slot_id": "IPython.core.ultratb/FrameInfo/__init__/lineno",
+    "local_code": "def __init__(self, description, filename, lineno, frame, code, *, sd=None, context=None):\n    self.description = description\n    self.filename = filename\n    self.lineno = lineno\n    self.frame = frame\n    self.code = code\n    self._sd = sd\n    self.context = context\n    if sd is None:\n        ix = inspect.getsourcelines(frame)\n        self.raw_lines = ix[0]",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.tuple",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      }
+    ],
+    "strict_static": "builtins.tuple",
+    "known_only_static": "builtins.tuple"
+  },
+  {
+    "slot": [
+      "IPython.core.ultratb",
+      "TBTools",
+      "structured_traceback",
+      "etb"
+    ],
+    "slot_id": "IPython.core.ultratb/TBTools/structured_traceback/etb",
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, number_of_lines_of_context=5):\n    pass\n    raise NotImplementedError()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.ultratb",
+      "TBTools",
+      "structured_traceback",
+      "etype"
+    ],
+    "slot_id": "IPython.core.ultratb/TBTools/structured_traceback/etype",
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, number_of_lines_of_context=5):\n    pass\n    raise NotImplementedError()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.ultratb",
+      "TBTools",
+      "structured_traceback",
+      "evalue"
+    ],
+    "slot_id": "IPython.core.ultratb/TBTools/structured_traceback/evalue",
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, number_of_lines_of_context=5):\n    pass\n    raise NotImplementedError()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.ultratb",
+      "TBTools",
+      "structured_traceback",
+      "tb_offset"
+    ],
+    "slot_id": "IPython.core.ultratb/TBTools/structured_traceback/tb_offset",
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, number_of_lines_of_context=5):\n    pass\n    raise NotImplementedError()",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.ultratb",
+      "TBTools",
+      "text",
+      "tb_offset"
+    ],
+    "slot_id": "IPython.core.ultratb/TBTools/text/tb_offset",
+    "local_code": "def text(self, etype, value, tb, tb_offset=None, context=5):\n    pass\n    tb_list = self.structured_traceback(etype, value, tb, tb_offset, context)\n    return self.stb2text(tb_list)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.ultratb",
+      "VerboseTB",
+      "format_exception_as_a_whole",
+      "etype"
+    ],
+    "slot_id": "IPython.core.ultratb/VerboseTB/format_exception_as_a_whole/etype",
+    "local_code": "def format_exception_as_a_whole(self, etype, evalue, etb, number_of_lines_of_context, tb_offset):\n    pass\n    orig_etype = etype\n    try:\n        etype = etype.__name__\n    except AttributeError:\n        pass\n    tb_offset = self.tb_offset if tb_offset is None else tb_offset\n    assert isinstance(tb_offset, int)\n    head = self.prepare_header(str(etype), self.long_header)\n    records = self.get_records(etb, number_of_lines_of_context, tb_offset) if etb else []\n    frames = []\n    skipped = 0\n    lastrecord = len(records) - 1\n    for i, record in enumerate(records):\n        if not isinstance(record._sd, stack_data.RepeatedFrames) and self.skip_hidden:\n            if record.frame.f_locals.get('__tracebackhide__', 0) and i != lastrecord:\n                skipped += 1\n                continue\n        if skipped:\n            Colors = self.Colors\n            ColorsNormal = Colors.Normal\n            frames.append('    %s[... skipping hidden %s frame]%s\\n' % (Colors.excName, skipped, ColorsNormal))\n            skipped = 0\n        frames.append(self.format_record(record))\n    if skipped:\n        Colors = self.Colors\n        ColorsNormal = Colors.Normal\n        frames.append('    %s[... skipping hidden %s frame]%s\\n' % (Colors.excName, skipped, ColorsNormal))\n    formatted_exception = self.format_exception(etype, evalue)\n    if records:\n        frame_info = records[-1]\n        ipinst = get_ipython()\n        if ipinst is not None:\n            ipinst.hooks.synchronize_with_editor(frame_info.filename, frame_info.lineno, 0)\n    return [[head] + frames + formatted_exception]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.ultratb",
+      "VerboseTB",
+      "structured_traceback",
+      "etype"
+    ],
+    "slot_id": "IPython.core.ultratb/VerboseTB/structured_traceback/etype",
+    "local_code": "def structured_traceback(self, etype, evalue, etb=None, tb_offset=None, number_of_lines_of_context=5):\n    pass\n    formatted_exception = self.format_exception_as_a_whole(etype, evalue, etb, number_of_lines_of_context, tb_offset)\n    colors = self.Colors\n    colorsnormal = colors.Normal\n    head = '%s%s%s' % (colors.topline, '-' * min(75, get_terminal_size()[0]), colorsnormal)\n    structured_traceback_parts = [head]\n    chained_exceptions_tb_offset = 0\n    lines_of_context = 3\n    formatted_exceptions = formatted_exception\n    exception = self.get_parts_of_chained_exception(evalue)\n    if exception:\n        assert evalue is not None\n        formatted_exceptions += self.prepare_chained_exception_message(evalue.__cause__)\n        etype, evalue, etb = exception\n    else:\n        evalue = None\n    chained_exc_ids = set()\n    while evalue:\n        formatted_exceptions += self.format_exception_as_a_whole(etype, evalue, etb, lines_of_context, chained_exceptions_tb_offset)\n        exception = self.get_parts_of_chained_exception(evalue)\n        if exception and (not id(exception[1]) in chained_exc_ids):\n            chained_exc_ids.add(id(exception[1]))\n            formatted_exceptions += self.prepare_chained_exception_message(evalue.__cause__)\n            etype, evalue, etb = exception\n        else:\n            evalue = None\n    for formatted_exception in reversed(formatted_exceptions):\n        structured_traceback_parts += formatted_exception\n    return structured_traceback_parts",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.core.ultratb",
+      "global",
+      "_format_traceback_lines",
+      "has_colors"
+    ],
+    "slot_id": "IPython.core.ultratb/global/_format_traceback_lines/has_colors",
+    "local_code": "def _format_traceback_lines(lines, Colors, has_colors, lvals):\n    pass\n    numbers_width = INDENT_SIZE - 1\n    res = []\n    for stack_line in lines:\n        if stack_line is stack_data.LINE_GAP:\n            res.append('%s   (...)%s\\n' % (Colors.linenoEm, Colors.Normal))\n            continue\n        line = stack_line.render(pygmented=has_colors).rstrip('\\n') + '\\n'\n        lineno = stack_line.lineno\n        if stack_line.is_current:\n            pad = numbers_width - len(str(lineno))\n            num = '%s%s' % (debugger.make_arrow(pad), str(lineno))\n            start_color = Colors.linenoEm\n        else:\n            num = '%*s' % (numbers_width, lineno)\n            start_color = Colors.lineno\n        line = '%s%s%s %s' % (start_color, num, Colors.Normal, line)\n        res.append(line)\n        if lvals and stack_line.is_current:\n            res.append(lvals + '\\n')\n    return res",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.lib.tests.test_pygments",
+      "global",
+      "test_pygments_entry_points",
+      "expected_lexer"
+    ],
+    "slot_id": "IPython.lib.tests.test_pygments/global/test_pygments_entry_points/expected_lexer",
+    "local_code": "def test_pygments_entry_points(expected_lexer, all_pygments_lexer_names):\n    pass\n    assert expected_lexer in all_pygments_lexer_names",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.terminal.interactiveshell",
+      "PtkHistoryAdapter",
+      "store_string",
+      "string"
+    ],
+    "slot_id": "IPython.terminal.interactiveshell/PtkHistoryAdapter/store_string/string",
+    "local_code": "def store_string(self, string):\n    pass",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.terminal.shortcuts",
+      "global",
+      "create_identifier",
+      "handler"
+    ],
+    "slot_id": "IPython.terminal.shortcuts/global/create_identifier/handler",
+    "local_code": "def create_identifier(handler):\n    parts = handler.__module__.split('.')\n    name = handler.__name__\n    package = parts[0]\n    if len(parts) > 1:\n        final_module = parts[-1]\n        return f'{package}:{final_module}.{name}'\n    else:\n        return f'{package}:{name}'",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "_find_match",
+      "previous"
+    ],
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/_find_match/previous",
+    "local_code": "def _find_match(self, text, skip_lines, history, previous):\n    pass\n    line_number = -1\n    for string in reversed(list(history.get_strings())):\n        for line in reversed(string.splitlines()):\n            line_number += 1\n            if not previous and line_number < skip_lines:\n                continue\n            if line.startswith(text) and len(line) > len(text):\n                yield (line[len(text):], line_number)\n            if previous and line_number >= skip_lines:\n                return",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.bool",
+        "observed_calls": 2,
+        "sources": {
+          "literal": 2
+        }
+      }
+    ],
+    "strict_static": "builtins.bool",
+    "known_only_static": "builtins.bool"
+  },
+  {
+    "slot": [
+      "IPython.terminal.shortcuts.auto_suggest",
+      "NavigableAutoSuggestFromHistory",
+      "reset_history_position",
+      "_"
+    ],
+    "slot_id": "IPython.terminal.shortcuts.auto_suggest/NavigableAutoSuggestFromHistory/reset_history_position/_",
+    "local_code": "def reset_history_position(self, _):\n    self.skip_lines = 0",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.terminal.shortcuts.filters",
+      "global",
+      "filter_from_string",
+      "code"
+    ],
+    "slot_id": "IPython.terminal.shortcuts.filters/global/filter_from_string/code",
+    "local_code": "def filter_from_string(code):\n    expression = ast.parse(code, mode='eval')\n    return eval_node(expression)",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.str",
+        "observed_calls": 1,
+        "sources": {
+          "literal": 1
+        }
+      },
+      {
+        "other_resolved_calls_with_unknown_argument": 3
+      }
+    ],
+    "strict_static": null,
+    "known_only_static": "builtins.str"
+  },
+  {
+    "slot": [
+      "IPython.terminal.shortcuts.filters",
+      "global",
+      "has_focus",
+      "value"
+    ],
+    "slot_id": "IPython.terminal.shortcuts.filters/global/has_focus/value",
+    "local_code": "def has_focus(value):\n    pass\n    tester = has_focus_impl(value).func\n    tester.__name__ = f'is_focused({value})'\n    return Condition(tester)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "IPDoctestItem",
+      "__init__",
+      "dtest"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/IPDoctestItem/__init__/dtest",
+    "local_code": "def __init__(self, name, parent, runner=None, dtest=None):\n    super().__init__(name, parent)\n    self.runner = runner\n    self.dtest = dtest\n    self.obj = None\n    self.fixture_request = None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "IPDoctestItem",
+      "__init__",
+      "name"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/IPDoctestItem/__init__/name",
+    "local_code": "def __init__(self, name, parent, runner=None, dtest=None):\n    super().__init__(name, parent)\n    self.runner = runner\n    self.dtest = dtest\n    self.obj = None\n    self.fixture_request = None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "IPDoctestItem",
+      "__init__",
+      "parent"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/IPDoctestItem/__init__/parent",
+    "local_code": "def __init__(self, name, parent, runner=None, dtest=None):\n    super().__init__(name, parent)\n    self.runner = runner\n    self.dtest = dtest\n    self.obj = None\n    self.fixture_request = None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "IPDoctestItem",
+      "__init__",
+      "runner"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/IPDoctestItem/__init__/runner",
+    "local_code": "def __init__(self, name, parent, runner=None, dtest=None):\n    super().__init__(name, parent)\n    self.runner = runner\n    self.dtest = dtest\n    self.obj = None\n    self.fixture_request = None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "IPDoctestItem",
+      "from_parent",
+      "dtest"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/IPDoctestItem/from_parent/dtest",
+    "local_code": "def from_parent(cls, parent, *, name, runner, dtest):\n    pass\n    return super().from_parent(name=name, parent=parent, runner=runner, dtest=dtest)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "IPDoctestItem",
+      "from_parent",
+      "name"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/IPDoctestItem/from_parent/name",
+    "local_code": "def from_parent(cls, parent, *, name, runner, dtest):\n    pass\n    return super().from_parent(name=name, parent=parent, runner=runner, dtest=dtest)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "IPDoctestItem",
+      "from_parent",
+      "parent"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/IPDoctestItem/from_parent/parent",
+    "local_code": "def from_parent(cls, parent, *, name, runner, dtest):\n    pass\n    return super().from_parent(name=name, parent=parent, runner=runner, dtest=dtest)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "IPDoctestItem",
+      "from_parent",
+      "runner"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/IPDoctestItem/from_parent/runner",
+    "local_code": "def from_parent(cls, parent, *, name, runner, dtest):\n    pass\n    return super().from_parent(name=name, parent=parent, runner=runner, dtest=dtest)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "MultipleDoctestFailures",
+      "__init__",
+      "failures"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/MultipleDoctestFailures/__init__/failures",
+    "local_code": "def __init__(self, failures):\n    super().__init__()\n    self.failures = failures",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "ReprFailDoctest",
+      "__init__",
+      "reprlocation_lines"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/ReprFailDoctest/__init__/reprlocation_lines",
+    "local_code": "def __init__(self, reprlocation_lines):\n    self.reprlocation_lines = reprlocation_lines",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "_get_report_choice",
+      "key"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/_get_report_choice/key",
+    "local_code": "def _get_report_choice(key):\n    pass\n    import doctest\n    return {DOCTEST_REPORT_CHOICE_UDIFF: doctest.REPORT_UDIFF, DOCTEST_REPORT_CHOICE_CDIFF: doctest.REPORT_CDIFF, DOCTEST_REPORT_CHOICE_NDIFF: doctest.REPORT_NDIFF, DOCTEST_REPORT_CHOICE_ONLY_FIRST_FAILURE: doctest.REPORT_ONLY_FIRST_FAILURE, DOCTEST_REPORT_CHOICE_NONE: 0}[key]",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "_get_runner",
+      "checker"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/_get_runner/checker",
+    "local_code": "def _get_runner(checker=None, verbose=None, optionflags=0, continue_on_failure=True):\n    global RUNNER_CLASS\n    if RUNNER_CLASS is None:\n        RUNNER_CLASS = _init_runner_class()\n    return RUNNER_CLASS(checker=checker, verbose=verbose, optionflags=optionflags, continue_on_failure=continue_on_failure)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "_get_runner",
+      "verbose"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/_get_runner/verbose",
+    "local_code": "def _get_runner(checker=None, verbose=None, optionflags=0, continue_on_failure=True):\n    global RUNNER_CLASS\n    if RUNNER_CLASS is None:\n        RUNNER_CLASS = _init_runner_class()\n    return RUNNER_CLASS(checker=checker, verbose=verbose, optionflags=optionflags, continue_on_failure=continue_on_failure)",
+    "caller_facts": [
+      {
+        "argument_class": "builtins.bool",
+        "observed_calls": 2,
+        "sources": {
+          "literal": 2
+        }
+      }
+    ],
+    "strict_static": "builtins.bool",
+    "known_only_static": "builtins.bool"
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "_is_ipdoctest",
+      "config"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/_is_ipdoctest/config",
+    "local_code": "def _is_ipdoctest(config, path, parent):\n    if path.suffix in ('.txt', '.rst') and parent.session.isinitpath(path):\n        return True\n    globs = config.getoption('ipdoctestglob') or ['test*.txt']\n    return any((fnmatch_ex(glob, path) for glob in globs))",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "pytest_addoption",
+      "parser"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/pytest_addoption/parser",
+    "local_code": "def pytest_addoption(parser):\n    parser.addini('ipdoctest_optionflags', 'option flags for ipdoctests', type='args', default=['ELLIPSIS'])\n    parser.addini('ipdoctest_encoding', 'encoding used for ipdoctest files', default='utf-8')\n    group = parser.getgroup('collect')\n    group.addoption('--ipdoctest-modules', action='store_true', default=False, help='run ipdoctests in all .py modules', dest='ipdoctestmodules')\n    group.addoption('--ipdoctest-report', type=str.lower, default='udiff', help='choose another output format for diffs on ipdoctest failure', choices=DOCTEST_REPORT_CHOICES, dest='ipdoctestreport')\n    group.addoption('--ipdoctest-glob', action='append', default=[], metavar='pat', help='ipdoctests file matching pattern, default: test*.txt', dest='ipdoctestglob')\n    group.addoption('--ipdoctest-ignore-import-errors', action='store_true', default=False, help='ignore ipdoctest ImportErrors', dest='ipdoctest_ignore_import_errors')\n    group.addoption('--ipdoctest-continue-on-failure', action='store_true', default=False, help='for a given ipdoctest, continue to run after the first failure', dest='ipdoctest_continue_on_failure')",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.testing.plugin.pytest_ipdoctest",
+      "global",
+      "pytest_collect_file",
+      "file_path"
+    ],
+    "slot_id": "IPython.testing.plugin.pytest_ipdoctest/global/pytest_collect_file/file_path",
+    "local_code": "def pytest_collect_file(file_path, parent):\n    config = parent.config\n    if file_path.suffix == '.py':\n        if config.option.ipdoctestmodules and (not any((_is_setup_py(file_path), _is_main_py(file_path)))):\n            mod = IPDoctestModule.from_parent(parent, path=file_path)\n            return mod\n    elif _is_ipdoctest(config, file_path, parent):\n        txt = IPDoctestTextfile.from_parent(parent, path=file_path)\n        return txt\n    return None",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  },
+  {
+    "slot": [
+      "IPython.utils.text",
+      "FullEvalFormatter",
+      "vformat",
+      "format_string"
+    ],
+    "slot_id": "IPython.utils.text/FullEvalFormatter/vformat/format_string",
+    "local_code": "def vformat(self, format_string, args, kwargs):\n    result = []\n    for literal_text, field_name, format_spec, conversion in self.parse(format_string):\n        if literal_text:\n            result.append(literal_text)\n        if field_name is not None:\n            if format_spec:\n                field_name = ':'.join([field_name, format_spec])\n            obj = eval(field_name, kwargs)\n            obj = self.convert_field(obj, conversion)\n            result.append(self.format_field(obj, ''))\n    return ''.join(result)",
+    "caller_facts": [],
+    "strict_static": null,
+    "known_only_static": null
+  }
+]

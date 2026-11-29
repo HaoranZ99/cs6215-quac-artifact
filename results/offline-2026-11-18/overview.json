@@ -1,0 +1,116 @@
+{
+  "api_requests": 0,
+  "projects": {
+    "click": {
+      "metrics": {
+        "baseline_exact": 184,
+        "static_exact": 185,
+        "gate_positions": 161,
+        "rules_changed_rank": 1,
+        "repairs": 1,
+        "regressions": 0,
+        "top5_opportunities": 13,
+        "remaining_top5_opportunities": 12,
+        "model_eligible_after_rules": 160,
+        "model_opportunities_after_rules": 12,
+        "constructor_evidence": 1,
+        "usage_rejected_a_candidate": 1,
+        "usage_known_for_a_candidate": 1,
+        "decisions_unresolved": 160,
+        "decisions_local_usage": 1
+      },
+      "scored_parameters": 709,
+      "legacy_margin_gate_positions": 95,
+      "legacy_margin_gate_opportunities": 4,
+      "primary_native_instrumented_slot_differences": 16,
+      "repeat_native_instrumented_slot_differences": 16,
+      "primary_independent_native_exact": 184,
+      "repeat_independent_native_exact": 185,
+      "different_exact_results_across_runs": []
+    },
+    "flask": {
+      "metrics": {
+        "baseline_exact": 64,
+        "gate_positions": 58,
+        "static_exact": 64,
+        "rules_changed_rank": 0,
+        "repairs": 0,
+        "regressions": 0,
+        "top5_opportunities": 8,
+        "remaining_top5_opportunities": 8,
+        "model_eligible_after_rules": 58,
+        "model_opportunities_after_rules": 8,
+        "constructor_evidence": 0,
+        "usage_rejected_a_candidate": 0,
+        "usage_known_for_a_candidate": 0,
+        "decisions_unresolved": 58
+      },
+      "scored_parameters": 337,
+      "legacy_margin_gate_positions": 38,
+      "legacy_margin_gate_opportunities": 4,
+      "primary_native_instrumented_slot_differences": 6,
+      "repeat_native_instrumented_slot_differences": 2,
+      "primary_independent_native_exact": 64,
+      "repeat_independent_native_exact": 64,
+      "different_exact_results_across_runs": []
+    },
+    "urllib3": {
+      "metrics": {
+        "baseline_exact": 115,
+        "static_exact": 115,
+        "gate_positions": 140,
+        "rules_changed_rank": 0,
+        "repairs": 0,
+        "regressions": 0,
+        "top5_opportunities": 4,
+        "remaining_top5_opportunities": 4,
+        "model_eligible_after_rules": 140,
+        "model_opportunities_after_rules": 4,
+        "constructor_evidence": 0,
+        "usage_rejected_a_candidate": 0,
+        "usage_known_for_a_candidate": 1,
+        "decisions_unresolved": 140
+      },
+      "scored_parameters": 534,
+      "legacy_margin_gate_positions": 100,
+      "legacy_margin_gate_opportunities": 0,
+      "primary_native_instrumented_slot_differences": 4,
+      "repeat_native_instrumented_slot_differences": 7,
+      "primary_independent_native_exact": 115,
+      "repeat_independent_native_exact": 115,
+      "different_exact_results_across_runs": []
+    }
+  },
+  "total": {
+    "baseline_exact": 363,
+    "static_exact": 364,
+    "gate_positions": 359,
+    "rules_changed_rank": 1,
+    "repairs": 1,
+    "regressions": 0,
+    "top5_opportunities": 25,
+    "remaining_top5_opportunities": 24,
+    "model_eligible_after_rules": 358,
+    "model_opportunities_after_rules": 24,
+    "constructor_evidence": 1,
+    "usage_rejected_a_candidate": 1,
+    "usage_known_for_a_candidate": 2,
+    "decisions_unresolved": 358,
+    "decisions_local_usage": 1,
+    "scored_parameters": 1580
+  },
+  "implementation_sha256": {
+    "run_offline_suite.py": "d7ca0604ce66c0a4dc49e90a58c65de6631c11ce1b6cf6039daa79b2e9f1d6b2",
+    "constructor_rule.py": "42e9550199bef610897239e1c0195b20fcca9f59c91eb393f084b0efbce1097d",
+    "usage_rule.py": "7f78db4e84da71beaf79564485692c19f09cb302371f8da6268cab81b45bf87b",
+    "type_normalization.py": "81900bbd59fb28b425290ea0a71f89e06c94d630fe7f1ba5d30394f6f9d50b71",
+    "observe_quac.py": "9aa95b43bc940cf7b70e73125067fdb21f53cc6af890e4250b5b064a9f990ad1",
+    "run_pilot.py": "35742ade9b343f13ec95fe04d5b0a2f3df6b2e83ba5c9d255e1fc34cb2de119f"
+  },
+  "quac_commit": "148886944fb193ed0d061a58b2db8c812479319a",
+  "static_stub_sha256": {
+    "builtins.pyi": "306a65a15f1699089c38b67b03debac1454c25fadaa34e7ab9810f1e58df3c60",
+    "re.pyi": "5a24d9f65ee5d6e111d4272f1285aee2ac9354a343252f907ce31b455503088c",
+    "json/encoder.pyi": "d13f927b839b97877a703c5b18d4646c06d43b320f933bff3709034f801e5cac"
+  }
+}
